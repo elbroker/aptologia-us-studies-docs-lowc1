@@ -1,3 +1,1003 @@
 # Aptologia U.S. Local Data Studies
 
 Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](https://www.aptologia.com/us/studies).
+- [Commute Time in ZIP Code 10017 (New York, NY): 2.8% Travel an Hour or More](commute-time-10017.md) — source: <https://www.aptologia.com/us/studies/commute-time/10017>
+- [Commute Time in ZIP Code 10026 (New York, NY): 13.2% Travel an Hour or More](commute-time-10026.md) — source: <https://www.aptologia.com/us/studies/commute-time/10026>
+- [Commute Time in ZIP Code 10034 (New York, NY): 22.6% Travel an Hour or More](commute-time-10034.md) — source: <https://www.aptologia.com/us/studies/commute-time/10034>
+- [Commute Time in ZIP Code 10037 (New York, NY): 16.4% Travel an Hour or More](commute-time-10037.md) — source: <https://www.aptologia.com/us/studies/commute-time/10037>
+- [Commute Time in ZIP Code 10038 (New York, NY): 4.2% Travel an Hour or More](commute-time-10038.md) — source: <https://www.aptologia.com/us/studies/commute-time/10038>
+- [Commute Time in ZIP Code 10075 (New York, NY): 9.4% Travel an Hour or More](commute-time-10075.md) — source: <https://www.aptologia.com/us/studies/commute-time/10075>
+- [Commute Time in ZIP Code 10303 (Staten Island, NY)](commute-time-10303.md) — source: <https://www.aptologia.com/us/studies/commute-time/10303>
+- [Commute Time in ZIP Code 10305 (Staten Island, NY)](commute-time-10305.md) — source: <https://www.aptologia.com/us/studies/commute-time/10305>
+- [Commute Time in ZIP Code 10451 (Bronx, NY): 24.5% Travel an Hour or More](commute-time-10451.md) — source: <https://www.aptologia.com/us/studies/commute-time/10451>
+- [Commute Time in ZIP Code 10459 (Bronx, NY): 25.2% Travel an Hour or More](commute-time-10459.md) — source: <https://www.aptologia.com/us/studies/commute-time/10459>
+- [Commute Time in ZIP Code 10461 (Bronx, NY): 34.4% Travel an Hour or More](commute-time-10461.md) — source: <https://www.aptologia.com/us/studies/commute-time/10461>
+- [Commute Time in ZIP Code 10464 (Bronx, NY): 43.3% Travel an Hour or More](commute-time-10464.md) — source: <https://www.aptologia.com/us/studies/commute-time/10464>
+- [Commute Time in ZIP Code 10474 (Bronx, NY): 30.5% Travel an Hour or More](commute-time-10474.md) — source: <https://www.aptologia.com/us/studies/commute-time/10474>
+- [Commute Time in ZIP Code 10475 (Bronx, NY): 39.0% Travel an Hour or More](commute-time-10475.md) — source: <https://www.aptologia.com/us/studies/commute-time/10475>
+- [Commute Time in ZIP Code 10501 (Amawalk, NY): 19.2% Travel an Hour or More](commute-time-10501.md) — source: <https://www.aptologia.com/us/studies/commute-time/10501>
+- [Commute Time in ZIP Code 10509 (Brewster, NY): 17.1% Travel an Hour or More](commute-time-10509.md) — source: <https://www.aptologia.com/us/studies/commute-time/10509>
+- [Commute Time in ZIP Code 10520 (Croton On Hudson, NY)](commute-time-10520.md) — source: <https://www.aptologia.com/us/studies/commute-time/10520>
+- [Commute Time in ZIP Code 10528 (Harrison, NY): 23.6% Travel an Hour or More](commute-time-10528.md) — source: <https://www.aptologia.com/us/studies/commute-time/10528>
+- [Commute Time in ZIP Code 10530 (Hartsdale, NY): 24.0% Travel an Hour or More](commute-time-10530.md) — source: <https://www.aptologia.com/us/studies/commute-time/10530>
+- [Commute Time in ZIP Code 10532 (Hawthorne, NY): 12.9% Travel an Hour or More](commute-time-10532.md) — source: <https://www.aptologia.com/us/studies/commute-time/10532>
+- [Commute Time in ZIP Code 10533 (Irvington, NY): 28.7% Travel an Hour or More](commute-time-10533.md) — source: <https://www.aptologia.com/us/studies/commute-time/10533>
+- [Commute Time in ZIP Code 10541 (Mahopac, NY): 21.0% Travel an Hour or More](commute-time-10541.md) — source: <https://www.aptologia.com/us/studies/commute-time/10541>
+- [Commute Time in ZIP Code 10548 (Montrose, NY): 14.4% Travel an Hour or More](commute-time-10548.md) — source: <https://www.aptologia.com/us/studies/commute-time/10548>
+- [Commute Time in ZIP Code 10573 (Port Chester, NY)](commute-time-10573.md) — source: <https://www.aptologia.com/us/studies/commute-time/10573>
+- [Commute Time in ZIP Code 10576 (Pound Ridge, NY): 30.7% Travel an Hour or More](commute-time-10576.md) — source: <https://www.aptologia.com/us/studies/commute-time/10576>
+- [Commute Time in ZIP Code 10590 (South Salem, NY): 10.1% Travel an Hour or More](commute-time-10590.md) — source: <https://www.aptologia.com/us/studies/commute-time/10590>
+- [Commute Time in ZIP Code 10703 (Yonkers, NY): 15.3% Travel an Hour or More](commute-time-10703.md) — source: <https://www.aptologia.com/us/studies/commute-time/10703>
+- [Commute Time in ZIP Code 10704 (Yonkers, NY): 22.4% Travel an Hour or More](commute-time-10704.md) — source: <https://www.aptologia.com/us/studies/commute-time/10704>
+- [Commute Time in ZIP Code 10706 (Hastings On Hudson, NY)](commute-time-10706.md) — source: <https://www.aptologia.com/us/studies/commute-time/10706>
+- [Commute Time in ZIP Code 10708 (Bronxville, NY): 22.0% Travel an Hour or More](commute-time-10708.md) — source: <https://www.aptologia.com/us/studies/commute-time/10708>
+- [Commute Time in ZIP Code 10710 (Yonkers, NY): 19.2% Travel an Hour or More](commute-time-10710.md) — source: <https://www.aptologia.com/us/studies/commute-time/10710>
+- [Commute Time in ZIP Code 10803 (Pelham, NY): 23.5% Travel an Hour or More](commute-time-10803.md) — source: <https://www.aptologia.com/us/studies/commute-time/10803>
+- [Commute Time in ZIP Code 10804 (New Rochelle, NY)](commute-time-10804.md) — source: <https://www.aptologia.com/us/studies/commute-time/10804>
+- [Commute Time in ZIP Code 10901 (Suffern, NY): 13.7% Travel an Hour or More](commute-time-10901.md) — source: <https://www.aptologia.com/us/studies/commute-time/10901>
+- [Commute Time in ZIP Code 10913 (Blauvelt, NY): 26.1% Travel an Hour or More](commute-time-10913.md) — source: <https://www.aptologia.com/us/studies/commute-time/10913>
+- [Commute Time in ZIP Code 10917 (Central Valley, NY)](commute-time-10917.md) — source: <https://www.aptologia.com/us/studies/commute-time/10917>
+- [Commute Time in ZIP Code 10918 (Chester, NY): 34.3% Travel an Hour or More](commute-time-10918.md) — source: <https://www.aptologia.com/us/studies/commute-time/10918>
+- [Commute Time in ZIP Code 10923 (Garnerville, NY): 13.3% Travel an Hour or More](commute-time-10923.md) — source: <https://www.aptologia.com/us/studies/commute-time/10923>
+- [Commute Time in ZIP Code 10925 (Greenwood Lake, NY)](commute-time-10925.md) — source: <https://www.aptologia.com/us/studies/commute-time/10925>
+- [Commute Time in ZIP Code 10958 (New Hampton, NY): 21.1% Travel an Hour or More](commute-time-10958.md) — source: <https://www.aptologia.com/us/studies/commute-time/10958>
+- [Commute Time in ZIP Code 10960 (Nyack, NY): 19.1% Travel an Hour or More](commute-time-10960.md) — source: <https://www.aptologia.com/us/studies/commute-time/10960>
+- [Commute Time in ZIP Code 10962 (Orangeburg, NY): 19.5% Travel an Hour or More](commute-time-10962.md) — source: <https://www.aptologia.com/us/studies/commute-time/10962>
+- [Commute Time in ZIP Code 10963 (Otisville, NY): 31.2% Travel an Hour or More](commute-time-10963.md) — source: <https://www.aptologia.com/us/studies/commute-time/10963>
+- [Commute Time in ZIP Code 10964 (Palisades, NY): 9.1% Travel an Hour or More](commute-time-10964.md) — source: <https://www.aptologia.com/us/studies/commute-time/10964>
+- [Commute Time in ZIP Code 10970 (Pomona, NY): 12.6% Travel an Hour or More](commute-time-10970.md) — source: <https://www.aptologia.com/us/studies/commute-time/10970>
+- [Commute Time in ZIP Code 10984 (Thiells, NY): 23.4% Travel an Hour or More](commute-time-10984.md) — source: <https://www.aptologia.com/us/studies/commute-time/10984>
+- [Commute Time in ZIP Code 10987 (Tuxedo Park, NY): 26.6% Travel an Hour or More](commute-time-10987.md) — source: <https://www.aptologia.com/us/studies/commute-time/10987>
+- [Commute Time in ZIP Code 10989 (Valley Cottage, NY)](commute-time-10989.md) — source: <https://www.aptologia.com/us/studies/commute-time/10989>
+- [Commute Time in ZIP Code 10993 (West Haverstraw, NY)](commute-time-10993.md) — source: <https://www.aptologia.com/us/studies/commute-time/10993>
+- [Commute Time in ZIP Code 10994 (West Nyack, NY): 9.7% Travel an Hour or More](commute-time-10994.md) — source: <https://www.aptologia.com/us/studies/commute-time/10994>
+- [Commute Time in ZIP Code 10996 (West Point, NY): 1.7% Travel an Hour or More](commute-time-10996.md) — source: <https://www.aptologia.com/us/studies/commute-time/10996>
+- [Commute Time in ZIP Code 11010 (Franklin Square, NY)](commute-time-11010.md) — source: <https://www.aptologia.com/us/studies/commute-time/11010>
+- [Commute Time in ZIP Code 11030 (Manhasset, NY): 30.1% Travel an Hour or More](commute-time-11030.md) — source: <https://www.aptologia.com/us/studies/commute-time/11030>
+- [Commute Time in ZIP Code 11040 (New Hyde Park, NY)](commute-time-11040.md) — source: <https://www.aptologia.com/us/studies/commute-time/11040>
+- [Commute Time in ZIP Code 11050 (Port Washington, NY)](commute-time-11050.md) — source: <https://www.aptologia.com/us/studies/commute-time/11050>
+- [Commute Time in ZIP Code 11096 (Inwood, NY): 23.6% Travel an Hour or More](commute-time-11096.md) — source: <https://www.aptologia.com/us/studies/commute-time/11096>
+- [Commute Time in ZIP Code 11103 (Astoria, NY): 22.1% Travel an Hour or More](commute-time-11103.md) — source: <https://www.aptologia.com/us/studies/commute-time/11103>
+- [Commute Time in ZIP Code 11104 (Sunnyside, NY): 16.9% Travel an Hour or More](commute-time-11104.md) — source: <https://www.aptologia.com/us/studies/commute-time/11104>
+- [Commute Time in ZIP Code 11106 (Astoria, NY): 17.3% Travel an Hour or More](commute-time-11106.md) — source: <https://www.aptologia.com/us/studies/commute-time/11106>
+- [Commute Time in ZIP Code 11205 (Brooklyn, NY): 18.5% Travel an Hour or More](commute-time-11205.md) — source: <https://www.aptologia.com/us/studies/commute-time/11205>
+- [Commute Time in ZIP Code 11217 (Brooklyn, NY): 9.3% Travel an Hour or More](commute-time-11217.md) — source: <https://www.aptologia.com/us/studies/commute-time/11217>
+- [Commute Time in ZIP Code 11222 (Brooklyn, NY): 12.5% Travel an Hour or More](commute-time-11222.md) — source: <https://www.aptologia.com/us/studies/commute-time/11222>
+- [Commute Time in ZIP Code 11231 (Brooklyn, NY): 12.5% Travel an Hour or More](commute-time-11231.md) — source: <https://www.aptologia.com/us/studies/commute-time/11231>
+- [Commute Time in ZIP Code 11356 (College Point, NY)](commute-time-11356.md) — source: <https://www.aptologia.com/us/studies/commute-time/11356>
+- [Commute Time in ZIP Code 11357 (Whitestone, NY): 24.4% Travel an Hour or More](commute-time-11357.md) — source: <https://www.aptologia.com/us/studies/commute-time/11357>
+- [Commute Time in ZIP Code 11358 (Flushing, NY): 29.3% Travel an Hour or More](commute-time-11358.md) — source: <https://www.aptologia.com/us/studies/commute-time/11358>
+- [Commute Time in ZIP Code 11361 (Bayside, NY): 22.2% Travel an Hour or More](commute-time-11361.md) — source: <https://www.aptologia.com/us/studies/commute-time/11361>
+- [Commute Time in ZIP Code 11362 (Little Neck, NY): 20.0% Travel an Hour or More](commute-time-11362.md) — source: <https://www.aptologia.com/us/studies/commute-time/11362>
+- [Commute Time in ZIP Code 11365 (Fresh Meadows, NY)](commute-time-11365.md) — source: <https://www.aptologia.com/us/studies/commute-time/11365>
+- [Commute Time in ZIP Code 11374 (Rego Park, NY): 34.5% Travel an Hour or More](commute-time-11374.md) — source: <https://www.aptologia.com/us/studies/commute-time/11374>
+- [Commute Time in ZIP Code 11378 (Maspeth, NY): 30.3% Travel an Hour or More](commute-time-11378.md) — source: <https://www.aptologia.com/us/studies/commute-time/11378>
+- [Commute Time in ZIP Code 11379 (Middle Village, NY)](commute-time-11379.md) — source: <https://www.aptologia.com/us/studies/commute-time/11379>
+- [Commute Time in ZIP Code 11416 (Ozone Park, NY): 39.4% Travel an Hour or More](commute-time-11416.md) — source: <https://www.aptologia.com/us/studies/commute-time/11416>
+- [Commute Time in ZIP Code 11418 (Richmond Hill, NY)](commute-time-11418.md) — source: <https://www.aptologia.com/us/studies/commute-time/11418>
+- [Commute Time in ZIP Code 11420 (South Ozone Park, NY)](commute-time-11420.md) — source: <https://www.aptologia.com/us/studies/commute-time/11420>
+- [Commute Time in ZIP Code 11423 (Hollis, NY): 35.2% Travel an Hour or More](commute-time-11423.md) — source: <https://www.aptologia.com/us/studies/commute-time/11423>
+- [Commute Time in ZIP Code 11429 (Queens Village, NY)](commute-time-11429.md) — source: <https://www.aptologia.com/us/studies/commute-time/11429>
+- [Commute Time in ZIP Code 11436 (Jamaica, NY): 33.3% Travel an Hour or More](commute-time-11436.md) — source: <https://www.aptologia.com/us/studies/commute-time/11436>
+- [Commute Time in ZIP Code 11510 (Baldwin, NY): 27.7% Travel an Hour or More](commute-time-11510.md) — source: <https://www.aptologia.com/us/studies/commute-time/11510>
+- [Commute Time in ZIP Code 11518 (East Rockaway, NY)](commute-time-11518.md) — source: <https://www.aptologia.com/us/studies/commute-time/11518>
+- [Commute Time in ZIP Code 11530 (Garden City, NY): 26.6% Travel an Hour or More](commute-time-11530.md) — source: <https://www.aptologia.com/us/studies/commute-time/11530>
+- [Commute Time in ZIP Code 11545 (Glen Head, NY): 19.0% Travel an Hour or More](commute-time-11545.md) — source: <https://www.aptologia.com/us/studies/commute-time/11545>
+- [Commute Time in ZIP Code 11559 (Lawrence, NY): 27.3% Travel an Hour or More](commute-time-11559.md) — source: <https://www.aptologia.com/us/studies/commute-time/11559>
+- [Commute Time in ZIP Code 11560 (Locust Valley, NY)](commute-time-11560.md) — source: <https://www.aptologia.com/us/studies/commute-time/11560>
+- [Commute Time in ZIP Code 11563 (Lynbrook, NY): 23.7% Travel an Hour or More](commute-time-11563.md) — source: <https://www.aptologia.com/us/studies/commute-time/11563>
+- [Commute Time in ZIP Code 11566 (Merrick, NY): 23.2% Travel an Hour or More](commute-time-11566.md) — source: <https://www.aptologia.com/us/studies/commute-time/11566>
+- [Commute Time in ZIP Code 11580 (Valley Stream, NY)](commute-time-11580.md) — source: <https://www.aptologia.com/us/studies/commute-time/11580>
+- [Commute Time in ZIP Code 11590 (Westbury, NY): 14.3% Travel an Hour or More](commute-time-11590.md) — source: <https://www.aptologia.com/us/studies/commute-time/11590>
+- [Commute Time in ZIP Code 11598 (Woodmere, NY): 27.1% Travel an Hour or More](commute-time-11598.md) — source: <https://www.aptologia.com/us/studies/commute-time/11598>
+- [Commute Time in ZIP Code 11701 (Amityville, NY): 14.5% Travel an Hour or More](commute-time-11701.md) — source: <https://www.aptologia.com/us/studies/commute-time/11701>
+- [Commute Time in ZIP Code 11702 (Babylon, NY): 17.5% Travel an Hour or More](commute-time-11702.md) — source: <https://www.aptologia.com/us/studies/commute-time/11702>
+- [Commute Time in ZIP Code 11704 (West Babylon, NY)](commute-time-11704.md) — source: <https://www.aptologia.com/us/studies/commute-time/11704>
+- [Commute Time in ZIP Code 11726 (Copiague, NY): 16.7% Travel an Hour or More](commute-time-11726.md) — source: <https://www.aptologia.com/us/studies/commute-time/11726>
+- [Commute Time in ZIP Code 11731 (East Northport, NY)](commute-time-11731.md) — source: <https://www.aptologia.com/us/studies/commute-time/11731>
+- [Commute Time in ZIP Code 11735 (Farmingdale, NY): 17.6% Travel an Hour or More](commute-time-11735.md) — source: <https://www.aptologia.com/us/studies/commute-time/11735>
+- [Commute Time in ZIP Code 11738 (Farmingville, NY)](commute-time-11738.md) — source: <https://www.aptologia.com/us/studies/commute-time/11738>
+- [Commute Time in ZIP Code 11742 (Holtsville, NY): 11.9% Travel an Hour or More](commute-time-11742.md) — source: <https://www.aptologia.com/us/studies/commute-time/11742>
+- [Commute Time in ZIP Code 11751 (Islip, NY): 10.1% Travel an Hour or More](commute-time-11751.md) — source: <https://www.aptologia.com/us/studies/commute-time/11751>
+- [Commute Time in ZIP Code 11753 (Jericho, NY): 28.3% Travel an Hour or More](commute-time-11753.md) — source: <https://www.aptologia.com/us/studies/commute-time/11753>
+- [Commute Time in ZIP Code 11758 (Massapequa, NY): 20.9% Travel an Hour or More](commute-time-11758.md) — source: <https://www.aptologia.com/us/studies/commute-time/11758>
+- [Commute Time in ZIP Code 11764 (Miller Place, NY)](commute-time-11764.md) — source: <https://www.aptologia.com/us/studies/commute-time/11764>
+- [Commute Time in ZIP Code 11766 (Mount Sinai, NY): 18.3% Travel an Hour or More](commute-time-11766.md) — source: <https://www.aptologia.com/us/studies/commute-time/11766>
+- [Commute Time in ZIP Code 11768 (Northport, NY): 19.2% Travel an Hour or More](commute-time-11768.md) — source: <https://www.aptologia.com/us/studies/commute-time/11768>
+- [Commute Time in ZIP Code 11776 (Port Jefferson Station, NY)](commute-time-11776.md) — source: <https://www.aptologia.com/us/studies/commute-time/11776>
+- [Commute Time in ZIP Code 11778 (Rocky Point, NY): 18.1% Travel an Hour or More](commute-time-11778.md) — source: <https://www.aptologia.com/us/studies/commute-time/11778>
+- [Commute Time in ZIP Code 11783 (Seaford, NY): 25.2% Travel an Hour or More](commute-time-11783.md) — source: <https://www.aptologia.com/us/studies/commute-time/11783>
+- [Commute Time in ZIP Code 11784 (Selden, NY): 14.4% Travel an Hour or More](commute-time-11784.md) — source: <https://www.aptologia.com/us/studies/commute-time/11784>
+- [Commute Time in ZIP Code 11786 (Shoreham, NY): 15.8% Travel an Hour or More](commute-time-11786.md) — source: <https://www.aptologia.com/us/studies/commute-time/11786>
+- [Commute Time in ZIP Code 11797 (Woodbury, NY): 19.9% Travel an Hour or More](commute-time-11797.md) — source: <https://www.aptologia.com/us/studies/commute-time/11797>
+- [Commute Time in ZIP Code 11801 (Hicksville, NY): 20.0% Travel an Hour or More](commute-time-11801.md) — source: <https://www.aptologia.com/us/studies/commute-time/11801>
+- [Commute Time in ZIP Code 11933 (Calverton, NY): 13.9% Travel an Hour or More](commute-time-11933.md) — source: <https://www.aptologia.com/us/studies/commute-time/11933>
+- [Commute Time in ZIP Code 11952 (Mattituck, NY): 15.3% Travel an Hour or More](commute-time-11952.md) — source: <https://www.aptologia.com/us/studies/commute-time/11952>
+- [Commute Time in ZIP Code 11961 (Ridge, NY): 22.5% Travel an Hour or More](commute-time-11961.md) — source: <https://www.aptologia.com/us/studies/commute-time/11961>
+- [Commute Time in ZIP Code 11967 (Shirley, NY): 14.6% Travel an Hour or More](commute-time-11967.md) — source: <https://www.aptologia.com/us/studies/commute-time/11967>
+- [Commute Time in ZIP Code 11971 (Southold, NY): 14.6% Travel an Hour or More](commute-time-11971.md) — source: <https://www.aptologia.com/us/studies/commute-time/11971>
+- [Commute Time in ZIP Code 11976 (Water Mill, NY): 9.3% Travel an Hour or More](commute-time-11976.md) — source: <https://www.aptologia.com/us/studies/commute-time/11976>
+- [Commute Time in ZIP Code 12009 (Altamont, NY): 5.3% Travel an Hour or More](commute-time-12009.md) — source: <https://www.aptologia.com/us/studies/commute-time/12009>
+- [Commute Time in ZIP Code 12018 (Averill Park, NY): 4.2% Travel an Hour or More](commute-time-12018.md) — source: <https://www.aptologia.com/us/studies/commute-time/12018>
+- [Commute Time in ZIP Code 12028 (Buskirk, NY): 13.1% Travel an Hour or More](commute-time-12028.md) — source: <https://www.aptologia.com/us/studies/commute-time/12028>
+- [Commute Time in ZIP Code 12037 (Chatham, NY): 6.1% Travel an Hour or More](commute-time-12037.md) — source: <https://www.aptologia.com/us/studies/commute-time/12037>
+- [Commute Time in ZIP Code 12051 (Coxsackie, NY): 14.3% Travel an Hour or More](commute-time-12051.md) — source: <https://www.aptologia.com/us/studies/commute-time/12051>
+- [Commute Time in ZIP Code 12054 (Delmar, NY): 2.4% Travel an Hour or More](commute-time-12054.md) — source: <https://www.aptologia.com/us/studies/commute-time/12054>
+- [Commute Time in ZIP Code 12059 (East Berne, NY): 1.6% Travel an Hour or More](commute-time-12059.md) — source: <https://www.aptologia.com/us/studies/commute-time/12059>
+- [Commute Time in ZIP Code 12061 (East Greenbush, NY)](commute-time-12061.md) — source: <https://www.aptologia.com/us/studies/commute-time/12061>
+- [Commute Time in ZIP Code 12062 (East Nassau, NY): 7.8% Travel an Hour or More](commute-time-12062.md) — source: <https://www.aptologia.com/us/studies/commute-time/12062>
+- [Commute Time in ZIP Code 12067 (Feura Bush, NY): 2.4% Travel an Hour or More](commute-time-12067.md) — source: <https://www.aptologia.com/us/studies/commute-time/12067>
+- [Commute Time in ZIP Code 12068 (Fonda, NY): 5.9% Travel an Hour or More](commute-time-12068.md) — source: <https://www.aptologia.com/us/studies/commute-time/12068>
+- [Commute Time in ZIP Code 12070 (Fort Johnson, NY): 0.5% Travel an Hour or More](commute-time-12070.md) — source: <https://www.aptologia.com/us/studies/commute-time/12070>
+- [Commute Time in ZIP Code 12078 (Gloversville, NY)](commute-time-12078.md) — source: <https://www.aptologia.com/us/studies/commute-time/12078>
+- [Commute Time in ZIP Code 12087 (Hannacroix, NY): 9.2% Travel an Hour or More](commute-time-12087.md) — source: <https://www.aptologia.com/us/studies/commute-time/12087>
+- [Commute Time in ZIP Code 12090 (Hoosick Falls, NY)](commute-time-12090.md) — source: <https://www.aptologia.com/us/studies/commute-time/12090>
+- [Commute Time in ZIP Code 12095 (Johnstown, NY): 4.9% Travel an Hour or More](commute-time-12095.md) — source: <https://www.aptologia.com/us/studies/commute-time/12095>
+- [Commute Time in ZIP Code 12110 (Latham, NY): 3.0% Travel an Hour or More](commute-time-12110.md) — source: <https://www.aptologia.com/us/studies/commute-time/12110>
+- [Commute Time in ZIP Code 12116 (Maryland, NY): 13.3% Travel an Hour or More](commute-time-12116.md) — source: <https://www.aptologia.com/us/studies/commute-time/12116>
+- [Commute Time in ZIP Code 12118 (Mechanicville, NY)](commute-time-12118.md) — source: <https://www.aptologia.com/us/studies/commute-time/12118>
+- [Commute Time in ZIP Code 12123 (Nassau, NY): 7.3% Travel an Hour or More](commute-time-12123.md) — source: <https://www.aptologia.com/us/studies/commute-time/12123>
+- [Commute Time in ZIP Code 12134 (Northville, NY): 10.2% Travel an Hour or More](commute-time-12134.md) — source: <https://www.aptologia.com/us/studies/commute-time/12134>
+- [Commute Time in ZIP Code 12144 (Rensselaer, NY): 3.6% Travel an Hour or More](commute-time-12144.md) — source: <https://www.aptologia.com/us/studies/commute-time/12144>
+- [Commute Time in ZIP Code 12148 (Rexford, NY): 3.4% Travel an Hour or More](commute-time-12148.md) — source: <https://www.aptologia.com/us/studies/commute-time/12148>
+- [Commute Time in ZIP Code 12157 (Schoharie, NY): 18.6% Travel an Hour or More](commute-time-12157.md) — source: <https://www.aptologia.com/us/studies/commute-time/12157>
+- [Commute Time in ZIP Code 12159 (Slingerlands, NY): 3.7% Travel an Hour or More](commute-time-12159.md) — source: <https://www.aptologia.com/us/studies/commute-time/12159>
+- [Commute Time in ZIP Code 12170 (Stillwater, NY): 3.6% Travel an Hour or More](commute-time-12170.md) — source: <https://www.aptologia.com/us/studies/commute-time/12170>
+- [Commute Time in ZIP Code 12173 (Stuyvesant, NY): 5.8% Travel an Hour or More](commute-time-12173.md) — source: <https://www.aptologia.com/us/studies/commute-time/12173>
+- [Commute Time in ZIP Code 12180 (Troy, NY): 4.4% Travel an Hour or More](commute-time-12180.md) — source: <https://www.aptologia.com/us/studies/commute-time/12180>
+- [Commute Time in ZIP Code 12184 (Valatie, NY): 4.7% Travel an Hour or More](commute-time-12184.md) — source: <https://www.aptologia.com/us/studies/commute-time/12184>
+- [Commute Time in ZIP Code 12189 (Watervliet, NY): 3.6% Travel an Hour or More](commute-time-12189.md) — source: <https://www.aptologia.com/us/studies/commute-time/12189>
+- [Commute Time in ZIP Code 12193 (Westerlo, NY): 1.3% Travel an Hour or More](commute-time-12193.md) — source: <https://www.aptologia.com/us/studies/commute-time/12193>
+- [Commute Time in ZIP Code 12196 (West Sand Lake, NY)](commute-time-12196.md) — source: <https://www.aptologia.com/us/studies/commute-time/12196>
+- [Commute Time in ZIP Code 12198 (Wynantskill, NY): 1.1% Travel an Hour or More](commute-time-12198.md) — source: <https://www.aptologia.com/us/studies/commute-time/12198>
+- [Commute Time in ZIP Code 12206 (Albany, NY): 4.5% Travel an Hour or More](commute-time-12206.md) — source: <https://www.aptologia.com/us/studies/commute-time/12206>
+- [Commute Time in ZIP Code 12207 (Albany, NY): 16.1% Travel an Hour or More](commute-time-12207.md) — source: <https://www.aptologia.com/us/studies/commute-time/12207>
+- [Commute Time in ZIP Code 12222 (Albany, NY): 2.0% Travel an Hour or More](commute-time-12222.md) — source: <https://www.aptologia.com/us/studies/commute-time/12222>
+- [Commute Time in ZIP Code 12302 (Schenectady, NY): 2.8% Travel an Hour or More](commute-time-12302.md) — source: <https://www.aptologia.com/us/studies/commute-time/12302>
+- [Commute Time in ZIP Code 12303 (Schenectady, NY): 2.5% Travel an Hour or More](commute-time-12303.md) — source: <https://www.aptologia.com/us/studies/commute-time/12303>
+- [Commute Time in ZIP Code 12306 (Schenectady, NY): 1.2% Travel an Hour or More](commute-time-12306.md) — source: <https://www.aptologia.com/us/studies/commute-time/12306>
+- [Commute Time in ZIP Code 12308 (Schenectady, NY): 4.8% Travel an Hour or More](commute-time-12308.md) — source: <https://www.aptologia.com/us/studies/commute-time/12308>
+- [Commute Time in ZIP Code 12309 (Schenectady, NY): 2.4% Travel an Hour or More](commute-time-12309.md) — source: <https://www.aptologia.com/us/studies/commute-time/12309>
+- [Commute Time in ZIP Code 12413 (Cairo, NY): 4.8% Travel an Hour or More](commute-time-12413.md) — source: <https://www.aptologia.com/us/studies/commute-time/12413>
+- [Commute Time in ZIP Code 12414 (Catskill, NY): 8.4% Travel an Hour or More](commute-time-12414.md) — source: <https://www.aptologia.com/us/studies/commute-time/12414>
+- [Commute Time in ZIP Code 12417 (Connelly, NY): 8.3% Travel an Hour or More](commute-time-12417.md) — source: <https://www.aptologia.com/us/studies/commute-time/12417>
+- [Commute Time in ZIP Code 12431 (Freehold, NY): 9.1% Travel an Hour or More](commute-time-12431.md) — source: <https://www.aptologia.com/us/studies/commute-time/12431>
+- [Commute Time in ZIP Code 12446 (Kerhonkson, NY): 11.6% Travel an Hour or More](commute-time-12446.md) — source: <https://www.aptologia.com/us/studies/commute-time/12446>
+- [Commute Time in ZIP Code 12449 (Lake Katrine, NY): 0.0% Travel an Hour or More](commute-time-12449.md) — source: <https://www.aptologia.com/us/studies/commute-time/12449>
+- [Commute Time in ZIP Code 12461 (Olivebridge, NY): 4.1% Travel an Hour or More](commute-time-12461.md) — source: <https://www.aptologia.com/us/studies/commute-time/12461>
+- [Commute Time in ZIP Code 12477 (Saugerties, NY): 6.4% Travel an Hour or More](commute-time-12477.md) — source: <https://www.aptologia.com/us/studies/commute-time/12477>
+- [Commute Time in ZIP Code 12491 (West Hurley, NY): 1.9% Travel an Hour or More](commute-time-12491.md) — source: <https://www.aptologia.com/us/studies/commute-time/12491>
+- [Commute Time in ZIP Code 12498 (Woodstock, NY): 7.8% Travel an Hour or More](commute-time-12498.md) — source: <https://www.aptologia.com/us/studies/commute-time/12498>
+- [Commute Time in ZIP Code 12501 (Amenia, NY): 17.0% Travel an Hour or More](commute-time-12501.md) — source: <https://www.aptologia.com/us/studies/commute-time/12501>
+- [Commute Time in ZIP Code 12508 (Beacon, NY): 25.1% Travel an Hour or More](commute-time-12508.md) — source: <https://www.aptologia.com/us/studies/commute-time/12508>
+- [Commute Time in ZIP Code 12514 (Clinton Corners, NY)](commute-time-12514.md) — source: <https://www.aptologia.com/us/studies/commute-time/12514>
+- [Commute Time in ZIP Code 12516 (Copake, NY): 9.7% Travel an Hour or More](commute-time-12516.md) — source: <https://www.aptologia.com/us/studies/commute-time/12516>
+- [Commute Time in ZIP Code 12518 (Cornwall, NY): 12.5% Travel an Hour or More](commute-time-12518.md) — source: <https://www.aptologia.com/us/studies/commute-time/12518>
+- [Commute Time in ZIP Code 12523 (Elizaville, NY): 0.7% Travel an Hour or More](commute-time-12523.md) — source: <https://www.aptologia.com/us/studies/commute-time/12523>
+- [Commute Time in ZIP Code 12525 (Gardiner, NY): 19.0% Travel an Hour or More](commute-time-12525.md) — source: <https://www.aptologia.com/us/studies/commute-time/12525>
+- [Commute Time in ZIP Code 12526 (Germantown, NY): 7.1% Travel an Hour or More](commute-time-12526.md) — source: <https://www.aptologia.com/us/studies/commute-time/12526>
+- [Commute Time in ZIP Code 12529 (Hillsdale, NY): 3.4% Travel an Hour or More](commute-time-12529.md) — source: <https://www.aptologia.com/us/studies/commute-time/12529>
+- [Commute Time in ZIP Code 12533 (Hopewell Junction, NY)](commute-time-12533.md) — source: <https://www.aptologia.com/us/studies/commute-time/12533>
+- [Commute Time in ZIP Code 12538 (Hyde Park, NY): 14.6% Travel an Hour or More](commute-time-12538.md) — source: <https://www.aptologia.com/us/studies/commute-time/12538>
+- [Commute Time in ZIP Code 12542 (Marlboro, NY): 15.4% Travel an Hour or More](commute-time-12542.md) — source: <https://www.aptologia.com/us/studies/commute-time/12542>
+- [Commute Time in ZIP Code 12546 (Millerton, NY): 9.0% Travel an Hour or More](commute-time-12546.md) — source: <https://www.aptologia.com/us/studies/commute-time/12546>
+- [Commute Time in ZIP Code 12547 (Milton, NY): 11.5% Travel an Hour or More](commute-time-12547.md) — source: <https://www.aptologia.com/us/studies/commute-time/12547>
+- [Commute Time in ZIP Code 12564 (Pawling, NY): 21.4% Travel an Hour or More](commute-time-12564.md) — source: <https://www.aptologia.com/us/studies/commute-time/12564>
+- [Commute Time in ZIP Code 12569 (Pleasant Valley, NY)](commute-time-12569.md) — source: <https://www.aptologia.com/us/studies/commute-time/12569>
+- [Commute Time in ZIP Code 12580 (Staatsburg, NY): 11.8% Travel an Hour or More](commute-time-12580.md) — source: <https://www.aptologia.com/us/studies/commute-time/12580>
+- [Commute Time in ZIP Code 12601 (Poughkeepsie, NY)](commute-time-12601.md) — source: <https://www.aptologia.com/us/studies/commute-time/12601>
+- [Commute Time in ZIP Code 12719 (Barryville, NY): 16.1% Travel an Hour or More](commute-time-12719.md) — source: <https://www.aptologia.com/us/studies/commute-time/12719>
+- [Commute Time in ZIP Code 12721 (Bloomingburg, NY)](commute-time-12721.md) — source: <https://www.aptologia.com/us/studies/commute-time/12721>
+- [Commute Time in ZIP Code 12754 (Liberty, NY): 7.9% Travel an Hour or More](commute-time-12754.md) — source: <https://www.aptologia.com/us/studies/commute-time/12754>
+- [Commute Time in ZIP Code 12771 (Port Jervis, NY): 11.7% Travel an Hour or More](commute-time-12771.md) — source: <https://www.aptologia.com/us/studies/commute-time/12771>
+- [Commute Time in ZIP Code 12775 (Rock Hill, NY): 14.0% Travel an Hour or More](commute-time-12775.md) — source: <https://www.aptologia.com/us/studies/commute-time/12775>
+- [Commute Time in ZIP Code 12776 (Roscoe, NY): 13.8% Travel an Hour or More](commute-time-12776.md) — source: <https://www.aptologia.com/us/studies/commute-time/12776>
+- [Commute Time in ZIP Code 12803 (South Glens Falls, NY)](commute-time-12803.md) — source: <https://www.aptologia.com/us/studies/commute-time/12803>
+- [Commute Time in ZIP Code 12814 (Bolton Landing, NY)](commute-time-12814.md) — source: <https://www.aptologia.com/us/studies/commute-time/12814>
+- [Commute Time in ZIP Code 12827 (Fort Ann, NY): 7.6% Travel an Hour or More](commute-time-12827.md) — source: <https://www.aptologia.com/us/studies/commute-time/12827>
+- [Commute Time in ZIP Code 12831 (Gansevoort, NY): 3.9% Travel an Hour or More](commute-time-12831.md) — source: <https://www.aptologia.com/us/studies/commute-time/12831>
+- [Commute Time in ZIP Code 12865 (Salem, NY): 12.3% Travel an Hour or More](commute-time-12865.md) — source: <https://www.aptologia.com/us/studies/commute-time/12865>
+- [Commute Time in ZIP Code 12866 (Saratoga Springs, NY)](commute-time-12866.md) — source: <https://www.aptologia.com/us/studies/commute-time/12866>
+- [Commute Time in ZIP Code 12885 (Warrensburg, NY): 5.3% Travel an Hour or More](commute-time-12885.md) — source: <https://www.aptologia.com/us/studies/commute-time/12885>
+- [Commute Time in ZIP Code 12887 (Whitehall, NY): 5.3% Travel an Hour or More](commute-time-12887.md) — source: <https://www.aptologia.com/us/studies/commute-time/12887>
+- [Commute Time in ZIP Code 12903 (Plattsburgh, NY): 5.9% Travel an Hour or More](commute-time-12903.md) — source: <https://www.aptologia.com/us/studies/commute-time/12903>
+- [Commute Time in ZIP Code 12918 (Cadyville, NY): 2.5% Travel an Hour or More](commute-time-12918.md) — source: <https://www.aptologia.com/us/studies/commute-time/12918>
+- [Commute Time in ZIP Code 12919 (Champlain, NY): 7.1% Travel an Hour or More](commute-time-12919.md) — source: <https://www.aptologia.com/us/studies/commute-time/12919>
+- [Commute Time in ZIP Code 12920 (Chateaugay, NY): 8.6% Travel an Hour or More](commute-time-12920.md) — source: <https://www.aptologia.com/us/studies/commute-time/12920>
+- [Commute Time in ZIP Code 12926 (Constable, NY): 8.9% Travel an Hour or More](commute-time-12926.md) — source: <https://www.aptologia.com/us/studies/commute-time/12926>
+- [Commute Time in ZIP Code 12972 (Peru, NY): 5.8% Travel an Hour or More](commute-time-12972.md) — source: <https://www.aptologia.com/us/studies/commute-time/12972>
+- [Commute Time in ZIP Code 12979 (Rouses Point, NY): 8.8% Travel an Hour or More](commute-time-12979.md) — source: <https://www.aptologia.com/us/studies/commute-time/12979>
+- [Commute Time in ZIP Code 12993 (Westport, NY): 11.6% Travel an Hour or More](commute-time-12993.md) — source: <https://www.aptologia.com/us/studies/commute-time/12993>
+- [Commute Time in ZIP Code 13021 (Auburn, NY): 3.6% Travel an Hour or More](commute-time-13021.md) — source: <https://www.aptologia.com/us/studies/commute-time/13021>
+- [Commute Time in ZIP Code 13027 (Baldwinsville, NY)](commute-time-13027.md) — source: <https://www.aptologia.com/us/studies/commute-time/13027>
+- [Commute Time in ZIP Code 13029 (Brewerton, NY): 2.4% Travel an Hour or More](commute-time-13029.md) — source: <https://www.aptologia.com/us/studies/commute-time/13029>
+- [Commute Time in ZIP Code 13031 (Camillus, NY): 6.6% Travel an Hour or More](commute-time-13031.md) — source: <https://www.aptologia.com/us/studies/commute-time/13031>
+- [Commute Time in ZIP Code 13032 (Canastota, NY): 4.6% Travel an Hour or More](commute-time-13032.md) — source: <https://www.aptologia.com/us/studies/commute-time/13032>
+- [Commute Time in ZIP Code 13034 (Cayuga, NY): 4.1% Travel an Hour or More](commute-time-13034.md) — source: <https://www.aptologia.com/us/studies/commute-time/13034>
+- [Commute Time in ZIP Code 13036 (Central Square, NY)](commute-time-13036.md) — source: <https://www.aptologia.com/us/studies/commute-time/13036>
+- [Commute Time in ZIP Code 13041 (Clay, NY): 7.5% Travel an Hour or More](commute-time-13041.md) — source: <https://www.aptologia.com/us/studies/commute-time/13041>
+- [Commute Time in ZIP Code 13045 (Cortland, NY): 4.1% Travel an Hour or More](commute-time-13045.md) — source: <https://www.aptologia.com/us/studies/commute-time/13045>
+- [Commute Time in ZIP Code 13057 (East Syracuse, NY)](commute-time-13057.md) — source: <https://www.aptologia.com/us/studies/commute-time/13057>
+- [Commute Time in ZIP Code 13060 (Elbridge, NY): 1.9% Travel an Hour or More](commute-time-13060.md) — source: <https://www.aptologia.com/us/studies/commute-time/13060>
+- [Commute Time in ZIP Code 13066 (Fayetteville, NY): 2.0% Travel an Hour or More](commute-time-13066.md) — source: <https://www.aptologia.com/us/studies/commute-time/13066>
+- [Commute Time in ZIP Code 13073 (Groton, NY): 4.9% Travel an Hour or More](commute-time-13073.md) — source: <https://www.aptologia.com/us/studies/commute-time/13073>
+- [Commute Time in ZIP Code 13084 (La Fayette, NY): 3.8% Travel an Hour or More](commute-time-13084.md) — source: <https://www.aptologia.com/us/studies/commute-time/13084>
+- [Commute Time in ZIP Code 13090 (Liverpool, NY): 3.2% Travel an Hour or More](commute-time-13090.md) — source: <https://www.aptologia.com/us/studies/commute-time/13090>
+- [Commute Time in ZIP Code 13092 (Locke, NY): 2.0% Travel an Hour or More](commute-time-13092.md) — source: <https://www.aptologia.com/us/studies/commute-time/13092>
+- [Commute Time in ZIP Code 13104 (Manlius, NY): 3.4% Travel an Hour or More](commute-time-13104.md) — source: <https://www.aptologia.com/us/studies/commute-time/13104>
+- [Commute Time in ZIP Code 13118 (Moravia, NY): 4.8% Travel an Hour or More](commute-time-13118.md) — source: <https://www.aptologia.com/us/studies/commute-time/13118>
+- [Commute Time in ZIP Code 13131 (Parish, NY): 7.0% Travel an Hour or More](commute-time-13131.md) — source: <https://www.aptologia.com/us/studies/commute-time/13131>
+- [Commute Time in ZIP Code 13140 (Port Byron, NY): 7.9% Travel an Hour or More](commute-time-13140.md) — source: <https://www.aptologia.com/us/studies/commute-time/13140>
+- [Commute Time in ZIP Code 13142 (Pulaski, NY): 10.0% Travel an Hour or More](commute-time-13142.md) — source: <https://www.aptologia.com/us/studies/commute-time/13142>
+- [Commute Time in ZIP Code 13146 (Savannah, NY): 9.9% Travel an Hour or More](commute-time-13146.md) — source: <https://www.aptologia.com/us/studies/commute-time/13146>
+- [Commute Time in ZIP Code 13147 (Scipio Center, NY)](commute-time-13147.md) — source: <https://www.aptologia.com/us/studies/commute-time/13147>
+- [Commute Time in ZIP Code 13148 (Seneca Falls, NY): 5.8% Travel an Hour or More](commute-time-13148.md) — source: <https://www.aptologia.com/us/studies/commute-time/13148>
+- [Commute Time in ZIP Code 13160 (Union Springs, NY)](commute-time-13160.md) — source: <https://www.aptologia.com/us/studies/commute-time/13160>
+- [Commute Time in ZIP Code 13164 (Warners, NY): 3.7% Travel an Hour or More](commute-time-13164.md) — source: <https://www.aptologia.com/us/studies/commute-time/13164>
+- [Commute Time in ZIP Code 13165 (Waterloo, NY): 4.2% Travel an Hour or More](commute-time-13165.md) — source: <https://www.aptologia.com/us/studies/commute-time/13165>
+- [Commute Time in ZIP Code 13202 (Syracuse, NY): 2.5% Travel an Hour or More](commute-time-13202.md) — source: <https://www.aptologia.com/us/studies/commute-time/13202>
+- [Commute Time in ZIP Code 13204 (Syracuse, NY): 3.0% Travel an Hour or More](commute-time-13204.md) — source: <https://www.aptologia.com/us/studies/commute-time/13204>
+- [Commute Time in ZIP Code 13208 (Syracuse, NY): 3.0% Travel an Hour or More](commute-time-13208.md) — source: <https://www.aptologia.com/us/studies/commute-time/13208>
+- [Commute Time in ZIP Code 13210 (Syracuse, NY): 6.6% Travel an Hour or More](commute-time-13210.md) — source: <https://www.aptologia.com/us/studies/commute-time/13210>
+- [Commute Time in ZIP Code 13309 (Boonville, NY): 11.2% Travel an Hour or More](commute-time-13309.md) — source: <https://www.aptologia.com/us/studies/commute-time/13309>
+- [Commute Time in ZIP Code 13316 (Camden, NY): 9.4% Travel an Hour or More](commute-time-13316.md) — source: <https://www.aptologia.com/us/studies/commute-time/13316>
+- [Commute Time in ZIP Code 13323 (Clinton, NY): 3.3% Travel an Hour or More](commute-time-13323.md) — source: <https://www.aptologia.com/us/studies/commute-time/13323>
+- [Commute Time in ZIP Code 13326 (Cooperstown, NY): 3.1% Travel an Hour or More](commute-time-13326.md) — source: <https://www.aptologia.com/us/studies/commute-time/13326>
+- [Commute Time in ZIP Code 13327 (Croghan, NY): 3.2% Travel an Hour or More](commute-time-13327.md) — source: <https://www.aptologia.com/us/studies/commute-time/13327>
+- [Commute Time in ZIP Code 13348 (Hartwick, NY): 4.4% Travel an Hour or More](commute-time-13348.md) — source: <https://www.aptologia.com/us/studies/commute-time/13348>
+- [Commute Time in ZIP Code 13350 (Herkimer, NY): 5.8% Travel an Hour or More](commute-time-13350.md) — source: <https://www.aptologia.com/us/studies/commute-time/13350>
+- [Commute Time in ZIP Code 13354 (Holland Patent, NY)](commute-time-13354.md) — source: <https://www.aptologia.com/us/studies/commute-time/13354>
+- [Commute Time in ZIP Code 13363 (Lee Center, NY): 1.1% Travel an Hour or More](commute-time-13363.md) — source: <https://www.aptologia.com/us/studies/commute-time/13363>
+- [Commute Time in ZIP Code 13416 (Newport, NY): 7.6% Travel an Hour or More](commute-time-13416.md) — source: <https://www.aptologia.com/us/studies/commute-time/13416>
+- [Commute Time in ZIP Code 13431 (Poland, NY): 12.3% Travel an Hour or More](commute-time-13431.md) — source: <https://www.aptologia.com/us/studies/commute-time/13431>
+- [Commute Time in ZIP Code 13439 (Richfield Springs, NY)](commute-time-13439.md) — source: <https://www.aptologia.com/us/studies/commute-time/13439>
+- [Commute Time in ZIP Code 13440 (Rome, NY): 2.0% Travel an Hour or More](commute-time-13440.md) — source: <https://www.aptologia.com/us/studies/commute-time/13440>
+- [Commute Time in ZIP Code 13452 (Saint Johnsville, NY)](commute-time-13452.md) — source: <https://www.aptologia.com/us/studies/commute-time/13452>
+- [Commute Time in ZIP Code 13460 (Sherburne, NY): 6.9% Travel an Hour or More](commute-time-13460.md) — source: <https://www.aptologia.com/us/studies/commute-time/13460>
+- [Commute Time in ZIP Code 13461 (Sherrill, NY): 2.6% Travel an Hour or More](commute-time-13461.md) — source: <https://www.aptologia.com/us/studies/commute-time/13461>
+- [Commute Time in ZIP Code 13476 (Vernon, NY): 2.9% Travel an Hour or More](commute-time-13476.md) — source: <https://www.aptologia.com/us/studies/commute-time/13476>
+- [Commute Time in ZIP Code 13477 (Vernon Center, NY)](commute-time-13477.md) — source: <https://www.aptologia.com/us/studies/commute-time/13477>
+- [Commute Time in ZIP Code 13478 (Verona, NY): 3.8% Travel an Hour or More](commute-time-13478.md) — source: <https://www.aptologia.com/us/studies/commute-time/13478>
+- [Commute Time in ZIP Code 13490 (Westmoreland, NY)](commute-time-13490.md) — source: <https://www.aptologia.com/us/studies/commute-time/13490>
+- [Commute Time in ZIP Code 13491 (West Winfield, NY)](commute-time-13491.md) — source: <https://www.aptologia.com/us/studies/commute-time/13491>
+- [Commute Time in ZIP Code 13493 (Williamstown, NY): 6.3% Travel an Hour or More](commute-time-13493.md) — source: <https://www.aptologia.com/us/studies/commute-time/13493>
+- [Commute Time in ZIP Code 13495 (Yorkville, NY): 10.1% Travel an Hour or More](commute-time-13495.md) — source: <https://www.aptologia.com/us/studies/commute-time/13495>
+- [Commute Time in ZIP Code 13502 (Utica, NY): 6.0% Travel an Hour or More](commute-time-13502.md) — source: <https://www.aptologia.com/us/studies/commute-time/13502>
+- [Commute Time in ZIP Code 13602 (Fort Drum, NY): 0.0% Travel an Hour or More](commute-time-13602.md) — source: <https://www.aptologia.com/us/studies/commute-time/13602>
+- [Commute Time in ZIP Code 13603 (Watertown, NY): 1.1% Travel an Hour or More](commute-time-13603.md) — source: <https://www.aptologia.com/us/studies/commute-time/13603>
+- [Commute Time in ZIP Code 13613 (Brasher Falls, NY)](commute-time-13613.md) — source: <https://www.aptologia.com/us/studies/commute-time/13613>
+- [Commute Time in ZIP Code 13619 (Carthage, NY): 3.5% Travel an Hour or More](commute-time-13619.md) — source: <https://www.aptologia.com/us/studies/commute-time/13619>
+- [Commute Time in ZIP Code 13620 (Castorland, NY): 11.3% Travel an Hour or More](commute-time-13620.md) — source: <https://www.aptologia.com/us/studies/commute-time/13620>
+- [Commute Time in ZIP Code 13624 (Clayton, NY): 4.6% Travel an Hour or More](commute-time-13624.md) — source: <https://www.aptologia.com/us/studies/commute-time/13624>
+- [Commute Time in ZIP Code 13637 (Evans Mills, NY): 4.5% Travel an Hour or More](commute-time-13637.md) — source: <https://www.aptologia.com/us/studies/commute-time/13637>
+- [Commute Time in ZIP Code 13646 (Hammond, NY): 5.6% Travel an Hour or More](commute-time-13646.md) — source: <https://www.aptologia.com/us/studies/commute-time/13646>
+- [Commute Time in ZIP Code 13648 (Harrisville, NY): 12.6% Travel an Hour or More](commute-time-13648.md) — source: <https://www.aptologia.com/us/studies/commute-time/13648>
+- [Commute Time in ZIP Code 13652 (Hermon, NY): 11.4% Travel an Hour or More](commute-time-13652.md) — source: <https://www.aptologia.com/us/studies/commute-time/13652>
+- [Commute Time in ZIP Code 13655 (Hogansburg, NY): 5.2% Travel an Hour or More](commute-time-13655.md) — source: <https://www.aptologia.com/us/studies/commute-time/13655>
+- [Commute Time in ZIP Code 13667 (Norfolk, NY): 2.1% Travel an Hour or More](commute-time-13667.md) — source: <https://www.aptologia.com/us/studies/commute-time/13667>
+- [Commute Time in ZIP Code 13685 (Sackets Harbor, NY)](commute-time-13685.md) — source: <https://www.aptologia.com/us/studies/commute-time/13685>
+- [Commute Time in ZIP Code 13699 (Potsdam, NY): 4.3% Travel an Hour or More](commute-time-13699.md) — source: <https://www.aptologia.com/us/studies/commute-time/13699>
+- [Commute Time in ZIP Code 13730 (Afton, NY): 3.4% Travel an Hour or More](commute-time-13730.md) — source: <https://www.aptologia.com/us/studies/commute-time/13730>
+- [Commute Time in ZIP Code 13734 (Barton, NY): 5.1% Travel an Hour or More](commute-time-13734.md) — source: <https://www.aptologia.com/us/studies/commute-time/13734>
+- [Commute Time in ZIP Code 13743 (Candor, NY): 4.1% Travel an Hour or More](commute-time-13743.md) — source: <https://www.aptologia.com/us/studies/commute-time/13743>
+- [Commute Time in ZIP Code 13753 (Delhi, NY): 3.5% Travel an Hour or More](commute-time-13753.md) — source: <https://www.aptologia.com/us/studies/commute-time/13753>
+- [Commute Time in ZIP Code 13778 (Greene, NY): 8.8% Travel an Hour or More](commute-time-13778.md) — source: <https://www.aptologia.com/us/studies/commute-time/13778>
+- [Commute Time in ZIP Code 13787 (Harpursville, NY): 4.3% Travel an Hour or More](commute-time-13787.md) — source: <https://www.aptologia.com/us/studies/commute-time/13787>
+- [Commute Time in ZIP Code 13795 (Kirkwood, NY): 7.2% Travel an Hour or More](commute-time-13795.md) — source: <https://www.aptologia.com/us/studies/commute-time/13795>
+- [Commute Time in ZIP Code 13808 (Morris, NY): 6.9% Travel an Hour or More](commute-time-13808.md) — source: <https://www.aptologia.com/us/studies/commute-time/13808>
+- [Commute Time in ZIP Code 13812 (Nichols, NY): 2.6% Travel an Hour or More](commute-time-13812.md) — source: <https://www.aptologia.com/us/studies/commute-time/13812>
+- [Commute Time in ZIP Code 13815 (Norwich, NY): 6.8% Travel an Hour or More](commute-time-13815.md) — source: <https://www.aptologia.com/us/studies/commute-time/13815>
+- [Commute Time in ZIP Code 13820 (Oneonta, NY): 3.7% Travel an Hour or More](commute-time-13820.md) — source: <https://www.aptologia.com/us/studies/commute-time/13820>
+- [Commute Time in ZIP Code 13825 (Otego, NY): 6.5% Travel an Hour or More](commute-time-13825.md) — source: <https://www.aptologia.com/us/studies/commute-time/13825>
+- [Commute Time in ZIP Code 13827 (Owego, NY): 5.6% Travel an Hour or More](commute-time-13827.md) — source: <https://www.aptologia.com/us/studies/commute-time/13827>
+- [Commute Time in ZIP Code 13833 (Port Crane, NY): 1.4% Travel an Hour or More](commute-time-13833.md) — source: <https://www.aptologia.com/us/studies/commute-time/13833>
+- [Commute Time in ZIP Code 13849 (Unadilla, NY): 4.6% Travel an Hour or More](commute-time-13849.md) — source: <https://www.aptologia.com/us/studies/commute-time/13849>
+- [Commute Time in ZIP Code 13902 (Binghamton, NY): 0.0% Travel an Hour or More](commute-time-13902.md) — source: <https://www.aptologia.com/us/studies/commute-time/13902>
+- [Commute Time in ZIP Code 13903 (Binghamton, NY): 5.2% Travel an Hour or More](commute-time-13903.md) — source: <https://www.aptologia.com/us/studies/commute-time/13903>
+- [Commute Time in ZIP Code 14006 (Angola, NY): 7.2% Travel an Hour or More](commute-time-14006.md) — source: <https://www.aptologia.com/us/studies/commute-time/14006>
+- [Commute Time in ZIP Code 14008 (Appleton, NY): 1.8% Travel an Hour or More](commute-time-14008.md) — source: <https://www.aptologia.com/us/studies/commute-time/14008>
+- [Commute Time in ZIP Code 14025 (Boston, NY): 0.0% Travel an Hour or More](commute-time-14025.md) — source: <https://www.aptologia.com/us/studies/commute-time/14025>
+- [Commute Time in ZIP Code 14028 (Burt, NY): 2.8% Travel an Hour or More](commute-time-14028.md) — source: <https://www.aptologia.com/us/studies/commute-time/14028>
+- [Commute Time in ZIP Code 14031 (Clarence, NY): 3.7% Travel an Hour or More](commute-time-14031.md) — source: <https://www.aptologia.com/us/studies/commute-time/14031>
+- [Commute Time in ZIP Code 14032 (Clarence Center, NY)](commute-time-14032.md) — source: <https://www.aptologia.com/us/studies/commute-time/14032>
+- [Commute Time in ZIP Code 14034 (Collins, NY): 5.3% Travel an Hour or More](commute-time-14034.md) — source: <https://www.aptologia.com/us/studies/commute-time/14034>
+- [Commute Time in ZIP Code 14047 (Derby, NY): 4.5% Travel an Hour or More](commute-time-14047.md) — source: <https://www.aptologia.com/us/studies/commute-time/14047>
+- [Commute Time in ZIP Code 14054 (East Bethany, NY): 8.9% Travel an Hour or More](commute-time-14054.md) — source: <https://www.aptologia.com/us/studies/commute-time/14054>
+- [Commute Time in ZIP Code 14059 (Elma, NY): 3.0% Travel an Hour or More](commute-time-14059.md) — source: <https://www.aptologia.com/us/studies/commute-time/14059>
+- [Commute Time in ZIP Code 14062 (Forestville, NY): 11.6% Travel an Hour or More](commute-time-14062.md) — source: <https://www.aptologia.com/us/studies/commute-time/14062>
+- [Commute Time in ZIP Code 14066 (Gainesville, NY): 15.6% Travel an Hour or More](commute-time-14066.md) — source: <https://www.aptologia.com/us/studies/commute-time/14066>
+- [Commute Time in ZIP Code 14068 (Getzville, NY): 5.9% Travel an Hour or More](commute-time-14068.md) — source: <https://www.aptologia.com/us/studies/commute-time/14068>
+- [Commute Time in ZIP Code 14072 (Grand Island, NY): 1.3% Travel an Hour or More](commute-time-14072.md) — source: <https://www.aptologia.com/us/studies/commute-time/14072>
+- [Commute Time in ZIP Code 14085 (Lake View, NY): 3.4% Travel an Hour or More](commute-time-14085.md) — source: <https://www.aptologia.com/us/studies/commute-time/14085>
+- [Commute Time in ZIP Code 14098 (Lyndonville, NY): 8.7% Travel an Hour or More](commute-time-14098.md) — source: <https://www.aptologia.com/us/studies/commute-time/14098>
+- [Commute Time in ZIP Code 14103 (Medina, NY): 8.4% Travel an Hour or More](commute-time-14103.md) — source: <https://www.aptologia.com/us/studies/commute-time/14103>
+- [Commute Time in ZIP Code 14108 (Newfane, NY): 2.5% Travel an Hour or More](commute-time-14108.md) — source: <https://www.aptologia.com/us/studies/commute-time/14108>
+- [Commute Time in ZIP Code 14111 (North Collins, NY)](commute-time-14111.md) — source: <https://www.aptologia.com/us/studies/commute-time/14111>
+- [Commute Time in ZIP Code 14125 (Oakfield, NY): 4.5% Travel an Hour or More](commute-time-14125.md) — source: <https://www.aptologia.com/us/studies/commute-time/14125>
+- [Commute Time in ZIP Code 14131 (Ransomville, NY): 3.1% Travel an Hour or More](commute-time-14131.md) — source: <https://www.aptologia.com/us/studies/commute-time/14131>
+- [Commute Time in ZIP Code 14139 (South Wales, NY): 0.0% Travel an Hour or More](commute-time-14139.md) — source: <https://www.aptologia.com/us/studies/commute-time/14139>
+- [Commute Time in ZIP Code 14150 (Tonawanda, NY): 6.1% Travel an Hour or More](commute-time-14150.md) — source: <https://www.aptologia.com/us/studies/commute-time/14150>
+- [Commute Time in ZIP Code 14167 (Varysburg, NY): 15.3% Travel an Hour or More](commute-time-14167.md) — source: <https://www.aptologia.com/us/studies/commute-time/14167>
+- [Commute Time in ZIP Code 14209 (Buffalo, NY): 5.5% Travel an Hour or More](commute-time-14209.md) — source: <https://www.aptologia.com/us/studies/commute-time/14209>
+- [Commute Time in ZIP Code 14213 (Buffalo, NY): 2.5% Travel an Hour or More](commute-time-14213.md) — source: <https://www.aptologia.com/us/studies/commute-time/14213>
+- [Commute Time in ZIP Code 14218 (Buffalo, NY): 3.2% Travel an Hour or More](commute-time-14218.md) — source: <https://www.aptologia.com/us/studies/commute-time/14218>
+- [Commute Time in ZIP Code 14220 (Buffalo, NY): 2.3% Travel an Hour or More](commute-time-14220.md) — source: <https://www.aptologia.com/us/studies/commute-time/14220>
+- [Commute Time in ZIP Code 14222 (Buffalo, NY): 1.7% Travel an Hour or More](commute-time-14222.md) — source: <https://www.aptologia.com/us/studies/commute-time/14222>
+- [Commute Time in ZIP Code 14223 (Buffalo, NY): 2.0% Travel an Hour or More](commute-time-14223.md) — source: <https://www.aptologia.com/us/studies/commute-time/14223>
+- [Commute Time in ZIP Code 14226 (Buffalo, NY): 1.6% Travel an Hour or More](commute-time-14226.md) — source: <https://www.aptologia.com/us/studies/commute-time/14226>
+- [Commute Time in ZIP Code 14411 (Albion, NY): 11.5% Travel an Hour or More](commute-time-14411.md) — source: <https://www.aptologia.com/us/studies/commute-time/14411>
+- [Commute Time in ZIP Code 14414 (Avon, NY): 3.0% Travel an Hour or More](commute-time-14414.md) — source: <https://www.aptologia.com/us/studies/commute-time/14414>
+- [Commute Time in ZIP Code 14425 (Farmington, NY): 3.0% Travel an Hour or More](commute-time-14425.md) — source: <https://www.aptologia.com/us/studies/commute-time/14425>
+- [Commute Time in ZIP Code 14432 (Clifton Springs, NY)](commute-time-14432.md) — source: <https://www.aptologia.com/us/studies/commute-time/14432>
+- [Commute Time in ZIP Code 14435 (Conesus, NY): 10.2% Travel an Hour or More](commute-time-14435.md) — source: <https://www.aptologia.com/us/studies/commute-time/14435>
+- [Commute Time in ZIP Code 14445 (East Rochester, NY)](commute-time-14445.md) — source: <https://www.aptologia.com/us/studies/commute-time/14445>
+- [Commute Time in ZIP Code 14464 (Hamlin, NY): 3.8% Travel an Hour or More](commute-time-14464.md) — source: <https://www.aptologia.com/us/studies/commute-time/14464>
+- [Commute Time in ZIP Code 14466 (Hemlock, NY): 0.0% Travel an Hour or More](commute-time-14466.md) — source: <https://www.aptologia.com/us/studies/commute-time/14466>
+- [Commute Time in ZIP Code 14468 (Hilton, NY): 1.4% Travel an Hour or More](commute-time-14468.md) — source: <https://www.aptologia.com/us/studies/commute-time/14468>
+- [Commute Time in ZIP Code 14481 (Leicester, NY): 2.9% Travel an Hour or More](commute-time-14481.md) — source: <https://www.aptologia.com/us/studies/commute-time/14481>
+- [Commute Time in ZIP Code 14502 (Macedon, NY): 0.2% Travel an Hour or More](commute-time-14502.md) — source: <https://www.aptologia.com/us/studies/commute-time/14502>
+- [Commute Time in ZIP Code 14504 (Manchester, NY): 1.7% Travel an Hour or More](commute-time-14504.md) — source: <https://www.aptologia.com/us/studies/commute-time/14504>
+- [Commute Time in ZIP Code 14507 (Middlesex, NY): 7.8% Travel an Hour or More](commute-time-14507.md) — source: <https://www.aptologia.com/us/studies/commute-time/14507>
+- [Commute Time in ZIP Code 14513 (Newark, NY): 6.0% Travel an Hour or More](commute-time-14513.md) — source: <https://www.aptologia.com/us/studies/commute-time/14513>
+- [Commute Time in ZIP Code 14519 (Ontario, NY): 3.1% Travel an Hour or More](commute-time-14519.md) — source: <https://www.aptologia.com/us/studies/commute-time/14519>
+- [Commute Time in ZIP Code 14521 (Ovid, NY): 7.0% Travel an Hour or More](commute-time-14521.md) — source: <https://www.aptologia.com/us/studies/commute-time/14521>
+- [Commute Time in ZIP Code 14543 (Rush, NY): 4.5% Travel an Hour or More](commute-time-14543.md) — source: <https://www.aptologia.com/us/studies/commute-time/14543>
+- [Commute Time in ZIP Code 14550 (Silver Springs, NY)](commute-time-14550.md) — source: <https://www.aptologia.com/us/studies/commute-time/14550>
+- [Commute Time in ZIP Code 14559 (Spencerport, NY): 3.4% Travel an Hour or More](commute-time-14559.md) — source: <https://www.aptologia.com/us/studies/commute-time/14559>
+- [Commute Time in ZIP Code 14569 (Warsaw, NY): 5.7% Travel an Hour or More](commute-time-14569.md) — source: <https://www.aptologia.com/us/studies/commute-time/14569>
+- [Commute Time in ZIP Code 14571 (Waterport, NY): 11.4% Travel an Hour or More](commute-time-14571.md) — source: <https://www.aptologia.com/us/studies/commute-time/14571>
+- [Commute Time in ZIP Code 14590 (Wolcott, NY): 9.2% Travel an Hour or More](commute-time-14590.md) — source: <https://www.aptologia.com/us/studies/commute-time/14590>
+- [Commute Time in ZIP Code 14591 (Wyoming, NY): 14.9% Travel an Hour or More](commute-time-14591.md) — source: <https://www.aptologia.com/us/studies/commute-time/14591>
+- [Commute Time in ZIP Code 14607 (Rochester, NY): 1.5% Travel an Hour or More](commute-time-14607.md) — source: <https://www.aptologia.com/us/studies/commute-time/14607>
+- [Commute Time in ZIP Code 14610 (Rochester, NY): 0.5% Travel an Hour or More](commute-time-14610.md) — source: <https://www.aptologia.com/us/studies/commute-time/14610>
+- [Commute Time in ZIP Code 14613 (Rochester, NY): 9.9% Travel an Hour or More](commute-time-14613.md) — source: <https://www.aptologia.com/us/studies/commute-time/14613>
+- [Commute Time in ZIP Code 14619 (Rochester, NY): 4.5% Travel an Hour or More](commute-time-14619.md) — source: <https://www.aptologia.com/us/studies/commute-time/14619>
+- [Commute Time in ZIP Code 14622 (Rochester, NY): 3.8% Travel an Hour or More](commute-time-14622.md) — source: <https://www.aptologia.com/us/studies/commute-time/14622>
+- [Commute Time in ZIP Code 14623 (Rochester, NY): 1.7% Travel an Hour or More](commute-time-14623.md) — source: <https://www.aptologia.com/us/studies/commute-time/14623>
+- [Commute Time in ZIP Code 14712 (Bemus Point, NY): 8.4% Travel an Hour or More](commute-time-14712.md) — source: <https://www.aptologia.com/us/studies/commute-time/14712>
+- [Commute Time in ZIP Code 14716 (Brocton, NY): 2.4% Travel an Hour or More](commute-time-14716.md) — source: <https://www.aptologia.com/us/studies/commute-time/14716>
+- [Commute Time in ZIP Code 14727 (Cuba, NY): 4.9% Travel an Hour or More](commute-time-14727.md) — source: <https://www.aptologia.com/us/studies/commute-time/14727>
+- [Commute Time in ZIP Code 14733 (Falconer, NY): 5.4% Travel an Hour or More](commute-time-14733.md) — source: <https://www.aptologia.com/us/studies/commute-time/14733>
+- [Commute Time in ZIP Code 14735 (Fillmore, NY): 12.4% Travel an Hour or More](commute-time-14735.md) — source: <https://www.aptologia.com/us/studies/commute-time/14735>
+- [Commute Time in ZIP Code 14739 (Friendship, NY): 7.0% Travel an Hour or More](commute-time-14739.md) — source: <https://www.aptologia.com/us/studies/commute-time/14739>
+- [Commute Time in ZIP Code 14741 (Great Valley, NY): 1.4% Travel an Hour or More](commute-time-14741.md) — source: <https://www.aptologia.com/us/studies/commute-time/14741>
+- [Commute Time in ZIP Code 14750 (Lakewood, NY): 6.0% Travel an Hour or More](commute-time-14750.md) — source: <https://www.aptologia.com/us/studies/commute-time/14750>
+- [Commute Time in ZIP Code 14760 (Olean, NY): 3.4% Travel an Hour or More](commute-time-14760.md) — source: <https://www.aptologia.com/us/studies/commute-time/14760>
+- [Commute Time in ZIP Code 14767 (Panama, NY): 8.2% Travel an Hour or More](commute-time-14767.md) — source: <https://www.aptologia.com/us/studies/commute-time/14767>
+- [Commute Time in ZIP Code 14779 (Salamanca, NY): 4.8% Travel an Hour or More](commute-time-14779.md) — source: <https://www.aptologia.com/us/studies/commute-time/14779>
+- [Commute Time in ZIP Code 14787 (Westfield, NY): 1.7% Travel an Hour or More](commute-time-14787.md) — source: <https://www.aptologia.com/us/studies/commute-time/14787>
+- [Commute Time in ZIP Code 14804 (Almond, NY): 9.7% Travel an Hour or More](commute-time-14804.md) — source: <https://www.aptologia.com/us/studies/commute-time/14804>
+- [Commute Time in ZIP Code 14810 (Bath, NY): 5.1% Travel an Hour or More](commute-time-14810.md) — source: <https://www.aptologia.com/us/studies/commute-time/14810>
+- [Commute Time in ZIP Code 14830 (Corning, NY): 4.5% Travel an Hour or More](commute-time-14830.md) — source: <https://www.aptologia.com/us/studies/commute-time/14830>
+- [Commute Time in ZIP Code 14840 (Hammondsport, NY): 3.5% Travel an Hour or More](commute-time-14840.md) — source: <https://www.aptologia.com/us/studies/commute-time/14840>
+- [Commute Time in ZIP Code 14843 (Hornell, NY): 7.9% Travel an Hour or More](commute-time-14843.md) — source: <https://www.aptologia.com/us/studies/commute-time/14843>
+- [Commute Time in ZIP Code 14845 (Horseheads, NY): 3.4% Travel an Hour or More](commute-time-14845.md) — source: <https://www.aptologia.com/us/studies/commute-time/14845>
+- [Commute Time in ZIP Code 14865 (Montour Falls, NY)](commute-time-14865.md) — source: <https://www.aptologia.com/us/studies/commute-time/14865>
+- [Commute Time in ZIP Code 14873 (Prattsburgh, NY): 5.7% Travel an Hour or More](commute-time-14873.md) — source: <https://www.aptologia.com/us/studies/commute-time/14873>
+- [Commute Time in ZIP Code 14879 (Savona, NY): 5.6% Travel an Hour or More](commute-time-14879.md) — source: <https://www.aptologia.com/us/studies/commute-time/14879>
+- [Commute Time in ZIP Code 14883 (Spencer, NY): 1.2% Travel an Hour or More](commute-time-14883.md) — source: <https://www.aptologia.com/us/studies/commute-time/14883>
+- [Commute Time in ZIP Code 14886 (Trumansburg, NY): 5.0% Travel an Hour or More](commute-time-14886.md) — source: <https://www.aptologia.com/us/studies/commute-time/14886>
+- [Commute Time in ZIP Code 14891 (Watkins Glen, NY): 2.7% Travel an Hour or More](commute-time-14891.md) — source: <https://www.aptologia.com/us/studies/commute-time/14891>
+- [Commute Time in ZIP Code 14892 (Waverly, NY): 4.4% Travel an Hour or More](commute-time-14892.md) — source: <https://www.aptologia.com/us/studies/commute-time/14892>
+- [Commute Time in ZIP Code 14903 (Elmira, NY): 8.8% Travel an Hour or More](commute-time-14903.md) — source: <https://www.aptologia.com/us/studies/commute-time/14903>
+- [Commute Time in ZIP Code 15010 (Beaver Falls, PA): 7.0% Travel an Hour or More](commute-time-15010.md) — source: <https://www.aptologia.com/us/studies/commute-time/15010>
+- [Commute Time in ZIP Code 15022 (Charleroi, PA): 12.0% Travel an Hour or More](commute-time-15022.md) — source: <https://www.aptologia.com/us/studies/commute-time/15022>
+- [Commute Time in ZIP Code 15033 (Donora, PA): 13.8% Travel an Hour or More](commute-time-15033.md) — source: <https://www.aptologia.com/us/studies/commute-time/15033>
+- [Commute Time in ZIP Code 15034 (Dravosburg, PA): 4.0% Travel an Hour or More](commute-time-15034.md) — source: <https://www.aptologia.com/us/studies/commute-time/15034>
+- [Commute Time in ZIP Code 15035 (East Mc Keesport, PA)](commute-time-15035.md) — source: <https://www.aptologia.com/us/studies/commute-time/15035>
+- [Commute Time in ZIP Code 15044 (Gibsonia, PA): 5.4% Travel an Hour or More](commute-time-15044.md) — source: <https://www.aptologia.com/us/studies/commute-time/15044>
+- [Commute Time in ZIP Code 15052 (Industry, PA): 6.0% Travel an Hour or More](commute-time-15052.md) — source: <https://www.aptologia.com/us/studies/commute-time/15052>
+- [Commute Time in ZIP Code 15057 (Mc Donald, PA): 6.7% Travel an Hour or More](commute-time-15057.md) — source: <https://www.aptologia.com/us/studies/commute-time/15057>
+- [Commute Time in ZIP Code 15067 (New Eagle, PA): 5.6% Travel an Hour or More](commute-time-15067.md) — source: <https://www.aptologia.com/us/studies/commute-time/15067>
+- [Commute Time in ZIP Code 15085 (Trafford, PA): 4.3% Travel an Hour or More](commute-time-15085.md) — source: <https://www.aptologia.com/us/studies/commute-time/15085>
+- [Commute Time in ZIP Code 15104 (Braddock, PA): 13.5% Travel an Hour or More](commute-time-15104.md) — source: <https://www.aptologia.com/us/studies/commute-time/15104>
+- [Commute Time in ZIP Code 15120 (Homestead, PA): 6.8% Travel an Hour or More](commute-time-15120.md) — source: <https://www.aptologia.com/us/studies/commute-time/15120>
+- [Commute Time in ZIP Code 15131 (Mckeesport, PA): 16.4% Travel an Hour or More](commute-time-15131.md) — source: <https://www.aptologia.com/us/studies/commute-time/15131>
+- [Commute Time in ZIP Code 15132 (Mckeesport, PA): 6.2% Travel an Hour or More](commute-time-15132.md) — source: <https://www.aptologia.com/us/studies/commute-time/15132>
+- [Commute Time in ZIP Code 15137 (North Versailles, PA)](commute-time-15137.md) — source: <https://www.aptologia.com/us/studies/commute-time/15137>
+- [Commute Time in ZIP Code 15139 (Oakmont, PA): 3.2% Travel an Hour or More](commute-time-15139.md) — source: <https://www.aptologia.com/us/studies/commute-time/15139>
+- [Commute Time in ZIP Code 15142 (Presto, PA): 0.0% Travel an Hour or More](commute-time-15142.md) — source: <https://www.aptologia.com/us/studies/commute-time/15142>
+- [Commute Time in ZIP Code 15148 (Wilmerding, PA): 15.3% Travel an Hour or More](commute-time-15148.md) — source: <https://www.aptologia.com/us/studies/commute-time/15148>
+- [Commute Time in ZIP Code 15205 (Pittsburgh, PA): 5.5% Travel an Hour or More](commute-time-15205.md) — source: <https://www.aptologia.com/us/studies/commute-time/15205>
+- [Commute Time in ZIP Code 15206 (Pittsburgh, PA): 3.2% Travel an Hour or More](commute-time-15206.md) — source: <https://www.aptologia.com/us/studies/commute-time/15206>
+- [Commute Time in ZIP Code 15207 (Pittsburgh, PA): 4.4% Travel an Hour or More](commute-time-15207.md) — source: <https://www.aptologia.com/us/studies/commute-time/15207>
+- [Commute Time in ZIP Code 15208 (Pittsburgh, PA): 2.2% Travel an Hour or More](commute-time-15208.md) — source: <https://www.aptologia.com/us/studies/commute-time/15208>
+- [Commute Time in ZIP Code 15210 (Pittsburgh, PA): 9.3% Travel an Hour or More](commute-time-15210.md) — source: <https://www.aptologia.com/us/studies/commute-time/15210>
+- [Commute Time in ZIP Code 15212 (Pittsburgh, PA): 5.2% Travel an Hour or More](commute-time-15212.md) — source: <https://www.aptologia.com/us/studies/commute-time/15212>
+- [Commute Time in ZIP Code 15213 (Pittsburgh, PA): 3.2% Travel an Hour or More](commute-time-15213.md) — source: <https://www.aptologia.com/us/studies/commute-time/15213>
+- [Commute Time in ZIP Code 15221 (Pittsburgh, PA): 8.6% Travel an Hour or More](commute-time-15221.md) — source: <https://www.aptologia.com/us/studies/commute-time/15221>
+- [Commute Time in ZIP Code 15222 (Pittsburgh, PA): 1.9% Travel an Hour or More](commute-time-15222.md) — source: <https://www.aptologia.com/us/studies/commute-time/15222>
+- [Commute Time in ZIP Code 15224 (Pittsburgh, PA): 3.8% Travel an Hour or More](commute-time-15224.md) — source: <https://www.aptologia.com/us/studies/commute-time/15224>
+- [Commute Time in ZIP Code 15225 (Pittsburgh, PA): 5.2% Travel an Hour or More](commute-time-15225.md) — source: <https://www.aptologia.com/us/studies/commute-time/15225>
+- [Commute Time in ZIP Code 15228 (Pittsburgh, PA): 5.1% Travel an Hour or More](commute-time-15228.md) — source: <https://www.aptologia.com/us/studies/commute-time/15228>
+- [Commute Time in ZIP Code 15234 (Pittsburgh, PA): 1.8% Travel an Hour or More](commute-time-15234.md) — source: <https://www.aptologia.com/us/studies/commute-time/15234>
+- [Commute Time in ZIP Code 15241 (Pittsburgh, PA): 6.7% Travel an Hour or More](commute-time-15241.md) — source: <https://www.aptologia.com/us/studies/commute-time/15241>
+- [Commute Time in ZIP Code 15323 (Claysville, PA): 12.3% Travel an Hour or More](commute-time-15323.md) — source: <https://www.aptologia.com/us/studies/commute-time/15323>
+- [Commute Time in ZIP Code 15333 (Fredericktown, PA)](commute-time-15333.md) — source: <https://www.aptologia.com/us/studies/commute-time/15333>
+- [Commute Time in ZIP Code 15340 (Hickory, PA): 0.0% Travel an Hour or More](commute-time-15340.md) — source: <https://www.aptologia.com/us/studies/commute-time/15340>
+- [Commute Time in ZIP Code 15349 (Mount Morris, PA)](commute-time-15349.md) — source: <https://www.aptologia.com/us/studies/commute-time/15349>
+- [Commute Time in ZIP Code 15360 (Scenery Hill, PA)](commute-time-15360.md) — source: <https://www.aptologia.com/us/studies/commute-time/15360>
+- [Commute Time in ZIP Code 15419 (California, PA): 8.6% Travel an Hour or More](commute-time-15419.md) — source: <https://www.aptologia.com/us/studies/commute-time/15419>
+- [Commute Time in ZIP Code 15424 (Confluence, PA): 18.9% Travel an Hour or More](commute-time-15424.md) — source: <https://www.aptologia.com/us/studies/commute-time/15424>
+- [Commute Time in ZIP Code 15428 (Dawson, PA): 6.8% Travel an Hour or More](commute-time-15428.md) — source: <https://www.aptologia.com/us/studies/commute-time/15428>
+- [Commute Time in ZIP Code 15436 (Fairchance, PA): 6.1% Travel an Hour or More](commute-time-15436.md) — source: <https://www.aptologia.com/us/studies/commute-time/15436>
+- [Commute Time in ZIP Code 15442 (Grindstone, PA): 4.9% Travel an Hour or More](commute-time-15442.md) — source: <https://www.aptologia.com/us/studies/commute-time/15442>
+- [Commute Time in ZIP Code 15445 (Hopwood, PA): 11.4% Travel an Hour or More](commute-time-15445.md) — source: <https://www.aptologia.com/us/studies/commute-time/15445>
+- [Commute Time in ZIP Code 15456 (Lemont Furnace, PA)](commute-time-15456.md) — source: <https://www.aptologia.com/us/studies/commute-time/15456>
+- [Commute Time in ZIP Code 15473 (Perryopolis, PA): 14.8% Travel an Hour or More](commute-time-15473.md) — source: <https://www.aptologia.com/us/studies/commute-time/15473>
+- [Commute Time in ZIP Code 15478 (Smithfield, PA): 6.8% Travel an Hour or More](commute-time-15478.md) — source: <https://www.aptologia.com/us/studies/commute-time/15478>
+- [Commute Time in ZIP Code 15479 (Smithton, PA): 11.6% Travel an Hour or More](commute-time-15479.md) — source: <https://www.aptologia.com/us/studies/commute-time/15479>
+- [Commute Time in ZIP Code 15501 (Somerset, PA): 7.4% Travel an Hour or More](commute-time-15501.md) — source: <https://www.aptologia.com/us/studies/commute-time/15501>
+- [Commute Time in ZIP Code 15542 (Garrett, PA): 7.0% Travel an Hour or More](commute-time-15542.md) — source: <https://www.aptologia.com/us/studies/commute-time/15542>
+- [Commute Time in ZIP Code 15547 (Jennerstown, PA): 2.7% Travel an Hour or More](commute-time-15547.md) — source: <https://www.aptologia.com/us/studies/commute-time/15547>
+- [Commute Time in ZIP Code 15563 (Stoystown, PA): 3.1% Travel an Hour or More](commute-time-15563.md) — source: <https://www.aptologia.com/us/studies/commute-time/15563>
+- [Commute Time in ZIP Code 15610 (Acme, PA): 5.6% Travel an Hour or More](commute-time-15610.md) — source: <https://www.aptologia.com/us/studies/commute-time/15610>
+- [Commute Time in ZIP Code 15613 (Apollo, PA): 9.8% Travel an Hour or More](commute-time-15613.md) — source: <https://www.aptologia.com/us/studies/commute-time/15613>
+- [Commute Time in ZIP Code 15626 (Delmont, PA): 14.2% Travel an Hour or More](commute-time-15626.md) — source: <https://www.aptologia.com/us/studies/commute-time/15626>
+- [Commute Time in ZIP Code 15632 (Export, PA): 11.9% Travel an Hour or More](commute-time-15632.md) — source: <https://www.aptologia.com/us/studies/commute-time/15632>
+- [Commute Time in ZIP Code 15636 (Harrison City, PA)](commute-time-15636.md) — source: <https://www.aptologia.com/us/studies/commute-time/15636>
+- [Commute Time in ZIP Code 15639 (Hunker, PA): 17.6% Travel an Hour or More](commute-time-15639.md) — source: <https://www.aptologia.com/us/studies/commute-time/15639>
+- [Commute Time in ZIP Code 15644 (Jeannette, PA): 9.3% Travel an Hour or More](commute-time-15644.md) — source: <https://www.aptologia.com/us/studies/commute-time/15644>
+- [Commute Time in ZIP Code 15650 (Latrobe, PA): 6.4% Travel an Hour or More](commute-time-15650.md) — source: <https://www.aptologia.com/us/studies/commute-time/15650>
+- [Commute Time in ZIP Code 15662 (Luxor, PA): 0.0% Travel an Hour or More](commute-time-15662.md) — source: <https://www.aptologia.com/us/studies/commute-time/15662>
+- [Commute Time in ZIP Code 15665 (Manor, PA): 3.3% Travel an Hour or More](commute-time-15665.md) — source: <https://www.aptologia.com/us/studies/commute-time/15665>
+- [Commute Time in ZIP Code 15668 (Murrysville, PA): 6.5% Travel an Hour or More](commute-time-15668.md) — source: <https://www.aptologia.com/us/studies/commute-time/15668>
+- [Commute Time in ZIP Code 15690 (Vandergrift, PA): 8.8% Travel an Hour or More](commute-time-15690.md) — source: <https://www.aptologia.com/us/studies/commute-time/15690>
+- [Commute Time in ZIP Code 15759 (Marion Center, PA)](commute-time-15759.md) — source: <https://www.aptologia.com/us/studies/commute-time/15759>
+- [Commute Time in ZIP Code 15851 (Reynoldsville, PA)](commute-time-15851.md) — source: <https://www.aptologia.com/us/studies/commute-time/15851>
+- [Commute Time in ZIP Code 15853 (Ridgway, PA): 4.1% Travel an Hour or More](commute-time-15853.md) — source: <https://www.aptologia.com/us/studies/commute-time/15853>
+- [Commute Time in ZIP Code 15901 (Johnstown, PA): 1.0% Travel an Hour or More](commute-time-15901.md) — source: <https://www.aptologia.com/us/studies/commute-time/15901>
+- [Commute Time in ZIP Code 15926 (Central City, PA)](commute-time-15926.md) — source: <https://www.aptologia.com/us/studies/commute-time/15926>
+- [Commute Time in ZIP Code 15928 (Davidsville, PA): 3.0% Travel an Hour or More](commute-time-15928.md) — source: <https://www.aptologia.com/us/studies/commute-time/15928>
+- [Commute Time in ZIP Code 15942 (Mineral Point, PA)](commute-time-15942.md) — source: <https://www.aptologia.com/us/studies/commute-time/15942>
+- [Commute Time in ZIP Code 15963 (Windber, PA): 8.0% Travel an Hour or More](commute-time-15963.md) — source: <https://www.aptologia.com/us/studies/commute-time/15963>
+- [Commute Time in ZIP Code 16002 (Butler, PA): 11.3% Travel an Hour or More](commute-time-16002.md) — source: <https://www.aptologia.com/us/studies/commute-time/16002>
+- [Commute Time in ZIP Code 16023 (Cabot, PA): 9.0% Travel an Hour or More](commute-time-16023.md) — source: <https://www.aptologia.com/us/studies/commute-time/16023>
+- [Commute Time in ZIP Code 16028 (East Brady, PA): 14.9% Travel an Hour or More](commute-time-16028.md) — source: <https://www.aptologia.com/us/studies/commute-time/16028>
+- [Commute Time in ZIP Code 16038 (Harrisville, PA): 6.6% Travel an Hour or More](commute-time-16038.md) — source: <https://www.aptologia.com/us/studies/commute-time/16038>
+- [Commute Time in ZIP Code 16049 (Parker, PA): 13.1% Travel an Hour or More](commute-time-16049.md) — source: <https://www.aptologia.com/us/studies/commute-time/16049>
+- [Commute Time in ZIP Code 16052 (Prospect, PA): 8.3% Travel an Hour or More](commute-time-16052.md) — source: <https://www.aptologia.com/us/studies/commute-time/16052>
+- [Commute Time in ZIP Code 16053 (Renfrew, PA): 0.0% Travel an Hour or More](commute-time-16053.md) — source: <https://www.aptologia.com/us/studies/commute-time/16053>
+- [Commute Time in ZIP Code 16055 (Sarver, PA): 9.9% Travel an Hour or More](commute-time-16055.md) — source: <https://www.aptologia.com/us/studies/commute-time/16055>
+- [Commute Time in ZIP Code 16061 (West Sunbury, PA)](commute-time-16061.md) — source: <https://www.aptologia.com/us/studies/commute-time/16061>
+- [Commute Time in ZIP Code 16063 (Zelienople, PA): 5.3% Travel an Hour or More](commute-time-16063.md) — source: <https://www.aptologia.com/us/studies/commute-time/16063>
+- [Commute Time in ZIP Code 16117 (Ellwood City, PA): 4.2% Travel an Hour or More](commute-time-16117.md) — source: <https://www.aptologia.com/us/studies/commute-time/16117>
+- [Commute Time in ZIP Code 16121 (Farrell, PA): 0.8% Travel an Hour or More](commute-time-16121.md) — source: <https://www.aptologia.com/us/studies/commute-time/16121>
+- [Commute Time in ZIP Code 16125 (Greenville, PA): 7.4% Travel an Hour or More](commute-time-16125.md) — source: <https://www.aptologia.com/us/studies/commute-time/16125>
+- [Commute Time in ZIP Code 16133 (Jackson Center, PA)](commute-time-16133.md) — source: <https://www.aptologia.com/us/studies/commute-time/16133>
+- [Commute Time in ZIP Code 16141 (New Galilee, PA): 10.5% Travel an Hour or More](commute-time-16141.md) — source: <https://www.aptologia.com/us/studies/commute-time/16141>
+- [Commute Time in ZIP Code 16143 (Pulaski, PA): 7.4% Travel an Hour or More](commute-time-16143.md) — source: <https://www.aptologia.com/us/studies/commute-time/16143>
+- [Commute Time in ZIP Code 16150 (Sharpsville, PA): 4.6% Travel an Hour or More](commute-time-16150.md) — source: <https://www.aptologia.com/us/studies/commute-time/16150>
+- [Commute Time in ZIP Code 16159 (West Middlesex, PA)](commute-time-16159.md) — source: <https://www.aptologia.com/us/studies/commute-time/16159>
+- [Commute Time in ZIP Code 16214 (Clarion, PA): 4.6% Travel an Hour or More](commute-time-16214.md) — source: <https://www.aptologia.com/us/studies/commute-time/16214>
+- [Commute Time in ZIP Code 16229 (Freeport, PA): 9.9% Travel an Hour or More](commute-time-16229.md) — source: <https://www.aptologia.com/us/studies/commute-time/16229>
+- [Commute Time in ZIP Code 16232 (Knox, PA): 7.8% Travel an Hour or More](commute-time-16232.md) — source: <https://www.aptologia.com/us/studies/commute-time/16232>
+- [Commute Time in ZIP Code 16233 (Leeper, PA): 9.6% Travel an Hour or More](commute-time-16233.md) — source: <https://www.aptologia.com/us/studies/commute-time/16233>
+- [Commute Time in ZIP Code 16235 (Lucinda, PA): 5.9% Travel an Hour or More](commute-time-16235.md) — source: <https://www.aptologia.com/us/studies/commute-time/16235>
+- [Commute Time in ZIP Code 16239 (Marienville, PA): 5.6% Travel an Hour or More](commute-time-16239.md) — source: <https://www.aptologia.com/us/studies/commute-time/16239>
+- [Commute Time in ZIP Code 16254 (Shippenville, PA): 7.6% Travel an Hour or More](commute-time-16254.md) — source: <https://www.aptologia.com/us/studies/commute-time/16254>
+- [Commute Time in ZIP Code 16255 (Sligo, PA): 10.6% Travel an Hour or More](commute-time-16255.md) — source: <https://www.aptologia.com/us/studies/commute-time/16255>
+- [Commute Time in ZIP Code 16259 (Templeton, PA): 14.8% Travel an Hour or More](commute-time-16259.md) — source: <https://www.aptologia.com/us/studies/commute-time/16259>
+- [Commute Time in ZIP Code 16314 (Cochranton, PA): 8.1% Travel an Hour or More](commute-time-16314.md) — source: <https://www.aptologia.com/us/studies/commute-time/16314>
+- [Commute Time in ZIP Code 16316 (Conneaut Lake, PA)](commute-time-16316.md) — source: <https://www.aptologia.com/us/studies/commute-time/16316>
+- [Commute Time in ZIP Code 16323 (Franklin, PA): 5.0% Travel an Hour or More](commute-time-16323.md) — source: <https://www.aptologia.com/us/studies/commute-time/16323>
+- [Commute Time in ZIP Code 16335 (Meadville, PA): 6.1% Travel an Hour or More](commute-time-16335.md) — source: <https://www.aptologia.com/us/studies/commute-time/16335>
+- [Commute Time in ZIP Code 16346 (Seneca, PA): 4.9% Travel an Hour or More](commute-time-16346.md) — source: <https://www.aptologia.com/us/studies/commute-time/16346>
+- [Commute Time in ZIP Code 16353 (Tionesta, PA): 12.9% Travel an Hour or More](commute-time-16353.md) — source: <https://www.aptologia.com/us/studies/commute-time/16353>
+- [Commute Time in ZIP Code 16364 (Venus, PA): 7.3% Travel an Hour or More](commute-time-16364.md) — source: <https://www.aptologia.com/us/studies/commute-time/16364>
+- [Commute Time in ZIP Code 16365 (Warren, PA): 2.8% Travel an Hour or More](commute-time-16365.md) — source: <https://www.aptologia.com/us/studies/commute-time/16365>
+- [Commute Time in ZIP Code 16374 (Kennerdell, PA): 12.5% Travel an Hour or More](commute-time-16374.md) — source: <https://www.aptologia.com/us/studies/commute-time/16374>
+- [Commute Time in ZIP Code 16406 (Conneautville, PA)](commute-time-16406.md) — source: <https://www.aptologia.com/us/studies/commute-time/16406>
+- [Commute Time in ZIP Code 16421 (Harborcreek, PA): 2.6% Travel an Hour or More](commute-time-16421.md) — source: <https://www.aptologia.com/us/studies/commute-time/16421>
+- [Commute Time in ZIP Code 16426 (Mc Kean, PA): 4.3% Travel an Hour or More](commute-time-16426.md) — source: <https://www.aptologia.com/us/studies/commute-time/16426>
+- [Commute Time in ZIP Code 16442 (Wattsburg, PA): 7.2% Travel an Hour or More](commute-time-16442.md) — source: <https://www.aptologia.com/us/studies/commute-time/16442>
+- [Commute Time in ZIP Code 16502 (Erie, PA): 2.1% Travel an Hour or More](commute-time-16502.md) — source: <https://www.aptologia.com/us/studies/commute-time/16502>
+- [Commute Time in ZIP Code 16505 (Erie, PA): 1.9% Travel an Hour or More](commute-time-16505.md) — source: <https://www.aptologia.com/us/studies/commute-time/16505>
+- [Commute Time in ZIP Code 16506 (Erie, PA): 2.0% Travel an Hour or More](commute-time-16506.md) — source: <https://www.aptologia.com/us/studies/commute-time/16506>
+- [Commute Time in ZIP Code 16507 (Erie, PA): 3.6% Travel an Hour or More](commute-time-16507.md) — source: <https://www.aptologia.com/us/studies/commute-time/16507>
+- [Commute Time in ZIP Code 16508 (Erie, PA): 4.0% Travel an Hour or More](commute-time-16508.md) — source: <https://www.aptologia.com/us/studies/commute-time/16508>
+- [Commute Time in ZIP Code 16601 (Altoona, PA): 3.3% Travel an Hour or More](commute-time-16601.md) — source: <https://www.aptologia.com/us/studies/commute-time/16601>
+- [Commute Time in ZIP Code 16635 (Duncansville, PA): 2.6% Travel an Hour or More](commute-time-16635.md) — source: <https://www.aptologia.com/us/studies/commute-time/16635>
+- [Commute Time in ZIP Code 16639 (Fallentimber, PA): 2.3% Travel an Hour or More](commute-time-16639.md) — source: <https://www.aptologia.com/us/studies/commute-time/16639>
+- [Commute Time in ZIP Code 16646 (Hastings, PA): 6.8% Travel an Hour or More](commute-time-16646.md) — source: <https://www.aptologia.com/us/studies/commute-time/16646>
+- [Commute Time in ZIP Code 16651 (Houtzdale, PA): 7.0% Travel an Hour or More](commute-time-16651.md) — source: <https://www.aptologia.com/us/studies/commute-time/16651>
+- [Commute Time in ZIP Code 16652 (Huntingdon, PA): 4.9% Travel an Hour or More](commute-time-16652.md) — source: <https://www.aptologia.com/us/studies/commute-time/16652>
+- [Commute Time in ZIP Code 16662 (Martinsburg, PA): 4.8% Travel an Hour or More](commute-time-16662.md) — source: <https://www.aptologia.com/us/studies/commute-time/16662>
+- [Commute Time in ZIP Code 16664 (New Enterprise, PA)](commute-time-16664.md) — source: <https://www.aptologia.com/us/studies/commute-time/16664>
+- [Commute Time in ZIP Code 16701 (Bradford, PA): 3.1% Travel an Hour or More](commute-time-16701.md) — source: <https://www.aptologia.com/us/studies/commute-time/16701>
+- [Commute Time in ZIP Code 16749 (Smethport, PA): 2.2% Travel an Hour or More](commute-time-16749.md) — source: <https://www.aptologia.com/us/studies/commute-time/16749>
+- [Commute Time in ZIP Code 16802 (University Park, PA)](commute-time-16802.md) — source: <https://www.aptologia.com/us/studies/commute-time/16802>
+- [Commute Time in ZIP Code 16830 (Clearfield, PA): 8.5% Travel an Hour or More](commute-time-16830.md) — source: <https://www.aptologia.com/us/studies/commute-time/16830>
+- [Commute Time in ZIP Code 16833 (Curwensville, PA): 9.5% Travel an Hour or More](commute-time-16833.md) — source: <https://www.aptologia.com/us/studies/commute-time/16833>
+- [Commute Time in ZIP Code 16841 (Howard, PA): 9.0% Travel an Hour or More](commute-time-16841.md) — source: <https://www.aptologia.com/us/studies/commute-time/16841>
+- [Commute Time in ZIP Code 16870 (Port Matilda, PA): 6.4% Travel an Hour or More](commute-time-16870.md) — source: <https://www.aptologia.com/us/studies/commute-time/16870>
+- [Commute Time in ZIP Code 16874 (Snow Shoe, PA): 7.7% Travel an Hour or More](commute-time-16874.md) — source: <https://www.aptologia.com/us/studies/commute-time/16874>
+- [Commute Time in ZIP Code 16877 (Warriors Mark, PA)](commute-time-16877.md) — source: <https://www.aptologia.com/us/studies/commute-time/16877>
+- [Commute Time in ZIP Code 16878 (West Decatur, PA)](commute-time-16878.md) — source: <https://www.aptologia.com/us/studies/commute-time/16878>
+- [Commute Time in ZIP Code 16881 (Woodland, PA): 6.2% Travel an Hour or More](commute-time-16881.md) — source: <https://www.aptologia.com/us/studies/commute-time/16881>
+- [Commute Time in ZIP Code 17009 (Burnham, PA): 4.1% Travel an Hour or More](commute-time-17009.md) — source: <https://www.aptologia.com/us/studies/commute-time/17009>
+- [Commute Time in ZIP Code 17015 (Carlisle, PA): 3.0% Travel an Hour or More](commute-time-17015.md) — source: <https://www.aptologia.com/us/studies/commute-time/17015>
+- [Commute Time in ZIP Code 17020 (Duncannon, PA): 2.7% Travel an Hour or More](commute-time-17020.md) — source: <https://www.aptologia.com/us/studies/commute-time/17020>
+- [Commute Time in ZIP Code 17022 (Elizabethtown, PA)](commute-time-17022.md) — source: <https://www.aptologia.com/us/studies/commute-time/17022>
+- [Commute Time in ZIP Code 17023 (Elizabethville, PA)](commute-time-17023.md) — source: <https://www.aptologia.com/us/studies/commute-time/17023>
+- [Commute Time in ZIP Code 17025 (Enola, PA): 3.6% Travel an Hour or More](commute-time-17025.md) — source: <https://www.aptologia.com/us/studies/commute-time/17025>
+- [Commute Time in ZIP Code 17026 (Fredericksburg, PA)](commute-time-17026.md) — source: <https://www.aptologia.com/us/studies/commute-time/17026>
+- [Commute Time in ZIP Code 17028 (Grantville, PA): 4.6% Travel an Hour or More](commute-time-17028.md) — source: <https://www.aptologia.com/us/studies/commute-time/17028>
+- [Commute Time in ZIP Code 17036 (Hummelstown, PA): 3.3% Travel an Hour or More](commute-time-17036.md) — source: <https://www.aptologia.com/us/studies/commute-time/17036>
+- [Commute Time in ZIP Code 17043 (Lemoyne, PA): 2.7% Travel an Hour or More](commute-time-17043.md) — source: <https://www.aptologia.com/us/studies/commute-time/17043>
+- [Commute Time in ZIP Code 17045 (Liverpool, PA): 12.5% Travel an Hour or More](commute-time-17045.md) — source: <https://www.aptologia.com/us/studies/commute-time/17045>
+- [Commute Time in ZIP Code 17051 (Mc Veytown, PA): 11.3% Travel an Hour or More](commute-time-17051.md) — source: <https://www.aptologia.com/us/studies/commute-time/17051>
+- [Commute Time in ZIP Code 17053 (Marysville, PA): 4.5% Travel an Hour or More](commute-time-17053.md) — source: <https://www.aptologia.com/us/studies/commute-time/17053>
+- [Commute Time in ZIP Code 17065 (Mount Holly Springs, PA)](commute-time-17065.md) — source: <https://www.aptologia.com/us/studies/commute-time/17065>
+- [Commute Time in ZIP Code 17074 (Newport, PA): 10.4% Travel an Hour or More](commute-time-17074.md) — source: <https://www.aptologia.com/us/studies/commute-time/17074>
+- [Commute Time in ZIP Code 17078 (Palmyra, PA): 3.6% Travel an Hour or More](commute-time-17078.md) — source: <https://www.aptologia.com/us/studies/commute-time/17078>
+- [Commute Time in ZIP Code 17098 (Williamstown, PA)](commute-time-17098.md) — source: <https://www.aptologia.com/us/studies/commute-time/17098>
+- [Commute Time in ZIP Code 17101 (Harrisburg, PA): 2.4% Travel an Hour or More](commute-time-17101.md) — source: <https://www.aptologia.com/us/studies/commute-time/17101>
+- [Commute Time in ZIP Code 17102 (Harrisburg, PA): 5.2% Travel an Hour or More](commute-time-17102.md) — source: <https://www.aptologia.com/us/studies/commute-time/17102>
+- [Commute Time in ZIP Code 17110 (Harrisburg, PA): 2.8% Travel an Hour or More](commute-time-17110.md) — source: <https://www.aptologia.com/us/studies/commute-time/17110>
+- [Commute Time in ZIP Code 17202 (Chambersburg, PA): 5.5% Travel an Hour or More](commute-time-17202.md) — source: <https://www.aptologia.com/us/studies/commute-time/17202>
+- [Commute Time in ZIP Code 17225 (Greencastle, PA): 5.5% Travel an Hour or More](commute-time-17225.md) — source: <https://www.aptologia.com/us/studies/commute-time/17225>
+- [Commute Time in ZIP Code 17240 (Newburg, PA): 10.7% Travel an Hour or More](commute-time-17240.md) — source: <https://www.aptologia.com/us/studies/commute-time/17240>
+- [Commute Time in ZIP Code 17257 (Shippensburg, PA): 6.8% Travel an Hour or More](commute-time-17257.md) — source: <https://www.aptologia.com/us/studies/commute-time/17257>
+- [Commute Time in ZIP Code 17264 (Three Springs, PA)](commute-time-17264.md) — source: <https://www.aptologia.com/us/studies/commute-time/17264>
+- [Commute Time in ZIP Code 17268 (Waynesboro, PA): 8.7% Travel an Hour or More](commute-time-17268.md) — source: <https://www.aptologia.com/us/studies/commute-time/17268>
+- [Commute Time in ZIP Code 17307 (Biglerville, PA): 5.0% Travel an Hour or More](commute-time-17307.md) — source: <https://www.aptologia.com/us/studies/commute-time/17307>
+- [Commute Time in ZIP Code 17313 (Dallastown, PA): 7.4% Travel an Hour or More](commute-time-17313.md) — source: <https://www.aptologia.com/us/studies/commute-time/17313>
+- [Commute Time in ZIP Code 17315 (Dover, PA): 6.6% Travel an Hour or More](commute-time-17315.md) — source: <https://www.aptologia.com/us/studies/commute-time/17315>
+- [Commute Time in ZIP Code 17316 (East Berlin, PA): 7.8% Travel an Hour or More](commute-time-17316.md) — source: <https://www.aptologia.com/us/studies/commute-time/17316>
+- [Commute Time in ZIP Code 17319 (Etters, PA): 1.9% Travel an Hour or More](commute-time-17319.md) — source: <https://www.aptologia.com/us/studies/commute-time/17319>
+- [Commute Time in ZIP Code 17320 (Fairfield, PA): 16.9% Travel an Hour or More](commute-time-17320.md) — source: <https://www.aptologia.com/us/studies/commute-time/17320>
+- [Commute Time in ZIP Code 17329 (Glenville, PA): 16.6% Travel an Hour or More](commute-time-17329.md) — source: <https://www.aptologia.com/us/studies/commute-time/17329>
+- [Commute Time in ZIP Code 17345 (Manchester, PA): 7.1% Travel an Hour or More](commute-time-17345.md) — source: <https://www.aptologia.com/us/studies/commute-time/17345>
+- [Commute Time in ZIP Code 17347 (Mount Wolf, PA): 7.3% Travel an Hour or More](commute-time-17347.md) — source: <https://www.aptologia.com/us/studies/commute-time/17347>
+- [Commute Time in ZIP Code 17352 (New Park, PA): 31.2% Travel an Hour or More](commute-time-17352.md) — source: <https://www.aptologia.com/us/studies/commute-time/17352>
+- [Commute Time in ZIP Code 17363 (Stewartstown, PA)](commute-time-17363.md) — source: <https://www.aptologia.com/us/studies/commute-time/17363>
+- [Commute Time in ZIP Code 17364 (Thomasville, PA): 7.3% Travel an Hour or More](commute-time-17364.md) — source: <https://www.aptologia.com/us/studies/commute-time/17364>
+- [Commute Time in ZIP Code 17366 (Windsor, PA): 13.6% Travel an Hour or More](commute-time-17366.md) — source: <https://www.aptologia.com/us/studies/commute-time/17366>
+- [Commute Time in ZIP Code 17372 (York Springs, PA): 6.3% Travel an Hour or More](commute-time-17372.md) — source: <https://www.aptologia.com/us/studies/commute-time/17372>
+- [Commute Time in ZIP Code 17401 (York, PA): 5.4% Travel an Hour or More](commute-time-17401.md) — source: <https://www.aptologia.com/us/studies/commute-time/17401>
+- [Commute Time in ZIP Code 17407 (York, PA): 6.7% Travel an Hour or More](commute-time-17407.md) — source: <https://www.aptologia.com/us/studies/commute-time/17407>
+- [Commute Time in ZIP Code 17501 (Akron, PA): 8.4% Travel an Hour or More](commute-time-17501.md) — source: <https://www.aptologia.com/us/studies/commute-time/17501>
+- [Commute Time in ZIP Code 17509 (Christiana, PA): 8.6% Travel an Hour or More](commute-time-17509.md) — source: <https://www.aptologia.com/us/studies/commute-time/17509>
+- [Commute Time in ZIP Code 17517 (Denver, PA): 5.3% Travel an Hour or More](commute-time-17517.md) — source: <https://www.aptologia.com/us/studies/commute-time/17517>
+- [Commute Time in ZIP Code 17532 (Holtwood, PA): 12.9% Travel an Hour or More](commute-time-17532.md) — source: <https://www.aptologia.com/us/studies/commute-time/17532>
+- [Commute Time in ZIP Code 17535 (Kinzers, PA): 8.3% Travel an Hour or More](commute-time-17535.md) — source: <https://www.aptologia.com/us/studies/commute-time/17535>
+- [Commute Time in ZIP Code 17552 (Mount Joy, PA): 5.7% Travel an Hour or More](commute-time-17552.md) — source: <https://www.aptologia.com/us/studies/commute-time/17552>
+- [Commute Time in ZIP Code 17557 (New Holland, PA): 4.0% Travel an Hour or More](commute-time-17557.md) — source: <https://www.aptologia.com/us/studies/commute-time/17557>
+- [Commute Time in ZIP Code 17565 (Pequea, PA): 8.1% Travel an Hour or More](commute-time-17565.md) — source: <https://www.aptologia.com/us/studies/commute-time/17565>
+- [Commute Time in ZIP Code 17569 (Reinholds, PA): 3.2% Travel an Hour or More](commute-time-17569.md) — source: <https://www.aptologia.com/us/studies/commute-time/17569>
+- [Commute Time in ZIP Code 17572 (Ronks, PA): 11.2% Travel an Hour or More](commute-time-17572.md) — source: <https://www.aptologia.com/us/studies/commute-time/17572>
+- [Commute Time in ZIP Code 17579 (Strasburg, PA): 5.1% Travel an Hour or More](commute-time-17579.md) — source: <https://www.aptologia.com/us/studies/commute-time/17579>
+- [Commute Time in ZIP Code 17702 (Williamsport, PA): 5.4% Travel an Hour or More](commute-time-17702.md) — source: <https://www.aptologia.com/us/studies/commute-time/17702>
+- [Commute Time in ZIP Code 17721 (Avis, PA): 4.5% Travel an Hour or More](commute-time-17721.md) — source: <https://www.aptologia.com/us/studies/commute-time/17721>
+- [Commute Time in ZIP Code 17744 (Linden, PA): 8.6% Travel an Hour or More](commute-time-17744.md) — source: <https://www.aptologia.com/us/studies/commute-time/17744>
+- [Commute Time in ZIP Code 17745 (Lock Haven, PA): 7.0% Travel an Hour or More](commute-time-17745.md) — source: <https://www.aptologia.com/us/studies/commute-time/17745>
+- [Commute Time in ZIP Code 17756 (Muncy, PA): 4.6% Travel an Hour or More](commute-time-17756.md) — source: <https://www.aptologia.com/us/studies/commute-time/17756>
+- [Commute Time in ZIP Code 17764 (Renovo, PA): 13.8% Travel an Hour or More](commute-time-17764.md) — source: <https://www.aptologia.com/us/studies/commute-time/17764>
+- [Commute Time in ZIP Code 17765 (Roaring Branch, PA)](commute-time-17765.md) — source: <https://www.aptologia.com/us/studies/commute-time/17765>
+- [Commute Time in ZIP Code 17771 (Trout Run, PA): 8.9% Travel an Hour or More](commute-time-17771.md) — source: <https://www.aptologia.com/us/studies/commute-time/17771>
+- [Commute Time in ZIP Code 17810 (Allenwood, PA): 7.2% Travel an Hour or More](commute-time-17810.md) — source: <https://www.aptologia.com/us/studies/commute-time/17810>
+- [Commute Time in ZIP Code 17812 (Beaver Springs, PA)](commute-time-17812.md) — source: <https://www.aptologia.com/us/studies/commute-time/17812>
+- [Commute Time in ZIP Code 17820 (Catawissa, PA): 5.6% Travel an Hour or More](commute-time-17820.md) — source: <https://www.aptologia.com/us/studies/commute-time/17820>
+- [Commute Time in ZIP Code 17821 (Danville, PA): 4.4% Travel an Hour or More](commute-time-17821.md) — source: <https://www.aptologia.com/us/studies/commute-time/17821>
+- [Commute Time in ZIP Code 17823 (Dornsife, PA): 9.4% Travel an Hour or More](commute-time-17823.md) — source: <https://www.aptologia.com/us/studies/commute-time/17823>
+- [Commute Time in ZIP Code 17834 (Kulpmont, PA): 9.6% Travel an Hour or More](commute-time-17834.md) — source: <https://www.aptologia.com/us/studies/commute-time/17834>
+- [Commute Time in ZIP Code 17837 (Lewisburg, PA): 1.8% Travel an Hour or More](commute-time-17837.md) — source: <https://www.aptologia.com/us/studies/commute-time/17837>
+- [Commute Time in ZIP Code 17841 (Mc Clure, PA): 10.5% Travel an Hour or More](commute-time-17841.md) — source: <https://www.aptologia.com/us/studies/commute-time/17841>
+- [Commute Time in ZIP Code 17845 (Millmont, PA): 10.6% Travel an Hour or More](commute-time-17845.md) — source: <https://www.aptologia.com/us/studies/commute-time/17845>
+- [Commute Time in ZIP Code 17853 (Mount Pleasant Mills, PA)](commute-time-17853.md) — source: <https://www.aptologia.com/us/studies/commute-time/17853>
+- [Commute Time in ZIP Code 17857 (Northumberland, PA)](commute-time-17857.md) — source: <https://www.aptologia.com/us/studies/commute-time/17857>
+- [Commute Time in ZIP Code 17859 (Orangeville, PA): 3.6% Travel an Hour or More](commute-time-17859.md) — source: <https://www.aptologia.com/us/studies/commute-time/17859>
+- [Commute Time in ZIP Code 17860 (Paxinos, PA): 9.0% Travel an Hour or More](commute-time-17860.md) — source: <https://www.aptologia.com/us/studies/commute-time/17860>
+- [Commute Time in ZIP Code 17866 (Coal Township, PA)](commute-time-17866.md) — source: <https://www.aptologia.com/us/studies/commute-time/17866>
+- [Commute Time in ZIP Code 17876 (Shamokin Dam, PA): 9.1% Travel an Hour or More](commute-time-17876.md) — source: <https://www.aptologia.com/us/studies/commute-time/17876>
+- [Commute Time in ZIP Code 17878 (Stillwater, PA): 12.6% Travel an Hour or More](commute-time-17878.md) — source: <https://www.aptologia.com/us/studies/commute-time/17878>
+- [Commute Time in ZIP Code 17881 (Trevorton, PA): 9.7% Travel an Hour or More](commute-time-17881.md) — source: <https://www.aptologia.com/us/studies/commute-time/17881>
+- [Commute Time in ZIP Code 17901 (Pottsville, PA): 10.0% Travel an Hour or More](commute-time-17901.md) — source: <https://www.aptologia.com/us/studies/commute-time/17901>
+- [Commute Time in ZIP Code 17921 (Ashland, PA): 13.1% Travel an Hour or More](commute-time-17921.md) — source: <https://www.aptologia.com/us/studies/commute-time/17921>
+- [Commute Time in ZIP Code 17922 (Auburn, PA): 10.5% Travel an Hour or More](commute-time-17922.md) — source: <https://www.aptologia.com/us/studies/commute-time/17922>
+- [Commute Time in ZIP Code 17948 (Mahanoy City, PA)](commute-time-17948.md) — source: <https://www.aptologia.com/us/studies/commute-time/17948>
+- [Commute Time in ZIP Code 17959 (New Philadelphia, PA)](commute-time-17959.md) — source: <https://www.aptologia.com/us/studies/commute-time/17959>
+- [Commute Time in ZIP Code 17961 (Orwigsburg, PA): 9.8% Travel an Hour or More](commute-time-17961.md) — source: <https://www.aptologia.com/us/studies/commute-time/17961>
+- [Commute Time in ZIP Code 17967 (Ringtown, PA): 6.1% Travel an Hour or More](commute-time-17967.md) — source: <https://www.aptologia.com/us/studies/commute-time/17967>
+- [Commute Time in ZIP Code 17976 (Shenandoah, PA): 10.9% Travel an Hour or More](commute-time-17976.md) — source: <https://www.aptologia.com/us/studies/commute-time/17976>
+- [Commute Time in ZIP Code 17980 (Tower City, PA): 14.6% Travel an Hour or More](commute-time-17980.md) — source: <https://www.aptologia.com/us/studies/commute-time/17980>
+- [Commute Time in ZIP Code 17985 (Zion Grove, PA): 9.1% Travel an Hour or More](commute-time-17985.md) — source: <https://www.aptologia.com/us/studies/commute-time/17985>
+- [Commute Time in ZIP Code 18011 (Alburtis, PA): 7.1% Travel an Hour or More](commute-time-18011.md) — source: <https://www.aptologia.com/us/studies/commute-time/18011>
+- [Commute Time in ZIP Code 18013 (Bangor, PA): 11.7% Travel an Hour or More](commute-time-18013.md) — source: <https://www.aptologia.com/us/studies/commute-time/18013>
+- [Commute Time in ZIP Code 18014 (Bath, PA): 8.5% Travel an Hour or More](commute-time-18014.md) — source: <https://www.aptologia.com/us/studies/commute-time/18014>
+- [Commute Time in ZIP Code 18018 (Bethlehem, PA): 5.0% Travel an Hour or More](commute-time-18018.md) — source: <https://www.aptologia.com/us/studies/commute-time/18018>
+- [Commute Time in ZIP Code 18031 (Breinigsville, PA)](commute-time-18031.md) — source: <https://www.aptologia.com/us/studies/commute-time/18031>
+- [Commute Time in ZIP Code 18034 (Center Valley, PA)](commute-time-18034.md) — source: <https://www.aptologia.com/us/studies/commute-time/18034>
+- [Commute Time in ZIP Code 18045 (Easton, PA): 11.6% Travel an Hour or More](commute-time-18045.md) — source: <https://www.aptologia.com/us/studies/commute-time/18045>
+- [Commute Time in ZIP Code 18053 (Germansville, PA): 4.3% Travel an Hour or More](commute-time-18053.md) — source: <https://www.aptologia.com/us/studies/commute-time/18053>
+- [Commute Time in ZIP Code 18054 (Green Lane, PA): 10.8% Travel an Hour or More](commute-time-18054.md) — source: <https://www.aptologia.com/us/studies/commute-time/18054>
+- [Commute Time in ZIP Code 18062 (Macungie, PA): 11.2% Travel an Hour or More](commute-time-18062.md) — source: <https://www.aptologia.com/us/studies/commute-time/18062>
+- [Commute Time in ZIP Code 18066 (New Tripoli, PA): 7.5% Travel an Hour or More](commute-time-18066.md) — source: <https://www.aptologia.com/us/studies/commute-time/18066>
+- [Commute Time in ZIP Code 18072 (Pen Argyl, PA): 5.8% Travel an Hour or More](commute-time-18072.md) — source: <https://www.aptologia.com/us/studies/commute-time/18072>
+- [Commute Time in ZIP Code 18078 (Schnecksville, PA)](commute-time-18078.md) — source: <https://www.aptologia.com/us/studies/commute-time/18078>
+- [Commute Time in ZIP Code 18080 (Slatington, PA): 5.6% Travel an Hour or More](commute-time-18080.md) — source: <https://www.aptologia.com/us/studies/commute-time/18080>
+- [Commute Time in ZIP Code 18085 (Tatamy, PA): 12.6% Travel an Hour or More](commute-time-18085.md) — source: <https://www.aptologia.com/us/studies/commute-time/18085>
+- [Commute Time in ZIP Code 18088 (Walnutport, PA): 5.8% Travel an Hour or More](commute-time-18088.md) — source: <https://www.aptologia.com/us/studies/commute-time/18088>
+- [Commute Time in ZIP Code 18092 (Zionsville, PA): 1.2% Travel an Hour or More](commute-time-18092.md) — source: <https://www.aptologia.com/us/studies/commute-time/18092>
+- [Commute Time in ZIP Code 18201 (Hazleton, PA): 3.9% Travel an Hour or More](commute-time-18201.md) — source: <https://www.aptologia.com/us/studies/commute-time/18201>
+- [Commute Time in ZIP Code 18219 (Conyngham, PA): 2.4% Travel an Hour or More](commute-time-18219.md) — source: <https://www.aptologia.com/us/studies/commute-time/18219>
+- [Commute Time in ZIP Code 18232 (Lansford, PA): 23.5% Travel an Hour or More](commute-time-18232.md) — source: <https://www.aptologia.com/us/studies/commute-time/18232>
+- [Commute Time in ZIP Code 18255 (Weatherly, PA): 12.3% Travel an Hour or More](commute-time-18255.md) — source: <https://www.aptologia.com/us/studies/commute-time/18255>
+- [Commute Time in ZIP Code 18301 (East Stroudsburg, PA)](commute-time-18301.md) — source: <https://www.aptologia.com/us/studies/commute-time/18301>
+- [Commute Time in ZIP Code 18322 (Brodheadsville, PA)](commute-time-18322.md) — source: <https://www.aptologia.com/us/studies/commute-time/18322>
+- [Commute Time in ZIP Code 18324 (Bushkill, PA): 36.2% Travel an Hour or More](commute-time-18324.md) — source: <https://www.aptologia.com/us/studies/commute-time/18324>
+- [Commute Time in ZIP Code 18326 (Cresco, PA): 19.9% Travel an Hour or More](commute-time-18326.md) — source: <https://www.aptologia.com/us/studies/commute-time/18326>
+- [Commute Time in ZIP Code 18343 (Mount Bethel, PA)](commute-time-18343.md) — source: <https://www.aptologia.com/us/studies/commute-time/18343>
+- [Commute Time in ZIP Code 18360 (Stroudsburg, PA): 19.7% Travel an Hour or More](commute-time-18360.md) — source: <https://www.aptologia.com/us/studies/commute-time/18360>
+- [Commute Time in ZIP Code 18411 (Clarks Summit, PA)](commute-time-18411.md) — source: <https://www.aptologia.com/us/studies/commute-time/18411>
+- [Commute Time in ZIP Code 18419 (Factoryville, PA): 3.7% Travel an Hour or More](commute-time-18419.md) — source: <https://www.aptologia.com/us/studies/commute-time/18419>
+- [Commute Time in ZIP Code 18452 (Peckville, PA): 2.3% Travel an Hour or More](commute-time-18452.md) — source: <https://www.aptologia.com/us/studies/commute-time/18452>
+- [Commute Time in ZIP Code 18458 (Shohola, PA): 16.2% Travel an Hour or More](commute-time-18458.md) — source: <https://www.aptologia.com/us/studies/commute-time/18458>
+- [Commute Time in ZIP Code 18464 (Tafton, PA): 15.1% Travel an Hour or More](commute-time-18464.md) — source: <https://www.aptologia.com/us/studies/commute-time/18464>
+- [Commute Time in ZIP Code 18472 (Waymart, PA): 8.9% Travel an Hour or More](commute-time-18472.md) — source: <https://www.aptologia.com/us/studies/commute-time/18472>
+- [Commute Time in ZIP Code 18503 (Scranton, PA): 8.5% Travel an Hour or More](commute-time-18503.md) — source: <https://www.aptologia.com/us/studies/commute-time/18503>
+- [Commute Time in ZIP Code 18510 (Scranton, PA): 4.7% Travel an Hour or More](commute-time-18510.md) — source: <https://www.aptologia.com/us/studies/commute-time/18510>
+- [Commute Time in ZIP Code 18519 (Scranton, PA): 10.4% Travel an Hour or More](commute-time-18519.md) — source: <https://www.aptologia.com/us/studies/commute-time/18519>
+- [Commute Time in ZIP Code 18623 (Laceyville, PA): 10.6% Travel an Hour or More](commute-time-18623.md) — source: <https://www.aptologia.com/us/studies/commute-time/18623>
+- [Commute Time in ZIP Code 18635 (Nescopeck, PA): 7.3% Travel an Hour or More](commute-time-18635.md) — source: <https://www.aptologia.com/us/studies/commute-time/18635>
+- [Commute Time in ZIP Code 18640 (Pittston, PA): 5.0% Travel an Hour or More](commute-time-18640.md) — source: <https://www.aptologia.com/us/studies/commute-time/18640>
+- [Commute Time in ZIP Code 18642 (Duryea, PA): 8.2% Travel an Hour or More](commute-time-18642.md) — source: <https://www.aptologia.com/us/studies/commute-time/18642>
+- [Commute Time in ZIP Code 18643 (Pittston, PA): 5.2% Travel an Hour or More](commute-time-18643.md) — source: <https://www.aptologia.com/us/studies/commute-time/18643>
+- [Commute Time in ZIP Code 18655 (Shickshinny, PA): 14.8% Travel an Hour or More](commute-time-18655.md) — source: <https://www.aptologia.com/us/studies/commute-time/18655>
+- [Commute Time in ZIP Code 18657 (Tunkhannock, PA): 3.8% Travel an Hour or More](commute-time-18657.md) — source: <https://www.aptologia.com/us/studies/commute-time/18657>
+- [Commute Time in ZIP Code 18661 (White Haven, PA): 9.6% Travel an Hour or More](commute-time-18661.md) — source: <https://www.aptologia.com/us/studies/commute-time/18661>
+- [Commute Time in ZIP Code 18704 (Kingston, PA): 4.5% Travel an Hour or More](commute-time-18704.md) — source: <https://www.aptologia.com/us/studies/commute-time/18704>
+- [Commute Time in ZIP Code 18706 (Wilkes Barre, PA): 2.8% Travel an Hour or More](commute-time-18706.md) — source: <https://www.aptologia.com/us/studies/commute-time/18706>
+- [Commute Time in ZIP Code 18801 (Montrose, PA): 9.3% Travel an Hour or More](commute-time-18801.md) — source: <https://www.aptologia.com/us/studies/commute-time/18801>
+- [Commute Time in ZIP Code 18818 (Friendsville, PA): 4.9% Travel an Hour or More](commute-time-18818.md) — source: <https://www.aptologia.com/us/studies/commute-time/18818>
+- [Commute Time in ZIP Code 18822 (Hallstead, PA): 4.8% Travel an Hour or More](commute-time-18822.md) — source: <https://www.aptologia.com/us/studies/commute-time/18822>
+- [Commute Time in ZIP Code 18826 (Kingsley, PA): 10.2% Travel an Hour or More](commute-time-18826.md) — source: <https://www.aptologia.com/us/studies/commute-time/18826>
+- [Commute Time in ZIP Code 18848 (Towanda, PA): 5.4% Travel an Hour or More](commute-time-18848.md) — source: <https://www.aptologia.com/us/studies/commute-time/18848>
+- [Commute Time in ZIP Code 18853 (Wyalusing, PA): 7.2% Travel an Hour or More](commute-time-18853.md) — source: <https://www.aptologia.com/us/studies/commute-time/18853>
+- [Commute Time in ZIP Code 18915 (Colmar, PA): 23.6% Travel an Hour or More](commute-time-18915.md) — source: <https://www.aptologia.com/us/studies/commute-time/18915>
+- [Commute Time in ZIP Code 18925 (Furlong, PA): 18.2% Travel an Hour or More](commute-time-18925.md) — source: <https://www.aptologia.com/us/studies/commute-time/18925>
+- [Commute Time in ZIP Code 18929 (Jamison, PA): 16.1% Travel an Hour or More](commute-time-18929.md) — source: <https://www.aptologia.com/us/studies/commute-time/18929>
+- [Commute Time in ZIP Code 18955 (Richlandtown, PA): 8.7% Travel an Hour or More](commute-time-18955.md) — source: <https://www.aptologia.com/us/studies/commute-time/18955>
+- [Commute Time in ZIP Code 18960 (Sellersville, PA): 6.7% Travel an Hour or More](commute-time-18960.md) — source: <https://www.aptologia.com/us/studies/commute-time/18960>
+- [Commute Time in ZIP Code 18976 (Warrington, PA): 12.5% Travel an Hour or More](commute-time-18976.md) — source: <https://www.aptologia.com/us/studies/commute-time/18976>
+- [Commute Time in ZIP Code 19002 (Ambler, PA): 11.2% Travel an Hour or More](commute-time-19002.md) — source: <https://www.aptologia.com/us/studies/commute-time/19002>
+- [Commute Time in ZIP Code 19008 (Broomall, PA): 6.0% Travel an Hour or More](commute-time-19008.md) — source: <https://www.aptologia.com/us/studies/commute-time/19008>
+- [Commute Time in ZIP Code 19012 (Cheltenham, PA): 8.2% Travel an Hour or More](commute-time-19012.md) — source: <https://www.aptologia.com/us/studies/commute-time/19012>
+- [Commute Time in ZIP Code 19018 (Clifton Heights, PA)](commute-time-19018.md) — source: <https://www.aptologia.com/us/studies/commute-time/19018>
+- [Commute Time in ZIP Code 19025 (Dresher, PA): 8.3% Travel an Hour or More](commute-time-19025.md) — source: <https://www.aptologia.com/us/studies/commute-time/19025>
+- [Commute Time in ZIP Code 19027 (Elkins Park, PA): 11.3% Travel an Hour or More](commute-time-19027.md) — source: <https://www.aptologia.com/us/studies/commute-time/19027>
+- [Commute Time in ZIP Code 19029 (Essington, PA): 2.3% Travel an Hour or More](commute-time-19029.md) — source: <https://www.aptologia.com/us/studies/commute-time/19029>
+- [Commute Time in ZIP Code 19035 (Gladwyne, PA): 10.0% Travel an Hour or More](commute-time-19035.md) — source: <https://www.aptologia.com/us/studies/commute-time/19035>
+- [Commute Time in ZIP Code 19040 (Hatboro, PA): 7.6% Travel an Hour or More](commute-time-19040.md) — source: <https://www.aptologia.com/us/studies/commute-time/19040>
+- [Commute Time in ZIP Code 19044 (Horsham, PA): 6.1% Travel an Hour or More](commute-time-19044.md) — source: <https://www.aptologia.com/us/studies/commute-time/19044>
+- [Commute Time in ZIP Code 19050 (Lansdowne, PA): 10.9% Travel an Hour or More](commute-time-19050.md) — source: <https://www.aptologia.com/us/studies/commute-time/19050>
+- [Commute Time in ZIP Code 19060 (Garnet Valley, PA)](commute-time-19060.md) — source: <https://www.aptologia.com/us/studies/commute-time/19060>
+- [Commute Time in ZIP Code 19070 (Morton, PA): 8.9% Travel an Hour or More](commute-time-19070.md) — source: <https://www.aptologia.com/us/studies/commute-time/19070>
+- [Commute Time in ZIP Code 19079 (Sharon Hill, PA): 13.3% Travel an Hour or More](commute-time-19079.md) — source: <https://www.aptologia.com/us/studies/commute-time/19079>
+- [Commute Time in ZIP Code 19081 (Swarthmore, PA): 7.8% Travel an Hour or More](commute-time-19081.md) — source: <https://www.aptologia.com/us/studies/commute-time/19081>
+- [Commute Time in ZIP Code 19090 (Willow Grove, PA): 9.5% Travel an Hour or More](commute-time-19090.md) — source: <https://www.aptologia.com/us/studies/commute-time/19090>
+- [Commute Time in ZIP Code 19094 (Woodlyn, PA): 8.5% Travel an Hour or More](commute-time-19094.md) — source: <https://www.aptologia.com/us/studies/commute-time/19094>
+- [Commute Time in ZIP Code 19114 (Philadelphia, PA)](commute-time-19114.md) — source: <https://www.aptologia.com/us/studies/commute-time/19114>
+- [Commute Time in ZIP Code 19122 (Philadelphia, PA): 7.8% Travel an Hour or More](commute-time-19122.md) — source: <https://www.aptologia.com/us/studies/commute-time/19122>
+- [Commute Time in ZIP Code 19125 (Philadelphia, PA): 9.2% Travel an Hour or More](commute-time-19125.md) — source: <https://www.aptologia.com/us/studies/commute-time/19125>
+- [Commute Time in ZIP Code 19126 (Philadelphia, PA)](commute-time-19126.md) — source: <https://www.aptologia.com/us/studies/commute-time/19126>
+- [Commute Time in ZIP Code 19132 (Philadelphia, PA)](commute-time-19132.md) — source: <https://www.aptologia.com/us/studies/commute-time/19132>
+- [Commute Time in ZIP Code 19150 (Philadelphia, PA)](commute-time-19150.md) — source: <https://www.aptologia.com/us/studies/commute-time/19150>
+- [Commute Time in ZIP Code 19311 (Avondale, PA): 6.3% Travel an Hour or More](commute-time-19311.md) — source: <https://www.aptologia.com/us/studies/commute-time/19311>
+- [Commute Time in ZIP Code 19330 (Cochranville, PA)](commute-time-19330.md) — source: <https://www.aptologia.com/us/studies/commute-time/19330>
+- [Commute Time in ZIP Code 19343 (Glenmoore, PA): 7.0% Travel an Hour or More](commute-time-19343.md) — source: <https://www.aptologia.com/us/studies/commute-time/19343>
+- [Commute Time in ZIP Code 19350 (Landenberg, PA): 8.9% Travel an Hour or More](commute-time-19350.md) — source: <https://www.aptologia.com/us/studies/commute-time/19350>
+- [Commute Time in ZIP Code 19352 (Lincoln University, PA)](commute-time-19352.md) — source: <https://www.aptologia.com/us/studies/commute-time/19352>
+- [Commute Time in ZIP Code 19362 (Nottingham, PA): 8.8% Travel an Hour or More](commute-time-19362.md) — source: <https://www.aptologia.com/us/studies/commute-time/19362>
+- [Commute Time in ZIP Code 19365 (Parkesburg, PA): 11.1% Travel an Hour or More](commute-time-19365.md) — source: <https://www.aptologia.com/us/studies/commute-time/19365>
+- [Commute Time in ZIP Code 19438 (Harleysville, PA): 6.6% Travel an Hour or More](commute-time-19438.md) — source: <https://www.aptologia.com/us/studies/commute-time/19438>
+- [Commute Time in ZIP Code 19440 (Hatfield, PA): 9.1% Travel an Hour or More](commute-time-19440.md) — source: <https://www.aptologia.com/us/studies/commute-time/19440>
+- [Commute Time in ZIP Code 19444 (Lafayette Hill, PA)](commute-time-19444.md) — source: <https://www.aptologia.com/us/studies/commute-time/19444>
+- [Commute Time in ZIP Code 19454 (North Wales, PA): 11.9% Travel an Hour or More](commute-time-19454.md) — source: <https://www.aptologia.com/us/studies/commute-time/19454>
+- [Commute Time in ZIP Code 19465 (Pottstown, PA): 10.1% Travel an Hour or More](commute-time-19465.md) — source: <https://www.aptologia.com/us/studies/commute-time/19465>
+- [Commute Time in ZIP Code 19468 (Royersford, PA): 7.6% Travel an Hour or More](commute-time-19468.md) — source: <https://www.aptologia.com/us/studies/commute-time/19468>
+- [Commute Time in ZIP Code 19475 (Spring City, PA): 6.2% Travel an Hour or More](commute-time-19475.md) — source: <https://www.aptologia.com/us/studies/commute-time/19475>
+- [Commute Time in ZIP Code 19505 (Bechtelsville, PA)](commute-time-19505.md) — source: <https://www.aptologia.com/us/studies/commute-time/19505>
+- [Commute Time in ZIP Code 19507 (Bethel, PA): 12.0% Travel an Hour or More](commute-time-19507.md) — source: <https://www.aptologia.com/us/studies/commute-time/19507>
+- [Commute Time in ZIP Code 19510 (Blandon, PA): 13.2% Travel an Hour or More](commute-time-19510.md) — source: <https://www.aptologia.com/us/studies/commute-time/19510>
+- [Commute Time in ZIP Code 19520 (Elverson, PA): 8.5% Travel an Hour or More](commute-time-19520.md) — source: <https://www.aptologia.com/us/studies/commute-time/19520>
+- [Commute Time in ZIP Code 19522 (Fleetwood, PA): 6.7% Travel an Hour or More](commute-time-19522.md) — source: <https://www.aptologia.com/us/studies/commute-time/19522>
+- [Commute Time in ZIP Code 19529 (Kempton, PA): 8.7% Travel an Hour or More](commute-time-19529.md) — source: <https://www.aptologia.com/us/studies/commute-time/19529>
+- [Commute Time in ZIP Code 19530 (Kutztown, PA): 5.6% Travel an Hour or More](commute-time-19530.md) — source: <https://www.aptologia.com/us/studies/commute-time/19530>
+- [Commute Time in ZIP Code 19533 (Leesport, PA): 4.5% Travel an Hour or More](commute-time-19533.md) — source: <https://www.aptologia.com/us/studies/commute-time/19533>
+- [Commute Time in ZIP Code 19539 (Mertztown, PA): 6.0% Travel an Hour or More](commute-time-19539.md) — source: <https://www.aptologia.com/us/studies/commute-time/19539>
+- [Commute Time in ZIP Code 19562 (Topton, PA): 6.6% Travel an Hour or More](commute-time-19562.md) — source: <https://www.aptologia.com/us/studies/commute-time/19562>
+- [Commute Time in ZIP Code 19565 (Wernersville, PA): 8.4% Travel an Hour or More](commute-time-19565.md) — source: <https://www.aptologia.com/us/studies/commute-time/19565>
+- [Commute Time in ZIP Code 19609 (Reading, PA): 7.5% Travel an Hour or More](commute-time-19609.md) — source: <https://www.aptologia.com/us/studies/commute-time/19609>
+- [Commute Time in ZIP Code 19803 (Wilmington, DE): 5.0% Travel an Hour or More](commute-time-19803.md) — source: <https://www.aptologia.com/us/studies/commute-time/19803>
+- [Commute Time in ZIP Code 20112 (Manassas, VA): 25.8% Travel an Hour or More](commute-time-20112.md) — source: <https://www.aptologia.com/us/studies/commute-time/20112>
+- [Commute Time in ZIP Code 20121 (Centreville, VA): 9.9% Travel an Hour or More](commute-time-20121.md) — source: <https://www.aptologia.com/us/studies/commute-time/20121>
+- [Commute Time in ZIP Code 20135 (Bluemont, VA): 26.0% Travel an Hour or More](commute-time-20135.md) — source: <https://www.aptologia.com/us/studies/commute-time/20135>
+- [Commute Time in ZIP Code 20141 (Round Hill, VA): 17.3% Travel an Hour or More](commute-time-20141.md) — source: <https://www.aptologia.com/us/studies/commute-time/20141>
+- [Commute Time in ZIP Code 20144 (Delaplane, VA): 44.8% Travel an Hour or More](commute-time-20144.md) — source: <https://www.aptologia.com/us/studies/commute-time/20144>
+- [Commute Time in ZIP Code 20165 (Sterling, VA): 13.8% Travel an Hour or More](commute-time-20165.md) — source: <https://www.aptologia.com/us/studies/commute-time/20165>
+- [Commute Time in ZIP Code 20169 (Haymarket, VA): 17.1% Travel an Hour or More](commute-time-20169.md) — source: <https://www.aptologia.com/us/studies/commute-time/20169>
+- [Commute Time in ZIP Code 20181 (Nokesville, VA): 18.1% Travel an Hour or More](commute-time-20181.md) — source: <https://www.aptologia.com/us/studies/commute-time/20181>
+- [Commute Time in ZIP Code 20186 (Warrenton, VA): 17.4% Travel an Hour or More](commute-time-20186.md) — source: <https://www.aptologia.com/us/studies/commute-time/20186>
+- [Commute Time in ZIP Code 20191 (Reston, VA): 7.9% Travel an Hour or More](commute-time-20191.md) — source: <https://www.aptologia.com/us/studies/commute-time/20191>
+- [Commute Time in ZIP Code 20602 (Waldorf, MD): 28.1% Travel an Hour or More](commute-time-20602.md) — source: <https://www.aptologia.com/us/studies/commute-time/20602>
+- [Commute Time in ZIP Code 20607 (Accokeek, MD): 23.4% Travel an Hour or More](commute-time-20607.md) — source: <https://www.aptologia.com/us/studies/commute-time/20607>
+- [Commute Time in ZIP Code 20637 (Hughesville, MD): 31.6% Travel an Hour or More](commute-time-20637.md) — source: <https://www.aptologia.com/us/studies/commute-time/20637>
+- [Commute Time in ZIP Code 20639 (Huntingtown, MD): 27.1% Travel an Hour or More](commute-time-20639.md) — source: <https://www.aptologia.com/us/studies/commute-time/20639>
+- [Commute Time in ZIP Code 20670 (Patuxent River, MD)](commute-time-20670.md) — source: <https://www.aptologia.com/us/studies/commute-time/20670>
+- [Commute Time in ZIP Code 20675 (Pomfret, MD): 21.8% Travel an Hour or More](commute-time-20675.md) — source: <https://www.aptologia.com/us/studies/commute-time/20675>
+- [Commute Time in ZIP Code 20710 (Bladensburg, MD): 15.0% Travel an Hour or More](commute-time-20710.md) — source: <https://www.aptologia.com/us/studies/commute-time/20710>
+- [Commute Time in ZIP Code 20712 (Mount Rainier, MD)](commute-time-20712.md) — source: <https://www.aptologia.com/us/studies/commute-time/20712>
+- [Commute Time in ZIP Code 20714 (North Beach, MD): 22.4% Travel an Hour or More](commute-time-20714.md) — source: <https://www.aptologia.com/us/studies/commute-time/20714>
+- [Commute Time in ZIP Code 20737 (Riverdale, MD): 11.7% Travel an Hour or More](commute-time-20737.md) — source: <https://www.aptologia.com/us/studies/commute-time/20737>
+- [Commute Time in ZIP Code 20744 (Fort Washington, MD)](commute-time-20744.md) — source: <https://www.aptologia.com/us/studies/commute-time/20744>
+- [Commute Time in ZIP Code 20763 (Savage, MD): 11.1% Travel an Hour or More](commute-time-20763.md) — source: <https://www.aptologia.com/us/studies/commute-time/20763>
+- [Commute Time in ZIP Code 20794 (Jessup, MD): 9.5% Travel an Hour or More](commute-time-20794.md) — source: <https://www.aptologia.com/us/studies/commute-time/20794>
+- [Commute Time in ZIP Code 20815 (Chevy Chase, MD): 4.3% Travel an Hour or More](commute-time-20815.md) — source: <https://www.aptologia.com/us/studies/commute-time/20815>
+- [Commute Time in ZIP Code 20841 (Boyds, MD): 15.0% Travel an Hour or More](commute-time-20841.md) — source: <https://www.aptologia.com/us/studies/commute-time/20841>
+- [Commute Time in ZIP Code 20861 (Ashton, MD): 12.4% Travel an Hour or More](commute-time-20861.md) — source: <https://www.aptologia.com/us/studies/commute-time/20861>
+- [Commute Time in ZIP Code 20871 (Clarksburg, MD): 15.6% Travel an Hour or More](commute-time-20871.md) — source: <https://www.aptologia.com/us/studies/commute-time/20871>
+- [Commute Time in ZIP Code 20895 (Kensington, MD): 10.0% Travel an Hour or More](commute-time-20895.md) — source: <https://www.aptologia.com/us/studies/commute-time/20895>
+- [Commute Time in ZIP Code 21001 (Aberdeen, MD): 9.5% Travel an Hour or More](commute-time-21001.md) — source: <https://www.aptologia.com/us/studies/commute-time/21001>
+- [Commute Time in ZIP Code 21005 (Aberdeen Proving Ground, MD)](commute-time-21005.md) — source: <https://www.aptologia.com/us/studies/commute-time/21005>
+- [Commute Time in ZIP Code 21017 (Belcamp, MD): 8.7% Travel an Hour or More](commute-time-21017.md) — source: <https://www.aptologia.com/us/studies/commute-time/21017>
+- [Commute Time in ZIP Code 21029 (Clarksville, MD): 12.4% Travel an Hour or More](commute-time-21029.md) — source: <https://www.aptologia.com/us/studies/commute-time/21029>
+- [Commute Time in ZIP Code 21030 (Cockeysville, MD): 6.5% Travel an Hour or More](commute-time-21030.md) — source: <https://www.aptologia.com/us/studies/commute-time/21030>
+- [Commute Time in ZIP Code 21036 (Dayton, MD): 9.3% Travel an Hour or More](commute-time-21036.md) — source: <https://www.aptologia.com/us/studies/commute-time/21036>
+- [Commute Time in ZIP Code 21050 (Forest Hill, MD): 13.8% Travel an Hour or More](commute-time-21050.md) — source: <https://www.aptologia.com/us/studies/commute-time/21050>
+- [Commute Time in ZIP Code 21076 (Hanover, MD): 8.3% Travel an Hour or More](commute-time-21076.md) — source: <https://www.aptologia.com/us/studies/commute-time/21076>
+- [Commute Time in ZIP Code 21078 (Havre De Grace, MD)](commute-time-21078.md) — source: <https://www.aptologia.com/us/studies/commute-time/21078>
+- [Commute Time in ZIP Code 21128 (Perry Hall, MD): 12.4% Travel an Hour or More](commute-time-21128.md) — source: <https://www.aptologia.com/us/studies/commute-time/21128>
+- [Commute Time in ZIP Code 21146 (Severna Park, MD): 9.2% Travel an Hour or More](commute-time-21146.md) — source: <https://www.aptologia.com/us/studies/commute-time/21146>
+- [Commute Time in ZIP Code 21154 (Street, MD): 12.4% Travel an Hour or More](commute-time-21154.md) — source: <https://www.aptologia.com/us/studies/commute-time/21154>
+- [Commute Time in ZIP Code 21155 (Upperco, MD): 14.7% Travel an Hour or More](commute-time-21155.md) — source: <https://www.aptologia.com/us/studies/commute-time/21155>
+- [Commute Time in ZIP Code 21202 (Baltimore, MD): 7.9% Travel an Hour or More](commute-time-21202.md) — source: <https://www.aptologia.com/us/studies/commute-time/21202>
+- [Commute Time in ZIP Code 21211 (Baltimore, MD): 9.1% Travel an Hour or More](commute-time-21211.md) — source: <https://www.aptologia.com/us/studies/commute-time/21211>
+- [Commute Time in ZIP Code 21231 (Baltimore, MD): 4.5% Travel an Hour or More](commute-time-21231.md) — source: <https://www.aptologia.com/us/studies/commute-time/21231>
+- [Commute Time in ZIP Code 21239 (Baltimore, MD): 7.4% Travel an Hour or More](commute-time-21239.md) — source: <https://www.aptologia.com/us/studies/commute-time/21239>
+- [Commute Time in ZIP Code 21250 (Baltimore, MD): 0.9% Travel an Hour or More](commute-time-21250.md) — source: <https://www.aptologia.com/us/studies/commute-time/21250>
+- [Commute Time in ZIP Code 21561 (Swanton, MD): 7.6% Travel an Hour or More](commute-time-21561.md) — source: <https://www.aptologia.com/us/studies/commute-time/21561>
+- [Commute Time in ZIP Code 21562 (Westernport, MD): 9.5% Travel an Hour or More](commute-time-21562.md) — source: <https://www.aptologia.com/us/studies/commute-time/21562>
+- [Commute Time in ZIP Code 21601 (Easton, MD): 9.4% Travel an Hour or More](commute-time-21601.md) — source: <https://www.aptologia.com/us/studies/commute-time/21601>
+- [Commute Time in ZIP Code 21619 (Chester, MD): 15.6% Travel an Hour or More](commute-time-21619.md) — source: <https://www.aptologia.com/us/studies/commute-time/21619>
+- [Commute Time in ZIP Code 21638 (Grasonville, MD): 23.2% Travel an Hour or More](commute-time-21638.md) — source: <https://www.aptologia.com/us/studies/commute-time/21638>
+- [Commute Time in ZIP Code 21651 (Millington, MD): 15.4% Travel an Hour or More](commute-time-21651.md) — source: <https://www.aptologia.com/us/studies/commute-time/21651>
+- [Commute Time in ZIP Code 21658 (Queenstown, MD): 20.1% Travel an Hour or More](commute-time-21658.md) — source: <https://www.aptologia.com/us/studies/commute-time/21658>
+- [Commute Time in ZIP Code 21660 (Ridgely, MD): 25.5% Travel an Hour or More](commute-time-21660.md) — source: <https://www.aptologia.com/us/studies/commute-time/21660>
+- [Commute Time in ZIP Code 21666 (Stevensville, MD)](commute-time-21666.md) — source: <https://www.aptologia.com/us/studies/commute-time/21666>
+- [Commute Time in ZIP Code 21704 (Frederick, MD): 16.6% Travel an Hour or More](commute-time-21704.md) — source: <https://www.aptologia.com/us/studies/commute-time/21704>
+- [Commute Time in ZIP Code 21716 (Brunswick, MD): 26.3% Travel an Hour or More](commute-time-21716.md) — source: <https://www.aptologia.com/us/studies/commute-time/21716>
+- [Commute Time in ZIP Code 21734 (Funkstown, MD): 9.3% Travel an Hour or More](commute-time-21734.md) — source: <https://www.aptologia.com/us/studies/commute-time/21734>
+- [Commute Time in ZIP Code 21756 (Keedysville, MD): 31.0% Travel an Hour or More](commute-time-21756.md) — source: <https://www.aptologia.com/us/studies/commute-time/21756>
+- [Commute Time in ZIP Code 21758 (Knoxville, MD): 23.4% Travel an Hour or More](commute-time-21758.md) — source: <https://www.aptologia.com/us/studies/commute-time/21758>
+- [Commute Time in ZIP Code 21770 (Monrovia, MD): 20.1% Travel an Hour or More](commute-time-21770.md) — source: <https://www.aptologia.com/us/studies/commute-time/21770>
+- [Commute Time in ZIP Code 21773 (Myersville, MD): 19.9% Travel an Hour or More](commute-time-21773.md) — source: <https://www.aptologia.com/us/studies/commute-time/21773>
+- [Commute Time in ZIP Code 21776 (New Windsor, MD): 24.3% Travel an Hour or More](commute-time-21776.md) — source: <https://www.aptologia.com/us/studies/commute-time/21776>
+- [Commute Time in ZIP Code 21787 (Taneytown, MD): 20.4% Travel an Hour or More](commute-time-21787.md) — source: <https://www.aptologia.com/us/studies/commute-time/21787>
+- [Commute Time in ZIP Code 21788 (Thurmont, MD): 14.7% Travel an Hour or More](commute-time-21788.md) — source: <https://www.aptologia.com/us/studies/commute-time/21788>
+- [Commute Time in ZIP Code 21795 (Williamsport, MD): 7.7% Travel an Hour or More](commute-time-21795.md) — source: <https://www.aptologia.com/us/studies/commute-time/21795>
+- [Commute Time in ZIP Code 21801 (Salisbury, MD): 7.5% Travel an Hour or More](commute-time-21801.md) — source: <https://www.aptologia.com/us/studies/commute-time/21801>
+- [Commute Time in ZIP Code 21811 (Berlin, MD): 7.5% Travel an Hour or More](commute-time-21811.md) — source: <https://www.aptologia.com/us/studies/commute-time/21811>
+- [Commute Time in ZIP Code 21822 (Eden, MD): 10.2% Travel an Hour or More](commute-time-21822.md) — source: <https://www.aptologia.com/us/studies/commute-time/21822>
+- [Commute Time in ZIP Code 21830 (Hebron, MD): 6.4% Travel an Hour or More](commute-time-21830.md) — source: <https://www.aptologia.com/us/studies/commute-time/21830>
+- [Commute Time in ZIP Code 21842 (Ocean City, MD): 4.6% Travel an Hour or More](commute-time-21842.md) — source: <https://www.aptologia.com/us/studies/commute-time/21842>
+- [Commute Time in ZIP Code 21850 (Pittsville, MD): 6.6% Travel an Hour or More](commute-time-21850.md) — source: <https://www.aptologia.com/us/studies/commute-time/21850>
+- [Commute Time in ZIP Code 21851 (Pocomoke City, MD)](commute-time-21851.md) — source: <https://www.aptologia.com/us/studies/commute-time/21851>
+- [Commute Time in ZIP Code 21875 (Delmar, MD): 7.1% Travel an Hour or More](commute-time-21875.md) — source: <https://www.aptologia.com/us/studies/commute-time/21875>
+- [Commute Time in ZIP Code 21901 (North East, MD): 9.4% Travel an Hour or More](commute-time-21901.md) — source: <https://www.aptologia.com/us/studies/commute-time/21901>
+- [Commute Time in ZIP Code 21904 (Port Deposit, MD)](commute-time-21904.md) — source: <https://www.aptologia.com/us/studies/commute-time/21904>
+- [Commute Time in ZIP Code 21917 (Colora, MD): 22.0% Travel an Hour or More](commute-time-21917.md) — source: <https://www.aptologia.com/us/studies/commute-time/21917>
+- [Commute Time in ZIP Code 21918 (Conowingo, MD): 14.8% Travel an Hour or More](commute-time-21918.md) — source: <https://www.aptologia.com/us/studies/commute-time/21918>
+- [Commute Time in ZIP Code 22041 (Falls Church, VA): 8.6% Travel an Hour or More](commute-time-22041.md) — source: <https://www.aptologia.com/us/studies/commute-time/22041>
+- [Commute Time in ZIP Code 22044 (Falls Church, VA): 8.6% Travel an Hour or More](commute-time-22044.md) — source: <https://www.aptologia.com/us/studies/commute-time/22044>
+- [Commute Time in ZIP Code 22046 (Falls Church, VA): 4.7% Travel an Hour or More](commute-time-22046.md) — source: <https://www.aptologia.com/us/studies/commute-time/22046>
+- [Commute Time in ZIP Code 22101 (Mc Lean, VA): 4.3% Travel an Hour or More](commute-time-22101.md) — source: <https://www.aptologia.com/us/studies/commute-time/22101>
+- [Commute Time in ZIP Code 22134 (Quantico, VA): 2.6% Travel an Hour or More](commute-time-22134.md) — source: <https://www.aptologia.com/us/studies/commute-time/22134>
+- [Commute Time in ZIP Code 22150 (Springfield, VA): 8.4% Travel an Hour or More](commute-time-22150.md) — source: <https://www.aptologia.com/us/studies/commute-time/22150>
+- [Commute Time in ZIP Code 22202 (Arlington, VA): 5.5% Travel an Hour or More](commute-time-22202.md) — source: <https://www.aptologia.com/us/studies/commute-time/22202>
+- [Commute Time in ZIP Code 22301 (Alexandria, VA): 4.9% Travel an Hour or More](commute-time-22301.md) — source: <https://www.aptologia.com/us/studies/commute-time/22301>
+- [Commute Time in ZIP Code 22302 (Alexandria, VA): 4.9% Travel an Hour or More](commute-time-22302.md) — source: <https://www.aptologia.com/us/studies/commute-time/22302>
+- [Commute Time in ZIP Code 22305 (Alexandria, VA): 5.8% Travel an Hour or More](commute-time-22305.md) — source: <https://www.aptologia.com/us/studies/commute-time/22305>
+- [Commute Time in ZIP Code 22307 (Alexandria, VA): 10.7% Travel an Hour or More](commute-time-22307.md) — source: <https://www.aptologia.com/us/studies/commute-time/22307>
+- [Commute Time in ZIP Code 22308 (Alexandria, VA): 9.0% Travel an Hour or More](commute-time-22308.md) — source: <https://www.aptologia.com/us/studies/commute-time/22308>
+- [Commute Time in ZIP Code 22310 (Alexandria, VA): 11.4% Travel an Hour or More](commute-time-22310.md) — source: <https://www.aptologia.com/us/studies/commute-time/22310>
+- [Commute Time in ZIP Code 22312 (Alexandria, VA): 9.3% Travel an Hour or More](commute-time-22312.md) — source: <https://www.aptologia.com/us/studies/commute-time/22312>
+- [Commute Time in ZIP Code 22408 (Fredericksburg, VA)](commute-time-22408.md) — source: <https://www.aptologia.com/us/studies/commute-time/22408>
+- [Commute Time in ZIP Code 22435 (Callao, VA): 25.2% Travel an Hour or More](commute-time-22435.md) — source: <https://www.aptologia.com/us/studies/commute-time/22435>
+- [Commute Time in ZIP Code 22443 (Colonial Beach, VA)](commute-time-22443.md) — source: <https://www.aptologia.com/us/studies/commute-time/22443>
+- [Commute Time in ZIP Code 22473 (Heathsville, VA): 23.6% Travel an Hour or More](commute-time-22473.md) — source: <https://www.aptologia.com/us/studies/commute-time/22473>
+- [Commute Time in ZIP Code 22520 (Montross, VA): 25.6% Travel an Hour or More](commute-time-22520.md) — source: <https://www.aptologia.com/us/studies/commute-time/22520>
+- [Commute Time in ZIP Code 22534 (Partlow, VA): 13.1% Travel an Hour or More](commute-time-22534.md) — source: <https://www.aptologia.com/us/studies/commute-time/22534>
+- [Commute Time in ZIP Code 22551 (Spotsylvania, VA)](commute-time-22551.md) — source: <https://www.aptologia.com/us/studies/commute-time/22551>
+- [Commute Time in ZIP Code 22580 (Woodford, VA): 12.3% Travel an Hour or More](commute-time-22580.md) — source: <https://www.aptologia.com/us/studies/commute-time/22580>
+- [Commute Time in ZIP Code 22601 (Winchester, VA): 7.9% Travel an Hour or More](commute-time-22601.md) — source: <https://www.aptologia.com/us/studies/commute-time/22601>
+- [Commute Time in ZIP Code 22610 (Bentonville, VA): 24.1% Travel an Hour or More](commute-time-22610.md) — source: <https://www.aptologia.com/us/studies/commute-time/22610>
+- [Commute Time in ZIP Code 22620 (Boyce, VA): 20.0% Travel an Hour or More](commute-time-22620.md) — source: <https://www.aptologia.com/us/studies/commute-time/22620>
+- [Commute Time in ZIP Code 22624 (Clear Brook, VA): 3.8% Travel an Hour or More](commute-time-22624.md) — source: <https://www.aptologia.com/us/studies/commute-time/22624>
+- [Commute Time in ZIP Code 22625 (Cross Junction, VA)](commute-time-22625.md) — source: <https://www.aptologia.com/us/studies/commute-time/22625>
+- [Commute Time in ZIP Code 22642 (Linden, VA): 40.2% Travel an Hour or More](commute-time-22642.md) — source: <https://www.aptologia.com/us/studies/commute-time/22642>
+- [Commute Time in ZIP Code 22644 (Maurertown, VA): 4.7% Travel an Hour or More](commute-time-22644.md) — source: <https://www.aptologia.com/us/studies/commute-time/22644>
+- [Commute Time in ZIP Code 22660 (Toms Brook, VA): 8.9% Travel an Hour or More](commute-time-22660.md) — source: <https://www.aptologia.com/us/studies/commute-time/22660>
+- [Commute Time in ZIP Code 22716 (Castleton, VA): 26.0% Travel an Hour or More](commute-time-22716.md) — source: <https://www.aptologia.com/us/studies/commute-time/22716>
+- [Commute Time in ZIP Code 22733 (Rapidan, VA): 27.1% Travel an Hour or More](commute-time-22733.md) — source: <https://www.aptologia.com/us/studies/commute-time/22733>
+- [Commute Time in ZIP Code 22735 (Reva, VA): 10.4% Travel an Hour or More](commute-time-22735.md) — source: <https://www.aptologia.com/us/studies/commute-time/22735>
+- [Commute Time in ZIP Code 22821 (Dayton, VA): 3.6% Travel an Hour or More](commute-time-22821.md) — source: <https://www.aptologia.com/us/studies/commute-time/22821>
+- [Commute Time in ZIP Code 22824 (Edinburg, VA): 13.1% Travel an Hour or More](commute-time-22824.md) — source: <https://www.aptologia.com/us/studies/commute-time/22824>
+- [Commute Time in ZIP Code 22830 (Fulks Run, VA): 5.1% Travel an Hour or More](commute-time-22830.md) — source: <https://www.aptologia.com/us/studies/commute-time/22830>
+- [Commute Time in ZIP Code 22832 (Keezletown, VA): 2.3% Travel an Hour or More](commute-time-22832.md) — source: <https://www.aptologia.com/us/studies/commute-time/22832>
+- [Commute Time in ZIP Code 22843 (Mount Solon, VA): 2.8% Travel an Hour or More](commute-time-22843.md) — source: <https://www.aptologia.com/us/studies/commute-time/22843>
+- [Commute Time in ZIP Code 22846 (Penn Laird, VA): 2.4% Travel an Hour or More](commute-time-22846.md) — source: <https://www.aptologia.com/us/studies/commute-time/22846>
+- [Commute Time in ZIP Code 22853 (Timberville, VA): 7.6% Travel an Hour or More](commute-time-22853.md) — source: <https://www.aptologia.com/us/studies/commute-time/22853>
+- [Commute Time in ZIP Code 22911 (Charlottesville, VA)](commute-time-22911.md) — source: <https://www.aptologia.com/us/studies/commute-time/22911>
+- [Commute Time in ZIP Code 22923 (Barboursville, VA)](commute-time-22923.md) — source: <https://www.aptologia.com/us/studies/commute-time/22923>
+- [Commute Time in ZIP Code 22936 (Earlysville, VA): 0.4% Travel an Hour or More](commute-time-22936.md) — source: <https://www.aptologia.com/us/studies/commute-time/22936>
+- [Commute Time in ZIP Code 22937 (Esmont, VA): 3.3% Travel an Hour or More](commute-time-22937.md) — source: <https://www.aptologia.com/us/studies/commute-time/22937>
+- [Commute Time in ZIP Code 22939 (Fishersville, VA): 9.2% Travel an Hour or More](commute-time-22939.md) — source: <https://www.aptologia.com/us/studies/commute-time/22939>
+- [Commute Time in ZIP Code 22952 (Lyndhurst, VA): 8.0% Travel an Hour or More](commute-time-22952.md) — source: <https://www.aptologia.com/us/studies/commute-time/22952>
+- [Commute Time in ZIP Code 22971 (Shipman, VA): 12.4% Travel an Hour or More](commute-time-22971.md) — source: <https://www.aptologia.com/us/studies/commute-time/22971>
+- [Commute Time in ZIP Code 22973 (Stanardsville, VA)](commute-time-22973.md) — source: <https://www.aptologia.com/us/studies/commute-time/22973>
+- [Commute Time in ZIP Code 22980 (Waynesboro, VA): 2.4% Travel an Hour or More](commute-time-22980.md) — source: <https://www.aptologia.com/us/studies/commute-time/22980>
+- [Commute Time in ZIP Code 23005 (Ashland, VA): 7.4% Travel an Hour or More](commute-time-23005.md) — source: <https://www.aptologia.com/us/studies/commute-time/23005>
+- [Commute Time in ZIP Code 23024 (Bumpass, VA): 24.1% Travel an Hour or More](commute-time-23024.md) — source: <https://www.aptologia.com/us/studies/commute-time/23024>
+- [Commute Time in ZIP Code 23035 (Cobbs Creek, VA): 22.3% Travel an Hour or More](commute-time-23035.md) — source: <https://www.aptologia.com/us/studies/commute-time/23035>
+- [Commute Time in ZIP Code 23038 (Columbia, VA): 7.0% Travel an Hour or More](commute-time-23038.md) — source: <https://www.aptologia.com/us/studies/commute-time/23038>
+- [Commute Time in ZIP Code 23055 (Fork Union, VA): 13.7% Travel an Hour or More](commute-time-23055.md) — source: <https://www.aptologia.com/us/studies/commute-time/23055>
+- [Commute Time in ZIP Code 23062 (Gloucester Point, VA)](commute-time-23062.md) — source: <https://www.aptologia.com/us/studies/commute-time/23062>
+- [Commute Time in ZIP Code 23063 (Goochland, VA): 9.0% Travel an Hour or More](commute-time-23063.md) — source: <https://www.aptologia.com/us/studies/commute-time/23063>
+- [Commute Time in ZIP Code 23069 (Hanover, VA): 7.5% Travel an Hour or More](commute-time-23069.md) — source: <https://www.aptologia.com/us/studies/commute-time/23069>
+- [Commute Time in ZIP Code 23072 (Hayes, VA): 12.7% Travel an Hour or More](commute-time-23072.md) — source: <https://www.aptologia.com/us/studies/commute-time/23072>
+- [Commute Time in ZIP Code 23086 (King William, VA)](commute-time-23086.md) — source: <https://www.aptologia.com/us/studies/commute-time/23086>
+- [Commute Time in ZIP Code 23089 (Lanexa, VA): 7.0% Travel an Hour or More](commute-time-23089.md) — source: <https://www.aptologia.com/us/studies/commute-time/23089>
+- [Commute Time in ZIP Code 23093 (Louisa, VA): 16.3% Travel an Hour or More](commute-time-23093.md) — source: <https://www.aptologia.com/us/studies/commute-time/23093>
+- [Commute Time in ZIP Code 23102 (Maidens, VA): 4.4% Travel an Hour or More](commute-time-23102.md) — source: <https://www.aptologia.com/us/studies/commute-time/23102>
+- [Commute Time in ZIP Code 23109 (Mathews, VA): 9.4% Travel an Hour or More](commute-time-23109.md) — source: <https://www.aptologia.com/us/studies/commute-time/23109>
+- [Commute Time in ZIP Code 23113 (Midlothian, VA): 4.1% Travel an Hour or More](commute-time-23113.md) — source: <https://www.aptologia.com/us/studies/commute-time/23113>
+- [Commute Time in ZIP Code 23114 (Midlothian, VA): 4.4% Travel an Hour or More](commute-time-23114.md) — source: <https://www.aptologia.com/us/studies/commute-time/23114>
+- [Commute Time in ZIP Code 23148 (Saint Stephens Church, VA)](commute-time-23148.md) — source: <https://www.aptologia.com/us/studies/commute-time/23148>
+- [Commute Time in ZIP Code 23150 (Sandston, VA): 4.4% Travel an Hour or More](commute-time-23150.md) — source: <https://www.aptologia.com/us/studies/commute-time/23150>
+- [Commute Time in ZIP Code 23168 (Toano, VA): 10.6% Travel an Hour or More](commute-time-23168.md) — source: <https://www.aptologia.com/us/studies/commute-time/23168>
+- [Commute Time in ZIP Code 23175 (Urbanna, VA): 23.1% Travel an Hour or More](commute-time-23175.md) — source: <https://www.aptologia.com/us/studies/commute-time/23175>
+- [Commute Time in ZIP Code 23181 (West Point, VA): 17.4% Travel an Hour or More](commute-time-23181.md) — source: <https://www.aptologia.com/us/studies/commute-time/23181>
+- [Commute Time in ZIP Code 23219 (Richmond, VA): 7.6% Travel an Hour or More](commute-time-23219.md) — source: <https://www.aptologia.com/us/studies/commute-time/23219>
+- [Commute Time in ZIP Code 23227 (Richmond, VA): 2.8% Travel an Hour or More](commute-time-23227.md) — source: <https://www.aptologia.com/us/studies/commute-time/23227>
+- [Commute Time in ZIP Code 23236 (Richmond, VA): 2.1% Travel an Hour or More](commute-time-23236.md) — source: <https://www.aptologia.com/us/studies/commute-time/23236>
+- [Commute Time in ZIP Code 23301 (Accomac, VA): 1.8% Travel an Hour or More](commute-time-23301.md) — source: <https://www.aptologia.com/us/studies/commute-time/23301>
+- [Commute Time in ZIP Code 23310 (Cape Charles, VA): 4.4% Travel an Hour or More](commute-time-23310.md) — source: <https://www.aptologia.com/us/studies/commute-time/23310>
+- [Commute Time in ZIP Code 23314 (Carrollton, VA): 3.3% Travel an Hour or More](commute-time-23314.md) — source: <https://www.aptologia.com/us/studies/commute-time/23314>
+- [Commute Time in ZIP Code 23350 (Exmore, VA): 7.8% Travel an Hour or More](commute-time-23350.md) — source: <https://www.aptologia.com/us/studies/commute-time/23350>
+- [Commute Time in ZIP Code 23420 (Painter, VA): 1.3% Travel an Hour or More](commute-time-23420.md) — source: <https://www.aptologia.com/us/studies/commute-time/23420>
+- [Commute Time in ZIP Code 23460 (Virginia Beach, VA)](commute-time-23460.md) — source: <https://www.aptologia.com/us/studies/commute-time/23460>
+- [Commute Time in ZIP Code 23601 (Newport News, VA): 3.6% Travel an Hour or More](commute-time-23601.md) — source: <https://www.aptologia.com/us/studies/commute-time/23601>
+- [Commute Time in ZIP Code 23604 (Fort Eustis, VA): 1.6% Travel an Hour or More](commute-time-23604.md) — source: <https://www.aptologia.com/us/studies/commute-time/23604>
+- [Commute Time in ZIP Code 23605 (Newport News, VA): 4.1% Travel an Hour or More](commute-time-23605.md) — source: <https://www.aptologia.com/us/studies/commute-time/23605>
+- [Commute Time in ZIP Code 23606 (Newport News, VA): 4.1% Travel an Hour or More](commute-time-23606.md) — source: <https://www.aptologia.com/us/studies/commute-time/23606>
+- [Commute Time in ZIP Code 23607 (Newport News, VA): 6.3% Travel an Hour or More](commute-time-23607.md) — source: <https://www.aptologia.com/us/studies/commute-time/23607>
+- [Commute Time in ZIP Code 23662 (Poquoson, VA): 10.9% Travel an Hour or More](commute-time-23662.md) — source: <https://www.aptologia.com/us/studies/commute-time/23662>
+- [Commute Time in ZIP Code 23665 (Hampton, VA): 2.6% Travel an Hour or More](commute-time-23665.md) — source: <https://www.aptologia.com/us/studies/commute-time/23665>
+- [Commute Time in ZIP Code 23693 (Yorktown, VA): 3.6% Travel an Hour or More](commute-time-23693.md) — source: <https://www.aptologia.com/us/studies/commute-time/23693>
+- [Commute Time in ZIP Code 23702 (Portsmouth, VA): 3.6% Travel an Hour or More](commute-time-23702.md) — source: <https://www.aptologia.com/us/studies/commute-time/23702>
+- [Commute Time in ZIP Code 23704 (Portsmouth, VA): 5.2% Travel an Hour or More](commute-time-23704.md) — source: <https://www.aptologia.com/us/studies/commute-time/23704>
+- [Commute Time in ZIP Code 23801 (Fort Lee, VA): 0.3% Travel an Hour or More](commute-time-23801.md) — source: <https://www.aptologia.com/us/studies/commute-time/23801>
+- [Commute Time in ZIP Code 23829 (Capron, VA): 18.0% Travel an Hour or More](commute-time-23829.md) — source: <https://www.aptologia.com/us/studies/commute-time/23829>
+- [Commute Time in ZIP Code 23838 (Chesterfield, VA): 8.0% Travel an Hour or More](commute-time-23838.md) — source: <https://www.aptologia.com/us/studies/commute-time/23838>
+- [Commute Time in ZIP Code 23841 (Dinwiddie, VA): 13.2% Travel an Hour or More](commute-time-23841.md) — source: <https://www.aptologia.com/us/studies/commute-time/23841>
+- [Commute Time in ZIP Code 23847 (Emporia, VA): 12.5% Travel an Hour or More](commute-time-23847.md) — source: <https://www.aptologia.com/us/studies/commute-time/23847>
+- [Commute Time in ZIP Code 23851 (Franklin, VA): 16.7% Travel an Hour or More](commute-time-23851.md) — source: <https://www.aptologia.com/us/studies/commute-time/23851>
+- [Commute Time in ZIP Code 23866 (Ivor, VA): 22.9% Travel an Hour or More](commute-time-23866.md) — source: <https://www.aptologia.com/us/studies/commute-time/23866>
+- [Commute Time in ZIP Code 23875 (Prince George, VA)](commute-time-23875.md) — source: <https://www.aptologia.com/us/studies/commute-time/23875>
+- [Commute Time in ZIP Code 23885 (Sutherland, VA): 7.7% Travel an Hour or More](commute-time-23885.md) — source: <https://www.aptologia.com/us/studies/commute-time/23885>
+- [Commute Time in ZIP Code 23890 (Waverly, VA): 10.5% Travel an Hour or More](commute-time-23890.md) — source: <https://www.aptologia.com/us/studies/commute-time/23890>
+- [Commute Time in ZIP Code 23901 (Farmville, VA): 14.8% Travel an Hour or More](commute-time-23901.md) — source: <https://www.aptologia.com/us/studies/commute-time/23901>
+- [Commute Time in ZIP Code 23917 (Boydton, VA): 11.1% Travel an Hour or More](commute-time-23917.md) — source: <https://www.aptologia.com/us/studies/commute-time/23917>
+- [Commute Time in ZIP Code 23919 (Bracey, VA): 10.6% Travel an Hour or More](commute-time-23919.md) — source: <https://www.aptologia.com/us/studies/commute-time/23919>
+- [Commute Time in ZIP Code 23923 (Charlotte Court House, VA)](commute-time-23923.md) — source: <https://www.aptologia.com/us/studies/commute-time/23923>
+- [Commute Time in ZIP Code 23927 (Clarksville, VA): 11.3% Travel an Hour or More](commute-time-23927.md) — source: <https://www.aptologia.com/us/studies/commute-time/23927>
+- [Commute Time in ZIP Code 23930 (Crewe, VA): 18.0% Travel an Hour or More](commute-time-23930.md) — source: <https://www.aptologia.com/us/studies/commute-time/23930>
+- [Commute Time in ZIP Code 23936 (Dillwyn, VA): 19.4% Travel an Hour or More](commute-time-23936.md) — source: <https://www.aptologia.com/us/studies/commute-time/23936>
+- [Commute Time in ZIP Code 23947 (Keysville, VA): 21.1% Travel an Hour or More](commute-time-23947.md) — source: <https://www.aptologia.com/us/studies/commute-time/23947>
+- [Commute Time in ZIP Code 23966 (Rice, VA): 19.0% Travel an Hour or More](commute-time-23966.md) — source: <https://www.aptologia.com/us/studies/commute-time/23966>
+- [Commute Time in ZIP Code 23967 (Saxe, VA): 26.4% Travel an Hour or More](commute-time-23967.md) — source: <https://www.aptologia.com/us/studies/commute-time/23967>
+- [Commute Time in ZIP Code 24015 (Roanoke, VA): 2.1% Travel an Hour or More](commute-time-24015.md) — source: <https://www.aptologia.com/us/studies/commute-time/24015>
+- [Commute Time in ZIP Code 24019 (Roanoke, VA): 2.9% Travel an Hour or More](commute-time-24019.md) — source: <https://www.aptologia.com/us/studies/commute-time/24019>
+- [Commute Time in ZIP Code 24054 (Axton, VA): 8.6% Travel an Hour or More](commute-time-24054.md) — source: <https://www.aptologia.com/us/studies/commute-time/24054>
+- [Commute Time in ZIP Code 24055 (Bassett, VA): 9.9% Travel an Hour or More](commute-time-24055.md) — source: <https://www.aptologia.com/us/studies/commute-time/24055>
+- [Commute Time in ZIP Code 24061 (Blacksburg, VA): 0.2% Travel an Hour or More](commute-time-24061.md) — source: <https://www.aptologia.com/us/studies/commute-time/24061>
+- [Commute Time in ZIP Code 24069 (Cascade, VA): 4.7% Travel an Hour or More](commute-time-24069.md) — source: <https://www.aptologia.com/us/studies/commute-time/24069>
+- [Commute Time in ZIP Code 24083 (Daleville, VA): 2.7% Travel an Hour or More](commute-time-24083.md) — source: <https://www.aptologia.com/us/studies/commute-time/24083>
+- [Commute Time in ZIP Code 24091 (Floyd, VA): 15.9% Travel an Hour or More](commute-time-24091.md) — source: <https://www.aptologia.com/us/studies/commute-time/24091>
+- [Commute Time in ZIP Code 24092 (Glade Hill, VA): 21.1% Travel an Hour or More](commute-time-24092.md) — source: <https://www.aptologia.com/us/studies/commute-time/24092>
+- [Commute Time in ZIP Code 24104 (Huddleston, VA): 19.3% Travel an Hour or More](commute-time-24104.md) — source: <https://www.aptologia.com/us/studies/commute-time/24104>
+- [Commute Time in ZIP Code 24128 (Newport, VA): 9.3% Travel an Hour or More](commute-time-24128.md) — source: <https://www.aptologia.com/us/studies/commute-time/24128>
+- [Commute Time in ZIP Code 24147 (Rich Creek, VA): 3.9% Travel an Hour or More](commute-time-24147.md) — source: <https://www.aptologia.com/us/studies/commute-time/24147>
+- [Commute Time in ZIP Code 24179 (Vinton, VA): 5.6% Travel an Hour or More](commute-time-24179.md) — source: <https://www.aptologia.com/us/studies/commute-time/24179>
+- [Commute Time in ZIP Code 24201 (Bristol, VA): 2.0% Travel an Hour or More](commute-time-24201.md) — source: <https://www.aptologia.com/us/studies/commute-time/24201>
+- [Commute Time in ZIP Code 24210 (Abingdon, VA): 5.3% Travel an Hour or More](commute-time-24210.md) — source: <https://www.aptologia.com/us/studies/commute-time/24210>
+- [Commute Time in ZIP Code 24219 (Big Stone Gap, VA)](commute-time-24219.md) — source: <https://www.aptologia.com/us/studies/commute-time/24219>
+- [Commute Time in ZIP Code 24228 (Clintwood, VA): 8.8% Travel an Hour or More](commute-time-24228.md) — source: <https://www.aptologia.com/us/studies/commute-time/24228>
+- [Commute Time in ZIP Code 24236 (Damascus, VA): 7.2% Travel an Hour or More](commute-time-24236.md) — source: <https://www.aptologia.com/us/studies/commute-time/24236>
+- [Commute Time in ZIP Code 24244 (Duffield, VA): 6.4% Travel an Hour or More](commute-time-24244.md) — source: <https://www.aptologia.com/us/studies/commute-time/24244>
+- [Commute Time in ZIP Code 24263 (Jonesville, VA): 9.9% Travel an Hour or More](commute-time-24263.md) — source: <https://www.aptologia.com/us/studies/commute-time/24263>
+- [Commute Time in ZIP Code 24266 (Lebanon, VA): 15.5% Travel an Hour or More](commute-time-24266.md) — source: <https://www.aptologia.com/us/studies/commute-time/24266>
+- [Commute Time in ZIP Code 24271 (Nickelsville, VA)](commute-time-24271.md) — source: <https://www.aptologia.com/us/studies/commute-time/24271>
+- [Commute Time in ZIP Code 24279 (Pound, VA): 7.8% Travel an Hour or More](commute-time-24279.md) — source: <https://www.aptologia.com/us/studies/commute-time/24279>
+- [Commute Time in ZIP Code 24314 (Bastian, VA): 12.3% Travel an Hour or More](commute-time-24314.md) — source: <https://www.aptologia.com/us/studies/commute-time/24314>
+- [Commute Time in ZIP Code 24315 (Bland, VA): 8.2% Travel an Hour or More](commute-time-24315.md) — source: <https://www.aptologia.com/us/studies/commute-time/24315>
+- [Commute Time in ZIP Code 24319 (Chilhowie, VA): 3.2% Travel an Hour or More](commute-time-24319.md) — source: <https://www.aptologia.com/us/studies/commute-time/24319>
+- [Commute Time in ZIP Code 24343 (Hillsville, VA): 9.8% Travel an Hour or More](commute-time-24343.md) — source: <https://www.aptologia.com/us/studies/commute-time/24343>
+- [Commute Time in ZIP Code 24354 (Marion, VA): 6.5% Travel an Hour or More](commute-time-24354.md) — source: <https://www.aptologia.com/us/studies/commute-time/24354>
+- [Commute Time in ZIP Code 24361 (Meadowview, VA): 3.8% Travel an Hour or More](commute-time-24361.md) — source: <https://www.aptologia.com/us/studies/commute-time/24361>
+- [Commute Time in ZIP Code 24368 (Rural Retreat, VA)](commute-time-24368.md) — source: <https://www.aptologia.com/us/studies/commute-time/24368>
+- [Commute Time in ZIP Code 24375 (Sugar Grove, VA): 3.9% Travel an Hour or More](commute-time-24375.md) — source: <https://www.aptologia.com/us/studies/commute-time/24375>
+- [Commute Time in ZIP Code 24381 (Woodlawn, VA): 3.4% Travel an Hour or More](commute-time-24381.md) — source: <https://www.aptologia.com/us/studies/commute-time/24381>
+- [Commute Time in ZIP Code 24421 (Churchville, VA): 4.6% Travel an Hour or More](commute-time-24421.md) — source: <https://www.aptologia.com/us/studies/commute-time/24421>
+- [Commute Time in ZIP Code 24422 (Clifton Forge, VA)](commute-time-24422.md) — source: <https://www.aptologia.com/us/studies/commute-time/24422>
+- [Commute Time in ZIP Code 24431 (Crimora, VA): 0.6% Travel an Hour or More](commute-time-24431.md) — source: <https://www.aptologia.com/us/studies/commute-time/24431>
+- [Commute Time in ZIP Code 24437 (Fort Defiance, VA)](commute-time-24437.md) — source: <https://www.aptologia.com/us/studies/commute-time/24437>
+- [Commute Time in ZIP Code 24441 (Grottoes, VA): 3.7% Travel an Hour or More](commute-time-24441.md) — source: <https://www.aptologia.com/us/studies/commute-time/24441>
+- [Commute Time in ZIP Code 24445 (Hot Springs, VA): 2.1% Travel an Hour or More](commute-time-24445.md) — source: <https://www.aptologia.com/us/studies/commute-time/24445>
+- [Commute Time in ZIP Code 24472 (Raphine, VA): 1.3% Travel an Hour or More](commute-time-24472.md) — source: <https://www.aptologia.com/us/studies/commute-time/24472>
+- [Commute Time in ZIP Code 24477 (Stuarts Draft, VA)](commute-time-24477.md) — source: <https://www.aptologia.com/us/studies/commute-time/24477>
+- [Commute Time in ZIP Code 24482 (Verona, VA): 1.0% Travel an Hour or More](commute-time-24482.md) — source: <https://www.aptologia.com/us/studies/commute-time/24482>
+- [Commute Time in ZIP Code 24503 (Lynchburg, VA): 3.0% Travel an Hour or More](commute-time-24503.md) — source: <https://www.aptologia.com/us/studies/commute-time/24503>
+- [Commute Time in ZIP Code 24526 (Big Island, VA): 0.0% Travel an Hour or More](commute-time-24526.md) — source: <https://www.aptologia.com/us/studies/commute-time/24526>
+- [Commute Time in ZIP Code 24527 (Blairs, VA): 8.9% Travel an Hour or More](commute-time-24527.md) — source: <https://www.aptologia.com/us/studies/commute-time/24527>
+- [Commute Time in ZIP Code 24528 (Brookneal, VA): 4.7% Travel an Hour or More](commute-time-24528.md) — source: <https://www.aptologia.com/us/studies/commute-time/24528>
+- [Commute Time in ZIP Code 24534 (Clover, VA): 12.3% Travel an Hour or More](commute-time-24534.md) — source: <https://www.aptologia.com/us/studies/commute-time/24534>
+- [Commute Time in ZIP Code 24549 (Dry Fork, VA): 8.3% Travel an Hour or More](commute-time-24549.md) — source: <https://www.aptologia.com/us/studies/commute-time/24549>
+- [Commute Time in ZIP Code 24553 (Gladstone, VA): 12.8% Travel an Hour or More](commute-time-24553.md) — source: <https://www.aptologia.com/us/studies/commute-time/24553>
+- [Commute Time in ZIP Code 24555 (Glasgow, VA): 10.0% Travel an Hour or More](commute-time-24555.md) — source: <https://www.aptologia.com/us/studies/commute-time/24555>
+- [Commute Time in ZIP Code 24563 (Hurt, VA): 7.2% Travel an Hour or More](commute-time-24563.md) — source: <https://www.aptologia.com/us/studies/commute-time/24563>
+- [Commute Time in ZIP Code 24574 (Monroe, VA): 12.1% Travel an Hour or More](commute-time-24574.md) — source: <https://www.aptologia.com/us/studies/commute-time/24574>
+- [Commute Time in ZIP Code 24577 (Nathalie, VA): 11.7% Travel an Hour or More](commute-time-24577.md) — source: <https://www.aptologia.com/us/studies/commute-time/24577>
+- [Commute Time in ZIP Code 24586 (Ringgold, VA): 0.7% Travel an Hour or More](commute-time-24586.md) — source: <https://www.aptologia.com/us/studies/commute-time/24586>
+- [Commute Time in ZIP Code 24605 (Bluefield, VA): 7.1% Travel an Hour or More](commute-time-24605.md) — source: <https://www.aptologia.com/us/studies/commute-time/24605>
+- [Commute Time in ZIP Code 24614 (Grundy, VA): 5.9% Travel an Hour or More](commute-time-24614.md) — source: <https://www.aptologia.com/us/studies/commute-time/24614>
+- [Commute Time in ZIP Code 24639 (Raven, VA): 3.8% Travel an Hour or More](commute-time-24639.md) — source: <https://www.aptologia.com/us/studies/commute-time/24639>
+- [Commute Time in ZIP Code 24656 (Vansant, VA): 14.1% Travel an Hour or More](commute-time-24656.md) — source: <https://www.aptologia.com/us/studies/commute-time/24656>
+- [Commute Time in ZIP Code 24910 (Alderson, WV): 13.1% Travel an Hour or More](commute-time-24910.md) — source: <https://www.aptologia.com/us/studies/commute-time/24910>
+- [Commute Time in ZIP Code 24970 (Ronceverte, WV): 5.5% Travel an Hour or More](commute-time-24970.md) — source: <https://www.aptologia.com/us/studies/commute-time/24970>
+- [Commute Time in ZIP Code 24986 (White Sulphur Springs, WV)](commute-time-24986.md) — source: <https://www.aptologia.com/us/studies/commute-time/24986>
+- [Commute Time in ZIP Code 25124 (Liberty, WV): 0.0% Travel an Hour or More](commute-time-25124.md) — source: <https://www.aptologia.com/us/studies/commute-time/25124>
+- [Commute Time in ZIP Code 25130 (Madison, WV): 10.2% Travel an Hour or More](commute-time-25130.md) — source: <https://www.aptologia.com/us/studies/commute-time/25130>
+- [Commute Time in ZIP Code 25253 (Letart, WV): 4.5% Travel an Hour or More](commute-time-25253.md) — source: <https://www.aptologia.com/us/studies/commute-time/25253>
+- [Commute Time in ZIP Code 25275 (Sandyville, WV): 15.7% Travel an Hour or More](commute-time-25275.md) — source: <https://www.aptologia.com/us/studies/commute-time/25275>
+- [Commute Time in ZIP Code 25286 (Walton, WV): 24.5% Travel an Hour or More](commute-time-25286.md) — source: <https://www.aptologia.com/us/studies/commute-time/25286>
+- [Commute Time in ZIP Code 25301 (Charleston, WV): 0.4% Travel an Hour or More](commute-time-25301.md) — source: <https://www.aptologia.com/us/studies/commute-time/25301>
+- [Commute Time in ZIP Code 25315 (Charleston, WV): 4.3% Travel an Hour or More](commute-time-25315.md) — source: <https://www.aptologia.com/us/studies/commute-time/25315>
+- [Commute Time in ZIP Code 25320 (Charleston, WV): 3.5% Travel an Hour or More](commute-time-25320.md) — source: <https://www.aptologia.com/us/studies/commute-time/25320>
+- [Commute Time in ZIP Code 25515 (Gallipolis Ferry, WV)](commute-time-25515.md) — source: <https://www.aptologia.com/us/studies/commute-time/25515>
+- [Commute Time in ZIP Code 25537 (Lesage, WV): 2.8% Travel an Hour or More](commute-time-25537.md) — source: <https://www.aptologia.com/us/studies/commute-time/25537>
+- [Commute Time in ZIP Code 25564 (Sod, WV): 2.5% Travel an Hour or More](commute-time-25564.md) — source: <https://www.aptologia.com/us/studies/commute-time/25564>
+- [Commute Time in ZIP Code 25571 (West Hamlin, WV): 5.9% Travel an Hour or More](commute-time-25571.md) — source: <https://www.aptologia.com/us/studies/commute-time/25571>
+- [Commute Time in ZIP Code 25601 (Logan, WV): 15.5% Travel an Hour or More](commute-time-25601.md) — source: <https://www.aptologia.com/us/studies/commute-time/25601>
+- [Commute Time in ZIP Code 25674 (Kermit, WV): 17.0% Travel an Hour or More](commute-time-25674.md) — source: <https://www.aptologia.com/us/studies/commute-time/25674>
+- [Commute Time in ZIP Code 25825 (Cool Ridge, WV): 9.0% Travel an Hour or More](commute-time-25825.md) — source: <https://www.aptologia.com/us/studies/commute-time/25825>
+- [Commute Time in ZIP Code 25969 (Jumping Branch, WV)](commute-time-25969.md) — source: <https://www.aptologia.com/us/studies/commute-time/25969>
+- [Commute Time in ZIP Code 25976 (Meadow Bridge, WV)](commute-time-25976.md) — source: <https://www.aptologia.com/us/studies/commute-time/25976>
+- [Commute Time in ZIP Code 26038 (Glen Dale, WV): 3.7% Travel an Hour or More](commute-time-26038.md) — source: <https://www.aptologia.com/us/studies/commute-time/26038>
+- [Commute Time in ZIP Code 26040 (Mcmechen, WV): 12.5% Travel an Hour or More](commute-time-26040.md) — source: <https://www.aptologia.com/us/studies/commute-time/26040>
+- [Commute Time in ZIP Code 26059 (Triadelphia, WV): 12.4% Travel an Hour or More](commute-time-26059.md) — source: <https://www.aptologia.com/us/studies/commute-time/26059>
+- [Commute Time in ZIP Code 26060 (Valley Grove, WV): 2.4% Travel an Hour or More](commute-time-26060.md) — source: <https://www.aptologia.com/us/studies/commute-time/26060>
+- [Commute Time in ZIP Code 26074 (West Liberty, WV)](commute-time-26074.md) — source: <https://www.aptologia.com/us/studies/commute-time/26074>
+- [Commute Time in ZIP Code 26149 (Middlebourne, WV): 5.6% Travel an Hour or More](commute-time-26149.md) — source: <https://www.aptologia.com/us/studies/commute-time/26149>
+- [Commute Time in ZIP Code 26159 (Paden City, WV): 10.2% Travel an Hour or More](commute-time-26159.md) — source: <https://www.aptologia.com/us/studies/commute-time/26159>
+- [Commute Time in ZIP Code 26170 (Saint Marys, WV): 6.2% Travel an Hour or More](commute-time-26170.md) — source: <https://www.aptologia.com/us/studies/commute-time/26170>
+- [Commute Time in ZIP Code 26205 (Craigsville, WV): 10.8% Travel an Hour or More](commute-time-26205.md) — source: <https://www.aptologia.com/us/studies/commute-time/26205>
+- [Commute Time in ZIP Code 26206 (Cowen, WV): 12.6% Travel an Hour or More](commute-time-26206.md) — source: <https://www.aptologia.com/us/studies/commute-time/26206>
+- [Commute Time in ZIP Code 26362 (Harrisville, WV): 7.5% Travel an Hour or More](commute-time-26362.md) — source: <https://www.aptologia.com/us/studies/commute-time/26362>
+- [Commute Time in ZIP Code 26408 (Mount Clare, WV): 3.0% Travel an Hour or More](commute-time-26408.md) — source: <https://www.aptologia.com/us/studies/commute-time/26408>
+- [Commute Time in ZIP Code 26415 (Pennsboro, WV): 15.8% Travel an Hour or More](commute-time-26415.md) — source: <https://www.aptologia.com/us/studies/commute-time/26415>
+- [Commute Time in ZIP Code 26542 (Masontown, WV): 16.8% Travel an Hour or More](commute-time-26542.md) — source: <https://www.aptologia.com/us/studies/commute-time/26542>
+- [Commute Time in ZIP Code 26559 (Barrackville, WV): 0.0% Travel an Hour or More](commute-time-26559.md) — source: <https://www.aptologia.com/us/studies/commute-time/26559>
+- [Commute Time in ZIP Code 26588 (Rivesville, WV): 5.3% Travel an Hour or More](commute-time-26588.md) — source: <https://www.aptologia.com/us/studies/commute-time/26588>
+- [Commute Time in ZIP Code 26601 (Sutton, WV): 13.9% Travel an Hour or More](commute-time-26601.md) — source: <https://www.aptologia.com/us/studies/commute-time/26601>
+- [Commute Time in ZIP Code 26678 (Mount Lookout, WV)](commute-time-26678.md) — source: <https://www.aptologia.com/us/studies/commute-time/26678>
+- [Commute Time in ZIP Code 26704 (Augusta, WV): 27.7% Travel an Hour or More](commute-time-26704.md) — source: <https://www.aptologia.com/us/studies/commute-time/26704>
+- [Commute Time in ZIP Code 26711 (Capon Bridge, WV)](commute-time-26711.md) — source: <https://www.aptologia.com/us/studies/commute-time/26711>
+- [Commute Time in ZIP Code 26764 (Terra Alta, WV): 12.1% Travel an Hour or More](commute-time-26764.md) — source: <https://www.aptologia.com/us/studies/commute-time/26764>
+- [Commute Time in ZIP Code 26807 (Franklin, WV): 18.8% Travel an Hour or More](commute-time-26807.md) — source: <https://www.aptologia.com/us/studies/commute-time/26807>
+- [Commute Time in ZIP Code 26812 (Mathias, WV): 19.2% Travel an Hour or More](commute-time-26812.md) — source: <https://www.aptologia.com/us/studies/commute-time/26812>
+- [Commute Time in ZIP Code 26818 (Fisher, WV): 22.3% Travel an Hour or More](commute-time-26818.md) — source: <https://www.aptologia.com/us/studies/commute-time/26818>
+- [Commute Time in ZIP Code 26836 (Moorefield, WV): 7.0% Travel an Hour or More](commute-time-26836.md) — source: <https://www.aptologia.com/us/studies/commute-time/26836>
+- [Commute Time in ZIP Code 27009 (Belews Creek, NC): 2.7% Travel an Hour or More](commute-time-27009.md) — source: <https://www.aptologia.com/us/studies/commute-time/27009>

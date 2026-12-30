@@ -1,0 +1,104 @@
+---
+title: "Commute Time in ZIP Code 54407 (Amherst Junction, WI)"
+description: "In ZIP Code 54407 (Amherst Junction, WI), 1.9% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It is the l"
+---
+
+# Commute Time in ZIP Code 54407 (Amherst Junction, WI)
+
+In ZIP Code 54407 (Amherst Junction, WI), 1.9% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It is the lowest
+
+In ZIP Code 54407 (Amherst Junction, WI), 1.9% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%).
+
+It is the lowest of the 10 ZIP codes measured in Portage County.
+
+It also stands out on “20–29”: 35.9%, against 21.3% nationwide.
+
+It is lower than in about 93% of U.S. ZIP codes.
+
+ZIP 54407 has the 32nd lowest share of 593 Wisconsin ZIP codes.
+
+## How it compares
+
+ZIP 54407 1.9% Portage County 4.0% Wisconsin 4.8% United States 8.6%
+
+## The full picture in ZIP 54407
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 14.0% 10–19 28.3% 20–29 35.9% 30–44 11.9% 45–59 8.0% 60–89 0.7% 90 or more 1.2% Group Workers Share Wisconsin U.S.
+
+Under 10 minutes 79 14.0% 18.1% 12.7%
+
+10–19 160 28.3% 32.9% 28.7%
+
+20–29 203 35.9% 21.6% 21.3%
+
+30–44 67 11.9% 17.2% 20.8%
+
+45–59 45 8.0% 5.3% 8.0%
+
+60–89 4 0.7% 3.1% 5.8%
+
+90 or more 7 1.2% 1.8% 2.7%
+
+## Where ZIP 54407 falls among Wisconsin ZIP codes
+
+Each bar counts Wisconsin ZIP codes. The purple bar is where ZIP 54407 falls. The ends group the lowest and highest 1%.
+
+## ZIP 54407's statistical twins
+
+We compared ZIP 54407 with 627 other Wisconsin ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 53560.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 54407 1,350 1.9%
+
+ZIP 53560 3,416 3.4%
+
+ZIP 53508 5,654 3.0%
+
+ZIP 53955 6,125 6.7%
+
+ZIP 54940 4,533 3.1%
+
+ZIP 53807 4,209 2.6%
+
+## What else is unusual about ZIP 54407
+
+Measure ZIP 54407 Against U.S. ZIP codes
+
+Share of homes heated with electricity 4.7% lower than about 97%
+
+Share of households that moved in since 2020 10.4% lower than about 94%
+
+## Highest and lowest in Portage County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 54423 13.7%
+
+ZIP 54473 11.0%
+
+ZIP 54406 8.0%
+
+ZIP 54921 3.8%
+
+ZIP 54909 3.6%
+
+ZIP 54443 3.4%
+
+ZIP 54467 3.4%
+
+ZIP 54482 3.1%
+
+ZIP 54481 2.7%
+
+ZIP 54407 1.9%
+
+10 ZIP codes in Portage County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/54407](https://www.aptologia.com/us/studies/commute-time/54407)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

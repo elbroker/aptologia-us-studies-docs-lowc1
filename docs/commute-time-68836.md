@@ -1,0 +1,96 @@
+---
+title: "Commute Time in ZIP Code 68836 (Elm Creek, NE): 4.4% Travel an Hour or More"
+description: "In ZIP Code 68836 (Elm Creek, NE), 4.4% of commuters travel an hour or more each way. That is 4.2 percentage points below the U.S. share (8.6%). It al"
+---
+
+# Commute Time in ZIP Code 68836 (Elm Creek, NE): 4.4% Travel an Hour or More
+
+In ZIP Code 68836 (Elm Creek, NE), 4.4% of commuters travel an hour or more each way. That is 4.2 percentage points below the U.S. share (8.6%). It also…
+
+## Commute Time in ZIP Code 68836 (Elm Creek, NE)
+
+In ZIP Code 68836 (Elm Creek, NE), 4.4% of commuters travel an hour or more each way. That is 4.2 percentage points below the U.S. share (8.6%).
+
+It also stands out on “20–29”: 41.8%, against 21.3% nationwide.
+
+ZIP 68836 has the 79th highest share of 224 Nebraska ZIP codes.
+
+## How it compares
+
+ZIP 68836 4.4% Buffalo County 3.8% Nebraska 3.6% United States 8.6%
+
+## The full picture in ZIP 68836
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 19.9% 10–19 15.3% 20–29 41.8% 30–44 14.6% 45–59 4.0% 60–89 1.2% 90 or more 3.2% Group Workers Share Nebraska U.S.
+
+Under 10 minutes 190 19.9% 23.3% 12.7%
+
+10–19 146 15.3% 35.7% 28.7%
+
+20–29 400 41.8% 21.4% 21.3%
+
+30–44 140 14.6% 12.6% 20.8%
+
+45–59 38 4.0% 3.4% 8.0%
+
+60–89 11 1.2% 2.1% 5.8%
+
+90 or more 31 3.2% 1.4% 2.7%
+
+## Where ZIP 68836 falls among Nebraska ZIP codes
+
+Each bar counts Nebraska ZIP codes. The purple bar is where ZIP 68836 falls. The ends group the lowest and highest 1%.
+
+## ZIP 68836's statistical twins
+
+We compared ZIP 68836 with 235 other Nebraska ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 68465.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 68836 1,908 4.4%
+
+ZIP 68465 2,543 2.5%
+
+ZIP 68730 2,156 4.1%
+
+ZIP 68405 3,575 1.0%
+
+ZIP 68840 2,624 3.6%
+
+ZIP 68883 2,483 4.5%
+
+## What else is unusual about ZIP 68836
+
+Measure ZIP 68836 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 17.5% lower than about 99%
+
+## Highest and lowest in Buffalo County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 68847 5.4%
+
+ZIP 68836 4.4%
+
+ZIP 68866 3.6%
+
+ZIP 68840 3.6%
+
+ZIP 68876 3.1%
+
+ZIP 68845 3.0%
+
+ZIP 68869 2.6%
+
+ZIP 68849 2.5%
+
+8 ZIP codes in Buffalo County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/68836](https://www.aptologia.com/us/studies/commute-time/68836)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

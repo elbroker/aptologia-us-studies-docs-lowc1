@@ -1,0 +1,94 @@
+---
+title: "Commute Time in ZIP Code 36081 (Troy, AL): 6.6% Travel an Hour or More"
+description: "In ZIP Code 36081 (Troy, AL), 6.6% of commuters travel an hour or more each way. That is 1.9 percentage points below the U.S. share (8.6%). It also st"
+---
+
+# Commute Time in ZIP Code 36081 (Troy, AL): 6.6% Travel an Hour or More
+
+In ZIP Code 36081 (Troy, AL), 6.6% of commuters travel an hour or more each way. That is 1.9 percentage points below the U.S. share (8.6%). It also stands…
+
+## Commute Time in ZIP Code 36081 (Troy, AL)
+
+In ZIP Code 36081 (Troy, AL), 6.6% of commuters travel an hour or more each way. That is 1.9 percentage points below the U.S. share (8.6%).
+
+It also stands out on “Under 10 minutes”: 28.3%, against 12.7% nationwide.
+
+ZIP 36081 has the 215th lowest share of 471 Alabama ZIP codes.
+
+## How it compares
+
+ZIP 36081 6.6% Pike County 7.1% Alabama 6.9% United States 8.6%
+
+## The full picture in ZIP 36081
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 28.3% 10–19 37.7% 20–29 11.4% 30–44 9.2% 45–59 6.8% 60–89 6.6% 90 or more 0.1% Group Workers Share Alabama U.S.
+
+Under 10 minutes 1,964 28.3% 12.1% 12.7%
+
+10–19 2,616 37.7% 29.6% 28.7%
+
+20–29 788 11.4% 22.7% 21.3%
+
+30–44 640 9.2% 20.9% 20.8%
+
+45–59 470 6.8% 7.7% 8.0%
+
+60–89 456 6.6% 4.7% 5.8%
+
+90 or more 5 0.1% 2.2% 2.7%
+
+## Where ZIP 36081 falls among Alabama ZIP codes
+
+Each bar counts Alabama ZIP codes. The purple bar is where ZIP 36081 falls. The ends group the lowest and highest 1%.
+
+## ZIP 36081's statistical twins
+
+We compared ZIP 36081 with 511 other Alabama ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 36867.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 36081 15,143 6.6%
+
+ZIP 36867 22,821 5.5%
+
+ZIP 36265 22,452 7.5%
+
+ZIP 36303 30,173 4.5%
+
+ZIP 35630 34,028 6.7%
+
+ZIP 35404 22,445 9.9%
+
+## What else is unusual about ZIP 36081
+
+Measure ZIP 36081 Against U.S. ZIP codes
+
+Median age 26.0 years lower than about 98%
+
+Share of households with only a smartphone 24.6% higher than about 96%
+
+Median household income $44,375 lower than about 94%
+
+## Highest and lowest in Pike County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 36079 9.5%
+
+ZIP 36010 7.8%
+
+ZIP 36081 6.6%
+
+ZIP 36005 6.2%
+
+ZIP 36035 3.3%
+
+5 ZIP codes in Pike County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/36081](https://www.aptologia.com/us/studies/commute-time/36081)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

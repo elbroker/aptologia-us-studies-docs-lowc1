@@ -1,0 +1,110 @@
+---
+title: "Educational Attainment in Paulden, AZ: 12.9% Hold a Bachelor's"
+description: "In Paulden, AZ, 12.9% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “Bachelor's”:"
+---
+
+# Educational Attainment in Paulden, AZ: 12.9% Hold a Bachelor's
+
+In Paulden, AZ, 12.9% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “Bachelor's”: 7.9%
+
+## Educational Attainment in Paulden, AZ
+
+In Paulden, AZ, 12.9% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “Bachelor's”: 7.9%, against 21.6% nationwide.
+
+Paulden has the 72nd lowest share of 239 Arizona cities and towns.
+
+## How it compares
+
+Paulden 12.9% Yavapai County 30.3% Arizona 33.3% United States 35.7%
+
+## The full picture in Paulden
+
+The dark line marks the U.S. share.
+
+No high school diploma 10.9% High school or GED 39.6% Some college, no degree 26.6% Associate's 10.0% Bachelor's 7.9% Master's 4.7% Professional or doctorate 0.4% Group Adults Share Arizona U.S.
+
+No high school diploma 402 10.9% 10.6% 10.4%
+
+High school or GED 1,457 39.6% 23.5% 26.0%
+
+Some college, no degree 978 26.6% 23.3% 19.1%
+
+Associate's 369 10.0% 9.3% 8.8%
+
+Bachelor's 289 7.9% 20.3% 21.6%
+
+Master's 173 4.7% 9.4% 10.1%
+
+Professional or doctorate 13 0.4% 3.6% 4.0%
+
+## Where Paulden falls among Arizona cities and towns
+
+Each bar counts Arizona cities and towns. The purple bar is where Paulden falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 196 Arizona cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of adults with a bachelor's degree (correlation 0.76). Paulden's median home value is $353,700. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 27.5%. It is 12.9%.
+
+↑ Share of adults with a bachelor's degree (1.9% to 72.7%) Median home value ($22,100 to $1,088,100) → Each dot is one of the Arizona cities and towns. The purple dot is Paulden. Two things moving together does not mean one causes the other.
+
+## Paulden's statistical twins
+
+We compared Paulden with 206 other Arizona cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Catalina.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Paulden 4,795 12.9%
+
+Catalina 6,489 31.5%
+
+Picture Rocks 9,448 13.3%
+
+Drexel Heights 27,675 17.6%
+
+Tucson Estates 12,136 24.4%
+
+Chino Valley 13,602 24.1%
+
+## What else is unusual about Paulden
+
+Measure Paulden Against U.S. cities and towns
+
+Share of commuters who leave before 6 a.m. 35.1% higher than about 98%
+
+Median age 58.1 years higher than about 96%
+
+Share of households that rent 7.1% lower than about 94%
+
+## Highest and lowest in Yavapai County
+
+City or town Share of adults with a bachelor's degree
+
+Village of Oak Creek (Big Park) 51.5%
+
+Sedona 50.4%
+
+Williamson 48.8%
+
+Prescott 39.9%
+
+Cornville 38.2%
+
+Paulden 12.9%
+
+Bagdad 12.4%
+
+Mayer 12.0%
+
+Wilhoit 9.6%
+
+Spring Valley 8.2%
+
+22 cities and towns in Yavapai County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/paulden-az](https://www.aptologia.com/us/studies/educational-attainment/paulden-az)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

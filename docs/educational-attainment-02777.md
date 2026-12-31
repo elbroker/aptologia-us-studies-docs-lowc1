@@ -1,0 +1,102 @@
+---
+title: "Educational Attainment in ZIP Code 02777 (Swansea, MA)"
+description: "In ZIP Code 02777 (Swansea, MA), 36.8% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%). ZIP 02777 has t"
+---
+
+# Educational Attainment in ZIP Code 02777 (Swansea, MA)
+
+In ZIP Code 02777 (Swansea, MA), 36.8% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%). ZIP 02777 has the…
+
+In ZIP Code 02777 (Swansea, MA), 36.8% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%).
+
+ZIP 02777 has the 149th lowest share of 481 Massachusetts ZIP codes.
+
+## How it compares
+
+ZIP 02777 36.8% Bristol County 30.8% Massachusetts 47.3% United States 35.7%
+
+## The full picture in ZIP 02777
+
+The dark line marks the U.S. share.
+
+No high school diploma 8.8% High school or GED 26.5% Some college, no degree 18.4% Associate's 9.5% Bachelor's 23.3% Master's 10.6% Professional or doctorate 2.9% Group Adults Share Massachusetts U.S.
+
+No high school diploma 1,132 8.8% 8.6% 10.4%
+
+High school or GED 3,428 26.5% 22.6% 26.0%
+
+Some college, no degree 2,374 18.4% 14.1% 19.1%
+
+Associate's 1,234 9.5% 7.5% 8.8%
+
+Bachelor's 3,008 23.3% 25.5% 21.6%
+
+Master's 1,372 10.6% 15.2% 10.1%
+
+Professional or doctorate 378 2.9% 6.6% 4.0%
+
+## Where ZIP 02777 falls among Massachusetts ZIP codes
+
+Each bar counts Massachusetts ZIP codes. The purple bar is where ZIP 02777 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 463 Massachusetts ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.93). ZIP 02777's share of workers in management, science and arts is 45.7%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 41.5%. It is 36.8%.
+
+↑ Share of adults with a bachelor's degree (14.5% to 89.4%) Share of workers in management, science and arts (22.1% to 83.7%) → Each dot is one of the Massachusetts ZIP codes; 232 of 463 are drawn. The purple dot is ZIP 02777. Two things moving together does not mean one causes the other.
+
+## ZIP 02777's statistical twins
+
+We compared ZIP 02777 with 466 other Massachusetts ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02726.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 02777 17,359 36.8%
+
+ZIP 02726 16,041 37.5%
+
+ZIP 01056 20,904 27.0%
+
+ZIP 01501 16,877 45.5%
+
+ZIP 02747 22,445 34.7%
+
+ZIP 02743 10,519 25.3%
+
+## What else is unusual about ZIP 02777
+
+Measure ZIP 02777 Against U.S. ZIP codes
+
+Share of homes heated with electricity 3.3% lower than about 99%
+
+## Highest and lowest in Bristol County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 02763 65.8%
+
+ZIP 02356 55.5%
+
+ZIP 02375 51.2%
+
+ZIP 02048 51.1%
+
+ZIP 02702 47.1%
+
+ZIP 02744 15.7%
+
+ZIP 02721 15.0%
+
+ZIP 02724 13.6%
+
+ZIP 02723 13.4%
+
+ZIP 02746 9.6%
+
+33 ZIP codes in Bristol County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/02777](https://www.aptologia.com/us/studies/educational-attainment/02777)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -18001,3 +18001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Computers and Smartphones at Home in University CDP (Orange County), FL](computers-and-smartphones-university-cdp-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/university-cdp-orange-county-fl>
 - [Computers and Smartphones at Home in University Gardens, NY](computers-and-smartphones-university-gardens-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/university-gardens-ny>
 - [Computers and Smartphones at Home in University of California-Davis, CA](computers-and-smartphones-university-of-california-davis-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/university-of-california-davis-ca>
+- [Computers and Smartphones at Home in Upper Grand Lagoon, FL](computers-and-smartphones-upper-grand-lagoon-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upper-grand-lagoon-fl>
+- [Computers and Smartphones at Home in Upper Montclair, NJ](computers-and-smartphones-upper-montclair-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upper-montclair-nj>
+- [Computers and Smartphones at Home in Upper Saddle River, NJ](computers-and-smartphones-upper-saddle-river-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upper-saddle-river-nj>
+- [Computers and Smartphones at Home in Upton, WY: 7.1% Only Have a Smartphone](computers-and-smartphones-upton-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upton-wy>
+- [Computers and Smartphones at Home in Urbana, MD: 1.4% Only Have a Smartphone](computers-and-smartphones-urbana-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/urbana-md>
+- [Computers and Smartphones at Home in Urbana, OH: 12.1% Only Have a Smartphone](computers-and-smartphones-urbana-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/urbana-oh>
+- [Computers and Smartphones at Home in Utica, MI: 11.1% Only Have a Smartphone](computers-and-smartphones-utica-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/utica-mi>
+- [Computers and Smartphones at Home in Utica, OH: 11.8% Only Have a Smartphone](computers-and-smartphones-utica-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/utica-oh>
+- [Computers and Smartphones at Home in Vadnais Heights, MN](computers-and-smartphones-vadnais-heights-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vadnais-heights-mn>
+- [Computers and Smartphones at Home in Vail, CO: 11.1% Only Have a Smartphone](computers-and-smartphones-vail-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vail-co>
+- [Computers and Smartphones at Home in Valencia CDP (Valencia County), NM](computers-and-smartphones-valencia-cdp-valencia-county-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valencia-cdp-valencia-county-nm>
+- [Computers and Smartphones at Home in Valley Falls, SC](computers-and-smartphones-valley-falls-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-falls-sc>
+- [Computers and Smartphones at Home in Valley Forge, TN](computers-and-smartphones-valley-forge-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-forge-tn>
+- [Computers and Smartphones at Home in Valley Grande, AL](computers-and-smartphones-valley-grande-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-grande-al>
+- [Computers and Smartphones at Home in Valley Park, MO](computers-and-smartphones-valley-park-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-park-mo>
+- [Computers and Smartphones at Home in Valley View CDP (Schuylkill County), PA](computers-and-smartphones-valley-view-cdp-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-view-cdp-schuylkill-county-pa>
+- [Computers and Smartphones at Home in Valrico, FL: 5.9% Only Have a Smartphone](computers-and-smartphones-valrico-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valrico-fl>
+- [Computers and Smartphones at Home in Van Buren, ME](computers-and-smartphones-van-buren-me.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/van-buren-me>
+- [Computers and Smartphones at Home in Van Horn, TX](computers-and-smartphones-van-horn-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/van-horn-tx>
+- [Computers and Smartphones at Home in Vanceburg, KY](computers-and-smartphones-vanceburg-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vanceburg-ky>
+- [Computers and Smartphones at Home in Vandalia, IL](computers-and-smartphones-vandalia-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vandalia-il>
+- [Computers and Smartphones at Home in Vandalia, OH](computers-and-smartphones-vandalia-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vandalia-oh>
+- [Computers and Smartphones at Home in Vandenberg AFB, CA](computers-and-smartphones-vandenberg-afb-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vandenberg-afb-ca>
+- [Computers and Smartphones at Home in Vandercook Lake, MI](computers-and-smartphones-vandercook-lake-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vandercook-lake-mi>
+- [Computers and Smartphones at Home in Vandergrift, PA](computers-and-smartphones-vandergrift-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vandergrift-pa>
+- [Computers and Smartphones at Home in Vass, NC: 13.7% Only Have a Smartphone](computers-and-smartphones-vass-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vass-nc>
+- [Computers and Smartphones at Home in Venetian Village, IL](computers-and-smartphones-venetian-village-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/venetian-village-il>
+- [Computers and Smartphones at Home in Venice Gardens, FL](computers-and-smartphones-venice-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/venice-gardens-fl>
+- [Computers and Smartphones at Home in Venice, IL: 27.7% Only Have a Smartphone](computers-and-smartphones-venice-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/venice-il>
+- [Computers and Smartphones at Home in Vermilion, OH](computers-and-smartphones-vermilion-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vermilion-oh>
+- [Computers and Smartphones at Home in Vernon, NY: 13.8% Only Have a Smartphone](computers-and-smartphones-vernon-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vernon-ny>
+- [Computers and Smartphones at Home in Vero Lake Estates, FL](computers-and-smartphones-vero-lake-estates-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vero-lake-estates-fl>
+- [Computers and Smartphones at Home in Verona, KY: 6.6% Only Have a Smartphone](computers-and-smartphones-verona-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/verona-ky>
+- [Computers and Smartphones at Home in Verona, NY: 5.6% Only Have a Smartphone](computers-and-smartphones-verona-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/verona-ny>
+- [Computers and Smartphones at Home in Versailles, MO](computers-and-smartphones-versailles-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/versailles-mo>
+- [Computers and Smartphones at Home in Vevay, IN: 24.1% Only Have a Smartphone](computers-and-smartphones-vevay-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vevay-in>
+- [Computers and Smartphones at Home in Vicksburg, MI](computers-and-smartphones-vicksburg-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vicksburg-mi>
+- [Computers and Smartphones at Home in Victoria, TX](computers-and-smartphones-victoria-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/victoria-tx>
+- [Computers and Smartphones at Home in Vidor, TX: 18.8% Only Have a Smartphone](computers-and-smartphones-vidor-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vidor-tx>
+- [Computers and Smartphones at Home in View Park-Windsor Hills, CA](computers-and-smartphones-view-park-windsor-hills-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/view-park-windsor-hills-ca>
+- [Computers and Smartphones at Home in Villa Park, CA](computers-and-smartphones-villa-park-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/villa-park-ca>
+- [Computers and Smartphones at Home in Villa Park, IL](computers-and-smartphones-villa-park-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/villa-park-il>
+- [Computers and Smartphones at Home in Village Green-Green Ridge, PA](computers-and-smartphones-village-green-green-ridge-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/village-green-green-ridge-pa>
+- [Computers and Smartphones at Home in Village of Grosse Pointe Shores, MI](computers-and-smartphones-village-of-grosse-pointe-shores-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/village-of-grosse-pointe-shores-mi>
+- [Computers and Smartphones at Home in Village Shires, PA](computers-and-smartphones-village-shires-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/village-shires-pa>
+- [Computers and Smartphones at Home in Villisca, IA](computers-and-smartphones-villisca-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/villisca-ia>
+- [Computers and Smartphones at Home in Vinings, GA: 4.2% Only Have a Smartphone](computers-and-smartphones-vinings-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vinings-ga>
+- [Computers and Smartphones at Home in Vinton, LA: 11.0% Only Have a Smartphone](computers-and-smartphones-vinton-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vinton-la>
+- [Computers and Smartphones at Home in Vinton, TX: 8.4% Only Have a Smartphone](computers-and-smartphones-vinton-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vinton-tx>
+- [Computers and Smartphones at Home in Violet, LA: 21.8% Only Have a Smartphone](computers-and-smartphones-violet-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/violet-la>
+- [Computers and Smartphones at Home in Virginia Gardens, FL](computers-and-smartphones-virginia-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/virginia-gardens-fl>
+- [Computers and Smartphones at Home in Vista, CA: 6.9% Only Have a Smartphone](computers-and-smartphones-vista-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vista-ca>
+- [Computers and Smartphones at Home in Vista Center, NJ](computers-and-smartphones-vista-center-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vista-center-nj>
+- [Computers and Smartphones at Home in Vista Santa Rosa, CA](computers-and-smartphones-vista-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vista-santa-rosa-ca>
+- [Computers and Smartphones at Home in Vonore, TN: 5.9% Only Have a Smartphone](computers-and-smartphones-vonore-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vonore-tn>
+- [Computers and Smartphones at Home in Wabasso Beach, FL](computers-and-smartphones-wabasso-beach-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wabasso-beach-fl>
+- [Computers and Smartphones at Home in Wacousta, MI: 0.0% Only Have a Smartphone](computers-and-smartphones-wacousta-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wacousta-mi>
+- [Computers and Smartphones at Home in Wadesboro, NC](computers-and-smartphones-wadesboro-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wadesboro-nc>
+- [Computers and Smartphones at Home in Wadsworth, IL](computers-and-smartphones-wadsworth-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wadsworth-il>
+- [Computers and Smartphones at Home in Wahneta, FL: 17.2% Only Have a Smartphone](computers-and-smartphones-wahneta-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wahneta-fl>
+- [Computers and Smartphones at Home in Waialua, HI: 9.1% Only Have a Smartphone](computers-and-smartphones-waialua-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waialua-hi>
+- [Computers and Smartphones at Home in Waikapu, HI: 6.0% Only Have a Smartphone](computers-and-smartphones-waikapu-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waikapu-hi>
+- [Computers and Smartphones at Home in Waimanalo Beach, HI](computers-and-smartphones-waimanalo-beach-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waimanalo-beach-hi>
+- [Computers and Smartphones at Home in Waite Park, MN](computers-and-smartphones-waite-park-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waite-park-mn>
+- [Computers and Smartphones at Home in Wake Village, TX](computers-and-smartphones-wake-village-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wake-village-tx>
+- [Computers and Smartphones at Home in WaKeeney, KS](computers-and-smartphones-wakeeney-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wakeeney-ks>
+- [Computers and Smartphones at Home in Walden, NY: 12.2% Only Have a Smartphone](computers-and-smartphones-walden-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walden-ny>
+- [Computers and Smartphones at Home in Walden, TN: 6.7% Only Have a Smartphone](computers-and-smartphones-walden-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walden-tn>
+- [Computers and Smartphones at Home in Waldo, FL: 11.7% Only Have a Smartphone](computers-and-smartphones-waldo-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waldo-fl>
+- [Computers and Smartphones at Home in Waldwick, NJ: 2.9% Only Have a Smartphone](computers-and-smartphones-waldwick-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waldwick-nj>
+- [Computers and Smartphones at Home in Walker, LA: 26.0% Only Have a Smartphone](computers-and-smartphones-walker-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walker-la>
+- [Computers and Smartphones at Home in Walkertown, NC](computers-and-smartphones-walkertown-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walkertown-nc>
+- [Computers and Smartphones at Home in Walled Lake, MI](computers-and-smartphones-walled-lake-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walled-lake-mi>
+- [Computers and Smartphones at Home in Waller, TX: 15.3% Only Have a Smartphone](computers-and-smartphones-waller-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waller-tx>
+- [Computers and Smartphones at Home in Wallington, NJ](computers-and-smartphones-wallington-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wallington-nj>
+- [Computers and Smartphones at Home in Wallis, TX: 41.3% Only Have a Smartphone](computers-and-smartphones-wallis-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wallis-tx>
+- [Computers and Smartphones at Home in Walls, MS: 21.9% Only Have a Smartphone](computers-and-smartphones-walls-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walls-ms>
+- [Computers and Smartphones at Home in Walnut, CA: 1.8% Only Have a Smartphone](computers-and-smartphones-walnut-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnut-ca>
+- [Computers and Smartphones at Home in Walnut Hill, TN](computers-and-smartphones-walnut-hill-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnut-hill-tn>
+- [Computers and Smartphones at Home in Walnut Park, CA](computers-and-smartphones-walnut-park-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnut-park-ca>
+- [Computers and Smartphones at Home in Walnutport, PA](computers-and-smartphones-walnutport-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnutport-pa>
+- [Computers and Smartphones at Home in Walton Park, NY](computers-and-smartphones-walton-park-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walton-park-ny>
+- [Computers and Smartphones at Home in Walworth, WI: 8.5% Only Have a Smartphone](computers-and-smartphones-walworth-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walworth-wi>
+- [Computers and Smartphones at Home in Wanamingo, MN](computers-and-smartphones-wanamingo-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wanamingo-mn>
+- [Computers and Smartphones at Home in Wanchese, NC: 6.1% Only Have a Smartphone](computers-and-smartphones-wanchese-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wanchese-nc>
+- [Computers and Smartphones at Home in Wantagh, NY: 3.0% Only Have a Smartphone](computers-and-smartphones-wantagh-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wantagh-ny>
+- [Computers and Smartphones at Home in Wapakoneta, OH](computers-and-smartphones-wapakoneta-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wapakoneta-oh>
+- [Computers and Smartphones at Home in Warden, WA: 8.7% Only Have a Smartphone](computers-and-smartphones-warden-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warden-wa>
+- [Computers and Smartphones at Home in Wardsville, MO](computers-and-smartphones-wardsville-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wardsville-mo>
+- [Computers and Smartphones at Home in Ware Shoals, SC](computers-and-smartphones-ware-shoals-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ware-shoals-sc>
+- [Computers and Smartphones at Home in Warren County, PA](computers-and-smartphones-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-county-pa>
+- [Computers and Smartphones at Home in Warren, IL: 15.1% Only Have a Smartphone](computers-and-smartphones-warren-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-il>
+- [Computers and Smartphones at Home in Warren, MA: 22.1% Only Have a Smartphone](computers-and-smartphones-warren-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-ma>
+- [Computers and Smartphones at Home in Warrensburg, MO](computers-and-smartphones-warrensburg-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warrensburg-mo>
+- [Computers and Smartphones at Home in Warsaw, IL: 12.6% Only Have a Smartphone](computers-and-smartphones-warsaw-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warsaw-il>
+- [Computers and Smartphones at Home in Warsaw, KY: 10.5% Only Have a Smartphone](computers-and-smartphones-warsaw-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warsaw-ky>
+- [Computers and Smartphones at Home in Warwick, NY: 8.0% Only Have a Smartphone](computers-and-smartphones-warwick-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warwick-ny>
+- [Computers and Smartphones at Home in Washington County, FL](computers-and-smartphones-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-county-fl>
+- [Computers and Smartphones at Home in Washington County, OR](computers-and-smartphones-washington-county-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-county-or>
+- [Computers and Smartphones at Home in Washington County, VT](computers-and-smartphones-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-county-vt>
+- [Computers and Smartphones at Home in Washington Court House, OH](computers-and-smartphones-washington-court-house-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-court-house-oh>
+- [Computers and Smartphones at Home in Washington, GA](computers-and-smartphones-washington-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-ga>
+- [Computers and Smartphones at Home in Washington, IL](computers-and-smartphones-washington-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-il>
+- [Computers and Smartphones at Home in Washington, IN](computers-and-smartphones-washington-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-in>
+- [Computers and Smartphones at Home in Washington Mills, NY](computers-and-smartphones-washington-mills-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-mills-ny>
+- [Computers and Smartphones at Home in Washington, MO](computers-and-smartphones-washington-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-mo>
+- [Computers and Smartphones at Home in Washington, NC](computers-and-smartphones-washington-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-nc>
+- [Computers and Smartphones at Home in Washington, NJ](computers-and-smartphones-washington-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-nj>
+- [Computers and Smartphones at Home in Washington Terrace, UT](computers-and-smartphones-washington-terrace-ut.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-terrace-ut>
+- [Computers and Smartphones at Home in Washington, WV](computers-and-smartphones-washington-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-wv>
+- [Computers and Smartphones at Home in Washingtonville, NY](computers-and-smartphones-washingtonville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washingtonville-ny>
+- [Computers and Smartphones at Home in Watchung, NJ: 3.2% Only Have a Smartphone](computers-and-smartphones-watchung-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watchung-nj>
+- [Computers and Smartphones at Home in Water Valley, MS](computers-and-smartphones-water-valley-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/water-valley-ms>
+- [Computers and Smartphones at Home in Waterford, CA](computers-and-smartphones-waterford-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterford-ca>
+- [Computers and Smartphones at Home in Watergate, FL](computers-and-smartphones-watergate-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watergate-fl>
+- [Computers and Smartphones at Home in Waterloo, IL: 4.1% Only Have a Smartphone](computers-and-smartphones-waterloo-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterloo-il>
+- [Computers and Smartphones at Home in Waterloo, IN](computers-and-smartphones-waterloo-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterloo-in>
+- [Computers and Smartphones at Home in Waterloo, NY](computers-and-smartphones-waterloo-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterloo-ny>
+- [Computers and Smartphones at Home in Waterloo, WI: 5.1% Only Have a Smartphone](computers-and-smartphones-waterloo-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterloo-wi>
+- [Computers and Smartphones at Home in Watertown, FL](computers-and-smartphones-watertown-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watertown-fl>
+- [Computers and Smartphones at Home in Waterville, NY](computers-and-smartphones-waterville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterville-ny>
+- [Computers and Smartphones at Home in Wathena, KS: 10.1% Only Have a Smartphone](computers-and-smartphones-wathena-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wathena-ks>
+- [Computers and Smartphones at Home in Watonga, OK: 22.0% Only Have a Smartphone](computers-and-smartphones-watonga-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watonga-ok>
+- [Computers and Smartphones at Home in Watsessing, NJ](computers-and-smartphones-watsessing-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watsessing-nj>
+- [Computers and Smartphones at Home in Watsontown, PA](computers-and-smartphones-watsontown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watsontown-pa>
+- [Computers and Smartphones at Home in Waupaca, WI: 13.4% Only Have a Smartphone](computers-and-smartphones-waupaca-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waupaca-wi>
+- [Computers and Smartphones at Home in Waupun, WI: 5.9% Only Have a Smartphone](computers-and-smartphones-waupun-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waupun-wi>
+- [Computers and Smartphones at Home in Waurika, OK: 26.0% Only Have a Smartphone](computers-and-smartphones-waurika-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waurika-ok>
+- [Computers and Smartphones at Home in Waveland, MS](computers-and-smartphones-waveland-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waveland-ms>
+- [Computers and Smartphones at Home in Waverly, NY: 8.6% Only Have a Smartphone](computers-and-smartphones-waverly-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waverly-ny>
+- [Computers and Smartphones at Home in Waxahachie, TX](computers-and-smartphones-waxahachie-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waxahachie-tx>
+- [Computers and Smartphones at Home in Wayne, IL: 5.6% Only Have a Smartphone](computers-and-smartphones-wayne-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayne-il>
+- [Computers and Smartphones at Home in Waynesboro, GA](computers-and-smartphones-waynesboro-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waynesboro-ga>
+- [Computers and Smartphones at Home in Waynesboro, PA](computers-and-smartphones-waynesboro-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waynesboro-pa>
+- [Computers and Smartphones at Home in Waynesboro, TN](computers-and-smartphones-waynesboro-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waynesboro-tn>
+- [Computers and Smartphones at Home in Waynesburg, PA](computers-and-smartphones-waynesburg-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waynesburg-pa>
+- [Computers and Smartphones at Home in Waynesville, NC](computers-and-smartphones-waynesville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waynesville-nc>
+- [Computers and Smartphones at Home in Wayzata, MN: 3.9% Only Have a Smartphone](computers-and-smartphones-wayzata-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayzata-mn>
+- [Computers and Smartphones at Home in Weatherford, TX](computers-and-smartphones-weatherford-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weatherford-tx>
+- [Computers and Smartphones at Home in Weddington, NC](computers-and-smartphones-weddington-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weddington-nc>
+- [Computers and Smartphones at Home in Weedpatch, CA](computers-and-smartphones-weedpatch-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weedpatch-ca>
+- [Computers and Smartphones at Home in Wekiwa Springs, FL](computers-and-smartphones-wekiwa-springs-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wekiwa-springs-fl>
+- [Computers and Smartphones at Home in Welaka, FL: 6.6% Only Have a Smartphone](computers-and-smartphones-welaka-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/welaka-fl>
+- [Computers and Smartphones at Home in Weldon, CA: 19.7% Only Have a Smartphone](computers-and-smartphones-weldon-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weldon-ca>
+- [Computers and Smartphones at Home in Weldon Spring, MO](computers-and-smartphones-weldon-spring-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weldon-spring-mo>
+- [Computers and Smartphones at Home in Wellington, CO](computers-and-smartphones-wellington-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellington-co>
+- [Computers and Smartphones at Home in Wellington, FL](computers-and-smartphones-wellington-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellington-fl>
+- [Computers and Smartphones at Home in Wellington, UT](computers-and-smartphones-wellington-ut.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellington-ut>
+- [Computers and Smartphones at Home in Wells, MN: 10.2% Only Have a Smartphone](computers-and-smartphones-wells-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wells-mn>
+- [Computers and Smartphones at Home in Wellsburg, WV](computers-and-smartphones-wellsburg-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellsburg-wv>
+- [Computers and Smartphones at Home in Wellsville, KS](computers-and-smartphones-wellsville-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellsville-ks>
+- [Computers and Smartphones at Home in Wellsville, NY](computers-and-smartphones-wellsville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellsville-ny>
+- [Computers and Smartphones at Home in Wendell, NC: 5.1% Only Have a Smartphone](computers-and-smartphones-wendell-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wendell-nc>
+- [Computers and Smartphones at Home in Wenonah, NJ: 2.0% Only Have a Smartphone](computers-and-smartphones-wenonah-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wenonah-nj>
+- [Computers and Smartphones at Home in Wernersville, PA](computers-and-smartphones-wernersville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wernersville-pa>
+- [Computers and Smartphones at Home in West Baraboo, WI](computers-and-smartphones-west-baraboo-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-baraboo-wi>
+- [Computers and Smartphones at Home in West Belmar, NJ](computers-and-smartphones-west-belmar-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-belmar-nj>
+- [Computers and Smartphones at Home in West Berlin, NJ](computers-and-smartphones-west-berlin-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-berlin-nj>
+- [Computers and Smartphones at Home in West Branch, IA](computers-and-smartphones-west-branch-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-branch-ia>
+- [Computers and Smartphones at Home in West Branch, MI](computers-and-smartphones-west-branch-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-branch-mi>
+- [Computers and Smartphones at Home in West Brookfield, MA](computers-and-smartphones-west-brookfield-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-brookfield-ma>
+- [Computers and Smartphones at Home in West Carrollton, OH](computers-and-smartphones-west-carrollton-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-carrollton-oh>
+- [Computers and Smartphones at Home in West Carson, CA](computers-and-smartphones-west-carson-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-carson-ca>
+- [Computers and Smartphones at Home in West Chatham, MA](computers-and-smartphones-west-chatham-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-chatham-ma>
+- [Computers and Smartphones at Home in West Columbia, TX](computers-and-smartphones-west-columbia-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-columbia-tx>
+- [Computers and Smartphones at Home in West Conshohocken, PA](computers-and-smartphones-west-conshohocken-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-conshohocken-pa>
+- [Computers and Smartphones at Home in West Covina, CA](computers-and-smartphones-west-covina-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-covina-ca>
+- [Computers and Smartphones at Home in West DeLand, FL](computers-and-smartphones-west-deland-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-deland-fl>
+- [Computers and Smartphones at Home in West Dennis, MA](computers-and-smartphones-west-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-dennis-ma>
+- [Computers and Smartphones at Home in West Dundee, IL](computers-and-smartphones-west-dundee-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-dundee-il>
+- [Computers and Smartphones at Home in West Feliciana Parish, LA](computers-and-smartphones-west-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-feliciana-parish-la>
+- [Computers and Smartphones at Home in West Fork, AR](computers-and-smartphones-west-fork-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-fork-ar>
+- [Computers and Smartphones at Home in West Grove, PA](computers-and-smartphones-west-grove-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-grove-pa>
+- [Computers and Smartphones at Home in West Hammond, NM](computers-and-smartphones-west-hammond-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-hammond-nm>
+- [Computers and Smartphones at Home in West Haverstraw, NY](computers-and-smartphones-west-haverstraw-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-haverstraw-ny>
+- [Computers and Smartphones at Home in West Hills, PA](computers-and-smartphones-west-hills-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-hills-pa>
+- [Computers and Smartphones at Home in West Hollywood, CA](computers-and-smartphones-west-hollywood-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-hollywood-ca>
+- [Computers and Smartphones at Home in West Hurley, NY](computers-and-smartphones-west-hurley-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-hurley-ny>
+- [Computers and Smartphones at Home in West Jefferson, NC](computers-and-smartphones-west-jefferson-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-jefferson-nc>
+- [Computers and Smartphones at Home in West Lealman, FL](computers-and-smartphones-west-lealman-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-lealman-fl>
+- [Computers and Smartphones at Home in West Liberty, OH](computers-and-smartphones-west-liberty-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-liberty-oh>
+- [Computers and Smartphones at Home in West Little River, FL](computers-and-smartphones-west-little-river-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-little-river-fl>
+- [Computers and Smartphones at Home in West Livingston, TX](computers-and-smartphones-west-livingston-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-livingston-tx>
+- [Computers and Smartphones at Home in West Milwaukee, WI](computers-and-smartphones-west-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-milwaukee-wi>
+- [Computers and Smartphones at Home in West Modesto, CA](computers-and-smartphones-west-modesto-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-modesto-ca>
+- [Computers and Smartphones at Home in West Monroe, MI](computers-and-smartphones-west-monroe-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-monroe-mi>
+- [Computers and Smartphones at Home in West Orange, TX](computers-and-smartphones-west-orange-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-orange-tx>
+- [Computers and Smartphones at Home in West Pelzer, SC](computers-and-smartphones-west-pelzer-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-pelzer-sc>
+- [Computers and Smartphones at Home in West Perrine, FL](computers-and-smartphones-west-perrine-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-perrine-fl>
+- [Computers and Smartphones at Home in West Salem, WI](computers-and-smartphones-west-salem-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-salem-wi>
+- [Computers and Smartphones at Home in West Samoset, FL](computers-and-smartphones-west-samoset-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-samoset-fl>
+- [Computers and Smartphones at Home in West Simsbury, CT](computers-and-smartphones-west-simsbury-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-simsbury-ct>
+- [Computers and Smartphones at Home in West Slope, OR](computers-and-smartphones-west-slope-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-slope-or>
+- [Computers and Smartphones at Home in West Terre Haute, IN](computers-and-smartphones-west-terre-haute-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-terre-haute-in>
+- [Computers and Smartphones at Home in West Whittier-Los Nietos, CA](computers-and-smartphones-west-whittier-los-nietos-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-whittier-los-nietos-ca>
+- [Computers and Smartphones at Home in West Wyoming, PA](computers-and-smartphones-west-wyoming-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-wyoming-pa>
+- [Computers and Smartphones at Home in West Wyomissing, PA](computers-and-smartphones-west-wyomissing-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-wyomissing-pa>
+- [Computers and Smartphones at Home in Westbury, NY: 5.2% Only Have a Smartphone](computers-and-smartphones-westbury-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westbury-ny>
+- [Computers and Smartphones at Home in Westchester, FL](computers-and-smartphones-westchester-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westchester-fl>
+- [Computers and Smartphones at Home in Westfield, WI](computers-and-smartphones-westfield-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westfield-wi>
+- [Computers and Smartphones at Home in Westhampton Beach, NY](computers-and-smartphones-westhampton-beach-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westhampton-beach-ny>
+- [Computers and Smartphones at Home in Westhampton, NY](computers-and-smartphones-westhampton-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westhampton-ny>
+- [Computers and Smartphones at Home in Westlake Village, CA](computers-and-smartphones-westlake-village-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westlake-village-ca>
+- [Computers and Smartphones at Home in Westmont, IL: 6.8% Only Have a Smartphone](computers-and-smartphones-westmont-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westmont-il>
+- [Computers and Smartphones at Home in Westmont, PA: 3.6% Only Have a Smartphone](computers-and-smartphones-westmont-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westmont-pa>
+- [Computers and Smartphones at Home in Westmoreland, TN](computers-and-smartphones-westmoreland-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westmoreland-tn>
+- [Computers and Smartphones at Home in Weston Mills, NY](computers-and-smartphones-weston-mills-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weston-mills-ny>
+- [Computers and Smartphones at Home in Weston, NJ: 1.2% Only Have a Smartphone](computers-and-smartphones-weston-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weston-nj>
+- [Computers and Smartphones at Home in Weston, OH: 14.4% Only Have a Smartphone](computers-and-smartphones-weston-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weston-oh>
+- [Computers and Smartphones at Home in Westover, AL: 8.8% Only Have a Smartphone](computers-and-smartphones-westover-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westover-al>
+- [Computers and Smartphones at Home in Westphalia, MD](computers-and-smartphones-westphalia-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westphalia-md>
+- [Computers and Smartphones at Home in Westport, WA](computers-and-smartphones-westport-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westport-wa>
+- [Computers and Smartphones at Home in Westvale, NY: 1.7% Only Have a Smartphone](computers-and-smartphones-westvale-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westvale-ny>
+- [Computers and Smartphones at Home in Westview, FL](computers-and-smartphones-westview-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westview-fl>
+- [Computers and Smartphones at Home in Westville, IN](computers-and-smartphones-westville-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westville-in>
+- [Computers and Smartphones at Home in Westwego, LA](computers-and-smartphones-westwego-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westwego-la>
+- [Computers and Smartphones at Home in Westwood, KS: 2.2% Only Have a Smartphone](computers-and-smartphones-westwood-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westwood-ks>
+- [Computers and Smartphones at Home in Westwood Lakes, FL](computers-and-smartphones-westwood-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westwood-lakes-fl>
+- [Computers and Smartphones at Home in Westwood, MI](computers-and-smartphones-westwood-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westwood-mi>
+- [Computers and Smartphones at Home in Westwood, NJ: 2.9% Only Have a Smartphone](computers-and-smartphones-westwood-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westwood-nj>
+- [Computers and Smartphones at Home in Westworth Village, TX](computers-and-smartphones-westworth-village-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westworth-village-tx>
+- [Computers and Smartphones at Home in Wharton, NJ: 4.9% Only Have a Smartphone](computers-and-smartphones-wharton-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wharton-nj>
+- [Computers and Smartphones at Home in Wheaton, MN: 10.2% Only Have a Smartphone](computers-and-smartphones-wheaton-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wheaton-mn>
+- [Computers and Smartphones at Home in Wheelersburg, OH](computers-and-smartphones-wheelersburg-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wheelersburg-oh>
+- [Computers and Smartphones at Home in Whetstone, AZ](computers-and-smartphones-whetstone-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whetstone-az>
+- [Computers and Smartphones at Home in Whippany, NJ: 3.1% Only Have a Smartphone](computers-and-smartphones-whippany-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whippany-nj>
+- [Computers and Smartphones at Home in White Hall, IL](computers-and-smartphones-white-hall-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-hall-il>
+- [Computers and Smartphones at Home in White House Station, NJ](computers-and-smartphones-white-house-station-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-house-station-nj>
+- [Computers and Smartphones at Home in White Oak, PA](computers-and-smartphones-white-oak-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-oak-pa>
+- [Computers and Smartphones at Home in White Salmon, WA](computers-and-smartphones-white-salmon-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-salmon-wa>
+- [Computers and Smartphones at Home in White Settlement, TX](computers-and-smartphones-white-settlement-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-settlement-tx>
+- [Computers and Smartphones at Home in Whitefish Bay, WI](computers-and-smartphones-whitefish-bay-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitefish-bay-wi>
+- [Computers and Smartphones at Home in Whitehall, NY](computers-and-smartphones-whitehall-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitehall-ny>
+- [Computers and Smartphones at Home in Whitehorn Cove, OK](computers-and-smartphones-whitehorn-cove-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitehorn-cove-ok>
+- [Computers and Smartphones at Home in Whitesboro, NJ](computers-and-smartphones-whitesboro-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitesboro-nj>
+- [Computers and Smartphones at Home in Whitesboro, NY](computers-and-smartphones-whitesboro-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitesboro-ny>
+- [Computers and Smartphones at Home in Whitesburg, KY](computers-and-smartphones-whitesburg-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitesburg-ky>
+- [Computers and Smartphones at Home in Whitewright, TX](computers-and-smartphones-whitewright-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitewright-tx>
+- [Computers and Smartphones at Home in Whiting, WI: 6.6% Only Have a Smartphone](computers-and-smartphones-whiting-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whiting-wi>
+- [Computers and Smartphones at Home in Whitmire, SC](computers-and-smartphones-whitmire-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitmire-sc>
+- [Computers and Smartphones at Home in Whitmore Lake, MI](computers-and-smartphones-whitmore-lake-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitmore-lake-mi>
+- [Computers and Smartphones at Home in Wickenburg, AZ](computers-and-smartphones-wickenburg-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wickenburg-az>
+- [Computers and Smartphones at Home in Wickliffe, OH](computers-and-smartphones-wickliffe-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wickliffe-oh>
+- [Computers and Smartphones at Home in Wicomico County, MD](computers-and-smartphones-wicomico-county-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wicomico-county-md>
+- [Computers and Smartphones at Home in Wilber, NE: 13.3% Only Have a Smartphone](computers-and-smartphones-wilber-ne.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilber-ne>
+- [Computers and Smartphones at Home in Wilburton, OK](computers-and-smartphones-wilburton-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilburton-ok>
+- [Computers and Smartphones at Home in Wild Peach Village, TX](computers-and-smartphones-wild-peach-village-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wild-peach-village-tx>
+- [Computers and Smartphones at Home in Wildomar, CA: 8.2% Only Have a Smartphone](computers-and-smartphones-wildomar-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wildomar-ca>
+- [Computers and Smartphones at Home in Wildwood Lake, TN](computers-and-smartphones-wildwood-lake-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wildwood-lake-tn>
+- [Computers and Smartphones at Home in Williams, CA](computers-and-smartphones-williams-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williams-ca>
+- [Computers and Smartphones at Home in Williamsburg, IA](computers-and-smartphones-williamsburg-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamsburg-ia>
+- [Computers and Smartphones at Home in Williamston, MI](computers-and-smartphones-williamston-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamston-mi>
+- [Computers and Smartphones at Home in Williamston, SC](computers-and-smartphones-williamston-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamston-sc>
+- [Computers and Smartphones at Home in Williamstown, MA](computers-and-smartphones-williamstown-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamstown-ma>
+- [Computers and Smartphones at Home in Williamstown, NJ](computers-and-smartphones-williamstown-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamstown-nj>
+- [Computers and Smartphones at Home in Williamstown, PA](computers-and-smartphones-williamstown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamstown-pa>
+- [Computers and Smartphones at Home in Williamstown, VT](computers-and-smartphones-williamstown-vt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamstown-vt>
+- [Computers and Smartphones at Home in Williamsville, IL](computers-and-smartphones-williamsville-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamsville-il>
+- [Computers and Smartphones at Home in Williston, FL](computers-and-smartphones-williston-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williston-fl>
+- [Computers and Smartphones at Home in Williston Highlands, FL](computers-and-smartphones-williston-highlands-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williston-highlands-fl>
+- [Computers and Smartphones at Home in Williston, SC](computers-and-smartphones-williston-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williston-sc>
+- [Computers and Smartphones at Home in Willow Grove, TX](computers-and-smartphones-willow-grove-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willow-grove-tx>
+- [Computers and Smartphones at Home in Willowick, OH](computers-and-smartphones-willowick-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willowick-oh>
+- [Computers and Smartphones at Home in Wilmette, IL: 2.1% Only Have a Smartphone](computers-and-smartphones-wilmette-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilmette-il>
+- [Computers and Smartphones at Home in Wilson, NY: 6.9% Only Have a Smartphone](computers-and-smartphones-wilson-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilson-ny>
+- [Computers and Smartphones at Home in Wilson, WY: 2.0% Only Have a Smartphone](computers-and-smartphones-wilson-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilson-wy>
+- [Computers and Smartphones at Home in Wilsonville, AL](computers-and-smartphones-wilsonville-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilsonville-al>
+- [Computers and Smartphones at Home in Wilsonville, OR](computers-and-smartphones-wilsonville-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilsonville-or>
+- [Computers and Smartphones at Home in Wilton, IA: 7.7% Only Have a Smartphone](computers-and-smartphones-wilton-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilton-ia>
+- [Computers and Smartphones at Home in Wilton, NH: 6.6% Only Have a Smartphone](computers-and-smartphones-wilton-nh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilton-nh>
+- [Computers and Smartphones at Home in Winchendon, MA](computers-and-smartphones-winchendon-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winchendon-ma>
+- [Computers and Smartphones at Home in Winchester, IL](computers-and-smartphones-winchester-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winchester-il>
+- [Computers and Smartphones at Home in Winchester, IN](computers-and-smartphones-winchester-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winchester-in>
+- [Computers and Smartphones at Home in Winchester, OH](computers-and-smartphones-winchester-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winchester-oh>
+- [Computers and Smartphones at Home in Wind Lake, WI](computers-and-smartphones-wind-lake-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wind-lake-wi>
+- [Computers and Smartphones at Home in Wind Point, WI](computers-and-smartphones-wind-point-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wind-point-wi>
+- [Computers and Smartphones at Home in Windsor, NC: 10.3% Only Have a Smartphone](computers-and-smartphones-windsor-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/windsor-nc>
+- [Computers and Smartphones at Home in Windsor, VA: 7.2% Only Have a Smartphone](computers-and-smartphones-windsor-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/windsor-va>
+- [Computers and Smartphones at Home in Windsor, WI: 7.7% Only Have a Smartphone](computers-and-smartphones-windsor-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/windsor-wi>
+- [Computers and Smartphones at Home in Winneconne, WI](computers-and-smartphones-winneconne-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winneconne-wi>
+- [Computers and Smartphones at Home in Winnsboro, LA](computers-and-smartphones-winnsboro-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winnsboro-la>
+- [Computers and Smartphones at Home in Winnsboro Mills, SC](computers-and-smartphones-winnsboro-mills-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winnsboro-mills-sc>
+- [Computers and Smartphones at Home in Winslow, AZ: 17.3% Only Have a Smartphone](computers-and-smartphones-winslow-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winslow-az>
+- [Computers and Smartphones at Home in Winsted, MN: 10.5% Only Have a Smartphone](computers-and-smartphones-winsted-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winsted-mn>
+- [Computers and Smartphones at Home in Winston, OR: 12.2% Only Have a Smartphone](computers-and-smartphones-winston-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winston-or>
+- [Computers and Smartphones at Home in Winter Beach, FL](computers-and-smartphones-winter-beach-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winter-beach-fl>
+- [Computers and Smartphones at Home in Winter Garden, FL](computers-and-smartphones-winter-garden-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winter-garden-fl>
+- [Computers and Smartphones at Home in Winter Haven, FL](computers-and-smartphones-winter-haven-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winter-haven-fl>
+- [Computers and Smartphones at Home in Winterport, ME](computers-and-smartphones-winterport-me.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winterport-me>
+- [Computers and Smartphones at Home in Winters, TX: 21.2% Only Have a Smartphone](computers-and-smartphones-winters-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winters-tx>
+- [Computers and Smartphones at Home in Winterset, IA](computers-and-smartphones-winterset-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winterset-ia>
+- [Computers and Smartphones at Home in Wintersville, OH](computers-and-smartphones-wintersville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wintersville-oh>
+- [Computers and Smartphones at Home in Winterville, NC](computers-and-smartphones-winterville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winterville-nc>
+- [Computers and Smartphones at Home in Winton, CA: 14.1% Only Have a Smartphone](computers-and-smartphones-winton-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winton-ca>
+- [Computers and Smartphones at Home in Wisconsin Dells, WI](computers-and-smartphones-wisconsin-dells-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wisconsin-dells-wi>
+- [Computers and Smartphones at Home in Wise, VA: 19.0% Only Have a Smartphone](computers-and-smartphones-wise-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wise-va>
+- [Computers and Smartphones at Home in Wixom, MI: 5.1% Only Have a Smartphone](computers-and-smartphones-wixom-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wixom-mi>
+- [Computers and Smartphones at Home in Wolf Lake, MI](computers-and-smartphones-wolf-lake-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wolf-lake-mi>
+- [Computers and Smartphones at Home in Wollochet, WA](computers-and-smartphones-wollochet-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wollochet-wa>
+- [Computers and Smartphones at Home in Wonder Lake, IL](computers-and-smartphones-wonder-lake-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wonder-lake-il>
+- [Computers and Smartphones at Home in Wood Dale, IL](computers-and-smartphones-wood-dale-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wood-dale-il>
+- [Computers and Smartphones at Home in Wood-Ridge, NJ](computers-and-smartphones-wood-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wood-ridge-nj>
+- [Computers and Smartphones at Home in Wood Village, OR](computers-and-smartphones-wood-village-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wood-village-or>
+- [Computers and Smartphones at Home in Woodbine, GA](computers-and-smartphones-woodbine-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodbine-ga>
+- [Computers and Smartphones at Home in Woodbine, NJ: 9.7% Only Have a Smartphone](computers-and-smartphones-woodbine-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodbine-nj>
+- [Computers and Smartphones at Home in Woodbury, NJ: 9.6% Only Have a Smartphone](computers-and-smartphones-woodbury-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodbury-nj>
+- [Computers and Smartphones at Home in Woodbury, NY: 4.8% Only Have a Smartphone](computers-and-smartphones-woodbury-ny-3682750.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodbury-ny-3682750>
+- [Computers and Smartphones at Home in Woodcrest, CA](computers-and-smartphones-woodcrest-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodcrest-ca>
+- [Computers and Smartphones at Home in Woodhaven, MI](computers-and-smartphones-woodhaven-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodhaven-mi>
+- [Computers and Smartphones at Home in Woodlake, VA: 0.5% Only Have a Smartphone](computers-and-smartphones-woodlake-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodlake-va>
+- [Computers and Smartphones at Home in Woodland Heights, PA](computers-and-smartphones-woodland-heights-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodland-heights-pa>
+- [Computers and Smartphones at Home in Woodland Park, NE](computers-and-smartphones-woodland-park-ne.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodland-park-ne>
+- [Computers and Smartphones at Home in Woodland Park, NJ](computers-and-smartphones-woodland-park-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodland-park-nj>
+- [Computers and Smartphones at Home in Woodlawn, NC](computers-and-smartphones-woodlawn-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodlawn-nc>
+- [Computers and Smartphones at Home in Woodruff, SC](computers-and-smartphones-woodruff-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodruff-sc>
+- [Computers and Smartphones at Home in Woodsfield, OH](computers-and-smartphones-woodsfield-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodsfield-oh>
+- [Computers and Smartphones at Home in Woodside, CA: 0.6% Only Have a Smartphone](computers-and-smartphones-woodside-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodside-ca>
+- [Computers and Smartphones at Home in Woodstock, VA](computers-and-smartphones-woodstock-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodstock-va>
+- [Computers and Smartphones at Home in Woodville, FL](computers-and-smartphones-woodville-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/woodville-fl>
+- [Computers and Smartphones at Home in Worth, IL: 17.1% Only Have a Smartphone](computers-and-smartphones-worth-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/worth-il>
+- [Computers and Smartphones at Home in Worthington, KY](computers-and-smartphones-worthington-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/worthington-ky>
+- [Computers and Smartphones at Home in Worthington, MN](computers-and-smartphones-worthington-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/worthington-mn>
+- [Computers and Smartphones at Home in Wrangell, AK: 5.7% Only Have a Smartphone](computers-and-smartphones-wrangell-ak.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wrangell-ak>
+- [Computers and Smartphones at Home in Wrens, GA: 37.7% Only Have a Smartphone](computers-and-smartphones-wrens-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wrens-ga>
+- [Computers and Smartphones at Home in Wright, FL: 14.4% Only Have a Smartphone](computers-and-smartphones-wright-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wright-fl>
+- [Computers and Smartphones at Home in Wright, WY: 11.7% Only Have a Smartphone](computers-and-smartphones-wright-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wright-wy>
+- [Computers and Smartphones at Home in Wrightsville, GA](computers-and-smartphones-wrightsville-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wrightsville-ga>
+- [Computers and Smartphones at Home in Wyboo, SC: 9.0% Only Have a Smartphone](computers-and-smartphones-wyboo-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wyboo-sc>
+- [Computers and Smartphones at Home in Wylie, TX: 3.3% Only Have a Smartphone](computers-and-smartphones-wylie-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wylie-tx>
+- [Computers and Smartphones at Home in Wyncote, PA: 2.4% Only Have a Smartphone](computers-and-smartphones-wyncote-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wyncote-pa>
+- [Computers and Smartphones at Home in Wyoming, DE: 9.0% Only Have a Smartphone](computers-and-smartphones-wyoming-de.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wyoming-de>
+- [Computers and Smartphones at Home in Wyoming, MN: 5.7% Only Have a Smartphone](computers-and-smartphones-wyoming-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wyoming-mn>
+- [Computers and Smartphones at Home in Yachats, OR: 9.4% Only Have a Smartphone](computers-and-smartphones-yachats-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yachats-or>
+- [Computers and Smartphones at Home in Yale, MI: 14.7% Only Have a Smartphone](computers-and-smartphones-yale-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yale-mi>
+- [Computers and Smartphones at Home in Yanceyville, NC](computers-and-smartphones-yanceyville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yanceyville-nc>
+- [Computers and Smartphones at Home in Yeagertown, PA](computers-and-smartphones-yeagertown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yeagertown-pa>
+- [Computers and Smartphones at Home in Yelm, WA: 6.9% Only Have a Smartphone](computers-and-smartphones-yelm-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yelm-wa>
+- [Computers and Smartphones at Home in Yemassee, SC](computers-and-smartphones-yemassee-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yemassee-sc>
+- [Computers and Smartphones at Home in Yoakum, TX: 27.3% Only Have a Smartphone](computers-and-smartphones-yoakum-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yoakum-tx>
+- [Computers and Smartphones at Home in York, AL: 16.8% Only Have a Smartphone](computers-and-smartphones-york-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/york-al>
+- [Computers and Smartphones at Home in York, SC: 18.5% Only Have a Smartphone](computers-and-smartphones-york-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/york-sc>
+- [Computers and Smartphones at Home in Yorketown, NJ](computers-and-smartphones-yorketown-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yorketown-nj>
+- [Computers and Smartphones at Home in Yorklyn, PA: 11.4% Only Have a Smartphone](computers-and-smartphones-yorklyn-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yorklyn-pa>
+- [Computers and Smartphones at Home in Youngsville, NC](computers-and-smartphones-youngsville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/youngsville-nc>
+- [Computers and Smartphones at Home in Youngsville, PA](computers-and-smartphones-youngsville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/youngsville-pa>
+- [Computers and Smartphones at Home in Yreka, CA: 14.6% Only Have a Smartphone](computers-and-smartphones-yreka-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yreka-ca>
+- [Computers and Smartphones at Home in Yuma, CO: 6.5% Only Have a Smartphone](computers-and-smartphones-yuma-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yuma-co>
+- [Computers and Smartphones at Home in Zanesville, OH](computers-and-smartphones-zanesville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zanesville-oh>
+- [Computers and Smartphones at Home in Zapata, TX: 18.5% Only Have a Smartphone](computers-and-smartphones-zapata-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zapata-tx>
+- [Computers and Smartphones at Home in Zebulon, GA: 15.7% Only Have a Smartphone](computers-and-smartphones-zebulon-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zebulon-ga>
+- [Computers and Smartphones at Home in Zebulon, NC: 3.5% Only Have a Smartphone](computers-and-smartphones-zebulon-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zebulon-nc>
+- [Computers and Smartphones at Home in Zellwood, FL: 7.4% Only Have a Smartphone](computers-and-smartphones-zellwood-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zellwood-fl>
+- [Computers and Smartphones at Home in Zephyrhills, FL](computers-and-smartphones-zephyrhills-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zephyrhills-fl>
+- [Computers and Smartphones at Home in Zephyrhills North, FL](computers-and-smartphones-zephyrhills-north-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zephyrhills-north-fl>
+- [Computers and Smartphones at Home in Zephyrhills South, FL](computers-and-smartphones-zephyrhills-south-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zephyrhills-south-fl>
+- [Computers and Smartphones at Home in Zolfo Springs, FL](computers-and-smartphones-zolfo-springs-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zolfo-springs-fl>
+- [Computers and Smartphones at Home in Zwolle, LA: 32.1% Only Have a Smartphone](computers-and-smartphones-zwolle-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zwolle-la>
+- [Educational Attainment in ZIP Code 01007 (Belchertown, MA)](educational-attainment-01007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01007>
+- [Educational Attainment in ZIP Code 01008 (Blandford, MA)](educational-attainment-01008.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01008>
+- [Educational Attainment in ZIP Code 01009 (Bondsville, MA)](educational-attainment-01009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01009>
+- [Educational Attainment in ZIP Code 01010 (Brimfield, MA)](educational-attainment-01010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01010>
+- [Educational Attainment in ZIP Code 01011 (Chester, MA)](educational-attainment-01011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01011>
+- [Educational Attainment in ZIP Code 01013 (Chicopee, MA)](educational-attainment-01013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01013>
+- [Educational Attainment in ZIP Code 01026 (Cummington, MA)](educational-attainment-01026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01026>
+- [Educational Attainment in ZIP Code 01031 (Gilbertville, MA)](educational-attainment-01031.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01031>
+- [Educational Attainment in ZIP Code 01034 (Granville, MA)](educational-attainment-01034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01034>
+- [Educational Attainment in ZIP Code 01050 (Huntington, MA)](educational-attainment-01050.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01050>
+- [Educational Attainment in ZIP Code 01056 (Ludlow, MA): 27.0% Hold a Bachelor's](educational-attainment-01056.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01056>
+- [Educational Attainment in ZIP Code 01069 (Palmer, MA): 22.7% Hold a Bachelor's](educational-attainment-01069.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01069>
+- [Educational Attainment in ZIP Code 01075 (South Hadley, MA)](educational-attainment-01075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01075>
+- [Educational Attainment in ZIP Code 01095 (Wilbraham, MA)](educational-attainment-01095.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01095>
+- [Educational Attainment in ZIP Code 01096 (Williamsburg, MA)](educational-attainment-01096.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01096>
+- [Educational Attainment in ZIP Code 01104 (Springfield, MA)](educational-attainment-01104.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01104>
+- [Educational Attainment in ZIP Code 01129 (Springfield, MA)](educational-attainment-01129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01129>
+- [Educational Attainment in ZIP Code 01245 (Monterey, MA)](educational-attainment-01245.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01245>
+- [Educational Attainment in ZIP Code 01266 (West Stockbridge, MA)](educational-attainment-01266.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01266>
+- [Educational Attainment in ZIP Code 01270 (Windsor, MA)](educational-attainment-01270.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01270>
+- [Educational Attainment in ZIP Code 01301 (Greenfield, MA)](educational-attainment-01301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01301>
+- [Educational Attainment in ZIP Code 01340 (Colrain, MA)](educational-attainment-01340.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01340>
+- [Educational Attainment in ZIP Code 01379 (Wendell, MA)](educational-attainment-01379.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01379>
+- [Educational Attainment in ZIP Code 01436 (Baldwinville, MA)](educational-attainment-01436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01436>
+- [Educational Attainment in ZIP Code 01440 (Gardner, MA)](educational-attainment-01440.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01440>
+- [Educational Attainment in ZIP Code 01450 (Groton, MA): 70.3% Hold a Bachelor's](educational-attainment-01450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01450>
+- [Educational Attainment in ZIP Code 01451 (Harvard, MA)](educational-attainment-01451.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01451>
+- [Educational Attainment in ZIP Code 01462 (Lunenburg, MA)](educational-attainment-01462.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01462>
+- [Educational Attainment in ZIP Code 01463 (Pepperell, MA)](educational-attainment-01463.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01463>
+- [Educational Attainment in ZIP Code 01468 (Templeton, MA)](educational-attainment-01468.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01468>
+- [Educational Attainment in ZIP Code 01469 (Townsend, MA)](educational-attainment-01469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01469>
+- [Educational Attainment in ZIP Code 01473 (Westminster, MA)](educational-attainment-01473.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01473>
+- [Educational Attainment in ZIP Code 01510 (Clinton, MA)](educational-attainment-01510.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01510>
+- [Educational Attainment in ZIP Code 01515 (East Brookfield, MA)](educational-attainment-01515.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01515>
+- [Educational Attainment in ZIP Code 01516 (Douglas, MA)](educational-attainment-01516.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01516>
+- [Educational Attainment in ZIP Code 01520 (Holden, MA): 57.5% Hold a Bachelor's](educational-attainment-01520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01520>
+- [Educational Attainment in ZIP Code 01522 (Jefferson, MA)](educational-attainment-01522.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01522>
+- [Educational Attainment in ZIP Code 01524 (Leicester, MA)](educational-attainment-01524.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01524>
+- [Educational Attainment in ZIP Code 01527 (Millbury, MA)](educational-attainment-01527.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01527>
+- [Educational Attainment in ZIP Code 01529 (Millville, MA)](educational-attainment-01529.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01529>
+- [Educational Attainment in ZIP Code 01534 (Northbridge, MA)](educational-attainment-01534.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01534>
+- [Educational Attainment in ZIP Code 01535 (North Brookfield, MA)](educational-attainment-01535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01535>
+- [Educational Attainment in ZIP Code 01536 (North Grafton, MA)](educational-attainment-01536.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01536>
+- [Educational Attainment in ZIP Code 01537 (North Oxford, MA)](educational-attainment-01537.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01537>
+- [Educational Attainment in ZIP Code 01542 (Rochdale, MA)](educational-attainment-01542.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01542>
+- [Educational Attainment in ZIP Code 01562 (Spencer, MA)](educational-attainment-01562.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01562>
+- [Educational Attainment in ZIP Code 01566 (Sturbridge, MA)](educational-attainment-01566.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01566>
+- [Educational Attainment in ZIP Code 01569 (Uxbridge, MA)](educational-attainment-01569.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01569>
+- [Educational Attainment in ZIP Code 01571 (Dudley, MA): 24.1% Hold a Bachelor's](educational-attainment-01571.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01571>
+- [Educational Attainment in ZIP Code 01583 (West Boylston, MA)](educational-attainment-01583.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01583>
+- [Educational Attainment in ZIP Code 01607 (Worcester, MA)](educational-attainment-01607.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01607>
+- [Educational Attainment in ZIP Code 01719 (Boxborough, MA)](educational-attainment-01719.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01719>
+- [Educational Attainment in ZIP Code 01740 (Bolton, MA): 81.9% Hold a Bachelor's](educational-attainment-01740.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01740>
+- [Educational Attainment in ZIP Code 01747 (Hopedale, MA)](educational-attainment-01747.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01747>
+- [Educational Attainment in ZIP Code 01770 (Sherborn, MA)](educational-attainment-01770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01770>
+- [Educational Attainment in ZIP Code 01772 (Southborough, MA)](educational-attainment-01772.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01772>
+- [Educational Attainment in ZIP Code 01778 (Wayland, MA)](educational-attainment-01778.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01778>
+- [Educational Attainment in ZIP Code 01835 (Haverhill, MA)](educational-attainment-01835.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01835>
+- [Educational Attainment in ZIP Code 01860 (Merrimac, MA)](educational-attainment-01860.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01860>
+- [Educational Attainment in ZIP Code 01863 (North Chelmsford, MA)](educational-attainment-01863.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01863>
+- [Educational Attainment in ZIP Code 01864 (North Reading, MA)](educational-attainment-01864.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01864>
+- [Educational Attainment in ZIP Code 01887 (Wilmington, MA)](educational-attainment-01887.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01887>
+- [Educational Attainment in ZIP Code 01904 (Lynn, MA): 33.1% Hold a Bachelor's](educational-attainment-01904.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01904>
+- [Educational Attainment in ZIP Code 01922 (Byfield, MA)](educational-attainment-01922.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01922>
+- [Educational Attainment in ZIP Code 01940 (Lynnfield, MA)](educational-attainment-01940.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01940>
+- [Educational Attainment in ZIP Code 01944 (Manchester, MA)](educational-attainment-01944.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01944>
+- [Educational Attainment in ZIP Code 01982 (South Hamilton, MA)](educational-attainment-01982.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01982>
+- [Educational Attainment in ZIP Code 01983 (Topsfield, MA)](educational-attainment-01983.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01983>
+- [Educational Attainment in ZIP Code 02021 (Canton, MA): 67.5% Hold a Bachelor's](educational-attainment-02021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02021>
+- [Educational Attainment in ZIP Code 02048 (Mansfield, MA)](educational-attainment-02048.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02048>
+- [Educational Attainment in ZIP Code 02052 (Medfield, MA)](educational-attainment-02052.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02052>
+- [Educational Attainment in ZIP Code 02056 (Norfolk, MA)](educational-attainment-02056.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02056>
+- [Educational Attainment in ZIP Code 02066 (Scituate, MA)](educational-attainment-02066.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02066>
+- [Educational Attainment in ZIP Code 02071 (South Walpole, MA)](educational-attainment-02071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02071>
+- [Educational Attainment in ZIP Code 02093 (Wrentham, MA)](educational-attainment-02093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02093>
+- [Educational Attainment in ZIP Code 02108 (Boston, MA): 78.6% Hold a Bachelor's](educational-attainment-02108.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02108>
+- [Educational Attainment in ZIP Code 02109 (Boston, MA): 85.7% Hold a Bachelor's](educational-attainment-02109.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02109>
+- [Educational Attainment in ZIP Code 02144 (Somerville, MA)](educational-attainment-02144.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02144>
+- [Educational Attainment in ZIP Code 02163 (Boston, MA): 94.1% Hold a Bachelor's](educational-attainment-02163.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02163>
+- [Educational Attainment in ZIP Code 02180 (Stoneham, MA)](educational-attainment-02180.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02180>
+- [Educational Attainment in ZIP Code 02190 (South Weymouth, MA)](educational-attainment-02190.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02190>
+- [Educational Attainment in ZIP Code 02191 (North Weymouth, MA)](educational-attainment-02191.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02191>
+- [Educational Attainment in ZIP Code 02199 (Boston, MA): 93.9% Hold a Bachelor's](educational-attainment-02199.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02199>
+- [Educational Attainment in ZIP Code 02324 (Bridgewater, MA)](educational-attainment-02324.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02324>
+- [Educational Attainment in ZIP Code 02356 (North Easton, MA)](educational-attainment-02356.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02356>
+- [Educational Attainment in ZIP Code 02367 (Plympton, MA)](educational-attainment-02367.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02367>
+- [Educational Attainment in ZIP Code 02370 (Rockland, MA)](educational-attainment-02370.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02370>
+- [Educational Attainment in ZIP Code 02375 (South Easton, MA)](educational-attainment-02375.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02375>
+- [Educational Attainment in ZIP Code 02421 (Lexington, MA)](educational-attainment-02421.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02421>
+- [Educational Attainment in ZIP Code 02445 (Brookline, MA)](educational-attainment-02445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02445>
+- [Educational Attainment in ZIP Code 02451 (Waltham, MA)](educational-attainment-02451.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02451>
+- [Educational Attainment in ZIP Code 02459 (Newton Center, MA)](educational-attainment-02459.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02459>
+- [Educational Attainment in ZIP Code 02465 (West Newton, MA)](educational-attainment-02465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02465>
+- [Educational Attainment in ZIP Code 02468 (Waban, MA): 89.4% Hold a Bachelor's](educational-attainment-02468.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02468>
+- [Educational Attainment in ZIP Code 02482 (Wellesley, MA)](educational-attainment-02482.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02482>
+- [Educational Attainment in ZIP Code 02532 (Buzzards Bay, MA)](educational-attainment-02532.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02532>
+- [Educational Attainment in ZIP Code 02535 (Chilmark, MA)](educational-attainment-02535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02535>
+- [Educational Attainment in ZIP Code 02557 (Oak Bluffs, MA)](educational-attainment-02557.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02557>
+- [Educational Attainment in ZIP Code 02558 (Onset, MA): 20.0% Hold a Bachelor's](educational-attainment-02558.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02558>
+- [Educational Attainment in ZIP Code 02576 (West Wareham, MA)](educational-attainment-02576.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02576>
+- [Educational Attainment in ZIP Code 02601 (Hyannis, MA)](educational-attainment-02601.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02601>
+- [Educational Attainment in ZIP Code 02635 (Cotuit, MA): 50.3% Hold a Bachelor's](educational-attainment-02635.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02635>
+- [Educational Attainment in ZIP Code 02642 (Eastham, MA)](educational-attainment-02642.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02642>
+- [Educational Attainment in ZIP Code 02649 (Mashpee, MA)](educational-attainment-02649.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02649>
+- [Educational Attainment in ZIP Code 02657 (Provincetown, MA)](educational-attainment-02657.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02657>
+- [Educational Attainment in ZIP Code 02659 (South Chatham, MA)](educational-attainment-02659.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02659>
+- [Educational Attainment in ZIP Code 02664 (South Yarmouth, MA)](educational-attainment-02664.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02664>
+- [Educational Attainment in ZIP Code 02667 (Wellfleet, MA)](educational-attainment-02667.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02667>
+- [Educational Attainment in ZIP Code 02675 (Yarmouth Port, MA)](educational-attainment-02675.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02675>
+- [Educational Attainment in ZIP Code 02715 (Dighton, MA)](educational-attainment-02715.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02715>
+- [Educational Attainment in ZIP Code 02717 (East Freetown, MA)](educational-attainment-02717.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02717>
+- [Educational Attainment in ZIP Code 02743 (Acushnet, MA)](educational-attainment-02743.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02743>
+- [Educational Attainment in ZIP Code 02745 (New Bedford, MA)](educational-attainment-02745.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02745>
+- [Educational Attainment in ZIP Code 02747 (North Dartmouth, MA)](educational-attainment-02747.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02747>
+- [Educational Attainment in ZIP Code 02764 (North Dighton, MA)](educational-attainment-02764.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02764>
+- [Educational Attainment in ZIP Code 02770 (Rochester, MA)](educational-attainment-02770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02770>
+- [Educational Attainment in ZIP Code 02777 (Swansea, MA)](educational-attainment-02777.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02777>
+- [Educational Attainment in ZIP Code 02790 (Westport, MA)](educational-attainment-02790.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02790>
+- [Educational Attainment in ZIP Code 03047 (Greenfield, NH)](educational-attainment-03047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03047>
+- [Educational Attainment in ZIP Code 03048 (Greenville, NH)](educational-attainment-03048.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03048>
+- [Educational Attainment in ZIP Code 03057 (Mont Vernon, NH)](educational-attainment-03057.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03057>
+- [Educational Attainment in ZIP Code 03086 (Wilton, NH): 37.6% Hold a Bachelor's](educational-attainment-03086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03086>
+- [Educational Attainment in ZIP Code 03216 (Andover, NH)](educational-attainment-03216.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03216>
+- [Educational Attainment in ZIP Code 03230 (Danbury, NH)](educational-attainment-03230.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03230>
+- [Educational Attainment in ZIP Code 03240 (Grafton, NH)](educational-attainment-03240.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03240>
+- [Educational Attainment in ZIP Code 03243 (Hill, NH): 29.0% Hold a Bachelor's](educational-attainment-03243.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03243>
+- [Educational Attainment in ZIP Code 03268 (Salisbury, NH)](educational-attainment-03268.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03268>
+- [Educational Attainment in ZIP Code 03279 (Warren, NH): 25.0% Hold a Bachelor's](educational-attainment-03279.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03279>
+- [Educational Attainment in ZIP Code 03287 (Wilmot, NH): 58.7% Hold a Bachelor's](educational-attainment-03287.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03287>
+- [Educational Attainment in ZIP Code 03443 (Chesterfield, NH)](educational-attainment-03443.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03443>
+- [Educational Attainment in ZIP Code 03444 (Dublin, NH): 45.6% Hold a Bachelor's](educational-attainment-03444.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03444>
+- [Educational Attainment in ZIP Code 03447 (Fitzwilliam, NH)](educational-attainment-03447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03447>
+- [Educational Attainment in ZIP Code 03448 (Gilsum, NH): 18.7% Hold a Bachelor's](educational-attainment-03448.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03448>
+- [Educational Attainment in ZIP Code 03449 (Hancock, NH)](educational-attainment-03449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03449>
+- [Educational Attainment in ZIP Code 03450 (Harrisville, NH)](educational-attainment-03450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03450>
+- [Educational Attainment in ZIP Code 03451 (Hinsdale, NH)](educational-attainment-03451.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03451>
+- [Educational Attainment in ZIP Code 03455 (Marlborough, NH)](educational-attainment-03455.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03455>
+- [Educational Attainment in ZIP Code 03456 (Marlow, NH): 33.4% Hold a Bachelor's](educational-attainment-03456.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03456>
+- [Educational Attainment in ZIP Code 03465 (Troy, NH): 26.4% Hold a Bachelor's](educational-attainment-03465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03465>
+- [Educational Attainment in ZIP Code 03466 (West Chesterfield, NH)](educational-attainment-03466.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03466>
+- [Educational Attainment in ZIP Code 03467 (Westmoreland, NH)](educational-attainment-03467.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03467>
+- [Educational Attainment in ZIP Code 03470 (Winchester, NH)](educational-attainment-03470.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03470>
+- [Educational Attainment in ZIP Code 03576 (Colebrook, NH)](educational-attainment-03576.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03576>
+- [Educational Attainment in ZIP Code 03580 (Franconia, NH)](educational-attainment-03580.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03580>
+- [Educational Attainment in ZIP Code 03583 (Jefferson, NH)](educational-attainment-03583.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03583>
+- [Educational Attainment in ZIP Code 03586 (Sugar Hill, NH)](educational-attainment-03586.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03586>
+- [Educational Attainment in ZIP Code 03592 (Pittsburg, NH)](educational-attainment-03592.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03592>
+- [Educational Attainment in ZIP Code 03598 (Whitefield, NH)](educational-attainment-03598.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03598>
+- [Educational Attainment in ZIP Code 03605 (Lempster, NH)](educational-attainment-03605.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03605>
+- [Educational Attainment in ZIP Code 03741 (Canaan, NH): 28.8% Hold a Bachelor's](educational-attainment-03741.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03741>
+- [Educational Attainment in ZIP Code 03750 (Etna, NH): 96.8% Hold a Bachelor's](educational-attainment-03750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03750>
+- [Educational Attainment in ZIP Code 03753 (Grantham, NH)](educational-attainment-03753.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03753>
+- [Educational Attainment in ZIP Code 03768 (Lyme, NH): 70.1% Hold a Bachelor's](educational-attainment-03768.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03768>
+- [Educational Attainment in ZIP Code 03785 (Woodsville, NH)](educational-attainment-03785.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03785>
+- [Educational Attainment in ZIP Code 03812 (Bartlett, NH)](educational-attainment-03812.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03812>
+- [Educational Attainment in ZIP Code 03813 (Center Conway, NH)](educational-attainment-03813.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03813>
+- [Educational Attainment in ZIP Code 03819 (Danville, NH)](educational-attainment-03819.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03819>
+- [Educational Attainment in ZIP Code 03827 (East Kingston, NH)](educational-attainment-03827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03827>
+- [Educational Attainment in ZIP Code 03837 (Gilmanton Iron Works, NH)](educational-attainment-03837.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03837>
+- [Educational Attainment in ZIP Code 03839 (Rochester, NH)](educational-attainment-03839.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03839>
+- [Educational Attainment in ZIP Code 03844 (Hampton Falls, NH)](educational-attainment-03844.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03844>
+- [Educational Attainment in ZIP Code 03845 (Intervale, NH)](educational-attainment-03845.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03845>
+- [Educational Attainment in ZIP Code 03853 (Mirror Lake, NH)](educational-attainment-03853.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03853>
+- [Educational Attainment in ZIP Code 03854 (New Castle, NH)](educational-attainment-03854.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03854>
+- [Educational Attainment in ZIP Code 03858 (Newton, NH): 37.9% Hold a Bachelor's](educational-attainment-03858.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03858>
+- [Educational Attainment in ZIP Code 03861 (Lee, NH): 50.6% Hold a Bachelor's](educational-attainment-03861.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03861>
+- [Educational Attainment in ZIP Code 03872 (Sanbornville, NH)](educational-attainment-03872.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03872>
+- [Educational Attainment in ZIP Code 03882 (Effingham, NH)](educational-attainment-03882.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03882>
+- [Educational Attainment in ZIP Code 03884 (Strafford, NH)](educational-attainment-03884.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03884>
+- [Educational Attainment in ZIP Code 03886 (Tamworth, NH)](educational-attainment-03886.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03886>
+- [Educational Attainment in ZIP Code 03887 (Union, NH): 23.3% Hold a Bachelor's](educational-attainment-03887.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03887>
+- [Educational Attainment in ZIP Code 03907 (Ogunquit, ME)](educational-attainment-03907.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03907>
+- [Educational Attainment in ZIP Code 04010 (Brownfield, ME)](educational-attainment-04010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04010>
+- [Educational Attainment in ZIP Code 04011 (Brunswick, ME)](educational-attainment-04011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04011>
+- [Educational Attainment in ZIP Code 04022 (Denmark, ME)](educational-attainment-04022.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04022>
+- [Educational Attainment in ZIP Code 04048 (Limerick, ME)](educational-attainment-04048.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04048>
+- [Educational Attainment in ZIP Code 04049 (Limington, ME)](educational-attainment-04049.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04049>
+- [Educational Attainment in ZIP Code 04055 (Naples, ME): 37.9% Hold a Bachelor's](educational-attainment-04055.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04055>
+- [Educational Attainment in ZIP Code 04076 (Shapleigh, ME)](educational-attainment-04076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04076>
+- [Educational Attainment in ZIP Code 04088 (Waterford, ME)](educational-attainment-04088.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04088>
+- [Educational Attainment in ZIP Code 04216 (Andover, ME)](educational-attainment-04216.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04216>
+- [Educational Attainment in ZIP Code 04220 (Buckfield, ME)](educational-attainment-04220.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04220>
+- [Educational Attainment in ZIP Code 04221 (Canton, ME): 23.7% Hold a Bachelor's](educational-attainment-04221.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04221>
+- [Educational Attainment in ZIP Code 04238 (Hebron, ME): 22.6% Hold a Bachelor's](educational-attainment-04238.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04238>
+- [Educational Attainment in ZIP Code 04239 (Jay, ME): 29.7% Hold a Bachelor's](educational-attainment-04239.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04239>
+- [Educational Attainment in ZIP Code 04256 (Mechanic Falls, ME)](educational-attainment-04256.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04256>
+- [Educational Attainment in ZIP Code 04257 (Mexico, ME): 13.0% Hold a Bachelor's](educational-attainment-04257.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04257>
+- [Educational Attainment in ZIP Code 04258 (Minot, ME): 25.9% Hold a Bachelor's](educational-attainment-04258.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04258>
+- [Educational Attainment in ZIP Code 04259 (Monmouth, ME)](educational-attainment-04259.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04259>
+- [Educational Attainment in ZIP Code 04287 (Bowdoin, ME)](educational-attainment-04287.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04287>
+- [Educational Attainment in ZIP Code 04290 (Peru, ME): 21.7% Hold a Bachelor's](educational-attainment-04290.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04290>
+- [Educational Attainment in ZIP Code 04292 (Sumner, ME): 15.4% Hold a Bachelor's](educational-attainment-04292.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04292>
+- [Educational Attainment in ZIP Code 04346 (Randolph, ME)](educational-attainment-04346.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04346>
+- [Educational Attainment in ZIP Code 04348 (Jefferson, ME)](educational-attainment-04348.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04348>
+- [Educational Attainment in ZIP Code 04350 (Litchfield, ME)](educational-attainment-04350.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04350>
+- [Educational Attainment in ZIP Code 04363 (Windsor, ME)](educational-attainment-04363.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04363>
+- [Educational Attainment in ZIP Code 04418 (Greenbush, ME)](educational-attainment-04418.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04418>
+- [Educational Attainment in ZIP Code 04419 (Carmel, ME): 17.2% Hold a Bachelor's](educational-attainment-04419.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04419>
+- [Educational Attainment in ZIP Code 04422 (Charleston, ME)](educational-attainment-04422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04422>
+- [Educational Attainment in ZIP Code 04441 (Greenville, ME)](educational-attainment-04441.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04441>
+- [Educational Attainment in ZIP Code 04450 (Kenduskeag, ME)](educational-attainment-04450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04450>
+- [Educational Attainment in ZIP Code 04460 (Medway, ME): 4.6% Hold a Bachelor's](educational-attainment-04460.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04460>
+- [Educational Attainment in ZIP Code 04461 (Milford, ME)](educational-attainment-04461.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04461>
+- [Educational Attainment in ZIP Code 04479 (Sangerville, ME)](educational-attainment-04479.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04479>
+- [Educational Attainment in ZIP Code 04493 (West Enfield, ME)](educational-attainment-04493.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04493>
+- [Educational Attainment in ZIP Code 04543 (Damariscotta, ME)](educational-attainment-04543.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04543>
+- [Educational Attainment in ZIP Code 04544 (East Boothbay, ME)](educational-attainment-04544.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04544>
+- [Educational Attainment in ZIP Code 04548 (Georgetown, ME)](educational-attainment-04548.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04548>
+- [Educational Attainment in ZIP Code 04551 (Bremen, ME): 54.2% Hold a Bachelor's](educational-attainment-04551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04551>
+- [Educational Attainment in ZIP Code 04553 (Newcastle, ME)](educational-attainment-04553.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04553>
+- [Educational Attainment in ZIP Code 04574 (Washington, ME)](educational-attainment-04574.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04574>
+- [Educational Attainment in ZIP Code 04606 (Addison, ME)](educational-attainment-04606.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04606>
+- [Educational Attainment in ZIP Code 04614 (Blue Hill, ME)](educational-attainment-04614.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04614>
+- [Educational Attainment in ZIP Code 04616 (Brooklin, ME)](educational-attainment-04616.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04616>
+- [Educational Attainment in ZIP Code 04623 (Columbia Falls, ME)](educational-attainment-04623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04623>
+- [Educational Attainment in ZIP Code 04630 (East Machias, ME)](educational-attainment-04630.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04630>
+- [Educational Attainment in ZIP Code 04640 (Hancock, ME)](educational-attainment-04640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04640>
+- [Educational Attainment in ZIP Code 04643 (Harrington, ME)](educational-attainment-04643.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04643>
+- [Educational Attainment in ZIP Code 04649 (Jonesport, ME)](educational-attainment-04649.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04649>
+- [Educational Attainment in ZIP Code 04652 (Lubec, ME): 32.4% Hold a Bachelor's](educational-attainment-04652.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04652>
+- [Educational Attainment in ZIP Code 04660 (Mount Desert, ME)](educational-attainment-04660.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04660>
+- [Educational Attainment in ZIP Code 04666 (Pembroke, ME)](educational-attainment-04666.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04666>
+- [Educational Attainment in ZIP Code 04680 (Steuben, ME)](educational-attainment-04680.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04680>
+- [Educational Attainment in ZIP Code 04681 (Stonington, ME)](educational-attainment-04681.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04681>
+- [Educational Attainment in ZIP Code 04684 (Surry, ME): 38.1% Hold a Bachelor's](educational-attainment-04684.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04684>
+- [Educational Attainment in ZIP Code 04734 (Blaine, ME): 22.1% Hold a Bachelor's](educational-attainment-04734.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04734>
+- [Educational Attainment in ZIP Code 04745 (Frenchville, ME)](educational-attainment-04745.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04745>
+- [Educational Attainment in ZIP Code 04772 (Saint Agatha, ME)](educational-attainment-04772.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04772>
+- [Educational Attainment in ZIP Code 04776 (Sherman, ME)](educational-attainment-04776.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04776>
+- [Educational Attainment in ZIP Code 04785 (Van Buren, ME)](educational-attainment-04785.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04785>
+- [Educational Attainment in ZIP Code 04786 (Washburn, ME)](educational-attainment-04786.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04786>
+- [Educational Attainment in ZIP Code 04847 (Hope, ME): 47.4% Hold a Bachelor's](educational-attainment-04847.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04847>
+- [Educational Attainment in ZIP Code 04848 (Islesboro, ME)](educational-attainment-04848.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04848>
+- [Educational Attainment in ZIP Code 04860 (Tenants Harbor, ME)](educational-attainment-04860.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04860>
+- [Educational Attainment in ZIP Code 04862 (Union, ME): 34.3% Hold a Bachelor's](educational-attainment-04862.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04862>
+- [Educational Attainment in ZIP Code 04910 (Albion, ME): 23.4% Hold a Bachelor's](educational-attainment-04910.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04910>
+- [Educational Attainment in ZIP Code 04917 (Belgrade, ME)](educational-attainment-04917.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04917>
+- [Educational Attainment in ZIP Code 04924 (Canaan, ME): 24.1% Hold a Bachelor's](educational-attainment-04924.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04924>
+- [Educational Attainment in ZIP Code 04932 (Dixmont, ME)](educational-attainment-04932.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04932>
+- [Educational Attainment in ZIP Code 04941 (Freedom, ME)](educational-attainment-04941.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04941>
+- [Educational Attainment in ZIP Code 04945 (Jackman, ME)](educational-attainment-04945.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04945>
+- [Educational Attainment in ZIP Code 04947 (Kingfield, ME)](educational-attainment-04947.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04947>
+- [Educational Attainment in ZIP Code 04949 (Liberty, ME)](educational-attainment-04949.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04949>
+- [Educational Attainment in ZIP Code 04952 (Morrill, ME)](educational-attainment-04952.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04952>
+- [Educational Attainment in ZIP Code 04953 (Newport, ME)](educational-attainment-04953.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04953>
+- [Educational Attainment in ZIP Code 04958 (North Anson, ME)](educational-attainment-04958.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04958>
+- [Educational Attainment in ZIP Code 04970 (Rangeley, ME)](educational-attainment-04970.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04970>
+- [Educational Attainment in ZIP Code 04971 (Saint Albans, ME)](educational-attainment-04971.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04971>
+- [Educational Attainment in ZIP Code 04981 (Stockton Springs, ME)](educational-attainment-04981.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04981>
+- [Educational Attainment in ZIP Code 04986 (Thorndike, ME)](educational-attainment-04986.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04986>
+- [Educational Attainment in ZIP Code 05037 (Brownsville, VT)](educational-attainment-05037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05037>
+- [Educational Attainment in ZIP Code 05038 (Chelsea, VT)](educational-attainment-05038.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05038>
+- [Educational Attainment in ZIP Code 05051 (Newbury, VT)](educational-attainment-05051.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05051>
+- [Educational Attainment in ZIP Code 05072 (Strafford, VT)](educational-attainment-05072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05072>
+- [Educational Attainment in ZIP Code 05077 (Tunbridge, VT)](educational-attainment-05077.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05077>
+- [Educational Attainment in ZIP Code 05146 (Grafton, VT)](educational-attainment-05146.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05146>
+- [Educational Attainment in ZIP Code 05148 (Londonderry, VT)](educational-attainment-05148.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05148>
+- [Educational Attainment in ZIP Code 05151 (Perkinsville, VT)](educational-attainment-05151.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05151>
+- [Educational Attainment in ZIP Code 05153 (Proctorsville, VT)](educational-attainment-05153.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05153>
+- [Educational Attainment in ZIP Code 05161 (Weston, VT): 67.3% Hold a Bachelor's](educational-attainment-05161.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05161>
+- [Educational Attainment in ZIP Code 05340 (Bondville, VT)](educational-attainment-05340.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05340>
+- [Educational Attainment in ZIP Code 05343 (Jamaica, VT)](educational-attainment-05343.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05343>
+- [Educational Attainment in ZIP Code 05353 (Townshend, VT)](educational-attainment-05353.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05353>
+- [Educational Attainment in ZIP Code 05486 (South Hero, VT)](educational-attainment-05486.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05486>
+- [Educational Attainment in ZIP Code 05491 (Vergennes, VT)](educational-attainment-05491.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05491>
+- [Educational Attainment in ZIP Code 05494 (Westford, VT)](educational-attainment-05494.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05494>
+- [Educational Attainment in ZIP Code 05737 (Chittenden, VT)](educational-attainment-05737.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05737>
+- [Educational Attainment in ZIP Code 05738 (Cuttingsville, VT)](educational-attainment-05738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05738>
+- [Educational Attainment in ZIP Code 05739 (Danby, VT): 34.8% Hold a Bachelor's](educational-attainment-05739.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05739>
+- [Educational Attainment in ZIP Code 05742 (East Wallingford, VT)](educational-attainment-05742.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05742>
+- [Educational Attainment in ZIP Code 05760 (Orwell, VT): 22.6% Hold a Bachelor's](educational-attainment-05760.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05760>
+- [Educational Attainment in ZIP Code 05826 (Craftsbury, VT)](educational-attainment-05826.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05826>
+- [Educational Attainment in ZIP Code 05836 (East Hardwick, VT)](educational-attainment-05836.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05836>
+- [Educational Attainment in ZIP Code 05845 (Irasburg, VT)](educational-attainment-05845.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05845>
+- [Educational Attainment in ZIP Code 05853 (Morgan, VT): 35.2% Hold a Bachelor's](educational-attainment-05853.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05853>
+- [Educational Attainment in ZIP Code 05857 (Newport Center, VT)](educational-attainment-05857.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05857>
+- [Educational Attainment in ZIP Code 05872 (West Charleston, VT)](educational-attainment-05872.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05872>
+- [Educational Attainment in ZIP Code 05873 (West Danville, VT)](educational-attainment-05873.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05873>
+- [Educational Attainment in ZIP Code 06035 (Granby, CT): 57.9% Hold a Bachelor's](educational-attainment-06035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06035>
+- [Educational Attainment in ZIP Code 06043 (Bolton, CT): 51.3% Hold a Bachelor's](educational-attainment-06043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06043>
+- [Educational Attainment in ZIP Code 06069 (Sharon, CT): 58.1% Hold a Bachelor's](educational-attainment-06069.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06069>
+- [Educational Attainment in ZIP Code 06070 (Simsbury, CT)](educational-attainment-06070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06070>
+- [Educational Attainment in ZIP Code 06078 (Suffield, CT)](educational-attainment-06078.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06078>
+- [Educational Attainment in ZIP Code 06080 (Suffield, CT)](educational-attainment-06080.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06080>
+- [Educational Attainment in ZIP Code 06085 (Unionville, CT)](educational-attainment-06085.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06085>
+- [Educational Attainment in ZIP Code 06090 (West Granby, CT)](educational-attainment-06090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06090>
+- [Educational Attainment in ZIP Code 06096 (Windsor Locks, CT)](educational-attainment-06096.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06096>
+- [Educational Attainment in ZIP Code 06098 (Winsted, CT)](educational-attainment-06098.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06098>
+- [Educational Attainment in ZIP Code 06111 (Newington, CT)](educational-attainment-06111.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06111>
+- [Educational Attainment in ZIP Code 06234 (Brooklyn, CT)](educational-attainment-06234.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06234>
+- [Educational Attainment in ZIP Code 06237 (Columbia, CT)](educational-attainment-06237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06237>
+- [Educational Attainment in ZIP Code 06241 (Dayville, CT)](educational-attainment-06241.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06241>
+- [Educational Attainment in ZIP Code 06247 (Hampton, CT)](educational-attainment-06247.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06247>
+- [Educational Attainment in ZIP Code 06249 (Lebanon, CT)](educational-attainment-06249.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06249>
+- [Educational Attainment in ZIP Code 06254 (North Franklin, CT)](educational-attainment-06254.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06254>
+- [Educational Attainment in ZIP Code 06256 (North Windham, CT)](educational-attainment-06256.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06256>
+- [Educational Attainment in ZIP Code 06259 (Pomfret Center, CT)](educational-attainment-06259.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06259>
+- [Educational Attainment in ZIP Code 06280 (Windham, CT)](educational-attainment-06280.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06280>
+- [Educational Attainment in ZIP Code 06281 (Woodstock, CT)](educational-attainment-06281.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06281>
+- [Educational Attainment in ZIP Code 06282 (Woodstock Valley, CT)](educational-attainment-06282.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06282>
+- [Educational Attainment in ZIP Code 06330 (Baltic, CT): 22.6% Hold a Bachelor's](educational-attainment-06330.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06330>
+- [Educational Attainment in ZIP Code 06333 (East Lyme, CT)](educational-attainment-06333.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06333>
+- [Educational Attainment in ZIP Code 06335 (Gales Ferry, CT)](educational-attainment-06335.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06335>
+- [Educational Attainment in ZIP Code 06365 (Preston, CT)](educational-attainment-06365.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06365>
+- [Educational Attainment in ZIP Code 06370 (Oakdale, CT)](educational-attainment-06370.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06370>
+- [Educational Attainment in ZIP Code 06375 (Quaker Hill, CT)](educational-attainment-06375.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06375>
+- [Educational Attainment in ZIP Code 06377 (Sterling, CT)](educational-attainment-06377.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06377>
+- [Educational Attainment in ZIP Code 06415 (Colchester, CT)](educational-attainment-06415.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06415>
+- [Educational Attainment in ZIP Code 06441 (Higganum, CT)](educational-attainment-06441.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06441>
+- [Educational Attainment in ZIP Code 06469 (Moodus, CT): 33.3% Hold a Bachelor's](educational-attainment-06469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06469>
+- [Educational Attainment in ZIP Code 06472 (Northford, CT)](educational-attainment-06472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06472>
+- [Educational Attainment in ZIP Code 06478 (Oxford, CT): 46.3% Hold a Bachelor's](educational-attainment-06478.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06478>
+- [Educational Attainment in ZIP Code 06482 (Sandy Hook, CT)](educational-attainment-06482.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06482>
+- [Educational Attainment in ZIP Code 06498 (Westbrook, CT)](educational-attainment-06498.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06498>
+- [Educational Attainment in ZIP Code 06517 (Hamden, CT): 55.1% Hold a Bachelor's](educational-attainment-06517.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06517>
+- [Educational Attainment in ZIP Code 06524 (Bethany, CT)](educational-attainment-06524.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06524>
+- [Educational Attainment in ZIP Code 06608 (Bridgeport, CT)](educational-attainment-06608.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06608>
+- [Educational Attainment in ZIP Code 06702 (Waterbury, CT)](educational-attainment-06702.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06702>
+- [Educational Attainment in ZIP Code 06750 (Bantam, CT): 33.2% Hold a Bachelor's](educational-attainment-06750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06750>
+- [Educational Attainment in ZIP Code 06751 (Bethlehem, CT)](educational-attainment-06751.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06751>
+- [Educational Attainment in ZIP Code 06755 (Gaylordsville, CT)](educational-attainment-06755.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06755>
+- [Educational Attainment in ZIP Code 06762 (Middlebury, CT)](educational-attainment-06762.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06762>
+- [Educational Attainment in ZIP Code 06763 (Morris, CT): 41.5% Hold a Bachelor's](educational-attainment-06763.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06763>
+- [Educational Attainment in ZIP Code 06783 (Roxbury, CT)](educational-attainment-06783.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06783>
+- [Educational Attainment in ZIP Code 06786 (Terryville, CT)](educational-attainment-06786.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06786>
+- [Educational Attainment in ZIP Code 06807 (Cos Cob, CT)](educational-attainment-06807.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06807>
+- [Educational Attainment in ZIP Code 06870 (Old Greenwich, CT)](educational-attainment-06870.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06870>
+- [Educational Attainment in ZIP Code 06877 (Ridgefield, CT)](educational-attainment-06877.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06877>
+- [Educational Attainment in ZIP Code 06883 (Weston, CT): 83.7% Hold a Bachelor's](educational-attainment-06883.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06883>
+- [Educational Attainment in ZIP Code 07001 (Avenel, NJ): 31.8% Hold a Bachelor's](educational-attainment-07001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07001>
+- [Educational Attainment in ZIP Code 07006 (Caldwell, NJ)](educational-attainment-07006.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07006>
+- [Educational Attainment in ZIP Code 07021 (Essex Fells, NJ)](educational-attainment-07021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07021>
+- [Educational Attainment in ZIP Code 07034 (Lake Hiawatha, NJ)](educational-attainment-07034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07034>
+- [Educational Attainment in ZIP Code 07039 (Livingston, NJ)](educational-attainment-07039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07039>
+- [Educational Attainment in ZIP Code 07041 (Millburn, NJ)](educational-attainment-07041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07041>
+- [Educational Attainment in ZIP Code 07042 (Montclair, NJ)](educational-attainment-07042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07042>
+- [Educational Attainment in ZIP Code 07046 (Mountain Lakes, NJ)](educational-attainment-07046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07046>
+- [Educational Attainment in ZIP Code 07054 (Parsippany, NJ)](educational-attainment-07054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07054>
+- [Educational Attainment in ZIP Code 07062 (Plainfield, NJ)](educational-attainment-07062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07062>
+- [Educational Attainment in ZIP Code 07074 (Moonachie, NJ)](educational-attainment-07074.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07074>
+- [Educational Attainment in ZIP Code 07077 (Sewaren, NJ)](educational-attainment-07077.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07077>
+- [Educational Attainment in ZIP Code 07079 (South Orange, NJ)](educational-attainment-07079.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07079>
+- [Educational Attainment in ZIP Code 07080 (South Plainfield, NJ)](educational-attainment-07080.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07080>
+- [Educational Attainment in ZIP Code 07081 (Springfield, NJ)](educational-attainment-07081.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07081>
+- [Educational Attainment in ZIP Code 07082 (Towaco, NJ): 73.0% Hold a Bachelor's](educational-attainment-07082.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07082>
+- [Educational Attainment in ZIP Code 07088 (Vauxhall, NJ)](educational-attainment-07088.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07088>
+- [Educational Attainment in ZIP Code 07090 (Westfield, NJ)](educational-attainment-07090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07090>
+- [Educational Attainment in ZIP Code 07092 (Mountainside, NJ)](educational-attainment-07092.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07092>
+- [Educational Attainment in ZIP Code 07094 (Secaucus, NJ)](educational-attainment-07094.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07094>
+- [Educational Attainment in ZIP Code 07095 (Woodbridge, NJ)](educational-attainment-07095.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07095>
+- [Educational Attainment in ZIP Code 07110 (Nutley, NJ): 52.5% Hold a Bachelor's](educational-attainment-07110.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07110>
+- [Educational Attainment in ZIP Code 07201 (Elizabeth, NJ)](educational-attainment-07201.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07201>
+- [Educational Attainment in ZIP Code 07206 (Elizabethport, NJ)](educational-attainment-07206.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07206>
+- [Educational Attainment in ZIP Code 07405 (Butler, NJ): 55.2% Hold a Bachelor's](educational-attainment-07405.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07405>
+- [Educational Attainment in ZIP Code 07407 (Elmwood Park, NJ)](educational-attainment-07407.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07407>
+- [Educational Attainment in ZIP Code 07416 (Franklin, NJ)](educational-attainment-07416.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07416>
+- [Educational Attainment in ZIP Code 07419 (Hamburg, NJ)](educational-attainment-07419.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07419>
+- [Educational Attainment in ZIP Code 07422 (Highland Lakes, NJ)](educational-attainment-07422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07422>
+- [Educational Attainment in ZIP Code 07430 (Mahwah, NJ): 60.3% Hold a Bachelor's](educational-attainment-07430.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07430>
+- [Educational Attainment in ZIP Code 07435 (Newfoundland, NJ)](educational-attainment-07435.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07435>
+- [Educational Attainment in ZIP Code 07436 (Oakland, NJ)](educational-attainment-07436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07436>
+- [Educational Attainment in ZIP Code 07444 (Pompton Plains, NJ)](educational-attainment-07444.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07444>
+- [Educational Attainment in ZIP Code 07456 (Ringwood, NJ)](educational-attainment-07456.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07456>
+- [Educational Attainment in ZIP Code 07460 (Stockholm, NJ)](educational-attainment-07460.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07460>
+- [Educational Attainment in ZIP Code 07462 (Vernon, NJ): 32.7% Hold a Bachelor's](educational-attainment-07462.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07462>
+- [Educational Attainment in ZIP Code 07463 (Waldwick, NJ)](educational-attainment-07463.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07463>
+- [Educational Attainment in ZIP Code 07503 (Paterson, NJ)](educational-attainment-07503.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07503>
+- [Educational Attainment in ZIP Code 07504 (Paterson, NJ)](educational-attainment-07504.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07504>
+- [Educational Attainment in ZIP Code 07506 (Hawthorne, NJ)](educational-attainment-07506.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07506>
+- [Educational Attainment in ZIP Code 07508 (Haledon, NJ)](educational-attainment-07508.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07508>
+- [Educational Attainment in ZIP Code 07522 (Paterson, NJ)](educational-attainment-07522.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07522>
+- [Educational Attainment in ZIP Code 07524 (Paterson, NJ)](educational-attainment-07524.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07524>
+- [Educational Attainment in ZIP Code 07604 (Hasbrouck Heights, NJ)](educational-attainment-07604.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07604>
+- [Educational Attainment in ZIP Code 07624 (Closter, NJ)](educational-attainment-07624.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07624>
+- [Educational Attainment in ZIP Code 07627 (Demarest, NJ)](educational-attainment-07627.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07627>
+- [Educational Attainment in ZIP Code 07640 (Harrington Park, NJ)](educational-attainment-07640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07640>
+- [Educational Attainment in ZIP Code 07641 (Haworth, NJ)](educational-attainment-07641.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07641>
+- [Educational Attainment in ZIP Code 07643 (Little Ferry, NJ)](educational-attainment-07643.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07643>
+- [Educational Attainment in ZIP Code 07644 (Lodi, NJ): 29.6% Hold a Bachelor's](educational-attainment-07644.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07644>
+- [Educational Attainment in ZIP Code 07647 (Northvale, NJ)](educational-attainment-07647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07647>
+- [Educational Attainment in ZIP Code 07660 (Ridgefield Park, NJ)](educational-attainment-07660.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07660>
+- [Educational Attainment in ZIP Code 07661 (River Edge, NJ)](educational-attainment-07661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07661>
+- [Educational Attainment in ZIP Code 07670 (Tenafly, NJ)](educational-attainment-07670.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07670>
+- [Educational Attainment in ZIP Code 07704 (Fair Haven, NJ)](educational-attainment-07704.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07704>
+- [Educational Attainment in ZIP Code 07717 (Avon By The Sea, NJ)](educational-attainment-07717.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07717>
+- [Educational Attainment in ZIP Code 07718 (Belford, NJ)](educational-attainment-07718.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07718>
+- [Educational Attainment in ZIP Code 07719 (Belmar, NJ): 52.8% Hold a Bachelor's](educational-attainment-07719.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07719>
+- [Educational Attainment in ZIP Code 07721 (Cliffwood, NJ)](educational-attainment-07721.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07721>
+- [Educational Attainment in ZIP Code 07722 (Colts Neck, NJ)](educational-attainment-07722.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07722>
+- [Educational Attainment in ZIP Code 07724 (Eatontown, NJ)](educational-attainment-07724.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07724>
+- [Educational Attainment in ZIP Code 07738 (Lincroft, NJ)](educational-attainment-07738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07738>
+- [Educational Attainment in ZIP Code 07739 (Little Silver, NJ)](educational-attainment-07739.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07739>
+- [Educational Attainment in ZIP Code 07746 (Marlboro, NJ)](educational-attainment-07746.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07746>
+- [Educational Attainment in ZIP Code 07750 (Monmouth Beach, NJ)](educational-attainment-07750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07750>
+- [Educational Attainment in ZIP Code 07751 (Morganville, NJ)](educational-attainment-07751.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07751>
+- [Educational Attainment in ZIP Code 07757 (Oceanport, NJ)](educational-attainment-07757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07757>
+- [Educational Attainment in ZIP Code 07760 (Rumson, NJ): 77.3% Hold a Bachelor's](educational-attainment-07760.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07760>
+- [Educational Attainment in ZIP Code 07821 (Andover, NJ)](educational-attainment-07821.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07821>
+- [Educational Attainment in ZIP Code 07823 (Belvidere, NJ)](educational-attainment-07823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07823>
+- [Educational Attainment in ZIP Code 07825 (Blairstown, NJ)](educational-attainment-07825.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07825>
+- [Educational Attainment in ZIP Code 07826 (Branchville, NJ)](educational-attainment-07826.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07826>
+- [Educational Attainment in ZIP Code 07828 (Budd Lake, NJ)](educational-attainment-07828.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07828>
+- [Educational Attainment in ZIP Code 07834 (Denville, NJ)](educational-attainment-07834.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07834>
+- [Educational Attainment in ZIP Code 07840 (Hackettstown, NJ)](educational-attainment-07840.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07840>
+- [Educational Attainment in ZIP Code 07843 (Hopatcong, NJ)](educational-attainment-07843.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07843>
+- [Educational Attainment in ZIP Code 07853 (Long Valley, NJ)](educational-attainment-07853.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07853>
+- [Educational Attainment in ZIP Code 07857 (Netcong, NJ)](educational-attainment-07857.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07857>
+- [Educational Attainment in ZIP Code 07866 (Rockaway, NJ)](educational-attainment-07866.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07866>
+- [Educational Attainment in ZIP Code 07869 (Randolph, NJ)](educational-attainment-07869.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07869>
+- [Educational Attainment in ZIP Code 07874 (Stanhope, NJ)](educational-attainment-07874.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07874>
+- [Educational Attainment in ZIP Code 07924 (Bernardsville, NJ)](educational-attainment-07924.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07924>
+- [Educational Attainment in ZIP Code 07930 (Chester, NJ)](educational-attainment-07930.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07930>
+- [Educational Attainment in ZIP Code 07940 (Madison, NJ)](educational-attainment-07940.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07940>
+- [Educational Attainment in ZIP Code 07945 (Mendham, NJ)](educational-attainment-07945.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07945>
+- [Educational Attainment in ZIP Code 07950 (Morris Plains, NJ)](educational-attainment-07950.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07950>
+- [Educational Attainment in ZIP Code 07981 (Whippany, NJ)](educational-attainment-07981.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07981>
+- [Educational Attainment in ZIP Code 08001 (Alloway, NJ)](educational-attainment-08001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08001>
+- [Educational Attainment in ZIP Code 08003 (Cherry Hill, NJ)](educational-attainment-08003.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08003>
+- [Educational Attainment in ZIP Code 08019 (Chatsworth, NJ)](educational-attainment-08019.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08019>
+- [Educational Attainment in ZIP Code 08020 (Clarksboro, NJ)](educational-attainment-08020.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08020>
+- [Educational Attainment in ZIP Code 08026 (Gibbsboro, NJ)](educational-attainment-08026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08026>
+- [Educational Attainment in ZIP Code 08027 (Gibbstown, NJ)](educational-attainment-08027.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08027>
+- [Educational Attainment in ZIP Code 08030 (Gloucester City, NJ)](educational-attainment-08030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08030>
+- [Educational Attainment in ZIP Code 08034 (Cherry Hill, NJ)](educational-attainment-08034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08034>
+- [Educational Attainment in ZIP Code 08035 (Haddon Heights, NJ)](educational-attainment-08035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08035>
+- [Educational Attainment in ZIP Code 08041 (Jobstown, NJ)](educational-attainment-08041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08041>
+- [Educational Attainment in ZIP Code 08046 (Willingboro, NJ)](educational-attainment-08046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08046>
+- [Educational Attainment in ZIP Code 08048 (Lumberton, NJ)](educational-attainment-08048.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08048>
+- [Educational Attainment in ZIP Code 08050 (Manahawkin, NJ)](educational-attainment-08050.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08050>
+- [Educational Attainment in ZIP Code 08060 (Mount Holly, NJ)](educational-attainment-08060.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08060>
+- [Educational Attainment in ZIP Code 08061 (Mount Royal, NJ)](educational-attainment-08061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08061>
+- [Educational Attainment in ZIP Code 08062 (Mullica Hill, NJ)](educational-attainment-08062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08062>
+- [Educational Attainment in ZIP Code 08070 (Pennsville, NJ)](educational-attainment-08070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08070>
+- [Educational Attainment in ZIP Code 08071 (Pitman, NJ): 46.0% Hold a Bachelor's](educational-attainment-08071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08071>
+- [Educational Attainment in ZIP Code 08077 (Riverton, NJ)](educational-attainment-08077.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08077>
+- [Educational Attainment in ZIP Code 08079 (Salem, NJ): 20.6% Hold a Bachelor's](educational-attainment-08079.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08079>
+- [Educational Attainment in ZIP Code 08085 (Swedesboro, NJ)](educational-attainment-08085.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08085>
+- [Educational Attainment in ZIP Code 08086 (Thorofare, NJ)](educational-attainment-08086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08086>
+- [Educational Attainment in ZIP Code 08091 (West Berlin, NJ)](educational-attainment-08091.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08091>
+- [Educational Attainment in ZIP Code 08093 (Westville, NJ)](educational-attainment-08093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08093>
+- [Educational Attainment in ZIP Code 08104 (Camden, NJ): 9.5% Hold a Bachelor's](educational-attainment-08104.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08104>
+- [Educational Attainment in ZIP Code 08108 (Collingswood, NJ)](educational-attainment-08108.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08108>
+- [Educational Attainment in ZIP Code 08110 (Pennsauken, NJ)](educational-attainment-08110.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08110>
+- [Educational Attainment in ZIP Code 08201 (Absecon, NJ)](educational-attainment-08201.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08201>
+- [Educational Attainment in ZIP Code 08203 (Brigantine, NJ)](educational-attainment-08203.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08203>
+- [Educational Attainment in ZIP Code 08223 (Marmora, NJ)](educational-attainment-08223.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08223>
+- [Educational Attainment in ZIP Code 08232 (Pleasantville, NJ)](educational-attainment-08232.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08232>
+- [Educational Attainment in ZIP Code 08242 (Rio Grande, NJ)](educational-attainment-08242.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08242>
+- [Educational Attainment in ZIP Code 08320 (Fairton, NJ): 3.0% Hold a Bachelor's](educational-attainment-08320.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08320>
+- [Educational Attainment in ZIP Code 08322 (Franklinville, NJ)](educational-attainment-08322.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08322>
+- [Educational Attainment in ZIP Code 08327 (Leesburg, NJ)](educational-attainment-08327.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08327>
+- [Educational Attainment in ZIP Code 08328 (Malaga, NJ): 12.0% Hold a Bachelor's](educational-attainment-08328.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08328>
+- [Educational Attainment in ZIP Code 08340 (Milmay, NJ): 30.6% Hold a Bachelor's](educational-attainment-08340.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08340>
+- [Educational Attainment in ZIP Code 08341 (Minotola, NJ)](educational-attainment-08341.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08341>
+- [Educational Attainment in ZIP Code 08344 (Newfield, NJ)](educational-attainment-08344.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08344>
+- [Educational Attainment in ZIP Code 08345 (Newport, NJ)](educational-attainment-08345.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08345>
+- [Educational Attainment in ZIP Code 08361 (Vineland, NJ)](educational-attainment-08361.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08361>
+- [Educational Attainment in ZIP Code 08402 (Margate City, NJ)](educational-attainment-08402.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08402>
+- [Educational Attainment in ZIP Code 08403 (Longport, NJ)](educational-attainment-08403.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08403>
+- [Educational Attainment in ZIP Code 08501 (Allentown, NJ)](educational-attainment-08501.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08501>
+- [Educational Attainment in ZIP Code 08502 (Belle Mead, NJ)](educational-attainment-08502.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08502>
+- [Educational Attainment in ZIP Code 08512 (Cranbury, NJ)](educational-attainment-08512.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08512>
+- [Educational Attainment in ZIP Code 08525 (Hopewell, NJ)](educational-attainment-08525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08525>
+- [Educational Attainment in ZIP Code 08530 (Lambertville, NJ)](educational-attainment-08530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08530>
+- [Educational Attainment in ZIP Code 08550 (Princeton Junction, NJ)](educational-attainment-08550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08550>
+- [Educational Attainment in ZIP Code 08551 (Ringoes, NJ)](educational-attainment-08551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08551>
+- [Educational Attainment in ZIP Code 08553 (Rocky Hill, NJ)](educational-attainment-08553.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08553>
+- [Educational Attainment in ZIP Code 08554 (Roebling, NJ)](educational-attainment-08554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08554>
+- [Educational Attainment in ZIP Code 08555 (Roosevelt, NJ)](educational-attainment-08555.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08555>
+- [Educational Attainment in ZIP Code 08558 (Skillman, NJ)](educational-attainment-08558.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08558>
+- [Educational Attainment in ZIP Code 08562 (Wrightstown, NJ)](educational-attainment-08562.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08562>
+- [Educational Attainment in ZIP Code 08609 (Trenton, NJ): 8.2% Hold a Bachelor's](educational-attainment-08609.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08609>
+- [Educational Attainment in ZIP Code 08641 (Joint Base Mdl, NJ)](educational-attainment-08641.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08641>
+- [Educational Attainment in ZIP Code 08720 (Allenwood, NJ)](educational-attainment-08720.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08720>
+- [Educational Attainment in ZIP Code 08721 (Bayville, NJ)](educational-attainment-08721.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08721>
+- [Educational Attainment in ZIP Code 08730 (Brielle, NJ)](educational-attainment-08730.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08730>
+- [Educational Attainment in ZIP Code 08752 (Seaside Park, NJ)](educational-attainment-08752.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08752>
+- [Educational Attainment in ZIP Code 08758 (Waretown, NJ)](educational-attainment-08758.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08758>
+- [Educational Attainment in ZIP Code 08804 (Bloomsbury, NJ)](educational-attainment-08804.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08804>
+- [Educational Attainment in ZIP Code 08812 (Dunellen, NJ)](educational-attainment-08812.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08812>
+- [Educational Attainment in ZIP Code 08823 (Franklin Park, NJ)](educational-attainment-08823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08823>
+- [Educational Attainment in ZIP Code 08827 (Hampton, NJ)](educational-attainment-08827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08827>
+- [Educational Attainment in ZIP Code 08833 (Lebanon, NJ)](educational-attainment-08833.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08833>
+- [Educational Attainment in ZIP Code 08835 (Manville, NJ)](educational-attainment-08835.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08835>
+- [Educational Attainment in ZIP Code 08837 (Edison, NJ): 52.0% Hold a Bachelor's](educational-attainment-08837.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08837>
+- [Educational Attainment in ZIP Code 08846 (Middlesex, NJ)](educational-attainment-08846.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08846>
+- [Educational Attainment in ZIP Code 08852 (Monmouth Junction, NJ)](educational-attainment-08852.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08852>
+- [Educational Attainment in ZIP Code 08859 (Parlin, NJ): 37.6% Hold a Bachelor's](educational-attainment-08859.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08859>
+- [Educational Attainment in ZIP Code 08863 (Fords, NJ): 42.0% Hold a Bachelor's](educational-attainment-08863.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08863>
+- [Educational Attainment in ZIP Code 08865 (Phillipsburg, NJ)](educational-attainment-08865.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08865>
+- [Educational Attainment in ZIP Code 08867 (Pittstown, NJ)](educational-attainment-08867.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08867>
+- [Educational Attainment in ZIP Code 08869 (Raritan, NJ)](educational-attainment-08869.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08869>
+- [Educational Attainment in ZIP Code 08876 (Somerville, NJ)](educational-attainment-08876.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08876>
+- [Educational Attainment in ZIP Code 08904 (Highland Park, NJ)](educational-attainment-08904.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08904>
+- [Educational Attainment in ZIP Code 10001 (New York, NY)](educational-attainment-10001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10001>
+- [Educational Attainment in ZIP Code 10007 (New York, NY)](educational-attainment-10007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10007>
+- [Educational Attainment in ZIP Code 10010 (New York, NY)](educational-attainment-10010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10010>
+- [Educational Attainment in ZIP Code 10012 (New York, NY)](educational-attainment-10012.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10012>
+- [Educational Attainment in ZIP Code 10014 (New York, NY)](educational-attainment-10014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10014>
+- [Educational Attainment in ZIP Code 10021 (New York, NY)](educational-attainment-10021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10021>
+- [Educational Attainment in ZIP Code 10028 (New York, NY)](educational-attainment-10028.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10028>
+- [Educational Attainment in ZIP Code 10035 (New York, NY)](educational-attainment-10035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10035>
+- [Educational Attainment in ZIP Code 10036 (New York, NY)](educational-attainment-10036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10036>
+- [Educational Attainment in ZIP Code 10280 (New York, NY)](educational-attainment-10280.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10280>
+- [Educational Attainment in ZIP Code 10301 (Staten Island, NY)](educational-attainment-10301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10301>
+- [Educational Attainment in ZIP Code 10303 (Staten Island, NY)](educational-attainment-10303.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10303>
+- [Educational Attainment in ZIP Code 10310 (Staten Island, NY)](educational-attainment-10310.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10310>
+- [Educational Attainment in ZIP Code 10454 (Bronx, NY): 14.1% Hold a Bachelor's](educational-attainment-10454.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10454>
+- [Educational Attainment in ZIP Code 10461 (Bronx, NY): 27.6% Hold a Bachelor's](educational-attainment-10461.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10461>
+- [Educational Attainment in ZIP Code 10465 (Bronx, NY): 31.2% Hold a Bachelor's](educational-attainment-10465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10465>
+- [Educational Attainment in ZIP Code 10470 (Bronx, NY): 40.4% Hold a Bachelor's](educational-attainment-10470.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10470>
+- [Educational Attainment in ZIP Code 10502 (Ardsley, NY)](educational-attainment-10502.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10502>
+- [Educational Attainment in ZIP Code 10504 (Armonk, NY): 80.2% Hold a Bachelor's](educational-attainment-10504.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10504>
+- [Educational Attainment in ZIP Code 10505 (Baldwin Place, NY)](educational-attainment-10505.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10505>
+- [Educational Attainment in ZIP Code 10509 (Brewster, NY)](educational-attainment-10509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10509>
+- [Educational Attainment in ZIP Code 10512 (Carmel, NY): 43.4% Hold a Bachelor's](educational-attainment-10512.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10512>
+- [Educational Attainment in ZIP Code 10522 (Dobbs Ferry, NY)](educational-attainment-10522.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10522>
+- [Educational Attainment in ZIP Code 10524 (Garrison, NY)](educational-attainment-10524.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10524>
+- [Educational Attainment in ZIP Code 10528 (Harrison, NY)](educational-attainment-10528.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10528>
+- [Educational Attainment in ZIP Code 10530 (Hartsdale, NY)](educational-attainment-10530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10530>
+- [Educational Attainment in ZIP Code 10538 (Larchmont, NY)](educational-attainment-10538.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10538>
+- [Educational Attainment in ZIP Code 10541 (Mahopac, NY)](educational-attainment-10541.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10541>
+- [Educational Attainment in ZIP Code 10547 (Mohegan Lake, NY)](educational-attainment-10547.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10547>
+- [Educational Attainment in ZIP Code 10552 (Mount Vernon, NY)](educational-attainment-10552.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10552>
+- [Educational Attainment in ZIP Code 10570 (Pleasantville, NY)](educational-attainment-10570.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10570>
+- [Educational Attainment in ZIP Code 10589 (Somers, NY): 67.4% Hold a Bachelor's](educational-attainment-10589.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10589>
+- [Educational Attainment in ZIP Code 10590 (South Salem, NY)](educational-attainment-10590.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10590>
+- [Educational Attainment in ZIP Code 10594 (Thornwood, NY)](educational-attainment-10594.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10594>
+- [Educational Attainment in ZIP Code 10595 (Valhalla, NY)](educational-attainment-10595.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10595>
+- [Educational Attainment in ZIP Code 10603 (White Plains, NY)](educational-attainment-10603.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10603>
+- [Educational Attainment in ZIP Code 10703 (Yonkers, NY)](educational-attainment-10703.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10703>
+- [Educational Attainment in ZIP Code 10704 (Yonkers, NY)](educational-attainment-10704.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10704>
+- [Educational Attainment in ZIP Code 10706 (Hastings On Hudson, NY)](educational-attainment-10706.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10706>
+- [Educational Attainment in ZIP Code 10707 (Tuckahoe, NY)](educational-attainment-10707.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10707>
+- [Educational Attainment in ZIP Code 10803 (Pelham, NY): 75.3% Hold a Bachelor's](educational-attainment-10803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10803>
+- [Educational Attainment in ZIP Code 10804 (New Rochelle, NY)](educational-attainment-10804.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10804>
+- [Educational Attainment in ZIP Code 10901 (Suffern, NY)](educational-attainment-10901.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10901>
+- [Educational Attainment in ZIP Code 10917 (Central Valley, NY)](educational-attainment-10917.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10917>
+- [Educational Attainment in ZIP Code 10918 (Chester, NY)](educational-attainment-10918.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10918>
+- [Educational Attainment in ZIP Code 10922 (Fort Montgomery, NY)](educational-attainment-10922.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10922>
+- [Educational Attainment in ZIP Code 10928 (Highland Falls, NY)](educational-attainment-10928.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10928>
+- [Educational Attainment in ZIP Code 10941 (Middletown, NY)](educational-attainment-10941.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10941>
+- [Educational Attainment in ZIP Code 10956 (New City, NY)](educational-attainment-10956.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10956>
+- [Educational Attainment in ZIP Code 10963 (Otisville, NY)](educational-attainment-10963.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10963>
+- [Educational Attainment in ZIP Code 10964 (Palisades, NY)](educational-attainment-10964.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10964>
+- [Educational Attainment in ZIP Code 10965 (Pearl River, NY)](educational-attainment-10965.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10965>
+- [Educational Attainment in ZIP Code 10968 (Piermont, NY)](educational-attainment-10968.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10968>
+- [Educational Attainment in ZIP Code 10969 (Pine Island, NY)](educational-attainment-10969.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10969>
+- [Educational Attainment in ZIP Code 10974 (Sloatsburg, NY)](educational-attainment-10974.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10974>
+- [Educational Attainment in ZIP Code 10976 (Sparkill, NY)](educational-attainment-10976.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10976>
+- [Educational Attainment in ZIP Code 10987 (Tuxedo Park, NY)](educational-attainment-10987.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10987>
+- [Educational Attainment in ZIP Code 10994 (West Nyack, NY)](educational-attainment-10994.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10994>
+- [Educational Attainment in ZIP Code 10996 (West Point, NY)](educational-attainment-10996.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10996>
+- [Educational Attainment in ZIP Code 11004 (Glen Oaks, NY)](educational-attainment-11004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11004>
+- [Educational Attainment in ZIP Code 11005 (Floral Park, NY)](educational-attainment-11005.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11005>
+- [Educational Attainment in ZIP Code 11030 (Manhasset, NY)](educational-attainment-11030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11030>
+- [Educational Attainment in ZIP Code 11050 (Port Washington, NY)](educational-attainment-11050.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11050>
+- [Educational Attainment in ZIP Code 11101 (Long Island City, NY)](educational-attainment-11101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11101>
+- [Educational Attainment in ZIP Code 11102 (Astoria, NY)](educational-attainment-11102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11102>
+- [Educational Attainment in ZIP Code 11109 (Long Island City, NY)](educational-attainment-11109.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11109>
+- [Educational Attainment in ZIP Code 11217 (Brooklyn, NY)](educational-attainment-11217.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11217>
+- [Educational Attainment in ZIP Code 11232 (Brooklyn, NY)](educational-attainment-11232.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11232>
+- [Educational Attainment in ZIP Code 11355 (Flushing, NY)](educational-attainment-11355.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11355>
+- [Educational Attainment in ZIP Code 11357 (Whitestone, NY)](educational-attainment-11357.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11357>
+- [Educational Attainment in ZIP Code 11362 (Little Neck, NY)](educational-attainment-11362.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11362>
+- [Educational Attainment in ZIP Code 11363 (Little Neck, NY)](educational-attainment-11363.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11363>
+- [Educational Attainment in ZIP Code 11366 (Fresh Meadows, NY)](educational-attainment-11366.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11366>
+- [Educational Attainment in ZIP Code 11367 (Flushing, NY)](educational-attainment-11367.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11367>
+- [Educational Attainment in ZIP Code 11378 (Maspeth, NY)](educational-attainment-11378.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11378>
+- [Educational Attainment in ZIP Code 11411 (Cambria Heights, NY)](educational-attainment-11411.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11411>
+- [Educational Attainment in ZIP Code 11412 (Saint Albans, NY)](educational-attainment-11412.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11412>
+- [Educational Attainment in ZIP Code 11413 (Springfield Gardens, NY)](educational-attainment-11413.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11413>
+- [Educational Attainment in ZIP Code 11416 (Ozone Park, NY)](educational-attainment-11416.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11416>
+- [Educational Attainment in ZIP Code 11419 (South Richmond Hill, NY)](educational-attainment-11419.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11419>
+- [Educational Attainment in ZIP Code 11423 (Hollis, NY): 33.5% Hold a Bachelor's](educational-attainment-11423.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11423>
+- [Educational Attainment in ZIP Code 11427 (Queens Village, NY)](educational-attainment-11427.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11427>
+- [Educational Attainment in ZIP Code 11520 (Freeport, NY)](educational-attainment-11520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11520>
+- [Educational Attainment in ZIP Code 11554 (East Meadow, NY)](educational-attainment-11554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11554>
+- [Educational Attainment in ZIP Code 11557 (Hewlett, NY)](educational-attainment-11557.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11557>
+- [Educational Attainment in ZIP Code 11560 (Locust Valley, NY)](educational-attainment-11560.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11560>
+- [Educational Attainment in ZIP Code 11577 (Roslyn Heights, NY)](educational-attainment-11577.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11577>
+- [Educational Attainment in ZIP Code 11579 (Sea Cliff, NY)](educational-attainment-11579.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11579>
+- [Educational Attainment in ZIP Code 11598 (Woodmere, NY)](educational-attainment-11598.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11598>
+- [Educational Attainment in ZIP Code 11692 (Arverne, NY)](educational-attainment-11692.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11692>
+- [Educational Attainment in ZIP Code 11697 (Breezy Point, NY)](educational-attainment-11697.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11697>
+- [Educational Attainment in ZIP Code 11703 (North Babylon, NY)](educational-attainment-11703.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11703>
+- [Educational Attainment in ZIP Code 11704 (West Babylon, NY)](educational-attainment-11704.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11704>
+- [Educational Attainment in ZIP Code 11709 (Bayville, NY)](educational-attainment-11709.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11709>
+- [Educational Attainment in ZIP Code 11715 (Blue Point, NY)](educational-attainment-11715.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11715>
+- [Educational Attainment in ZIP Code 11718 (Brightwaters, NY)](educational-attainment-11718.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11718>
+- [Educational Attainment in ZIP Code 11721 (Centerport, NY)](educational-attainment-11721.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11721>
+- [Educational Attainment in ZIP Code 11722 (Central Islip, NY)](educational-attainment-11722.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11722>
+- [Educational Attainment in ZIP Code 11727 (Coram, NY): 33.6% Hold a Bachelor's](educational-attainment-11727.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11727>
+- [Educational Attainment in ZIP Code 11732 (East Norwich, NY)](educational-attainment-11732.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11732>
+- [Educational Attainment in ZIP Code 11742 (Holtsville, NY)](educational-attainment-11742.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11742>
+- [Educational Attainment in ZIP Code 11749 (Islandia, NY)](educational-attainment-11749.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11749>
+- [Educational Attainment in ZIP Code 11753 (Jericho, NY)](educational-attainment-11753.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11753>
+- [Educational Attainment in ZIP Code 11762 (Massapequa Park, NY)](educational-attainment-11762.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11762>
+- [Educational Attainment in ZIP Code 11764 (Miller Place, NY)](educational-attainment-11764.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11764>
+- [Educational Attainment in ZIP Code 11772 (Patchogue, NY)](educational-attainment-11772.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11772>
+- [Educational Attainment in ZIP Code 11776 (Port Jefferson Station, NY)](educational-attainment-11776.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11776>
+- [Educational Attainment in ZIP Code 11786 (Shoreham, NY)](educational-attainment-11786.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11786>
+- [Educational Attainment in ZIP Code 11787 (Smithtown, NY)](educational-attainment-11787.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11787>
+- [Educational Attainment in ZIP Code 11789 (Sound Beach, NY)](educational-attainment-11789.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11789>
+- [Educational Attainment in ZIP Code 11793 (Wantagh, NY)](educational-attainment-11793.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11793>
+- [Educational Attainment in ZIP Code 11803 (Plainview, NY)](educational-attainment-11803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11803>
+- [Educational Attainment in ZIP Code 11930 (Amagansett, NY)](educational-attainment-11930.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11930>
+- [Educational Attainment in ZIP Code 11933 (Calverton, NY)](educational-attainment-11933.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11933>
+- [Educational Attainment in ZIP Code 11935 (Cutchogue, NY)](educational-attainment-11935.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11935>
+- [Educational Attainment in ZIP Code 11941 (Eastport, NY)](educational-attainment-11941.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11941>
+- [Educational Attainment in ZIP Code 11942 (East Quogue, NY)](educational-attainment-11942.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11942>
+- [Educational Attainment in ZIP Code 11949 (Manorville, NY)](educational-attainment-11949.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11949>
+- [Educational Attainment in ZIP Code 11951 (Mastic Beach, NY)](educational-attainment-11951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11951>
+- [Educational Attainment in ZIP Code 11954 (Montauk, NY)](educational-attainment-11954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11954>
+- [Educational Attainment in ZIP Code 11955 (Moriches, NY)](educational-attainment-11955.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11955>
+- [Educational Attainment in ZIP Code 11963 (Sag Harbor, NY)](educational-attainment-11963.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11963>
+- [Educational Attainment in ZIP Code 11968 (Southampton, NY)](educational-attainment-11968.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11968>
+- [Educational Attainment in ZIP Code 11971 (Southold, NY)](educational-attainment-11971.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11971>
+- [Educational Attainment in ZIP Code 11977 (Westhampton, NY)](educational-attainment-11977.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11977>
+- [Educational Attainment in ZIP Code 12022 (Berlin, NY): 26.8% Hold a Bachelor's](educational-attainment-12022.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12022>
+- [Educational Attainment in ZIP Code 12037 (Chatham, NY)](educational-attainment-12037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12037>
+- [Educational Attainment in ZIP Code 12043 (Cobleskill, NY)](educational-attainment-12043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12043>
+- [Educational Attainment in ZIP Code 12066 (Esperance, NY)](educational-attainment-12066.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12066>
+- [Educational Attainment in ZIP Code 12068 (Fonda, NY): 23.5% Hold a Bachelor's](educational-attainment-12068.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12068>
+- [Educational Attainment in ZIP Code 12075 (Ghent, NY): 40.6% Hold a Bachelor's](educational-attainment-12075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12075>
+- [Educational Attainment in ZIP Code 12086 (Hagaman, NY)](educational-attainment-12086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12086>
+- [Educational Attainment in ZIP Code 12093 (Jefferson, NY)](educational-attainment-12093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12093>
+- [Educational Attainment in ZIP Code 12095 (Johnstown, NY)](educational-attainment-12095.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12095>
+- [Educational Attainment in ZIP Code 12110 (Latham, NY): 48.3% Hold a Bachelor's](educational-attainment-12110.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12110>
+- [Educational Attainment in ZIP Code 12116 (Maryland, NY)](educational-attainment-12116.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12116>
+- [Educational Attainment in ZIP Code 12118 (Mechanicville, NY)](educational-attainment-12118.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12118>
+- [Educational Attainment in ZIP Code 12122 (Middleburgh, NY)](educational-attainment-12122.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12122>
+- [Educational Attainment in ZIP Code 12125 (New Lebanon, NY)](educational-attainment-12125.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12125>
+- [Educational Attainment in ZIP Code 12134 (Northville, NY)](educational-attainment-12134.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12134>
+- [Educational Attainment in ZIP Code 12137 (Pattersonville, NY)](educational-attainment-12137.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12137>
+- [Educational Attainment in ZIP Code 12143 (Ravena, NY): 28.4% Hold a Bachelor's](educational-attainment-12143.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12143>
+- [Educational Attainment in ZIP Code 12168 (Stephentown, NY)](educational-attainment-12168.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12168>
+- [Educational Attainment in ZIP Code 12170 (Stillwater, NY)](educational-attainment-12170.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12170>
+- [Educational Attainment in ZIP Code 12190 (Wells, NY): 19.6% Hold a Bachelor's](educational-attainment-12190.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12190>
+- [Educational Attainment in ZIP Code 12193 (Westerlo, NY)](educational-attainment-12193.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12193>
+- [Educational Attainment in ZIP Code 12196 (West Sand Lake, NY)](educational-attainment-12196.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12196>
+- [Educational Attainment in ZIP Code 12198 (Wynantskill, NY)](educational-attainment-12198.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12198>
+- [Educational Attainment in ZIP Code 12209 (Albany, NY): 46.9% Hold a Bachelor's](educational-attainment-12209.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/12209>

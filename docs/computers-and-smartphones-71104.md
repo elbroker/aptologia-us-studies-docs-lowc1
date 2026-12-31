@@ -1,0 +1,100 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 71104 (Shreveport, LA)"
+description: "In ZIP Code 71104 (Shreveport, LA), 13.2% of households have a smartphone as their only computer. That is 3.8 percentage points above the U.S. share ("
+---
+
+# Computers and Smartphones at Home in ZIP Code 71104 (Shreveport, LA)
+
+In ZIP Code 71104 (Shreveport, LA), 13.2% of households have a smartphone as their only computer. That is 3.8 percentage points above the U.S. share (9.5%)
+
+It also stands out on “Tablet”: 57.1%, against 64.2% nationwide.
+
+ZIP 71104 has the 108th lowest share of 360 Louisiana ZIP codes.
+
+## How it compares
+
+ZIP 71104 13.2% Caddo Parish 16.4% Louisiana 15.8% United States 9.5%
+
+## The full picture in ZIP 71104
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 72.4% Smartphone 90.3% Tablet 57.1% Other computer 1.4% No computer at all 5.5% Group Households Share Louisiana U.S.
+
+Desktop or laptop 4,113 72.4% 70.2% 80.3%
+
+Smartphone 5,129 90.3% 89.4% 91.0%
+
+Tablet 3,244 57.1% 56.6% 64.2%
+
+Other computer 82 1.4% 2.9% 2.6%
+
+No computer at all 315 5.5% 6.7% 4.5%
+
+## Where ZIP 71104 falls among Louisiana ZIP codes
+
+Each bar counts Louisiana ZIP codes. The purple bar is where ZIP 71104 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 377 Louisiana ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a lower share of households with only a smartphone (correlation -0.59). ZIP 71104's median household income is $56,833. Going by that alone, you would expect its share of households with only a smartphone to be about 19.0%. It is 13.2%.
+
+↑ Share of households with only a smartphone (2.9% to 42.4%) Median household income ($24,231 to $118,867) → Each dot is one of the Louisiana ZIP codes; 189 of 377 are drawn. The purple dot is ZIP 71104. Two things moving together does not mean one causes the other.
+
+## ZIP 71104's statistical twins
+
+We compared ZIP 71104 with 387 other Louisiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 71301.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 71104 12,975 13.2%
+
+ZIP 71301 17,035 17.6%
+
+ZIP 71203 38,354 11.0%
+
+ZIP 71105 20,179 8.9%
+
+ZIP 70506 42,318 11.6%
+
+ZIP 70601 30,872 16.8%
+
+## What else is unusual about ZIP 71104
+
+Measure ZIP 71104 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 70.5% higher than about 98%
+
+Share of one-person households 44.9% higher than about 96%
+
+## Highest and lowest in Caddo Parish
+
+ZIP code Share of households with only a smartphone
+
+ZIP 71082 36.9%
+
+ZIP 71101 30.3%
+
+ZIP 71108 29.2%
+
+ZIP 71103 27.0%
+
+ZIP 71061 24.0%
+
+ZIP 71119 11.3%
+
+ZIP 71060 10.0%
+
+ZIP 71105 8.9%
+
+ZIP 71115 7.0%
+
+ZIP 71007 4.6%
+
+18 ZIP codes in Caddo Parish have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/71104](https://www.aptologia.com/us/studies/computers-and-smartphones/71104)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

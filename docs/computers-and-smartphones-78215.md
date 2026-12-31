@@ -1,0 +1,110 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 78215 (San Antonio, TX)"
+description: "In ZIP Code 78215 (San Antonio, TX), 3.2% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%). It als"
+---
+
+# Computers and Smartphones at Home in ZIP Code 78215 (San Antonio, TX)
+
+In ZIP Code 78215 (San Antonio, TX), 3.2% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%). It also…
+
+In ZIP Code 78215 (San Antonio, TX), 3.2% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%).
+
+It also stands out on “Desktop or laptop”: 96.0%, against 80.3% nationwide.
+
+ZIP 78215 has the 108th lowest share of 1,371 Texas ZIP codes.
+
+## How it compares
+
+ZIP 78215 3.2% Bexar County 11.8% Texas 11.3% United States 9.5%
+
+## The full picture in ZIP 78215
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 96.0% Smartphone 98.2% Tablet 70.5% Other computer 1.5% No computer at all 0.8% Group Households Share Texas U.S.
+
+Desktop or laptop 2,535 96.0% 79.5% 80.3%
+
+Smartphone 2,593 98.2% 93.2% 91.0%
+
+Tablet 1,861 70.5% 64.2% 64.2%
+
+Other computer 40 1.5% 2.7% 2.6%
+
+No computer at all 22 0.8% 3.7% 4.5%
+
+## Where ZIP 78215 falls among Texas ZIP codes
+
+Each bar counts Texas ZIP codes. The purple bar is where ZIP 78215 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,455 Texas ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of households with only a smartphone (correlation -0.68). ZIP 78215's share of adults with a bachelor's degree is 78.6%. Going by that alone, you would expect its share of households with only a smartphone to be about 0.0%. It is 3.2%.
+
+↑ Share of households with only a smartphone (0.8% to 38.0%) Share of adults with a bachelor's degree (5.4% to 78.6%) → Each dot is one of the Texas ZIP codes; 243 of 1,455 are drawn. The purple dot is ZIP 78215. Two things moving together does not mean one causes the other.
+
+## ZIP 78215's statistical twins
+
+We compared ZIP 78215 with 1,469 other Texas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 75207.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 78215 3,506 3.2%
+
+ZIP 75207 8,287 1.1%
+
+ZIP 75204 34,666 6.9%
+
+ZIP 75201 18,345 5.4%
+
+ZIP 76102 11,895 5.9%
+
+ZIP 75226 5,199 9.8%
+
+## What else is unusual about ZIP 78215
+
+Measure ZIP 78215 Against U.S. ZIP codes
+
+Share of homes built since 2010 77.6% higher than about 99%
+
+Share of households that moved in since 2020 68.8% higher than about 99%
+
+Share of homes with four or more bedrooms 1.5% lower than about 99%
+
+Share of one-person households 74.2% higher than about 99%
+
+Share of households that rent 97.7% higher than about 99%
+
+Share of adults with a bachelor's degree 78.6% higher than about 99%
+
+## Highest and lowest in Bexar County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 78226 32.8%
+
+ZIP 78214 30.8%
+
+ZIP 78264 30.3%
+
+ZIP 78207 30.2%
+
+ZIP 78220 27.7%
+
+ZIP 78255 1.8%
+
+ZIP 78261 1.7%
+
+ZIP 78023 1.6%
+
+ZIP 78259 1.3%
+
+ZIP 78234 0.0%
+
+67 ZIP codes in Bexar County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/78215](https://www.aptologia.com/us/studies/computers-and-smartphones/78215)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

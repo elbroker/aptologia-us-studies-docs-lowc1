@@ -1,0 +1,86 @@
+---
+title: "Educational Attainment in Cole Camp, MO: 21.6% Hold a Bachelor's"
+description: "In Cole Camp, MO, 21.6% of adults hold a bachelor's degree or higher. That is 14.1 percentage points below the U.S. share (35.7%). It also stands out "
+---
+
+# Educational Attainment in Cole Camp, MO: 21.6% Hold a Bachelor's
+
+In Cole Camp, MO, 21.6% of adults hold a bachelor's degree or higher. That is 14.1 percentage points below the U.S. share (35.7%). It also stands out on…
+
+## Educational Attainment in Cole Camp, MO
+
+In Cole Camp, MO, 21.6% of adults hold a bachelor's degree or higher. That is 14.1 percentage points below the U.S. share (35.7%).
+
+It also stands out on “Bachelor's”: 6.8%, against 21.6% nationwide.
+
+Cole Camp has the 199th highest share of 436 Missouri cities and towns.
+
+## How it compares
+
+Cole Camp 21.6% Benton County 15.0% Missouri 32.4% United States 35.7%
+
+## The full picture in Cole Camp
+
+The dark line marks the U.S. share.
+
+No high school diploma 6.9% High school or GED 33.1% Some college, no degree 20.6% Associate's 17.8% Bachelor's 6.8% Master's 14.4% Professional or doctorate 0.4% Group Adults Share Missouri U.S.
+
+No high school diploma 69 6.9% 8.1% 10.4%
+
+High school or GED 331 33.1% 30.2% 26.0%
+
+Some college, no degree 206 20.6% 20.8% 19.1%
+
+Associate's 178 17.8% 8.4% 8.8%
+
+Bachelor's 68 6.8% 19.8% 21.6%
+
+Master's 144 14.4% 9.2% 10.1%
+
+Professional or doctorate 4 0.4% 3.4% 4.0%
+
+## Where Cole Camp falls among Missouri cities and towns
+
+Each bar counts Missouri cities and towns. The purple bar is where Cole Camp falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 375 Missouri cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.91). Cole Camp's share of workers in management, science and arts is 39.8%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 32.1%. It is 21.6%.
+
+↑ Share of adults with a bachelor's degree (5.3% to 84.9%) Share of workers in management, science and arts (13.7% to 76.6%) → Each dot is one of the Missouri cities and towns; 188 of 375 are drawn. The purple dot is Cole Camp. Two things moving together does not mean one causes the other.
+
+## Cole Camp's statistical twins
+
+We compared Cole Camp with 374 other Missouri cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Clinton.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Cole Camp 1,436 21.6%
+
+Clinton 9,065 15.7%
+
+Fredericktown 4,507 21.4%
+
+Salem 4,677 15.1%
+
+West Plains 12,441 17.1%
+
+Richmond 5,959 13.2%
+
+## What else is unusual about Cole Camp
+
+Measure Cole Camp Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 5.8% lower than about 99%
+
+Median rent $497 lower than about 99%
+
+Share of commuters who leave before 6 a.m. 36.8% higher than about 99%
+
+Share of households without internet 17.7% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/cole-camp-mo](https://www.aptologia.com/us/studies/educational-attainment/cole-camp-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

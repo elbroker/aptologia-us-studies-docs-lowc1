@@ -1,0 +1,106 @@
+---
+title: "Educational Attainment in Brook Park, OH: 16.0% Hold a Bachelor's"
+description: "In Brook Park, OH, 16.0% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High scho"
+---
+
+# Educational Attainment in Brook Park, OH: 16.0% Hold a Bachelor's
+
+In Brook Park, OH, 16.0% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High school or
+
+## Educational Attainment in Brook Park, OH
+
+In Brook Park, OH, 16.0% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 40.9%, against 26.0% nationwide.
+
+Brook Park has the 220th lowest share of 766 Ohio cities and towns.
+
+## How it compares
+
+Brook Park 16.0% Cuyahoga County 36.5% Ohio 31.5% United States 35.7%
+
+## The full picture in Brook Park
+
+The dark line marks the U.S. share.
+
+No high school diploma 9.7% High school or GED 40.9% Some college, no degree 21.3% Associate's 12.0% Bachelor's 11.3% Master's 3.9% Professional or doctorate 0.9% Group Adults Share Ohio U.S.
+
+No high school diploma 1,328 9.7% 8.2% 10.4%
+
+High school or GED 5,609 40.9% 32.1% 26.0%
+
+Some college, no degree 2,925 21.3% 19.3% 19.1%
+
+Associate's 1,645 12.0% 9.0% 8.8%
+
+Bachelor's 1,550 11.3% 19.3% 21.6%
+
+Master's 530 3.9% 9.0% 10.1%
+
+Professional or doctorate 117 0.9% 3.2% 4.0%
+
+## Where Brook Park falls among Ohio cities and towns
+
+Each bar counts Ohio cities and towns. The purple bar is where Brook Park falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 684 Ohio cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.89). Brook Park's share of workers in management, science and arts is 27.6%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 17.2%. It is 16.0%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (4.6% to 79.0%) Share of workers in management, science and arts (12.9% to 74.0%) → Each dot is one of the Ohio cities and towns; 228 of 684 are drawn. The purple dot is Brook Park. Two things moving together does not mean one causes the other.
+
+## Brook Park's statistical twins
+
+We compared Brook Park with 683 other Ohio cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Eastlake.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Brook Park 18,284 16.0%
+
+Eastlake 17,493 21.7%
+
+Parma 79,870 24.4%
+
+West Jefferson 4,392 11.9%
+
+Edgewood 4,107 14.1%
+
+Willowick 14,162 26.1%
+
+## What else is unusual about Brook Park
+
+Measure Brook Park Against U.S. cities and towns
+
+Share of homes built since 2010 0.4% lower than about 94%
+
+## Highest and lowest in Cuyahoga County
+
+City or town Share of adults with a bachelor's degree
+
+Pepper Pike 81.1%
+
+Gates Mills 76.8%
+
+Hunting Valley 75.2%
+
+Orange 73.8%
+
+Moreland Hills 71.9%
+
+Newburgh Heights 17.0%
+
+Maple Heights 16.0%
+
+Brook Park 16.0%
+
+North Randall 15.0%
+
+Garfield Heights 14.6%
+
+51 cities and towns in Cuyahoga County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/brook-park-oh](https://www.aptologia.com/us/studies/educational-attainment/brook-park-oh)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

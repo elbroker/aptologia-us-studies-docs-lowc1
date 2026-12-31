@@ -1,0 +1,76 @@
+---
+title: "Educational Attainment in Bayview, TX: 42.5% Hold a Bachelor's"
+description: "In Bayview, TX, 42.5% of adults hold a bachelor's degree or higher. That is 6.8 percentage points above the U.S. share (35.7%). It also stands out on "
+---
+
+# Educational Attainment in Bayview, TX: 42.5% Hold a Bachelor's
+
+In Bayview, TX, 42.5% of adults hold a bachelor's degree or higher. That is 6.8 percentage points above the U.S. share (35.7%). It also stands out on “No…
+
+## Educational Attainment in Bayview, TX
+
+In Bayview, TX, 42.5% of adults hold a bachelor's degree or higher. That is 6.8 percentage points above the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 3.6%, against 10.4% nationwide.
+
+Bayview has the 174th highest share of 1,141 Texas cities and towns.
+
+## How it compares
+
+Bayview 42.5% Cameron County 22.1% Texas 33.8% United States 35.7%
+
+## The full picture in Bayview
+
+The dark line marks the U.S. share.
+
+No high school diploma 3.6% High school or GED 23.0% Some college, no degree 21.5% Associate's 9.4% Bachelor's 18.6% Master's 16.2% Professional or doctorate 7.7% Group Adults Share Texas U.S.
+
+No high school diploma 21 3.6% 14.0% 10.4%
+
+High school or GED 135 23.0% 24.3% 26.0%
+
+Some college, no degree 126 21.5% 20.1% 19.1%
+
+Associate's 55 9.4% 7.7% 8.8%
+
+Bachelor's 109 18.6% 21.5% 21.6%
+
+Master's 95 16.2% 9.1% 10.1%
+
+Professional or doctorate 45 7.7% 3.3% 4.0%
+
+## Where Bayview falls among Texas cities and towns
+
+Each bar counts Texas cities and towns. The purple bar is where Bayview falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Cameron County
+
+City or town Share of adults with a bachelor's degree
+
+Rancho Viejo 60.0%
+
+South Padre Island 52.7%
+
+Bayview 42.5%
+
+Palm Valley 41.9%
+
+Laguna Vista 35.1%
+
+Laureles 6.6%
+
+Los Indios 6.3%
+
+Arroyo Colorado Estates 3.2%
+
+Santa Maria 2.7%
+
+Las Palmas II 2.4%
+
+27 cities and towns in Cameron County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/bayview-tx](https://www.aptologia.com/us/studies/educational-attainment/bayview-tx)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

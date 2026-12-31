@@ -1,0 +1,88 @@
+---
+title: "Educational Attainment in ZIP Code 30520 (Canon, GA): 13.7% Hold a Bachelor's"
+description: "In ZIP Code 30520 (Canon, GA), 13.7% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out o"
+---
+
+# Educational Attainment in ZIP Code 30520 (Canon, GA): 13.7% Hold a Bachelor's
+
+In ZIP Code 30520 (Canon, GA), 13.7% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “No
+
+## Educational Attainment in ZIP Code 30520 (Canon, GA)
+
+In ZIP Code 30520 (Canon, GA), 13.7% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 20.4%, against 10.4% nationwide.
+
+ZIP 30520 has the 151st lowest share of 648 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 30520 13.7% Hart County 20.8% Georgia 34.9% United States 35.7%
+
+## The full picture in ZIP 30520
+
+The dark line marks the U.S. share.
+
+No high school diploma 20.4% High school or GED 30.2% Some college, no degree 24.4% Associate's 11.3% Bachelor's 8.9% Master's 2.7% Professional or doctorate 2.2% Group Adults Share Georgia U.S.
+
+No high school diploma 624 20.4% 10.8% 10.4%
+
+High school or GED 923 30.2% 26.6% 26.0%
+
+Some college, no degree 747 24.4% 19.2% 19.1%
+
+Associate's 347 11.3% 8.4% 8.8%
+
+Bachelor's 271 8.9% 21.1% 21.6%
+
+Master's 82 2.7% 9.9% 10.1%
+
+Professional or doctorate 67 2.2% 4.0% 4.0%
+
+## Where ZIP 30520 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 30520 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 614 Georgia ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.87). ZIP 30520's share of workers in management, science and arts is 25.1%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 13.7%. It is 13.7%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (5.8% to 79.5%) Share of workers in management, science and arts (15.0% to 72.7%) → Each dot is one of the Georgia ZIP codes; 205 of 614 are drawn. The purple dot is ZIP 30520. Two things moving together does not mean one causes the other.
+
+## ZIP 30520's statistical twins
+
+We compared ZIP 30520 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 31503.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 30520 4,974 13.7%
+
+ZIP 31503 22,468 12.7%
+
+ZIP 31539 14,201 13.1%
+
+ZIP 31063 4,266 13.1%
+
+ZIP 31543 4,935 16.9%
+
+ZIP 30721 53,060 13.3%
+
+## What else is unusual about ZIP 30520
+
+Measure ZIP 30520 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 20.9% lower than about 99%
+
+Share of residents without health insurance 26.7% higher than about 98%
+
+Share of households with only a smartphone 25.1% higher than about 96%
+
+Income gap between owners and renters 1.11 times lower than about 95%
+
+Share of workers who work from home 2.8% lower than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/30520](https://www.aptologia.com/us/studies/educational-attainment/30520)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

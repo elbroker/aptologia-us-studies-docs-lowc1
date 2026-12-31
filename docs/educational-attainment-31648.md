@@ -1,0 +1,92 @@
+---
+title: "Educational Attainment in ZIP Code 31648 (Statenville, GA)"
+description: "In ZIP Code 31648 (Statenville, GA), 6.8% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands "
+---
+
+# Educational Attainment in ZIP Code 31648 (Statenville, GA)
+
+In ZIP Code 31648 (Statenville, GA), 6.8% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out o
+
+In ZIP Code 31648 (Statenville, GA), 6.8% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on…
+
+In ZIP Code 31648 (Statenville, GA), 6.8% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 54.7%, against 26.0% nationwide.
+
+ZIP 31648 has the 19th lowest share of 648 Georgia ZIP codes.
+
+It is lower than in about 97% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 31648 6.8% Echols County 15.7% Georgia 34.9% United States 35.7%
+
+## The full picture in ZIP 31648
+
+The dark line marks the U.S. share.
+
+No high school diploma 8.4% High school or GED 54.7% Some college, no degree 18.6% Associate's 11.5% Bachelor's 5.2% Master's 1.5% Professional or doctorate 0.0% Group Adults Share Georgia U.S.
+
+No high school diploma 55 8.4% 10.8% 10.4%
+
+High school or GED 356 54.7% 26.6% 26.0%
+
+Some college, no degree 121 18.6% 19.2% 19.1%
+
+Associate's 75 11.5% 8.4% 8.8%
+
+Bachelor's 34 5.2% 21.1% 21.6%
+
+Master's 10 1.5% 9.9% 10.1%
+
+Professional or doctorate 0 0.0% 4.0% 4.0%
+
+## Where ZIP 31648 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 31648 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 614 Georgia ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.87). ZIP 31648's share of workers in management, science and arts is 19.5%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 7.1%. It is 6.8%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (5.8% to 79.5%) Share of workers in management, science and arts (15.0% to 72.7%) → Each dot is one of the Georgia ZIP codes; 205 of 614 are drawn. The purple dot is ZIP 31648. Two things moving together does not mean one causes the other.
+
+## ZIP 31648's statistical twins
+
+We compared ZIP 31648 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 39834.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 31648 1,052 6.8%
+
+ZIP 39834 2,251 16.3%
+
+ZIP 30808 4,127 13.3%
+
+ZIP 31788 11,301 15.7%
+
+ZIP 31560 2,852 11.9%
+
+ZIP 31795 1,591 13.6%
+
+## What else is unusual about ZIP 31648
+
+Measure ZIP 31648 Against U.S. ZIP codes
+
+Share of households with only a smartphone 35.7% higher than about 99%
+
+Share of residents without health insurance 30.6% higher than about 99%
+
+Median home value $78,400 lower than about 99%
+
+Share of commuters who leave before 6 a.m. 4.4% lower than about 97%
+
+Share of workers in management, science and arts 19.5% lower than about 97%
+
+Share of households that moved in since 2020 37.8% higher than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/31648](https://www.aptologia.com/us/studies/educational-attainment/31648)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

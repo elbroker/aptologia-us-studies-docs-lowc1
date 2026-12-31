@@ -31001,3 +31001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in ZIP Code 12959 (Mooers Forks, NY)](employment-status-12959.md) — source: <https://www.aptologia.com/us/studies/employment-status/12959>
 - [Employment and Unemployment in ZIP Code 12967 (North Lawrence, NY)](employment-status-12967.md) — source: <https://www.aptologia.com/us/studies/employment-status/12967>
 - [Employment and Unemployment in ZIP Code 12970 (Paul Smiths, NY)](employment-status-12970.md) — source: <https://www.aptologia.com/us/studies/employment-status/12970>
+- [Employment and Unemployment in ZIP Code 12986 (Tupper Lake, NY)](employment-status-12986.md) — source: <https://www.aptologia.com/us/studies/employment-status/12986>
+- [Employment and Unemployment in ZIP Code 12993 (Westport, NY): 10.5% Unemployed](employment-status-12993.md) — source: <https://www.aptologia.com/us/studies/employment-status/12993>
+- [Employment and Unemployment in ZIP Code 13026 (Aurora, NY): 3.5% Unemployed](employment-status-13026.md) — source: <https://www.aptologia.com/us/studies/employment-status/13026>
+- [Employment and Unemployment in ZIP Code 13027 (Baldwinsville, NY)](employment-status-13027.md) — source: <https://www.aptologia.com/us/studies/employment-status/13027>
+- [Employment and Unemployment in ZIP Code 13028 (Bernhards Bay, NY)](employment-status-13028.md) — source: <https://www.aptologia.com/us/studies/employment-status/13028>
+- [Employment and Unemployment in ZIP Code 13030 (Bridgeport, NY)](employment-status-13030.md) — source: <https://www.aptologia.com/us/studies/employment-status/13030>
+- [Employment and Unemployment in ZIP Code 13031 (Camillus, NY): 3.2% Unemployed](employment-status-13031.md) — source: <https://www.aptologia.com/us/studies/employment-status/13031>
+- [Employment and Unemployment in ZIP Code 13033 (Cato, NY): 5.3% Unemployed](employment-status-13033.md) — source: <https://www.aptologia.com/us/studies/employment-status/13033>
+- [Employment and Unemployment in ZIP Code 13034 (Cayuga, NY): 4.1% Unemployed](employment-status-13034.md) — source: <https://www.aptologia.com/us/studies/employment-status/13034>
+- [Employment and Unemployment in ZIP Code 13035 (Cazenovia, NY): 4.4% Unemployed](employment-status-13035.md) — source: <https://www.aptologia.com/us/studies/employment-status/13035>
+- [Employment and Unemployment in ZIP Code 13036 (Central Square, NY)](employment-status-13036.md) — source: <https://www.aptologia.com/us/studies/employment-status/13036>
+- [Employment and Unemployment in ZIP Code 13044 (Constantia, NY)](employment-status-13044.md) — source: <https://www.aptologia.com/us/studies/employment-status/13044>
+- [Employment and Unemployment in ZIP Code 13054 (Durhamville, NY)](employment-status-13054.md) — source: <https://www.aptologia.com/us/studies/employment-status/13054>
+- [Employment and Unemployment in ZIP Code 13061 (Erieville, NY): 2.9% Unemployed](employment-status-13061.md) — source: <https://www.aptologia.com/us/studies/employment-status/13061>
+- [Employment and Unemployment in ZIP Code 13066 (Fayetteville, NY)](employment-status-13066.md) — source: <https://www.aptologia.com/us/studies/employment-status/13066>
+- [Employment and Unemployment in ZIP Code 13071 (Genoa, NY): 1.7% Unemployed](employment-status-13071.md) — source: <https://www.aptologia.com/us/studies/employment-status/13071>
+- [Employment and Unemployment in ZIP Code 13073 (Groton, NY): 3.2% Unemployed](employment-status-13073.md) — source: <https://www.aptologia.com/us/studies/employment-status/13073>
+- [Employment and Unemployment in ZIP Code 13074 (Hannibal, NY): 5.1% Unemployed](employment-status-13074.md) — source: <https://www.aptologia.com/us/studies/employment-status/13074>
+- [Employment and Unemployment in ZIP Code 13076 (Hastings, NY): 2.6% Unemployed](employment-status-13076.md) — source: <https://www.aptologia.com/us/studies/employment-status/13076>
+- [Employment and Unemployment in ZIP Code 13077 (Homer, NY): 3.8% Unemployed](employment-status-13077.md) — source: <https://www.aptologia.com/us/studies/employment-status/13077>
+- [Employment and Unemployment in ZIP Code 13083 (Lacona, NY): 7.4% Unemployed](employment-status-13083.md) — source: <https://www.aptologia.com/us/studies/employment-status/13083>
+- [Employment and Unemployment in ZIP Code 13090 (Liverpool, NY): 2.9% Unemployed](employment-status-13090.md) — source: <https://www.aptologia.com/us/studies/employment-status/13090>
+- [Employment and Unemployment in ZIP Code 13108 (Marcellus, NY): 6.8% Unemployed](employment-status-13108.md) — source: <https://www.aptologia.com/us/studies/employment-status/13108>
+- [Employment and Unemployment in ZIP Code 13111 (Martville, NY): 7.0% Unemployed](employment-status-13111.md) — source: <https://www.aptologia.com/us/studies/employment-status/13111>
+- [Employment and Unemployment in ZIP Code 13114 (Mexico, NY): 3.2% Unemployed](employment-status-13114.md) — source: <https://www.aptologia.com/us/studies/employment-status/13114>
+- [Employment and Unemployment in ZIP Code 13116 (Minoa, NY): 14.0% Unemployed](employment-status-13116.md) — source: <https://www.aptologia.com/us/studies/employment-status/13116>
+- [Employment and Unemployment in ZIP Code 13118 (Moravia, NY): 4.9% Unemployed](employment-status-13118.md) — source: <https://www.aptologia.com/us/studies/employment-status/13118>
+- [Employment and Unemployment in ZIP Code 13120 (Nedrow, NY): 7.5% Unemployed](employment-status-13120.md) — source: <https://www.aptologia.com/us/studies/employment-status/13120>
+- [Employment and Unemployment in ZIP Code 13132 (Pennellville, NY)](employment-status-13132.md) — source: <https://www.aptologia.com/us/studies/employment-status/13132>
+- [Employment and Unemployment in ZIP Code 13142 (Pulaski, NY): 8.3% Unemployed](employment-status-13142.md) — source: <https://www.aptologia.com/us/studies/employment-status/13142>
+- [Employment and Unemployment in ZIP Code 13145 (Sandy Creek, NY)](employment-status-13145.md) — source: <https://www.aptologia.com/us/studies/employment-status/13145>
+- [Employment and Unemployment in ZIP Code 13147 (Scipio Center, NY)](employment-status-13147.md) — source: <https://www.aptologia.com/us/studies/employment-status/13147>
+- [Employment and Unemployment in ZIP Code 13152 (Skaneateles, NY)](employment-status-13152.md) — source: <https://www.aptologia.com/us/studies/employment-status/13152>
+- [Employment and Unemployment in ZIP Code 13165 (Waterloo, NY): 6.3% Unemployed](employment-status-13165.md) — source: <https://www.aptologia.com/us/studies/employment-status/13165>
+- [Employment and Unemployment in ZIP Code 13206 (Syracuse, NY): 5.0% Unemployed](employment-status-13206.md) — source: <https://www.aptologia.com/us/studies/employment-status/13206>
+- [Employment and Unemployment in ZIP Code 13209 (Syracuse, NY): 6.8% Unemployed](employment-status-13209.md) — source: <https://www.aptologia.com/us/studies/employment-status/13209>
+- [Employment and Unemployment in ZIP Code 13211 (Syracuse, NY): 5.3% Unemployed](employment-status-13211.md) — source: <https://www.aptologia.com/us/studies/employment-status/13211>
+- [Employment and Unemployment in ZIP Code 13212 (Syracuse, NY): 4.9% Unemployed](employment-status-13212.md) — source: <https://www.aptologia.com/us/studies/employment-status/13212>
+- [Employment and Unemployment in ZIP Code 13214 (Syracuse, NY): 5.6% Unemployed](employment-status-13214.md) — source: <https://www.aptologia.com/us/studies/employment-status/13214>
+- [Employment and Unemployment in ZIP Code 13304 (Barneveld, NY): 2.7% Unemployed](employment-status-13304.md) — source: <https://www.aptologia.com/us/studies/employment-status/13304>
+- [Employment and Unemployment in ZIP Code 13308 (Blossvale, NY): 4.4% Unemployed](employment-status-13308.md) — source: <https://www.aptologia.com/us/studies/employment-status/13308>
+- [Employment and Unemployment in ZIP Code 13315 (Burlington Flats, NY)](employment-status-13315.md) — source: <https://www.aptologia.com/us/studies/employment-status/13315>
+- [Employment and Unemployment in ZIP Code 13317 (Canajoharie, NY)](employment-status-13317.md) — source: <https://www.aptologia.com/us/studies/employment-status/13317>
+- [Employment and Unemployment in ZIP Code 13320 (Cherry Valley, NY)](employment-status-13320.md) — source: <https://www.aptologia.com/us/studies/employment-status/13320>
+- [Employment and Unemployment in ZIP Code 13322 (Clayville, NY): 5.0% Unemployed](employment-status-13322.md) — source: <https://www.aptologia.com/us/studies/employment-status/13322>
+- [Employment and Unemployment in ZIP Code 13324 (Cold Brook, NY)](employment-status-13324.md) — source: <https://www.aptologia.com/us/studies/employment-status/13324>
+- [Employment and Unemployment in ZIP Code 13325 (Constableville, NY)](employment-status-13325.md) — source: <https://www.aptologia.com/us/studies/employment-status/13325>
+- [Employment and Unemployment in ZIP Code 13332 (Earlville, NY)](employment-status-13332.md) — source: <https://www.aptologia.com/us/studies/employment-status/13332>
+- [Employment and Unemployment in ZIP Code 13335 (Edmeston, NY): 3.5% Unemployed](employment-status-13335.md) — source: <https://www.aptologia.com/us/studies/employment-status/13335>
+- [Employment and Unemployment in ZIP Code 13338 (Forestport, NY)](employment-status-13338.md) — source: <https://www.aptologia.com/us/studies/employment-status/13338>
+- [Employment and Unemployment in ZIP Code 13339 (Fort Plain, NY)](employment-status-13339.md) — source: <https://www.aptologia.com/us/studies/employment-status/13339>
+- [Employment and Unemployment in ZIP Code 13340 (Frankfort, NY): 3.0% Unemployed](employment-status-13340.md) — source: <https://www.aptologia.com/us/studies/employment-status/13340>
+- [Employment and Unemployment in ZIP Code 13343 (Glenfield, NY): 3.3% Unemployed](employment-status-13343.md) — source: <https://www.aptologia.com/us/studies/employment-status/13343>
+- [Employment and Unemployment in ZIP Code 13350 (Herkimer, NY): 4.9% Unemployed](employment-status-13350.md) — source: <https://www.aptologia.com/us/studies/employment-status/13350>
+- [Employment and Unemployment in ZIP Code 13363 (Lee Center, NY)](employment-status-13363.md) — source: <https://www.aptologia.com/us/studies/employment-status/13363>
+- [Employment and Unemployment in ZIP Code 13367 (Lowville, NY): 4.1% Unemployed](employment-status-13367.md) — source: <https://www.aptologia.com/us/studies/employment-status/13367>
+- [Employment and Unemployment in ZIP Code 13411 (New Berlin, NY)](employment-status-13411.md) — source: <https://www.aptologia.com/us/studies/employment-status/13411>
+- [Employment and Unemployment in ZIP Code 13416 (Newport, NY): 6.0% Unemployed](employment-status-13416.md) — source: <https://www.aptologia.com/us/studies/employment-status/13416>
+- [Employment and Unemployment in ZIP Code 13417 (New York Mills, NY)](employment-status-13417.md) — source: <https://www.aptologia.com/us/studies/employment-status/13417>
+- [Employment and Unemployment in ZIP Code 13420 (Old Forge, NY): 6.0% Unemployed](employment-status-13420.md) — source: <https://www.aptologia.com/us/studies/employment-status/13420>
+- [Employment and Unemployment in ZIP Code 13421 (Oneida, NY): 4.5% Unemployed](employment-status-13421.md) — source: <https://www.aptologia.com/us/studies/employment-status/13421>
+- [Employment and Unemployment in ZIP Code 13431 (Poland, NY): 8.2% Unemployed](employment-status-13431.md) — source: <https://www.aptologia.com/us/studies/employment-status/13431>
+- [Employment and Unemployment in ZIP Code 13438 (Remsen, NY): 2.0% Unemployed](employment-status-13438.md) — source: <https://www.aptologia.com/us/studies/employment-status/13438>
+- [Employment and Unemployment in ZIP Code 13440 (Rome, NY): 4.8% Unemployed](employment-status-13440.md) — source: <https://www.aptologia.com/us/studies/employment-status/13440>
+- [Employment and Unemployment in ZIP Code 13456 (Sauquoit, NY): 1.9% Unemployed](employment-status-13456.md) — source: <https://www.aptologia.com/us/studies/employment-status/13456>
+- [Employment and Unemployment in ZIP Code 13491 (West Winfield, NY)](employment-status-13491.md) — source: <https://www.aptologia.com/us/studies/employment-status/13491>
+- [Employment and Unemployment in ZIP Code 13492 (Whitesboro, NY)](employment-status-13492.md) — source: <https://www.aptologia.com/us/studies/employment-status/13492>
+- [Employment and Unemployment in ZIP Code 13502 (Utica, NY): 7.2% Unemployed](employment-status-13502.md) — source: <https://www.aptologia.com/us/studies/employment-status/13502>
+- [Employment and Unemployment in ZIP Code 13607 (Alexandria Bay, NY)](employment-status-13607.md) — source: <https://www.aptologia.com/us/studies/employment-status/13607>
+- [Employment and Unemployment in ZIP Code 13615 (Brownville, NY)](employment-status-13615.md) — source: <https://www.aptologia.com/us/studies/employment-status/13615>
+- [Employment and Unemployment in ZIP Code 13617 (Canton, NY): 4.7% Unemployed](employment-status-13617.md) — source: <https://www.aptologia.com/us/studies/employment-status/13617>
+- [Employment and Unemployment in ZIP Code 13618 (Cape Vincent, NY)](employment-status-13618.md) — source: <https://www.aptologia.com/us/studies/employment-status/13618>
+- [Employment and Unemployment in ZIP Code 13620 (Castorland, NY)](employment-status-13620.md) — source: <https://www.aptologia.com/us/studies/employment-status/13620>
+- [Employment and Unemployment in ZIP Code 13622 (Chaumont, NY): 5.4% Unemployed](employment-status-13622.md) — source: <https://www.aptologia.com/us/studies/employment-status/13622>
+- [Employment and Unemployment in ZIP Code 13635 (Edwards, NY): 5.8% Unemployed](employment-status-13635.md) — source: <https://www.aptologia.com/us/studies/employment-status/13635>
+- [Employment and Unemployment in ZIP Code 13637 (Evans Mills, NY)](employment-status-13637.md) — source: <https://www.aptologia.com/us/studies/employment-status/13637>
+- [Employment and Unemployment in ZIP Code 13642 (Gouverneur, NY)](employment-status-13642.md) — source: <https://www.aptologia.com/us/studies/employment-status/13642>
+- [Employment and Unemployment in ZIP Code 13646 (Hammond, NY): 4.8% Unemployed](employment-status-13646.md) — source: <https://www.aptologia.com/us/studies/employment-status/13646>
+- [Employment and Unemployment in ZIP Code 13652 (Hermon, NY): 10.2% Unemployed](employment-status-13652.md) — source: <https://www.aptologia.com/us/studies/employment-status/13652>
+- [Employment and Unemployment in ZIP Code 13654 (Heuvelton, NY): 2.8% Unemployed](employment-status-13654.md) — source: <https://www.aptologia.com/us/studies/employment-status/13654>
+- [Employment and Unemployment in ZIP Code 13661 (Mannsville, NY)](employment-status-13661.md) — source: <https://www.aptologia.com/us/studies/employment-status/13661>
+- [Employment and Unemployment in ZIP Code 13667 (Norfolk, NY): 6.0% Unemployed](employment-status-13667.md) — source: <https://www.aptologia.com/us/studies/employment-status/13667>
+- [Employment and Unemployment in ZIP Code 13669 (Ogdensburg, NY)](employment-status-13669.md) — source: <https://www.aptologia.com/us/studies/employment-status/13669>
+- [Employment and Unemployment in ZIP Code 13681 (Richville, NY): 9.7% Unemployed](employment-status-13681.md) — source: <https://www.aptologia.com/us/studies/employment-status/13681>
+- [Employment and Unemployment in ZIP Code 13682 (Rodman, NY): 6.2% Unemployed](employment-status-13682.md) — source: <https://www.aptologia.com/us/studies/employment-status/13682>
+- [Employment and Unemployment in ZIP Code 13732 (Apalachin, NY): 3.1% Unemployed](employment-status-13732.md) — source: <https://www.aptologia.com/us/studies/employment-status/13732>
+- [Employment and Unemployment in ZIP Code 13736 (Berkshire, NY): 4.9% Unemployed](employment-status-13736.md) — source: <https://www.aptologia.com/us/studies/employment-status/13736>
+- [Employment and Unemployment in ZIP Code 13739 (Bloomville, NY)](employment-status-13739.md) — source: <https://www.aptologia.com/us/studies/employment-status/13739>
+- [Employment and Unemployment in ZIP Code 13743 (Candor, NY): 6.6% Unemployed](employment-status-13743.md) — source: <https://www.aptologia.com/us/studies/employment-status/13743>
+- [Employment and Unemployment in ZIP Code 13744 (Castle Creek, NY)](employment-status-13744.md) — source: <https://www.aptologia.com/us/studies/employment-status/13744>
+- [Employment and Unemployment in ZIP Code 13746 (Chenango Forks, NY)](employment-status-13746.md) — source: <https://www.aptologia.com/us/studies/employment-status/13746>
+- [Employment and Unemployment in ZIP Code 13755 (Downsville, NY)](employment-status-13755.md) — source: <https://www.aptologia.com/us/studies/employment-status/13755>
+- [Employment and Unemployment in ZIP Code 13757 (East Meredith, NY)](employment-status-13757.md) — source: <https://www.aptologia.com/us/studies/employment-status/13757>
+- [Employment and Unemployment in ZIP Code 13796 (Laurens, NY): 3.1% Unemployed](employment-status-13796.md) — source: <https://www.aptologia.com/us/studies/employment-status/13796>
+- [Employment and Unemployment in ZIP Code 13803 (Marathon, NY): 7.7% Unemployed](employment-status-13803.md) — source: <https://www.aptologia.com/us/studies/employment-status/13803>
+- [Employment and Unemployment in ZIP Code 13807 (Milford, NY): 9.0% Unemployed](employment-status-13807.md) — source: <https://www.aptologia.com/us/studies/employment-status/13807>
+- [Employment and Unemployment in ZIP Code 13810 (Mount Vision, NY)](employment-status-13810.md) — source: <https://www.aptologia.com/us/studies/employment-status/13810>
+- [Employment and Unemployment in ZIP Code 13811 (Newark Valley, NY)](employment-status-13811.md) — source: <https://www.aptologia.com/us/studies/employment-status/13811>
+- [Employment and Unemployment in ZIP Code 13813 (Nineveh, NY): 2.3% Unemployed](employment-status-13813.md) — source: <https://www.aptologia.com/us/studies/employment-status/13813>
+- [Employment and Unemployment in ZIP Code 13815 (Norwich, NY): 7.3% Unemployed](employment-status-13815.md) — source: <https://www.aptologia.com/us/studies/employment-status/13815>
+- [Employment and Unemployment in ZIP Code 13827 (Owego, NY): 5.8% Unemployed](employment-status-13827.md) — source: <https://www.aptologia.com/us/studies/employment-status/13827>
+- [Employment and Unemployment in ZIP Code 13830 (Oxford, NY): 7.5% Unemployed](employment-status-13830.md) — source: <https://www.aptologia.com/us/studies/employment-status/13830>
+- [Employment and Unemployment in ZIP Code 13833 (Port Crane, NY)](employment-status-13833.md) — source: <https://www.aptologia.com/us/studies/employment-status/13833>
+- [Employment and Unemployment in ZIP Code 13839 (Sidney Center, NY)](employment-status-13839.md) — source: <https://www.aptologia.com/us/studies/employment-status/13839>
+- [Employment and Unemployment in ZIP Code 13842 (South Kortright, NY)](employment-status-13842.md) — source: <https://www.aptologia.com/us/studies/employment-status/13842>
+- [Employment and Unemployment in ZIP Code 13865 (Windsor, NY): 8.6% Unemployed](employment-status-13865.md) — source: <https://www.aptologia.com/us/studies/employment-status/13865>
+- [Employment and Unemployment in ZIP Code 14001 (Akron, NY): 4.4% Unemployed](employment-status-14001.md) — source: <https://www.aptologia.com/us/studies/employment-status/14001>
+- [Employment and Unemployment in ZIP Code 14008 (Appleton, NY): 0.0% Unemployed](employment-status-14008.md) — source: <https://www.aptologia.com/us/studies/employment-status/14008>
+- [Employment and Unemployment in ZIP Code 14012 (Barker, NY): 3.9% Unemployed](employment-status-14012.md) — source: <https://www.aptologia.com/us/studies/employment-status/14012>
+- [Employment and Unemployment in ZIP Code 14024 (Bliss, NY): 1.8% Unemployed](employment-status-14024.md) — source: <https://www.aptologia.com/us/studies/employment-status/14024>
+- [Employment and Unemployment in ZIP Code 14026 (Bowmansville, NY)](employment-status-14026.md) — source: <https://www.aptologia.com/us/studies/employment-status/14026>
+- [Employment and Unemployment in ZIP Code 14031 (Clarence, NY): 4.4% Unemployed](employment-status-14031.md) — source: <https://www.aptologia.com/us/studies/employment-status/14031>
+- [Employment and Unemployment in ZIP Code 14034 (Collins, NY): 1.2% Unemployed](employment-status-14034.md) — source: <https://www.aptologia.com/us/studies/employment-status/14034>
+- [Employment and Unemployment in ZIP Code 14047 (Derby, NY): 2.2% Unemployed](employment-status-14047.md) — source: <https://www.aptologia.com/us/studies/employment-status/14047>
+- [Employment and Unemployment in ZIP Code 14048 (Dunkirk, NY): 4.1% Unemployed](employment-status-14048.md) — source: <https://www.aptologia.com/us/studies/employment-status/14048>
+- [Employment and Unemployment in ZIP Code 14051 (East Amherst, NY)](employment-status-14051.md) — source: <https://www.aptologia.com/us/studies/employment-status/14051>
+- [Employment and Unemployment in ZIP Code 14063 (Fredonia, NY): 5.4% Unemployed](employment-status-14063.md) — source: <https://www.aptologia.com/us/studies/employment-status/14063>
+- [Employment and Unemployment in ZIP Code 14068 (Getzville, NY): 1.7% Unemployed](employment-status-14068.md) — source: <https://www.aptologia.com/us/studies/employment-status/14068>
+- [Employment and Unemployment in ZIP Code 14072 (Grand Island, NY)](employment-status-14072.md) — source: <https://www.aptologia.com/us/studies/employment-status/14072>
+- [Employment and Unemployment in ZIP Code 14085 (Lake View, NY): 2.7% Unemployed](employment-status-14085.md) — source: <https://www.aptologia.com/us/studies/employment-status/14085>
+- [Employment and Unemployment in ZIP Code 14086 (Lancaster, NY): 2.1% Unemployed](employment-status-14086.md) — source: <https://www.aptologia.com/us/studies/employment-status/14086>
+- [Employment and Unemployment in ZIP Code 14091 (Lawtons, NY): 2.9% Unemployed](employment-status-14091.md) — source: <https://www.aptologia.com/us/studies/employment-status/14091>
+- [Employment and Unemployment in ZIP Code 14092 (Lewiston, NY): 3.3% Unemployed](employment-status-14092.md) — source: <https://www.aptologia.com/us/studies/employment-status/14092>
+- [Employment and Unemployment in ZIP Code 14105 (Middleport, NY)](employment-status-14105.md) — source: <https://www.aptologia.com/us/studies/employment-status/14105>
+- [Employment and Unemployment in ZIP Code 14129 (Perrysburg, NY)](employment-status-14129.md) — source: <https://www.aptologia.com/us/studies/employment-status/14129>
+- [Employment and Unemployment in ZIP Code 14141 (Springville, NY)](employment-status-14141.md) — source: <https://www.aptologia.com/us/studies/employment-status/14141>
+- [Employment and Unemployment in ZIP Code 14167 (Varysburg, NY)](employment-status-14167.md) — source: <https://www.aptologia.com/us/studies/employment-status/14167>
+- [Employment and Unemployment in ZIP Code 14172 (Wilson, NY): 2.9% Unemployed](employment-status-14172.md) — source: <https://www.aptologia.com/us/studies/employment-status/14172>
+- [Employment and Unemployment in ZIP Code 14174 (Youngstown, NY)](employment-status-14174.md) — source: <https://www.aptologia.com/us/studies/employment-status/14174>
+- [Employment and Unemployment in ZIP Code 14204 (Buffalo, NY): 5.6% Unemployed](employment-status-14204.md) — source: <https://www.aptologia.com/us/studies/employment-status/14204>
+- [Employment and Unemployment in ZIP Code 14206 (Buffalo, NY): 8.6% Unemployed](employment-status-14206.md) — source: <https://www.aptologia.com/us/studies/employment-status/14206>
+- [Employment and Unemployment in ZIP Code 14212 (Buffalo, NY): 8.7% Unemployed](employment-status-14212.md) — source: <https://www.aptologia.com/us/studies/employment-status/14212>
+- [Employment and Unemployment in ZIP Code 14220 (Buffalo, NY): 6.6% Unemployed](employment-status-14220.md) — source: <https://www.aptologia.com/us/studies/employment-status/14220>
+- [Employment and Unemployment in ZIP Code 14226 (Buffalo, NY): 2.7% Unemployed](employment-status-14226.md) — source: <https://www.aptologia.com/us/studies/employment-status/14226>
+- [Employment and Unemployment in ZIP Code 14260 (Buffalo, NY): 0.0% Unemployed](employment-status-14260.md) — source: <https://www.aptologia.com/us/studies/employment-status/14260>
+- [Employment and Unemployment in ZIP Code 14301 (Niagara Falls, NY)](employment-status-14301.md) — source: <https://www.aptologia.com/us/studies/employment-status/14301>
+- [Employment and Unemployment in ZIP Code 14304 (Niagara Falls, NY)](employment-status-14304.md) — source: <https://www.aptologia.com/us/studies/employment-status/14304>
+- [Employment and Unemployment in ZIP Code 14414 (Avon, NY): 4.0% Unemployed](employment-status-14414.md) — source: <https://www.aptologia.com/us/studies/employment-status/14414>
+- [Employment and Unemployment in ZIP Code 14435 (Conesus, NY): 7.7% Unemployed](employment-status-14435.md) — source: <https://www.aptologia.com/us/studies/employment-status/14435>
+- [Employment and Unemployment in ZIP Code 14437 (Dansville, NY): 3.7% Unemployed](employment-status-14437.md) — source: <https://www.aptologia.com/us/studies/employment-status/14437>
+- [Employment and Unemployment in ZIP Code 14445 (East Rochester, NY)](employment-status-14445.md) — source: <https://www.aptologia.com/us/studies/employment-status/14445>
+- [Employment and Unemployment in ZIP Code 14466 (Hemlock, NY): 6.8% Unemployed](employment-status-14466.md) — source: <https://www.aptologia.com/us/studies/employment-status/14466>
+- [Employment and Unemployment in ZIP Code 14469 (Bloomfield, NY)](employment-status-14469.md) — source: <https://www.aptologia.com/us/studies/employment-status/14469>
+- [Employment and Unemployment in ZIP Code 14480 (Lakeville, NY)](employment-status-14480.md) — source: <https://www.aptologia.com/us/studies/employment-status/14480>
+- [Employment and Unemployment in ZIP Code 14487 (Livonia, NY): 5.3% Unemployed](employment-status-14487.md) — source: <https://www.aptologia.com/us/studies/employment-status/14487>
+- [Employment and Unemployment in ZIP Code 14502 (Macedon, NY): 4.1% Unemployed](employment-status-14502.md) — source: <https://www.aptologia.com/us/studies/employment-status/14502>
+- [Employment and Unemployment in ZIP Code 14504 (Manchester, NY)](employment-status-14504.md) — source: <https://www.aptologia.com/us/studies/employment-status/14504>
+- [Employment and Unemployment in ZIP Code 14510 (Mount Morris, NY)](employment-status-14510.md) — source: <https://www.aptologia.com/us/studies/employment-status/14510>
+- [Employment and Unemployment in ZIP Code 14512 (Naples, NY): 5.5% Unemployed](employment-status-14512.md) — source: <https://www.aptologia.com/us/studies/employment-status/14512>
+- [Employment and Unemployment in ZIP Code 14514 (North Chili, NY)](employment-status-14514.md) — source: <https://www.aptologia.com/us/studies/employment-status/14514>
+- [Employment and Unemployment in ZIP Code 14525 (Pavilion, NY): 2.7% Unemployed](employment-status-14525.md) — source: <https://www.aptologia.com/us/studies/employment-status/14525>
+- [Employment and Unemployment in ZIP Code 14526 (Penfield, NY): 5.3% Unemployed](employment-status-14526.md) — source: <https://www.aptologia.com/us/studies/employment-status/14526>
+- [Employment and Unemployment in ZIP Code 14527 (Penn Yan, NY): 2.3% Unemployed](employment-status-14527.md) — source: <https://www.aptologia.com/us/studies/employment-status/14527>
+- [Employment and Unemployment in ZIP Code 14543 (Rush, NY): 1.8% Unemployed](employment-status-14543.md) — source: <https://www.aptologia.com/us/studies/employment-status/14543>
+- [Employment and Unemployment in ZIP Code 14546 (Scottsville, NY)](employment-status-14546.md) — source: <https://www.aptologia.com/us/studies/employment-status/14546>
+- [Employment and Unemployment in ZIP Code 14561 (Stanley, NY): 5.0% Unemployed](employment-status-14561.md) — source: <https://www.aptologia.com/us/studies/employment-status/14561>
+- [Employment and Unemployment in ZIP Code 14564 (Victor, NY): 1.8% Unemployed](employment-status-14564.md) — source: <https://www.aptologia.com/us/studies/employment-status/14564>
+- [Employment and Unemployment in ZIP Code 14568 (Walworth, NY): 1.2% Unemployed](employment-status-14568.md) — source: <https://www.aptologia.com/us/studies/employment-status/14568>
+- [Employment and Unemployment in ZIP Code 14572 (Wayland, NY): 3.3% Unemployed](employment-status-14572.md) — source: <https://www.aptologia.com/us/studies/employment-status/14572>
+- [Employment and Unemployment in ZIP Code 14590 (Wolcott, NY): 4.1% Unemployed](employment-status-14590.md) — source: <https://www.aptologia.com/us/studies/employment-status/14590>
+- [Employment and Unemployment in ZIP Code 14605 (Rochester, NY)](employment-status-14605.md) — source: <https://www.aptologia.com/us/studies/employment-status/14605>
+- [Employment and Unemployment in ZIP Code 14609 (Rochester, NY): 7.4% Unemployed](employment-status-14609.md) — source: <https://www.aptologia.com/us/studies/employment-status/14609>
+- [Employment and Unemployment in ZIP Code 14616 (Rochester, NY): 5.6% Unemployed](employment-status-14616.md) — source: <https://www.aptologia.com/us/studies/employment-status/14616>
+- [Employment and Unemployment in ZIP Code 14617 (Rochester, NY): 4.0% Unemployed](employment-status-14617.md) — source: <https://www.aptologia.com/us/studies/employment-status/14617>
+- [Employment and Unemployment in ZIP Code 14618 (Rochester, NY): 3.6% Unemployed](employment-status-14618.md) — source: <https://www.aptologia.com/us/studies/employment-status/14618>
+- [Employment and Unemployment in ZIP Code 14619 (Rochester, NY): 5.8% Unemployed](employment-status-14619.md) — source: <https://www.aptologia.com/us/studies/employment-status/14619>
+- [Employment and Unemployment in ZIP Code 14620 (Rochester, NY): 5.0% Unemployed](employment-status-14620.md) — source: <https://www.aptologia.com/us/studies/employment-status/14620>
+- [Employment and Unemployment in ZIP Code 14622 (Rochester, NY): 3.2% Unemployed](employment-status-14622.md) — source: <https://www.aptologia.com/us/studies/employment-status/14622>
+- [Employment and Unemployment in ZIP Code 14706 (Allegany, NY): 3.7% Unemployed](employment-status-14706.md) — source: <https://www.aptologia.com/us/studies/employment-status/14706>
+- [Employment and Unemployment in ZIP Code 14712 (Bemus Point, NY)](employment-status-14712.md) — source: <https://www.aptologia.com/us/studies/employment-status/14712>
+- [Employment and Unemployment in ZIP Code 14718 (Cassadaga, NY): 4.8% Unemployed](employment-status-14718.md) — source: <https://www.aptologia.com/us/studies/employment-status/14718>
+- [Employment and Unemployment in ZIP Code 14719 (Cattaraugus, NY)](employment-status-14719.md) — source: <https://www.aptologia.com/us/studies/employment-status/14719>
+- [Employment and Unemployment in ZIP Code 14720 (Celoron, NY): 3.1% Unemployed](employment-status-14720.md) — source: <https://www.aptologia.com/us/studies/employment-status/14720>
+- [Employment and Unemployment in ZIP Code 14729 (East Otto, NY): 7.8% Unemployed](employment-status-14729.md) — source: <https://www.aptologia.com/us/studies/employment-status/14729>
+- [Employment and Unemployment in ZIP Code 14739 (Friendship, NY)](employment-status-14739.md) — source: <https://www.aptologia.com/us/studies/employment-status/14739>
+- [Employment and Unemployment in ZIP Code 14740 (Gerry, NY): 0.7% Unemployed](employment-status-14740.md) — source: <https://www.aptologia.com/us/studies/employment-status/14740>
+- [Employment and Unemployment in ZIP Code 14741 (Great Valley, NY)](employment-status-14741.md) — source: <https://www.aptologia.com/us/studies/employment-status/14741>
+- [Employment and Unemployment in ZIP Code 14767 (Panama, NY): 1.1% Unemployed](employment-status-14767.md) — source: <https://www.aptologia.com/us/studies/employment-status/14767>
+- [Employment and Unemployment in ZIP Code 14769 (Portland, NY): 11.2% Unemployed](employment-status-14769.md) — source: <https://www.aptologia.com/us/studies/employment-status/14769>
+- [Employment and Unemployment in ZIP Code 14781 (Sherman, NY): 6.0% Unemployed](employment-status-14781.md) — source: <https://www.aptologia.com/us/studies/employment-status/14781>
+- [Employment and Unemployment in ZIP Code 14806 (Andover, NY): 9.3% Unemployed](employment-status-14806.md) — source: <https://www.aptologia.com/us/studies/employment-status/14806>
+- [Employment and Unemployment in ZIP Code 14807 (Arkport, NY): 2.9% Unemployed](employment-status-14807.md) — source: <https://www.aptologia.com/us/studies/employment-status/14807>
+- [Employment and Unemployment in ZIP Code 14812 (Beaver Dams, NY)](employment-status-14812.md) — source: <https://www.aptologia.com/us/studies/employment-status/14812>
+- [Employment and Unemployment in ZIP Code 14821 (Campbell, NY): 3.8% Unemployed](employment-status-14821.md) — source: <https://www.aptologia.com/us/studies/employment-status/14821>
+- [Employment and Unemployment in ZIP Code 14826 (Cohocton, NY): 5.3% Unemployed](employment-status-14826.md) — source: <https://www.aptologia.com/us/studies/employment-status/14826>
+- [Employment and Unemployment in ZIP Code 14838 (Erin, NY): 3.1% Unemployed](employment-status-14838.md) — source: <https://www.aptologia.com/us/studies/employment-status/14838>
+- [Employment and Unemployment in ZIP Code 14842 (Himrod, NY): 3.3% Unemployed](employment-status-14842.md) — source: <https://www.aptologia.com/us/studies/employment-status/14842>
+- [Employment and Unemployment in ZIP Code 14845 (Horseheads, NY)](employment-status-14845.md) — source: <https://www.aptologia.com/us/studies/employment-status/14845>
+- [Employment and Unemployment in ZIP Code 14846 (Hunt, NY): 2.3% Unemployed](employment-status-14846.md) — source: <https://www.aptologia.com/us/studies/employment-status/14846>
+- [Employment and Unemployment in ZIP Code 14855 (Jasper, NY): 0.0% Unemployed](employment-status-14855.md) — source: <https://www.aptologia.com/us/studies/employment-status/14855>
+- [Employment and Unemployment in ZIP Code 14873 (Prattsburgh, NY)](employment-status-14873.md) — source: <https://www.aptologia.com/us/studies/employment-status/14873>
+- [Employment and Unemployment in ZIP Code 14877 (Rexville, NY): 18.4% Unemployed](employment-status-14877.md) — source: <https://www.aptologia.com/us/studies/employment-status/14877>
+- [Employment and Unemployment in ZIP Code 14879 (Savona, NY): 6.4% Unemployed](employment-status-14879.md) — source: <https://www.aptologia.com/us/studies/employment-status/14879>
+- [Employment and Unemployment in ZIP Code 14882 (Lansing, NY): 8.8% Unemployed](employment-status-14882.md) — source: <https://www.aptologia.com/us/studies/employment-status/14882>
+- [Employment and Unemployment in ZIP Code 14885 (Troupsburg, NY)](employment-status-14885.md) — source: <https://www.aptologia.com/us/studies/employment-status/14885>
+- [Employment and Unemployment in ZIP Code 14891 (Watkins Glen, NY)](employment-status-14891.md) — source: <https://www.aptologia.com/us/studies/employment-status/14891>
+- [Employment and Unemployment in ZIP Code 14895 (Wellsville, NY)](employment-status-14895.md) — source: <https://www.aptologia.com/us/studies/employment-status/14895>
+- [Employment and Unemployment in ZIP Code 14898 (Woodhull, NY): 8.8% Unemployed](employment-status-14898.md) — source: <https://www.aptologia.com/us/studies/employment-status/14898>
+- [Employment and Unemployment in ZIP Code 14901 (Elmira, NY): 6.7% Unemployed](employment-status-14901.md) — source: <https://www.aptologia.com/us/studies/employment-status/14901>
+- [Employment and Unemployment in ZIP Code 14903 (Elmira, NY): 5.7% Unemployed](employment-status-14903.md) — source: <https://www.aptologia.com/us/studies/employment-status/14903>
+- [Employment and Unemployment in ZIP Code 14904 (Elmira, NY): 11.7% Unemployed](employment-status-14904.md) — source: <https://www.aptologia.com/us/studies/employment-status/14904>
+- [Employment and Unemployment in ZIP Code 15001 (Aliquippa, PA): 5.4% Unemployed](employment-status-15001.md) — source: <https://www.aptologia.com/us/studies/employment-status/15001>
+- [Employment and Unemployment in ZIP Code 15005 (Baden, PA): 3.9% Unemployed](employment-status-15005.md) — source: <https://www.aptologia.com/us/studies/employment-status/15005>
+- [Employment and Unemployment in ZIP Code 15010 (Beaver Falls, PA)](employment-status-15010.md) — source: <https://www.aptologia.com/us/studies/employment-status/15010>
+- [Employment and Unemployment in ZIP Code 15012 (Belle Vernon, PA)](employment-status-15012.md) — source: <https://www.aptologia.com/us/studies/employment-status/15012>
+- [Employment and Unemployment in ZIP Code 15014 (Brackenridge, PA)](employment-status-15014.md) — source: <https://www.aptologia.com/us/studies/employment-status/15014>
+- [Employment and Unemployment in ZIP Code 15017 (Bridgeville, PA)](employment-status-15017.md) — source: <https://www.aptologia.com/us/studies/employment-status/15017>
+- [Employment and Unemployment in ZIP Code 15034 (Dravosburg, PA)](employment-status-15034.md) — source: <https://www.aptologia.com/us/studies/employment-status/15034>
+- [Employment and Unemployment in ZIP Code 15045 (Glassport, PA)](employment-status-15045.md) — source: <https://www.aptologia.com/us/studies/employment-status/15045>
+- [Employment and Unemployment in ZIP Code 15056 (Leetsdale, PA): 5.0% Unemployed](employment-status-15056.md) — source: <https://www.aptologia.com/us/studies/employment-status/15056>
+- [Employment and Unemployment in ZIP Code 15057 (Mc Donald, PA): 4.2% Unemployed](employment-status-15057.md) — source: <https://www.aptologia.com/us/studies/employment-status/15057>
+- [Employment and Unemployment in ZIP Code 15062 (Monessen, PA): 6.0% Unemployed](employment-status-15062.md) — source: <https://www.aptologia.com/us/studies/employment-status/15062>
+- [Employment and Unemployment in ZIP Code 15078 (Slovan, PA): 0.0% Unemployed](employment-status-15078.md) — source: <https://www.aptologia.com/us/studies/employment-status/15078>
+- [Employment and Unemployment in ZIP Code 15083 (Sutersville, PA)](employment-status-15083.md) — source: <https://www.aptologia.com/us/studies/employment-status/15083>
+- [Employment and Unemployment in ZIP Code 15085 (Trafford, PA): 1.2% Unemployed](employment-status-15085.md) — source: <https://www.aptologia.com/us/studies/employment-status/15085>
+- [Employment and Unemployment in ZIP Code 15090 (Wexford, PA): 1.9% Unemployed](employment-status-15090.md) — source: <https://www.aptologia.com/us/studies/employment-status/15090>
+- [Employment and Unemployment in ZIP Code 15101 (Allison Park, PA)](employment-status-15101.md) — source: <https://www.aptologia.com/us/studies/employment-status/15101>
+- [Employment and Unemployment in ZIP Code 15104 (Braddock, PA): 18.5% Unemployed](employment-status-15104.md) — source: <https://www.aptologia.com/us/studies/employment-status/15104>
+- [Employment and Unemployment in ZIP Code 15116 (Glenshaw, PA): 6.1% Unemployed](employment-status-15116.md) — source: <https://www.aptologia.com/us/studies/employment-status/15116>
+- [Employment and Unemployment in ZIP Code 15120 (Homestead, PA): 8.1% Unemployed](employment-status-15120.md) — source: <https://www.aptologia.com/us/studies/employment-status/15120>
+- [Employment and Unemployment in ZIP Code 15129 (South Park, PA)](employment-status-15129.md) — source: <https://www.aptologia.com/us/studies/employment-status/15129>
+- [Employment and Unemployment in ZIP Code 15131 (Mckeesport, PA)](employment-status-15131.md) — source: <https://www.aptologia.com/us/studies/employment-status/15131>
+- [Employment and Unemployment in ZIP Code 15136 (Mc Kees Rocks, PA)](employment-status-15136.md) — source: <https://www.aptologia.com/us/studies/employment-status/15136>
+- [Employment and Unemployment in ZIP Code 15142 (Presto, PA): 3.8% Unemployed](employment-status-15142.md) — source: <https://www.aptologia.com/us/studies/employment-status/15142>
+- [Employment and Unemployment in ZIP Code 15143 (Sewickley, PA): 5.2% Unemployed](employment-status-15143.md) — source: <https://www.aptologia.com/us/studies/employment-status/15143>
+- [Employment and Unemployment in ZIP Code 15144 (Springdale, PA)](employment-status-15144.md) — source: <https://www.aptologia.com/us/studies/employment-status/15144>
+- [Employment and Unemployment in ZIP Code 15145 (Turtle Creek, PA)](employment-status-15145.md) — source: <https://www.aptologia.com/us/studies/employment-status/15145>
+- [Employment and Unemployment in ZIP Code 15203 (Pittsburgh, PA)](employment-status-15203.md) — source: <https://www.aptologia.com/us/studies/employment-status/15203>
+- [Employment and Unemployment in ZIP Code 15204 (Pittsburgh, PA)](employment-status-15204.md) — source: <https://www.aptologia.com/us/studies/employment-status/15204>
+- [Employment and Unemployment in ZIP Code 15207 (Pittsburgh, PA)](employment-status-15207.md) — source: <https://www.aptologia.com/us/studies/employment-status/15207>
+- [Employment and Unemployment in ZIP Code 15215 (Pittsburgh, PA)](employment-status-15215.md) — source: <https://www.aptologia.com/us/studies/employment-status/15215>
+- [Employment and Unemployment in ZIP Code 15220 (Pittsburgh, PA)](employment-status-15220.md) — source: <https://www.aptologia.com/us/studies/employment-status/15220>
+- [Employment and Unemployment in ZIP Code 15221 (Pittsburgh, PA)](employment-status-15221.md) — source: <https://www.aptologia.com/us/studies/employment-status/15221>
+- [Employment and Unemployment in ZIP Code 15224 (Pittsburgh, PA)](employment-status-15224.md) — source: <https://www.aptologia.com/us/studies/employment-status/15224>
+- [Employment and Unemployment in ZIP Code 15228 (Pittsburgh, PA)](employment-status-15228.md) — source: <https://www.aptologia.com/us/studies/employment-status/15228>
+- [Employment and Unemployment in ZIP Code 15232 (Pittsburgh, PA)](employment-status-15232.md) — source: <https://www.aptologia.com/us/studies/employment-status/15232>
+- [Employment and Unemployment in ZIP Code 15233 (Pittsburgh, PA)](employment-status-15233.md) — source: <https://www.aptologia.com/us/studies/employment-status/15233>
+- [Employment and Unemployment in ZIP Code 15237 (Pittsburgh, PA)](employment-status-15237.md) — source: <https://www.aptologia.com/us/studies/employment-status/15237>
+- [Employment and Unemployment in ZIP Code 15239 (Pittsburgh, PA)](employment-status-15239.md) — source: <https://www.aptologia.com/us/studies/employment-status/15239>
+- [Employment and Unemployment in ZIP Code 15311 (Amity, PA): 2.0% Unemployed](employment-status-15311.md) — source: <https://www.aptologia.com/us/studies/employment-status/15311>
+- [Employment and Unemployment in ZIP Code 15312 (Avella, PA): 12.2% Unemployed](employment-status-15312.md) — source: <https://www.aptologia.com/us/studies/employment-status/15312>
+- [Employment and Unemployment in ZIP Code 15314 (Bentleyville, PA)](employment-status-15314.md) — source: <https://www.aptologia.com/us/studies/employment-status/15314>
+- [Employment and Unemployment in ZIP Code 15321 (Cecil, PA): 0.0% Unemployed](employment-status-15321.md) — source: <https://www.aptologia.com/us/studies/employment-status/15321>
+- [Employment and Unemployment in ZIP Code 15330 (Eighty Four, PA)](employment-status-15330.md) — source: <https://www.aptologia.com/us/studies/employment-status/15330>
+- [Employment and Unemployment in ZIP Code 15332 (Finleyville, PA)](employment-status-15332.md) — source: <https://www.aptologia.com/us/studies/employment-status/15332>
+- [Employment and Unemployment in ZIP Code 15333 (Fredericktown, PA)](employment-status-15333.md) — source: <https://www.aptologia.com/us/studies/employment-status/15333>
+- [Employment and Unemployment in ZIP Code 15340 (Hickory, PA): 0.0% Unemployed](employment-status-15340.md) — source: <https://www.aptologia.com/us/studies/employment-status/15340>
+- [Employment and Unemployment in ZIP Code 15341 (Holbrook, PA): 3.3% Unemployed](employment-status-15341.md) — source: <https://www.aptologia.com/us/studies/employment-status/15341>
+- [Employment and Unemployment in ZIP Code 15349 (Mount Morris, PA)](employment-status-15349.md) — source: <https://www.aptologia.com/us/studies/employment-status/15349>
+- [Employment and Unemployment in ZIP Code 15351 (Nemacolin, PA): 7.6% Unemployed](employment-status-15351.md) — source: <https://www.aptologia.com/us/studies/employment-status/15351>
+- [Employment and Unemployment in ZIP Code 15360 (Scenery Hill, PA)](employment-status-15360.md) — source: <https://www.aptologia.com/us/studies/employment-status/15360>
+- [Employment and Unemployment in ZIP Code 15364 (Sycamore, PA): 1.5% Unemployed](employment-status-15364.md) — source: <https://www.aptologia.com/us/studies/employment-status/15364>
+- [Employment and Unemployment in ZIP Code 15366 (Van Voorhis, PA)](employment-status-15366.md) — source: <https://www.aptologia.com/us/studies/employment-status/15366>
+- [Employment and Unemployment in ZIP Code 15380 (Wind Ridge, PA)](employment-status-15380.md) — source: <https://www.aptologia.com/us/studies/employment-status/15380>
+- [Employment and Unemployment in ZIP Code 15401 (Uniontown, PA): 4.8% Unemployed](employment-status-15401.md) — source: <https://www.aptologia.com/us/studies/employment-status/15401>
+- [Employment and Unemployment in ZIP Code 15411 (Addison, PA): 1.9% Unemployed](employment-status-15411.md) — source: <https://www.aptologia.com/us/studies/employment-status/15411>
+- [Employment and Unemployment in ZIP Code 15419 (California, PA)](employment-status-15419.md) — source: <https://www.aptologia.com/us/studies/employment-status/15419>
+- [Employment and Unemployment in ZIP Code 15424 (Confluence, PA)](employment-status-15424.md) — source: <https://www.aptologia.com/us/studies/employment-status/15424>
+- [Employment and Unemployment in ZIP Code 15427 (Daisytown, PA): 1.3% Unemployed](employment-status-15427.md) — source: <https://www.aptologia.com/us/studies/employment-status/15427>
+- [Employment and Unemployment in ZIP Code 15428 (Dawson, PA): 4.8% Unemployed](employment-status-15428.md) — source: <https://www.aptologia.com/us/studies/employment-status/15428>
+- [Employment and Unemployment in ZIP Code 15431 (Dunbar, PA): 5.4% Unemployed](employment-status-15431.md) — source: <https://www.aptologia.com/us/studies/employment-status/15431>
+- [Employment and Unemployment in ZIP Code 15436 (Fairchance, PA)](employment-status-15436.md) — source: <https://www.aptologia.com/us/studies/employment-status/15436>
+- [Employment and Unemployment in ZIP Code 15438 (Fayette City, PA)](employment-status-15438.md) — source: <https://www.aptologia.com/us/studies/employment-status/15438>
+- [Employment and Unemployment in ZIP Code 15442 (Grindstone, PA)](employment-status-15442.md) — source: <https://www.aptologia.com/us/studies/employment-status/15442>
+- [Employment and Unemployment in ZIP Code 15458 (Mc Clellandtown, PA)](employment-status-15458.md) — source: <https://www.aptologia.com/us/studies/employment-status/15458>
+- [Employment and Unemployment in ZIP Code 15468 (New Salem, PA)](employment-status-15468.md) — source: <https://www.aptologia.com/us/studies/employment-status/15468>
+- [Employment and Unemployment in ZIP Code 15474 (Point Marion, PA)](employment-status-15474.md) — source: <https://www.aptologia.com/us/studies/employment-status/15474>
+- [Employment and Unemployment in ZIP Code 15480 (Smock, PA): 8.7% Unemployed](employment-status-15480.md) — source: <https://www.aptologia.com/us/studies/employment-status/15480>
+- [Employment and Unemployment in ZIP Code 15521 (Alum Bank, PA): 1.4% Unemployed](employment-status-15521.md) — source: <https://www.aptologia.com/us/studies/employment-status/15521>
+- [Employment and Unemployment in ZIP Code 15537 (Everett, PA): 3.3% Unemployed](employment-status-15537.md) — source: <https://www.aptologia.com/us/studies/employment-status/15537>
+- [Employment and Unemployment in ZIP Code 15538 (Fairhope, PA): 3.8% Unemployed](employment-status-15538.md) — source: <https://www.aptologia.com/us/studies/employment-status/15538>
+- [Employment and Unemployment in ZIP Code 15541 (Friedens, PA): 7.1% Unemployed](employment-status-15541.md) — source: <https://www.aptologia.com/us/studies/employment-status/15541>
+- [Employment and Unemployment in ZIP Code 15542 (Garrett, PA): 5.4% Unemployed](employment-status-15542.md) — source: <https://www.aptologia.com/us/studies/employment-status/15542>
+- [Employment and Unemployment in ZIP Code 15547 (Jennerstown, PA)](employment-status-15547.md) — source: <https://www.aptologia.com/us/studies/employment-status/15547>
+- [Employment and Unemployment in ZIP Code 15550 (Manns Choice, PA)](employment-status-15550.md) — source: <https://www.aptologia.com/us/studies/employment-status/15550>
+- [Employment and Unemployment in ZIP Code 15563 (Stoystown, PA): 2.8% Unemployed](employment-status-15563.md) — source: <https://www.aptologia.com/us/studies/employment-status/15563>
+- [Employment and Unemployment in ZIP Code 15601 (Greensburg, PA)](employment-status-15601.md) — source: <https://www.aptologia.com/us/studies/employment-status/15601>
+- [Employment and Unemployment in ZIP Code 15610 (Acme, PA): 9.0% Unemployed](employment-status-15610.md) — source: <https://www.aptologia.com/us/studies/employment-status/15610>
+- [Employment and Unemployment in ZIP Code 15622 (Champion, PA): 3.7% Unemployed](employment-status-15622.md) — source: <https://www.aptologia.com/us/studies/employment-status/15622>
+- [Employment and Unemployment in ZIP Code 15629 (East Vandergrift, PA)](employment-status-15629.md) — source: <https://www.aptologia.com/us/studies/employment-status/15629>
+- [Employment and Unemployment in ZIP Code 15631 (Everson, PA): 5.1% Unemployed](employment-status-15631.md) — source: <https://www.aptologia.com/us/studies/employment-status/15631>
+- [Employment and Unemployment in ZIP Code 15637 (Herminie, PA): 0.0% Unemployed](employment-status-15637.md) — source: <https://www.aptologia.com/us/studies/employment-status/15637>
+- [Employment and Unemployment in ZIP Code 15642 (Irwin, PA): 4.5% Unemployed](employment-status-15642.md) — source: <https://www.aptologia.com/us/studies/employment-status/15642>
+- [Employment and Unemployment in ZIP Code 15650 (Latrobe, PA): 6.0% Unemployed](employment-status-15650.md) — source: <https://www.aptologia.com/us/studies/employment-status/15650>
+- [Employment and Unemployment in ZIP Code 15656 (Leechburg, PA): 3.2% Unemployed](employment-status-15656.md) — source: <https://www.aptologia.com/us/studies/employment-status/15656>
+- [Employment and Unemployment in ZIP Code 15662 (Luxor, PA): 0.0% Unemployed](employment-status-15662.md) — source: <https://www.aptologia.com/us/studies/employment-status/15662>
+- [Employment and Unemployment in ZIP Code 15670 (New Alexandria, PA)](employment-status-15670.md) — source: <https://www.aptologia.com/us/studies/employment-status/15670>
+- [Employment and Unemployment in ZIP Code 15675 (Penn, PA): 5.4% Unemployed](employment-status-15675.md) — source: <https://www.aptologia.com/us/studies/employment-status/15675>
+- [Employment and Unemployment in ZIP Code 15676 (Pleasant Unity, PA)](employment-status-15676.md) — source: <https://www.aptologia.com/us/studies/employment-status/15676>
+- [Employment and Unemployment in ZIP Code 15679 (Ruffs Dale, PA)](employment-status-15679.md) — source: <https://www.aptologia.com/us/studies/employment-status/15679>
+- [Employment and Unemployment in ZIP Code 15698 (Yukon, PA): 0.0% Unemployed](employment-status-15698.md) — source: <https://www.aptologia.com/us/studies/employment-status/15698>
+- [Employment and Unemployment in ZIP Code 15701 (Indiana, PA): 5.7% Unemployed](employment-status-15701.md) — source: <https://www.aptologia.com/us/studies/employment-status/15701>
+- [Employment and Unemployment in ZIP Code 15728 (Clymer, PA): 6.9% Unemployed](employment-status-15728.md) — source: <https://www.aptologia.com/us/studies/employment-status/15728>
+- [Employment and Unemployment in ZIP Code 15747 (Home, PA): 3.8% Unemployed](employment-status-15747.md) — source: <https://www.aptologia.com/us/studies/employment-status/15747>
+- [Employment and Unemployment in ZIP Code 15762 (Nicktown, PA): 0.0% Unemployed](employment-status-15762.md) — source: <https://www.aptologia.com/us/studies/employment-status/15762>
+- [Employment and Unemployment in ZIP Code 15771 (Rochester Mills, PA)](employment-status-15771.md) — source: <https://www.aptologia.com/us/studies/employment-status/15771>
+- [Employment and Unemployment in ZIP Code 15774 (Shelocta, PA): 4.3% Unemployed](employment-status-15774.md) — source: <https://www.aptologia.com/us/studies/employment-status/15774>
+- [Employment and Unemployment in ZIP Code 15845 (Johnsonburg, PA)](employment-status-15845.md) — source: <https://www.aptologia.com/us/studies/employment-status/15845>
+- [Employment and Unemployment in ZIP Code 15846 (Kersey, PA): 1.7% Unemployed](employment-status-15846.md) — source: <https://www.aptologia.com/us/studies/employment-status/15846>
+- [Employment and Unemployment in ZIP Code 15901 (Johnstown, PA)](employment-status-15901.md) — source: <https://www.aptologia.com/us/studies/employment-status/15901>
+- [Employment and Unemployment in ZIP Code 15902 (Johnstown, PA): 4.1% Unemployed](employment-status-15902.md) — source: <https://www.aptologia.com/us/studies/employment-status/15902>
+- [Employment and Unemployment in ZIP Code 15906 (Johnstown, PA): 7.8% Unemployed](employment-status-15906.md) — source: <https://www.aptologia.com/us/studies/employment-status/15906>
+- [Employment and Unemployment in ZIP Code 15924 (Cairnbrook, PA)](employment-status-15924.md) — source: <https://www.aptologia.com/us/studies/employment-status/15924>
+- [Employment and Unemployment in ZIP Code 15938 (Lilly, PA): 4.9% Unemployed](employment-status-15938.md) — source: <https://www.aptologia.com/us/studies/employment-status/15938>
+- [Employment and Unemployment in ZIP Code 15940 (Loretto, PA): 4.0% Unemployed](employment-status-15940.md) — source: <https://www.aptologia.com/us/studies/employment-status/15940>
+- [Employment and Unemployment in ZIP Code 15944 (New Florence, PA)](employment-status-15944.md) — source: <https://www.aptologia.com/us/studies/employment-status/15944>
+- [Employment and Unemployment in ZIP Code 15946 (Portage, PA): 2.7% Unemployed](employment-status-15946.md) — source: <https://www.aptologia.com/us/studies/employment-status/15946>
+- [Employment and Unemployment in ZIP Code 15951 (Saint Michael, PA)](employment-status-15951.md) — source: <https://www.aptologia.com/us/studies/employment-status/15951>
+- [Employment and Unemployment in ZIP Code 15952 (Salix, PA): 3.0% Unemployed](employment-status-15952.md) — source: <https://www.aptologia.com/us/studies/employment-status/15952>
+- [Employment and Unemployment in ZIP Code 15956 (South Fork, PA)](employment-status-15956.md) — source: <https://www.aptologia.com/us/studies/employment-status/15956>
+- [Employment and Unemployment in ZIP Code 16001 (Butler, PA): 5.6% Unemployed](employment-status-16001.md) — source: <https://www.aptologia.com/us/studies/employment-status/16001>
+- [Employment and Unemployment in ZIP Code 16020 (Boyers, PA): 7.4% Unemployed](employment-status-16020.md) — source: <https://www.aptologia.com/us/studies/employment-status/16020>
+- [Employment and Unemployment in ZIP Code 16025 (Chicora, PA): 4.6% Unemployed](employment-status-16025.md) — source: <https://www.aptologia.com/us/studies/employment-status/16025>
+- [Employment and Unemployment in ZIP Code 16034 (Fenelton, PA): 1.5% Unemployed](employment-status-16034.md) — source: <https://www.aptologia.com/us/studies/employment-status/16034>
+- [Employment and Unemployment in ZIP Code 16040 (Hilliards, PA): 6.4% Unemployed](employment-status-16040.md) — source: <https://www.aptologia.com/us/studies/employment-status/16040>
+- [Employment and Unemployment in ZIP Code 16046 (Mars, PA): 4.2% Unemployed](employment-status-16046.md) — source: <https://www.aptologia.com/us/studies/employment-status/16046>
+- [Employment and Unemployment in ZIP Code 16055 (Sarver, PA): 1.8% Unemployed](employment-status-16055.md) — source: <https://www.aptologia.com/us/studies/employment-status/16055>
+- [Employment and Unemployment in ZIP Code 16056 (Saxonburg, PA): 1.2% Unemployed](employment-status-16056.md) — source: <https://www.aptologia.com/us/studies/employment-status/16056>
+- [Employment and Unemployment in ZIP Code 16059 (Valencia, PA): 2.0% Unemployed](employment-status-16059.md) — source: <https://www.aptologia.com/us/studies/employment-status/16059>
+- [Employment and Unemployment in ZIP Code 16063 (Zelienople, PA)](employment-status-16063.md) — source: <https://www.aptologia.com/us/studies/employment-status/16063>
+- [Employment and Unemployment in ZIP Code 16066 (Cranberry Township, PA)](employment-status-16066.md) — source: <https://www.aptologia.com/us/studies/employment-status/16066>
+- [Employment and Unemployment in ZIP Code 16102 (New Castle, PA)](employment-status-16102.md) — source: <https://www.aptologia.com/us/studies/employment-status/16102>
+- [Employment and Unemployment in ZIP Code 16121 (Farrell, PA): 7.9% Unemployed](employment-status-16121.md) — source: <https://www.aptologia.com/us/studies/employment-status/16121>
+- [Employment and Unemployment in ZIP Code 16124 (Fredonia, PA): 5.3% Unemployed](employment-status-16124.md) — source: <https://www.aptologia.com/us/studies/employment-status/16124>
+- [Employment and Unemployment in ZIP Code 16125 (Greenville, PA)](employment-status-16125.md) — source: <https://www.aptologia.com/us/studies/employment-status/16125>
+- [Employment and Unemployment in ZIP Code 16134 (Jamestown, PA): 3.6% Unemployed](employment-status-16134.md) — source: <https://www.aptologia.com/us/studies/employment-status/16134>
+- [Employment and Unemployment in ZIP Code 16137 (Mercer, PA): 5.3% Unemployed](employment-status-16137.md) — source: <https://www.aptologia.com/us/studies/employment-status/16137>
+- [Employment and Unemployment in ZIP Code 16141 (New Galilee, PA)](employment-status-16141.md) — source: <https://www.aptologia.com/us/studies/employment-status/16141>
+- [Employment and Unemployment in ZIP Code 16142 (New Wilmington, PA)](employment-status-16142.md) — source: <https://www.aptologia.com/us/studies/employment-status/16142>
+- [Employment and Unemployment in ZIP Code 16145 (Sandy Lake, PA)](employment-status-16145.md) — source: <https://www.aptologia.com/us/studies/employment-status/16145>
+- [Employment and Unemployment in ZIP Code 16146 (Sharon, PA): 9.4% Unemployed](employment-status-16146.md) — source: <https://www.aptologia.com/us/studies/employment-status/16146>
+- [Employment and Unemployment in ZIP Code 16148 (Hermitage, PA): 4.7% Unemployed](employment-status-16148.md) — source: <https://www.aptologia.com/us/studies/employment-status/16148>
+- [Employment and Unemployment in ZIP Code 16153 (Stoneboro, PA): 1.2% Unemployed](employment-status-16153.md) — source: <https://www.aptologia.com/us/studies/employment-status/16153>
+- [Employment and Unemployment in ZIP Code 16156 (Volant, PA): 6.0% Unemployed](employment-status-16156.md) — source: <https://www.aptologia.com/us/studies/employment-status/16156>
+- [Employment and Unemployment in ZIP Code 16160 (West Pittsburg, PA)](employment-status-16160.md) — source: <https://www.aptologia.com/us/studies/employment-status/16160>
+- [Employment and Unemployment in ZIP Code 16201 (Kittanning, PA)](employment-status-16201.md) — source: <https://www.aptologia.com/us/studies/employment-status/16201>
+- [Employment and Unemployment in ZIP Code 16240 (Mayport, PA): 0.6% Unemployed](employment-status-16240.md) — source: <https://www.aptologia.com/us/studies/employment-status/16240>
+- [Employment and Unemployment in ZIP Code 16248 (Rimersburg, PA)](employment-status-16248.md) — source: <https://www.aptologia.com/us/studies/employment-status/16248>
+- [Employment and Unemployment in ZIP Code 16259 (Templeton, PA): 3.8% Unemployed](employment-status-16259.md) — source: <https://www.aptologia.com/us/studies/employment-status/16259>
+- [Employment and Unemployment in ZIP Code 16317 (Cooperstown, PA)](employment-status-16317.md) — source: <https://www.aptologia.com/us/studies/employment-status/16317>
+- [Employment and Unemployment in ZIP Code 16319 (Cranberry, PA): 0.0% Unemployed](employment-status-16319.md) — source: <https://www.aptologia.com/us/studies/employment-status/16319>
+- [Employment and Unemployment in ZIP Code 16345 (Russell, PA): 7.3% Unemployed](employment-status-16345.md) — source: <https://www.aptologia.com/us/studies/employment-status/16345>
+- [Employment and Unemployment in ZIP Code 16347 (Sheffield, PA): 0.0% Unemployed](employment-status-16347.md) — source: <https://www.aptologia.com/us/studies/employment-status/16347>
+- [Employment and Unemployment in ZIP Code 16350 (Sugar Grove, PA)](employment-status-16350.md) — source: <https://www.aptologia.com/us/studies/employment-status/16350>
+- [Employment and Unemployment in ZIP Code 16354 (Titusville, PA)](employment-status-16354.md) — source: <https://www.aptologia.com/us/studies/employment-status/16354>
+- [Employment and Unemployment in ZIP Code 16362 (Utica, PA): 2.9% Unemployed](employment-status-16362.md) — source: <https://www.aptologia.com/us/studies/employment-status/16362>
+- [Employment and Unemployment in ZIP Code 16401 (Albion, PA): 7.2% Unemployed](employment-status-16401.md) — source: <https://www.aptologia.com/us/studies/employment-status/16401>
+- [Employment and Unemployment in ZIP Code 16406 (Conneautville, PA)](employment-status-16406.md) — source: <https://www.aptologia.com/us/studies/employment-status/16406>
+- [Employment and Unemployment in ZIP Code 16407 (Corry, PA): 7.1% Unemployed](employment-status-16407.md) — source: <https://www.aptologia.com/us/studies/employment-status/16407>
+- [Employment and Unemployment in ZIP Code 16410 (Cranesville, PA)](employment-status-16410.md) — source: <https://www.aptologia.com/us/studies/employment-status/16410>
+- [Employment and Unemployment in ZIP Code 16417 (Girard, PA): 4.6% Unemployed](employment-status-16417.md) — source: <https://www.aptologia.com/us/studies/employment-status/16417>
+- [Employment and Unemployment in ZIP Code 16423 (Lake City, PA): 4.3% Unemployed](employment-status-16423.md) — source: <https://www.aptologia.com/us/studies/employment-status/16423>
+- [Employment and Unemployment in ZIP Code 16424 (Linesville, PA)](employment-status-16424.md) — source: <https://www.aptologia.com/us/studies/employment-status/16424>
+- [Employment and Unemployment in ZIP Code 16428 (North East, PA)](employment-status-16428.md) — source: <https://www.aptologia.com/us/studies/employment-status/16428>
+- [Employment and Unemployment in ZIP Code 16440 (Venango, PA): 4.7% Unemployed](employment-status-16440.md) — source: <https://www.aptologia.com/us/studies/employment-status/16440>
+- [Employment and Unemployment in ZIP Code 16441 (Waterford, PA): 5.7% Unemployed](employment-status-16441.md) — source: <https://www.aptologia.com/us/studies/employment-status/16441>
+- [Employment and Unemployment in ZIP Code 16442 (Wattsburg, PA): 5.2% Unemployed](employment-status-16442.md) — source: <https://www.aptologia.com/us/studies/employment-status/16442>
+- [Employment and Unemployment in ZIP Code 16444 (Edinboro, PA): 2.1% Unemployed](employment-status-16444.md) — source: <https://www.aptologia.com/us/studies/employment-status/16444>
+- [Employment and Unemployment in ZIP Code 16501 (Erie, PA): 18.8% Unemployed](employment-status-16501.md) — source: <https://www.aptologia.com/us/studies/employment-status/16501>
+- [Employment and Unemployment in ZIP Code 16502 (Erie, PA): 9.3% Unemployed](employment-status-16502.md) — source: <https://www.aptologia.com/us/studies/employment-status/16502>
+- [Employment and Unemployment in ZIP Code 16506 (Erie, PA): 2.9% Unemployed](employment-status-16506.md) — source: <https://www.aptologia.com/us/studies/employment-status/16506>
+- [Employment and Unemployment in ZIP Code 16507 (Erie, PA): 7.0% Unemployed](employment-status-16507.md) — source: <https://www.aptologia.com/us/studies/employment-status/16507>
+- [Employment and Unemployment in ZIP Code 16546 (Erie, PA): 4.3% Unemployed](employment-status-16546.md) — source: <https://www.aptologia.com/us/studies/employment-status/16546>
+- [Employment and Unemployment in ZIP Code 16601 (Altoona, PA): 4.8% Unemployed](employment-status-16601.md) — source: <https://www.aptologia.com/us/studies/employment-status/16601>
+- [Employment and Unemployment in ZIP Code 16602 (Altoona, PA): 6.3% Unemployed](employment-status-16602.md) — source: <https://www.aptologia.com/us/studies/employment-status/16602>
+- [Employment and Unemployment in ZIP Code 16613 (Ashville, PA): 3.0% Unemployed](employment-status-16613.md) — source: <https://www.aptologia.com/us/studies/employment-status/16613>
+- [Employment and Unemployment in ZIP Code 16617 (Bellwood, PA): 4.4% Unemployed](employment-status-16617.md) — source: <https://www.aptologia.com/us/studies/employment-status/16617>
+- [Employment and Unemployment in ZIP Code 16647 (Hesston, PA): 3.4% Unemployed](employment-status-16647.md) — source: <https://www.aptologia.com/us/studies/employment-status/16647>
+- [Employment and Unemployment in ZIP Code 16662 (Martinsburg, PA)](employment-status-16662.md) — source: <https://www.aptologia.com/us/studies/employment-status/16662>
+- [Employment and Unemployment in ZIP Code 16664 (New Enterprise, PA)](employment-status-16664.md) — source: <https://www.aptologia.com/us/studies/employment-status/16664>
+- [Employment and Unemployment in ZIP Code 16666 (Osceola Mills, PA)](employment-status-16666.md) — source: <https://www.aptologia.com/us/studies/employment-status/16666>
+- [Employment and Unemployment in ZIP Code 16669 (Petersburg, PA)](employment-status-16669.md) — source: <https://www.aptologia.com/us/studies/employment-status/16669>
+- [Employment and Unemployment in ZIP Code 16693 (Williamsburg, PA)](employment-status-16693.md) — source: <https://www.aptologia.com/us/studies/employment-status/16693>
+- [Employment and Unemployment in ZIP Code 16695 (Woodbury, PA): 5.2% Unemployed](employment-status-16695.md) — source: <https://www.aptologia.com/us/studies/employment-status/16695>
+- [Employment and Unemployment in ZIP Code 16701 (Bradford, PA): 4.5% Unemployed](employment-status-16701.md) — source: <https://www.aptologia.com/us/studies/employment-status/16701>
+- [Employment and Unemployment in ZIP Code 16726 (Cyclone, PA): 3.0% Unemployed](employment-status-16726.md) — source: <https://www.aptologia.com/us/studies/employment-status/16726>
+- [Employment and Unemployment in ZIP Code 16735 (Kane, PA): 3.4% Unemployed](employment-status-16735.md) — source: <https://www.aptologia.com/us/studies/employment-status/16735>
+- [Employment and Unemployment in ZIP Code 16740 (Mount Jewett, PA)](employment-status-16740.md) — source: <https://www.aptologia.com/us/studies/employment-status/16740>
+- [Employment and Unemployment in ZIP Code 16743 (Port Allegany, PA)](employment-status-16743.md) — source: <https://www.aptologia.com/us/studies/employment-status/16743>
+- [Employment and Unemployment in ZIP Code 16749 (Smethport, PA): 5.1% Unemployed](employment-status-16749.md) — source: <https://www.aptologia.com/us/studies/employment-status/16749>
+- [Employment and Unemployment in ZIP Code 16803 (State College, PA)](employment-status-16803.md) — source: <https://www.aptologia.com/us/studies/employment-status/16803>
+- [Employment and Unemployment in ZIP Code 16827 (Boalsburg, PA): 4.4% Unemployed](employment-status-16827.md) — source: <https://www.aptologia.com/us/studies/employment-status/16827>
+- [Employment and Unemployment in ZIP Code 16830 (Clearfield, PA)](employment-status-16830.md) — source: <https://www.aptologia.com/us/studies/employment-status/16830>
+- [Employment and Unemployment in ZIP Code 16841 (Howard, PA): 2.4% Unemployed](employment-status-16841.md) — source: <https://www.aptologia.com/us/studies/employment-status/16841>
+- [Employment and Unemployment in ZIP Code 16844 (Julian, PA): 3.1% Unemployed](employment-status-16844.md) — source: <https://www.aptologia.com/us/studies/employment-status/16844>
+- [Employment and Unemployment in ZIP Code 16845 (Karthaus, PA): 6.8% Unemployed](employment-status-16845.md) — source: <https://www.aptologia.com/us/studies/employment-status/16845>
+- [Employment and Unemployment in ZIP Code 16863 (Olanta, PA): 3.3% Unemployed](employment-status-16863.md) — source: <https://www.aptologia.com/us/studies/employment-status/16863>
+- [Employment and Unemployment in ZIP Code 16870 (Port Matilda, PA)](employment-status-16870.md) — source: <https://www.aptologia.com/us/studies/employment-status/16870>
+- [Employment and Unemployment in ZIP Code 16874 (Snow Shoe, PA): 1.5% Unemployed](employment-status-16874.md) — source: <https://www.aptologia.com/us/studies/employment-status/16874>
+- [Employment and Unemployment in ZIP Code 16917 (Covington, PA): 5.3% Unemployed](employment-status-16917.md) — source: <https://www.aptologia.com/us/studies/employment-status/16917>
+- [Employment and Unemployment in ZIP Code 16928 (Knoxville, PA): 5.9% Unemployed](employment-status-16928.md) — source: <https://www.aptologia.com/us/studies/employment-status/16928>
+- [Employment and Unemployment in ZIP Code 16932 (Mainesburg, PA)](employment-status-16932.md) — source: <https://www.aptologia.com/us/studies/employment-status/16932>
+- [Employment and Unemployment in ZIP Code 16946 (Tioga, PA): 8.3% Unemployed](employment-status-16946.md) — source: <https://www.aptologia.com/us/studies/employment-status/16946>
+- [Employment and Unemployment in ZIP Code 16950 (Westfield, PA): 5.1% Unemployed](employment-status-16950.md) — source: <https://www.aptologia.com/us/studies/employment-status/16950>
+- [Employment and Unemployment in ZIP Code 17003 (Annville, PA): 3.5% Unemployed](employment-status-17003.md) — source: <https://www.aptologia.com/us/studies/employment-status/17003>
+- [Employment and Unemployment in ZIP Code 17004 (Belleville, PA)](employment-status-17004.md) — source: <https://www.aptologia.com/us/studies/employment-status/17004>
+- [Employment and Unemployment in ZIP Code 17006 (Blain, PA): 0.2% Unemployed](employment-status-17006.md) — source: <https://www.aptologia.com/us/studies/employment-status/17006>
+- [Employment and Unemployment in ZIP Code 17007 (Boiling Springs, PA)](employment-status-17007.md) — source: <https://www.aptologia.com/us/studies/employment-status/17007>
+- [Employment and Unemployment in ZIP Code 17009 (Burnham, PA): 1.8% Unemployed](employment-status-17009.md) — source: <https://www.aptologia.com/us/studies/employment-status/17009>
+- [Employment and Unemployment in ZIP Code 17015 (Carlisle, PA): 3.2% Unemployed](employment-status-17015.md) — source: <https://www.aptologia.com/us/studies/employment-status/17015>
+- [Employment and Unemployment in ZIP Code 17018 (Dauphin, PA): 1.9% Unemployed](employment-status-17018.md) — source: <https://www.aptologia.com/us/studies/employment-status/17018>
+- [Employment and Unemployment in ZIP Code 17023 (Elizabethville, PA)](employment-status-17023.md) — source: <https://www.aptologia.com/us/studies/employment-status/17023>
+- [Employment and Unemployment in ZIP Code 17024 (Elliottsburg, PA)](employment-status-17024.md) — source: <https://www.aptologia.com/us/studies/employment-status/17024>
+- [Employment and Unemployment in ZIP Code 17026 (Fredericksburg, PA)](employment-status-17026.md) — source: <https://www.aptologia.com/us/studies/employment-status/17026>
+- [Employment and Unemployment in ZIP Code 17028 (Grantville, PA)](employment-status-17028.md) — source: <https://www.aptologia.com/us/studies/employment-status/17028>
+- [Employment and Unemployment in ZIP Code 17032 (Halifax, PA): 3.8% Unemployed](employment-status-17032.md) — source: <https://www.aptologia.com/us/studies/employment-status/17032>
+- [Employment and Unemployment in ZIP Code 17034 (Highspire, PA): 4.0% Unemployed](employment-status-17034.md) — source: <https://www.aptologia.com/us/studies/employment-status/17034>
+- [Employment and Unemployment in ZIP Code 17035 (Honey Grove, PA)](employment-status-17035.md) — source: <https://www.aptologia.com/us/studies/employment-status/17035>
+- [Employment and Unemployment in ZIP Code 17045 (Liverpool, PA): 3.9% Unemployed](employment-status-17045.md) — source: <https://www.aptologia.com/us/studies/employment-status/17045>
+- [Employment and Unemployment in ZIP Code 17049 (Mc Alisterville, PA)](employment-status-17049.md) — source: <https://www.aptologia.com/us/studies/employment-status/17049>
+- [Employment and Unemployment in ZIP Code 17053 (Marysville, PA)](employment-status-17053.md) — source: <https://www.aptologia.com/us/studies/employment-status/17053>
+- [Employment and Unemployment in ZIP Code 17058 (Mifflin, PA): 3.1% Unemployed](employment-status-17058.md) — source: <https://www.aptologia.com/us/studies/employment-status/17058>
+- [Employment and Unemployment in ZIP Code 17059 (Mifflintown, PA)](employment-status-17059.md) — source: <https://www.aptologia.com/us/studies/employment-status/17059>
+- [Employment and Unemployment in ZIP Code 17062 (Millerstown, PA)](employment-status-17062.md) — source: <https://www.aptologia.com/us/studies/employment-status/17062>
+- [Employment and Unemployment in ZIP Code 17063 (Milroy, PA): 3.4% Unemployed](employment-status-17063.md) — source: <https://www.aptologia.com/us/studies/employment-status/17063>
+- [Employment and Unemployment in ZIP Code 17070 (New Cumberland, PA)](employment-status-17070.md) — source: <https://www.aptologia.com/us/studies/employment-status/17070>
+- [Employment and Unemployment in ZIP Code 17082 (Port Royal, PA)](employment-status-17082.md) — source: <https://www.aptologia.com/us/studies/employment-status/17082>
+- [Employment and Unemployment in ZIP Code 17097 (Wiconisco, PA): 7.2% Unemployed](employment-status-17097.md) — source: <https://www.aptologia.com/us/studies/employment-status/17097>
+- [Employment and Unemployment in ZIP Code 17103 (Harrisburg, PA)](employment-status-17103.md) — source: <https://www.aptologia.com/us/studies/employment-status/17103>
+- [Employment and Unemployment in ZIP Code 17111 (Harrisburg, PA)](employment-status-17111.md) — source: <https://www.aptologia.com/us/studies/employment-status/17111>
+- [Employment and Unemployment in ZIP Code 17112 (Harrisburg, PA)](employment-status-17112.md) — source: <https://www.aptologia.com/us/studies/employment-status/17112>
+- [Employment and Unemployment in ZIP Code 17113 (Harrisburg, PA)](employment-status-17113.md) — source: <https://www.aptologia.com/us/studies/employment-status/17113>
+- [Employment and Unemployment in ZIP Code 17214 (Blue Ridge Summit, PA)](employment-status-17214.md) — source: <https://www.aptologia.com/us/studies/employment-status/17214>
+- [Employment and Unemployment in ZIP Code 17240 (Newburg, PA): 5.1% Unemployed](employment-status-17240.md) — source: <https://www.aptologia.com/us/studies/employment-status/17240>
+- [Employment and Unemployment in ZIP Code 17252 (Saint Thomas, PA)](employment-status-17252.md) — source: <https://www.aptologia.com/us/studies/employment-status/17252>
+- [Employment and Unemployment in ZIP Code 17260 (Shirleysburg, PA)](employment-status-17260.md) — source: <https://www.aptologia.com/us/studies/employment-status/17260>
+- [Employment and Unemployment in ZIP Code 17263 (State Line, PA)](employment-status-17263.md) — source: <https://www.aptologia.com/us/studies/employment-status/17263>
+- [Employment and Unemployment in ZIP Code 17304 (Aspers, PA): 2.5% Unemployed](employment-status-17304.md) — source: <https://www.aptologia.com/us/studies/employment-status/17304>
+- [Employment and Unemployment in ZIP Code 17315 (Dover, PA): 1.9% Unemployed](employment-status-17315.md) — source: <https://www.aptologia.com/us/studies/employment-status/17315>
+- [Employment and Unemployment in ZIP Code 17320 (Fairfield, PA): 2.0% Unemployed](employment-status-17320.md) — source: <https://www.aptologia.com/us/studies/employment-status/17320>
+- [Employment and Unemployment in ZIP Code 17321 (Fawn Grove, PA)](employment-status-17321.md) — source: <https://www.aptologia.com/us/studies/employment-status/17321>
+- [Employment and Unemployment in ZIP Code 17345 (Manchester, PA)](employment-status-17345.md) — source: <https://www.aptologia.com/us/studies/employment-status/17345>
+- [Employment and Unemployment in ZIP Code 17347 (Mount Wolf, PA)](employment-status-17347.md) — source: <https://www.aptologia.com/us/studies/employment-status/17347>
+- [Employment and Unemployment in ZIP Code 17349 (New Freedom, PA)](employment-status-17349.md) — source: <https://www.aptologia.com/us/studies/employment-status/17349>
+- [Employment and Unemployment in ZIP Code 17356 (Red Lion, PA): 4.6% Unemployed](employment-status-17356.md) — source: <https://www.aptologia.com/us/studies/employment-status/17356>
+- [Employment and Unemployment in ZIP Code 17368 (Wrightsville, PA)](employment-status-17368.md) — source: <https://www.aptologia.com/us/studies/employment-status/17368>
+- [Employment and Unemployment in ZIP Code 17370 (York Haven, PA)](employment-status-17370.md) — source: <https://www.aptologia.com/us/studies/employment-status/17370>
+- [Employment and Unemployment in ZIP Code 17401 (York, PA): 12.5% Unemployed](employment-status-17401.md) — source: <https://www.aptologia.com/us/studies/employment-status/17401>
+- [Employment and Unemployment in ZIP Code 17402 (York, PA): 2.3% Unemployed](employment-status-17402.md) — source: <https://www.aptologia.com/us/studies/employment-status/17402>
+- [Employment and Unemployment in ZIP Code 17404 (York, PA): 5.1% Unemployed](employment-status-17404.md) — source: <https://www.aptologia.com/us/studies/employment-status/17404>
+- [Employment and Unemployment in ZIP Code 17502 (Bainbridge, PA)](employment-status-17502.md) — source: <https://www.aptologia.com/us/studies/employment-status/17502>
+- [Employment and Unemployment in ZIP Code 17512 (Columbia, PA): 2.1% Unemployed](employment-status-17512.md) — source: <https://www.aptologia.com/us/studies/employment-status/17512>
+- [Employment and Unemployment in ZIP Code 17520 (East Petersburg, PA)](employment-status-17520.md) — source: <https://www.aptologia.com/us/studies/employment-status/17520>
+- [Employment and Unemployment in ZIP Code 17532 (Holtwood, PA): 0.6% Unemployed](employment-status-17532.md) — source: <https://www.aptologia.com/us/studies/employment-status/17532>
+- [Employment and Unemployment in ZIP Code 17535 (Kinzers, PA): 1.0% Unemployed](employment-status-17535.md) — source: <https://www.aptologia.com/us/studies/employment-status/17535>
+- [Employment and Unemployment in ZIP Code 17538 (Landisville, PA)](employment-status-17538.md) — source: <https://www.aptologia.com/us/studies/employment-status/17538>
+- [Employment and Unemployment in ZIP Code 17545 (Manheim, PA): 3.1% Unemployed](employment-status-17545.md) — source: <https://www.aptologia.com/us/studies/employment-status/17545>
+- [Employment and Unemployment in ZIP Code 17547 (Marietta, PA): 5.0% Unemployed](employment-status-17547.md) — source: <https://www.aptologia.com/us/studies/employment-status/17547>
+- [Employment and Unemployment in ZIP Code 17551 (Millersville, PA)](employment-status-17551.md) — source: <https://www.aptologia.com/us/studies/employment-status/17551>
+- [Employment and Unemployment in ZIP Code 17552 (Mount Joy, PA): 3.0% Unemployed](employment-status-17552.md) — source: <https://www.aptologia.com/us/studies/employment-status/17552>
+- [Employment and Unemployment in ZIP Code 17554 (Mountville, PA)](employment-status-17554.md) — source: <https://www.aptologia.com/us/studies/employment-status/17554>
+- [Employment and Unemployment in ZIP Code 17563 (Peach Bottom, PA)](employment-status-17563.md) — source: <https://www.aptologia.com/us/studies/employment-status/17563>
+- [Employment and Unemployment in ZIP Code 17565 (Pequea, PA): 0.0% Unemployed](employment-status-17565.md) — source: <https://www.aptologia.com/us/studies/employment-status/17565>
+- [Employment and Unemployment in ZIP Code 17566 (Quarryville, PA)](employment-status-17566.md) — source: <https://www.aptologia.com/us/studies/employment-status/17566>
+- [Employment and Unemployment in ZIP Code 17569 (Reinholds, PA): 0.6% Unemployed](employment-status-17569.md) — source: <https://www.aptologia.com/us/studies/employment-status/17569>
+- [Employment and Unemployment in ZIP Code 17572 (Ronks, PA): 2.1% Unemployed](employment-status-17572.md) — source: <https://www.aptologia.com/us/studies/employment-status/17572>
+- [Employment and Unemployment in ZIP Code 17578 (Stevens, PA): 2.2% Unemployed](employment-status-17578.md) — source: <https://www.aptologia.com/us/studies/employment-status/17578>
+- [Employment and Unemployment in ZIP Code 17582 (Washington Boro, PA)](employment-status-17582.md) — source: <https://www.aptologia.com/us/studies/employment-status/17582>
+- [Employment and Unemployment in ZIP Code 17601 (Lancaster, PA): 3.0% Unemployed](employment-status-17601.md) — source: <https://www.aptologia.com/us/studies/employment-status/17601>
+- [Employment and Unemployment in ZIP Code 17737 (Hughesville, PA)](employment-status-17737.md) — source: <https://www.aptologia.com/us/studies/employment-status/17737>
+- [Employment and Unemployment in ZIP Code 17740 (Jersey Shore, PA)](employment-status-17740.md) — source: <https://www.aptologia.com/us/studies/employment-status/17740>
+- [Employment and Unemployment in ZIP Code 17764 (Renovo, PA): 12.2% Unemployed](employment-status-17764.md) — source: <https://www.aptologia.com/us/studies/employment-status/17764>
+- [Employment and Unemployment in ZIP Code 17765 (Roaring Branch, PA)](employment-status-17765.md) — source: <https://www.aptologia.com/us/studies/employment-status/17765>
+- [Employment and Unemployment in ZIP Code 17777 (Watsontown, PA)](employment-status-17777.md) — source: <https://www.aptologia.com/us/studies/employment-status/17777>
+- [Employment and Unemployment in ZIP Code 17801 (Sunbury, PA): 4.2% Unemployed](employment-status-17801.md) — source: <https://www.aptologia.com/us/studies/employment-status/17801>
+- [Employment and Unemployment in ZIP Code 17813 (Beavertown, PA)](employment-status-17813.md) — source: <https://www.aptologia.com/us/studies/employment-status/17813>
+- [Employment and Unemployment in ZIP Code 17820 (Catawissa, PA): 5.0% Unemployed](employment-status-17820.md) — source: <https://www.aptologia.com/us/studies/employment-status/17820>
+- [Employment and Unemployment in ZIP Code 17821 (Danville, PA): 2.6% Unemployed](employment-status-17821.md) — source: <https://www.aptologia.com/us/studies/employment-status/17821>
+- [Employment and Unemployment in ZIP Code 17823 (Dornsife, PA): 0.3% Unemployed](employment-status-17823.md) — source: <https://www.aptologia.com/us/studies/employment-status/17823>
+- [Employment and Unemployment in ZIP Code 17827 (Freeburg, PA): 2.2% Unemployed](employment-status-17827.md) — source: <https://www.aptologia.com/us/studies/employment-status/17827>
+- [Employment and Unemployment in ZIP Code 17830 (Herndon, PA): 2.0% Unemployed](employment-status-17830.md) — source: <https://www.aptologia.com/us/studies/employment-status/17830>
+- [Employment and Unemployment in ZIP Code 17856 (New Columbia, PA)](employment-status-17856.md) — source: <https://www.aptologia.com/us/studies/employment-status/17856>
+- [Employment and Unemployment in ZIP Code 17857 (Northumberland, PA)](employment-status-17857.md) — source: <https://www.aptologia.com/us/studies/employment-status/17857>
+- [Employment and Unemployment in ZIP Code 17866 (Coal Township, PA)](employment-status-17866.md) — source: <https://www.aptologia.com/us/studies/employment-status/17866>
+- [Employment and Unemployment in ZIP Code 17868 (Riverside, PA): 1.3% Unemployed](employment-status-17868.md) — source: <https://www.aptologia.com/us/studies/employment-status/17868>
+- [Employment and Unemployment in ZIP Code 17870 (Selinsgrove, PA)](employment-status-17870.md) — source: <https://www.aptologia.com/us/studies/employment-status/17870>
+- [Employment and Unemployment in ZIP Code 17881 (Trevorton, PA): 6.0% Unemployed](employment-status-17881.md) — source: <https://www.aptologia.com/us/studies/employment-status/17881>
+- [Employment and Unemployment in ZIP Code 17886 (West Milton, PA)](employment-status-17886.md) — source: <https://www.aptologia.com/us/studies/employment-status/17886>
+- [Employment and Unemployment in ZIP Code 17901 (Pottsville, PA)](employment-status-17901.md) — source: <https://www.aptologia.com/us/studies/employment-status/17901>
+- [Employment and Unemployment in ZIP Code 17921 (Ashland, PA): 4.8% Unemployed](employment-status-17921.md) — source: <https://www.aptologia.com/us/studies/employment-status/17921>
+- [Employment and Unemployment in ZIP Code 17931 (Frackville, PA)](employment-status-17931.md) — source: <https://www.aptologia.com/us/studies/employment-status/17931>
+- [Employment and Unemployment in ZIP Code 17941 (Klingerstown, PA)](employment-status-17941.md) — source: <https://www.aptologia.com/us/studies/employment-status/17941>
+- [Employment and Unemployment in ZIP Code 17959 (New Philadelphia, PA)](employment-status-17959.md) — source: <https://www.aptologia.com/us/studies/employment-status/17959>
+- [Employment and Unemployment in ZIP Code 17960 (New Ringgold, PA)](employment-status-17960.md) — source: <https://www.aptologia.com/us/studies/employment-status/17960>
+- [Employment and Unemployment in ZIP Code 17961 (Orwigsburg, PA)](employment-status-17961.md) — source: <https://www.aptologia.com/us/studies/employment-status/17961>
+- [Employment and Unemployment in ZIP Code 17978 (Spring Glen, PA)](employment-status-17978.md) — source: <https://www.aptologia.com/us/studies/employment-status/17978>
+- [Employment and Unemployment in ZIP Code 17983 (Valley View, PA)](employment-status-17983.md) — source: <https://www.aptologia.com/us/studies/employment-status/17983>
+- [Employment and Unemployment in ZIP Code 17985 (Zion Grove, PA)](employment-status-17985.md) — source: <https://www.aptologia.com/us/studies/employment-status/17985>
+- [Employment and Unemployment in ZIP Code 18032 (Catasauqua, PA)](employment-status-18032.md) — source: <https://www.aptologia.com/us/studies/employment-status/18032>
+- [Employment and Unemployment in ZIP Code 18034 (Center Valley, PA)](employment-status-18034.md) — source: <https://www.aptologia.com/us/studies/employment-status/18034>
+- [Employment and Unemployment in ZIP Code 18037 (Coplay, PA): 1.8% Unemployed](employment-status-18037.md) — source: <https://www.aptologia.com/us/studies/employment-status/18037>
+- [Employment and Unemployment in ZIP Code 18040 (Easton, PA): 3.2% Unemployed](employment-status-18040.md) — source: <https://www.aptologia.com/us/studies/employment-status/18040>
+- [Employment and Unemployment in ZIP Code 18042 (Easton, PA): 5.2% Unemployed](employment-status-18042.md) — source: <https://www.aptologia.com/us/studies/employment-status/18042>
+- [Employment and Unemployment in ZIP Code 18045 (Easton, PA): 4.3% Unemployed](employment-status-18045.md) — source: <https://www.aptologia.com/us/studies/employment-status/18045>
+- [Employment and Unemployment in ZIP Code 18049 (Emmaus, PA): 2.6% Unemployed](employment-status-18049.md) — source: <https://www.aptologia.com/us/studies/employment-status/18049>
+- [Employment and Unemployment in ZIP Code 18051 (Fogelsville, PA)](employment-status-18051.md) — source: <https://www.aptologia.com/us/studies/employment-status/18051>
+- [Employment and Unemployment in ZIP Code 18055 (Hellertown, PA)](employment-status-18055.md) — source: <https://www.aptologia.com/us/studies/employment-status/18055>
+- [Employment and Unemployment in ZIP Code 18059 (Laurys Station, PA)](employment-status-18059.md) — source: <https://www.aptologia.com/us/studies/employment-status/18059>
+- [Employment and Unemployment in ZIP Code 18067 (Northampton, PA)](employment-status-18067.md) — source: <https://www.aptologia.com/us/studies/employment-status/18067>
+- [Employment and Unemployment in ZIP Code 18069 (Orefield, PA): 5.0% Unemployed](employment-status-18069.md) — source: <https://www.aptologia.com/us/studies/employment-status/18069>
+- [Employment and Unemployment in ZIP Code 18076 (Red Hill, PA): 2.8% Unemployed](employment-status-18076.md) — source: <https://www.aptologia.com/us/studies/employment-status/18076>
+- [Employment and Unemployment in ZIP Code 18078 (Schnecksville, PA)](employment-status-18078.md) — source: <https://www.aptologia.com/us/studies/employment-status/18078>
+- [Employment and Unemployment in ZIP Code 18085 (Tatamy, PA): 5.2% Unemployed](employment-status-18085.md) — source: <https://www.aptologia.com/us/studies/employment-status/18085>
+- [Employment and Unemployment in ZIP Code 18091 (Wind Gap, PA): 6.1% Unemployed](employment-status-18091.md) — source: <https://www.aptologia.com/us/studies/employment-status/18091>
+- [Employment and Unemployment in ZIP Code 18092 (Zionsville, PA)](employment-status-18092.md) — source: <https://www.aptologia.com/us/studies/employment-status/18092>
+- [Employment and Unemployment in ZIP Code 18102 (Allentown, PA)](employment-status-18102.md) — source: <https://www.aptologia.com/us/studies/employment-status/18102>
+- [Employment and Unemployment in ZIP Code 18106 (Allentown, PA): 8.4% Unemployed](employment-status-18106.md) — source: <https://www.aptologia.com/us/studies/employment-status/18106>
+- [Employment and Unemployment in ZIP Code 18202 (Hazleton, PA): 5.5% Unemployed](employment-status-18202.md) — source: <https://www.aptologia.com/us/studies/employment-status/18202>
+- [Employment and Unemployment in ZIP Code 18237 (Mcadoo, PA): 5.8% Unemployed](employment-status-18237.md) — source: <https://www.aptologia.com/us/studies/employment-status/18237>
+- [Employment and Unemployment in ZIP Code 18249 (Sugarloaf, PA): 4.2% Unemployed](employment-status-18249.md) — source: <https://www.aptologia.com/us/studies/employment-status/18249>
+- [Employment and Unemployment in ZIP Code 18322 (Brodheadsville, PA)](employment-status-18322.md) — source: <https://www.aptologia.com/us/studies/employment-status/18322>
+- [Employment and Unemployment in ZIP Code 18324 (Bushkill, PA): 8.3% Unemployed](employment-status-18324.md) — source: <https://www.aptologia.com/us/studies/employment-status/18324>
+- [Employment and Unemployment in ZIP Code 18325 (Canadensis, PA)](employment-status-18325.md) — source: <https://www.aptologia.com/us/studies/employment-status/18325>
+- [Employment and Unemployment in ZIP Code 18330 (Effort, PA): 7.0% Unemployed](employment-status-18330.md) — source: <https://www.aptologia.com/us/studies/employment-status/18330>
+- [Employment and Unemployment in ZIP Code 18332 (Henryville, PA)](employment-status-18332.md) — source: <https://www.aptologia.com/us/studies/employment-status/18332>
+- [Employment and Unemployment in ZIP Code 18336 (Matamoras, PA): 8.1% Unemployed](employment-status-18336.md) — source: <https://www.aptologia.com/us/studies/employment-status/18336>
+- [Employment and Unemployment in ZIP Code 18343 (Mount Bethel, PA)](employment-status-18343.md) — source: <https://www.aptologia.com/us/studies/employment-status/18343>
+- [Employment and Unemployment in ZIP Code 18350 (Pocono Pines, PA)](employment-status-18350.md) — source: <https://www.aptologia.com/us/studies/employment-status/18350>
+- [Employment and Unemployment in ZIP Code 18353 (Saylorsburg, PA)](employment-status-18353.md) — source: <https://www.aptologia.com/us/studies/employment-status/18353>
+- [Employment and Unemployment in ZIP Code 18355 (Scotrun, PA): 5.0% Unemployed](employment-status-18355.md) — source: <https://www.aptologia.com/us/studies/employment-status/18355>
+- [Employment and Unemployment in ZIP Code 18360 (Stroudsburg, PA)](employment-status-18360.md) — source: <https://www.aptologia.com/us/studies/employment-status/18360>
+- [Employment and Unemployment in ZIP Code 18370 (Swiftwater, PA)](employment-status-18370.md) — source: <https://www.aptologia.com/us/studies/employment-status/18370>
+- [Employment and Unemployment in ZIP Code 18403 (Archbald, PA): 1.4% Unemployed](employment-status-18403.md) — source: <https://www.aptologia.com/us/studies/employment-status/18403>
+- [Employment and Unemployment in ZIP Code 18411 (Clarks Summit, PA)](employment-status-18411.md) — source: <https://www.aptologia.com/us/studies/employment-status/18411>
+- [Employment and Unemployment in ZIP Code 18415 (Damascus, PA): 7.1% Unemployed](employment-status-18415.md) — source: <https://www.aptologia.com/us/studies/employment-status/18415>
+- [Employment and Unemployment in ZIP Code 18426 (Greentown, PA): 6.3% Unemployed](employment-status-18426.md) — source: <https://www.aptologia.com/us/studies/employment-status/18426>
+- [Employment and Unemployment in ZIP Code 18431 (Honesdale, PA): 5.4% Unemployed](employment-status-18431.md) — source: <https://www.aptologia.com/us/studies/employment-status/18431>
+- [Employment and Unemployment in ZIP Code 18446 (Nicholson, PA): 3.4% Unemployed](employment-status-18446.md) — source: <https://www.aptologia.com/us/studies/employment-status/18446>
+- [Employment and Unemployment in ZIP Code 18453 (Pleasant Mount, PA)](employment-status-18453.md) — source: <https://www.aptologia.com/us/studies/employment-status/18453>
+- [Employment and Unemployment in ZIP Code 18465 (Thompson, PA): 6.3% Unemployed](employment-status-18465.md) — source: <https://www.aptologia.com/us/studies/employment-status/18465>
+- [Employment and Unemployment in ZIP Code 18472 (Waymart, PA): 5.0% Unemployed](employment-status-18472.md) — source: <https://www.aptologia.com/us/studies/employment-status/18472>
+- [Employment and Unemployment in ZIP Code 18504 (Scranton, PA): 6.6% Unemployed](employment-status-18504.md) — source: <https://www.aptologia.com/us/studies/employment-status/18504>
+- [Employment and Unemployment in ZIP Code 18507 (Moosic, PA): 2.9% Unemployed](employment-status-18507.md) — source: <https://www.aptologia.com/us/studies/employment-status/18507>
+- [Employment and Unemployment in ZIP Code 18517 (Taylor, PA): 6.3% Unemployed](employment-status-18517.md) — source: <https://www.aptologia.com/us/studies/employment-status/18517>
+- [Employment and Unemployment in ZIP Code 18519 (Scranton, PA): 8.5% Unemployed](employment-status-18519.md) — source: <https://www.aptologia.com/us/studies/employment-status/18519>
+- [Employment and Unemployment in ZIP Code 18630 (Meshoppen, PA): 3.5% Unemployed](employment-status-18630.md) — source: <https://www.aptologia.com/us/studies/employment-status/18630>
+- [Employment and Unemployment in ZIP Code 18634 (Nanticoke, PA): 6.5% Unemployed](employment-status-18634.md) — source: <https://www.aptologia.com/us/studies/employment-status/18634>
+- [Employment and Unemployment in ZIP Code 18641 (Pittston, PA): 5.5% Unemployed](employment-status-18641.md) — source: <https://www.aptologia.com/us/studies/employment-status/18641>
+- [Employment and Unemployment in ZIP Code 18651 (Plymouth, PA): 7.8% Unemployed](employment-status-18651.md) — source: <https://www.aptologia.com/us/studies/employment-status/18651>
+- [Employment and Unemployment in ZIP Code 18655 (Shickshinny, PA)](employment-status-18655.md) — source: <https://www.aptologia.com/us/studies/employment-status/18655>
+- [Employment and Unemployment in ZIP Code 18707 (Mountain Top, PA)](employment-status-18707.md) — source: <https://www.aptologia.com/us/studies/employment-status/18707>
+- [Employment and Unemployment in ZIP Code 18822 (Hallstead, PA): 9.8% Unemployed](employment-status-18822.md) — source: <https://www.aptologia.com/us/studies/employment-status/18822>
+- [Employment and Unemployment in ZIP Code 18829 (Le Raysville, PA)](employment-status-18829.md) — source: <https://www.aptologia.com/us/studies/employment-status/18829>
+- [Employment and Unemployment in ZIP Code 18833 (New Albany, PA)](employment-status-18833.md) — source: <https://www.aptologia.com/us/studies/employment-status/18833>
+- [Employment and Unemployment in ZIP Code 18840 (Sayre, PA): 10.7% Unemployed](employment-status-18840.md) — source: <https://www.aptologia.com/us/studies/employment-status/18840>
+- [Employment and Unemployment in ZIP Code 18847 (Susquehanna, PA)](employment-status-18847.md) — source: <https://www.aptologia.com/us/studies/employment-status/18847>
+- [Employment and Unemployment in ZIP Code 18848 (Towanda, PA): 4.5% Unemployed](employment-status-18848.md) — source: <https://www.aptologia.com/us/studies/employment-status/18848>
+- [Employment and Unemployment in ZIP Code 18915 (Colmar, PA): 0.0% Unemployed](employment-status-18915.md) — source: <https://www.aptologia.com/us/studies/employment-status/18915>
+- [Employment and Unemployment in ZIP Code 18917 (Dublin, PA): 2.5% Unemployed](employment-status-18917.md) — source: <https://www.aptologia.com/us/studies/employment-status/18917>
+- [Employment and Unemployment in ZIP Code 18942 (Ottsville, PA): 2.9% Unemployed](employment-status-18942.md) — source: <https://www.aptologia.com/us/studies/employment-status/18942>
+- [Employment and Unemployment in ZIP Code 18955 (Richlandtown, PA)](employment-status-18955.md) — source: <https://www.aptologia.com/us/studies/employment-status/18955>
+- [Employment and Unemployment in ZIP Code 18977 (Washington Crossing, PA)](employment-status-18977.md) — source: <https://www.aptologia.com/us/studies/employment-status/18977>
+- [Employment and Unemployment in ZIP Code 19001 (Abington, PA): 7.0% Unemployed](employment-status-19001.md) — source: <https://www.aptologia.com/us/studies/employment-status/19001>
+- [Employment and Unemployment in ZIP Code 19002 (Ambler, PA): 2.8% Unemployed](employment-status-19002.md) — source: <https://www.aptologia.com/us/studies/employment-status/19002>
+- [Employment and Unemployment in ZIP Code 19006 (Huntingdon Valley, PA)](employment-status-19006.md) — source: <https://www.aptologia.com/us/studies/employment-status/19006>
+- [Employment and Unemployment in ZIP Code 19012 (Cheltenham, PA)](employment-status-19012.md) — source: <https://www.aptologia.com/us/studies/employment-status/19012>
+- [Employment and Unemployment in ZIP Code 19014 (Aston, PA): 5.3% Unemployed](employment-status-19014.md) — source: <https://www.aptologia.com/us/studies/employment-status/19014>
+- [Employment and Unemployment in ZIP Code 19018 (Clifton Heights, PA)](employment-status-19018.md) — source: <https://www.aptologia.com/us/studies/employment-status/19018>
+- [Employment and Unemployment in ZIP Code 19022 (Crum Lynne, PA)](employment-status-19022.md) — source: <https://www.aptologia.com/us/studies/employment-status/19022>
+- [Employment and Unemployment in ZIP Code 19027 (Elkins Park, PA)](employment-status-19027.md) — source: <https://www.aptologia.com/us/studies/employment-status/19027>
+- [Employment and Unemployment in ZIP Code 19029 (Essington, PA)](employment-status-19029.md) — source: <https://www.aptologia.com/us/studies/employment-status/19029>
+- [Employment and Unemployment in ZIP Code 19032 (Folcroft, PA): 10.3% Unemployed](employment-status-19032.md) — source: <https://www.aptologia.com/us/studies/employment-status/19032>
+- [Employment and Unemployment in ZIP Code 19033 (Folsom, PA): 4.5% Unemployed](employment-status-19033.md) — source: <https://www.aptologia.com/us/studies/employment-status/19033>
+- [Employment and Unemployment in ZIP Code 19034 (Fort Washington, PA)](employment-status-19034.md) — source: <https://www.aptologia.com/us/studies/employment-status/19034>
+- [Employment and Unemployment in ZIP Code 19041 (Haverford, PA): 6.1% Unemployed](employment-status-19041.md) — source: <https://www.aptologia.com/us/studies/employment-status/19041>
+- [Employment and Unemployment in ZIP Code 19047 (Langhorne, PA): 4.9% Unemployed](employment-status-19047.md) — source: <https://www.aptologia.com/us/studies/employment-status/19047>
+- [Employment and Unemployment in ZIP Code 19053 (Feasterville Trevose, PA)](employment-status-19053.md) — source: <https://www.aptologia.com/us/studies/employment-status/19053>
+- [Employment and Unemployment in ZIP Code 19055 (Levittown, PA): 6.1% Unemployed](employment-status-19055.md) — source: <https://www.aptologia.com/us/studies/employment-status/19055>
+- [Employment and Unemployment in ZIP Code 19060 (Garnet Valley, PA)](employment-status-19060.md) — source: <https://www.aptologia.com/us/studies/employment-status/19060>
+- [Employment and Unemployment in ZIP Code 19061 (Marcus Hook, PA)](employment-status-19061.md) — source: <https://www.aptologia.com/us/studies/employment-status/19061>
+- [Employment and Unemployment in ZIP Code 19067 (Morrisville, PA)](employment-status-19067.md) — source: <https://www.aptologia.com/us/studies/employment-status/19067>
+- [Employment and Unemployment in ZIP Code 19078 (Ridley Park, PA)](employment-status-19078.md) — source: <https://www.aptologia.com/us/studies/employment-status/19078>
+- [Employment and Unemployment in ZIP Code 19083 (Havertown, PA): 5.1% Unemployed](employment-status-19083.md) — source: <https://www.aptologia.com/us/studies/employment-status/19083>
+- [Employment and Unemployment in ZIP Code 19085 (Villanova, PA): 6.0% Unemployed](employment-status-19085.md) — source: <https://www.aptologia.com/us/studies/employment-status/19085>
+- [Employment and Unemployment in ZIP Code 19086 (Wallingford, PA)](employment-status-19086.md) — source: <https://www.aptologia.com/us/studies/employment-status/19086>
+- [Employment and Unemployment in ZIP Code 19087 (Wayne, PA): 4.7% Unemployed](employment-status-19087.md) — source: <https://www.aptologia.com/us/studies/employment-status/19087>
+- [Employment and Unemployment in ZIP Code 19094 (Woodlyn, PA): 5.0% Unemployed](employment-status-19094.md) — source: <https://www.aptologia.com/us/studies/employment-status/19094>
+- [Employment and Unemployment in ZIP Code 19095 (Wyncote, PA): 5.9% Unemployed](employment-status-19095.md) — source: <https://www.aptologia.com/us/studies/employment-status/19095>
+- [Employment and Unemployment in ZIP Code 19107 (Philadelphia, PA)](employment-status-19107.md) — source: <https://www.aptologia.com/us/studies/employment-status/19107>
+- [Employment and Unemployment in ZIP Code 19122 (Philadelphia, PA)](employment-status-19122.md) — source: <https://www.aptologia.com/us/studies/employment-status/19122>
+- [Employment and Unemployment in ZIP Code 19123 (Philadelphia, PA)](employment-status-19123.md) — source: <https://www.aptologia.com/us/studies/employment-status/19123>
+- [Employment and Unemployment in ZIP Code 19125 (Philadelphia, PA)](employment-status-19125.md) — source: <https://www.aptologia.com/us/studies/employment-status/19125>
+- [Employment and Unemployment in ZIP Code 19131 (Philadelphia, PA)](employment-status-19131.md) — source: <https://www.aptologia.com/us/studies/employment-status/19131>
+- [Employment and Unemployment in ZIP Code 19134 (Philadelphia, PA)](employment-status-19134.md) — source: <https://www.aptologia.com/us/studies/employment-status/19134>
+- [Employment and Unemployment in ZIP Code 19135 (Philadelphia, PA)](employment-status-19135.md) — source: <https://www.aptologia.com/us/studies/employment-status/19135>
+- [Employment and Unemployment in ZIP Code 19144 (Philadelphia, PA)](employment-status-19144.md) — source: <https://www.aptologia.com/us/studies/employment-status/19144>
+- [Employment and Unemployment in ZIP Code 19151 (Philadelphia, PA)](employment-status-19151.md) — source: <https://www.aptologia.com/us/studies/employment-status/19151>
+- [Employment and Unemployment in ZIP Code 19153 (Philadelphia, PA)](employment-status-19153.md) — source: <https://www.aptologia.com/us/studies/employment-status/19153>
+- [Employment and Unemployment in ZIP Code 19317 (Chadds Ford, PA)](employment-status-19317.md) — source: <https://www.aptologia.com/us/studies/employment-status/19317>
+- [Employment and Unemployment in ZIP Code 19330 (Cochranville, PA)](employment-status-19330.md) — source: <https://www.aptologia.com/us/studies/employment-status/19330>
+- [Employment and Unemployment in ZIP Code 19333 (Devon, PA): 5.7% Unemployed](employment-status-19333.md) — source: <https://www.aptologia.com/us/studies/employment-status/19333>
+- [Employment and Unemployment in ZIP Code 19362 (Nottingham, PA)](employment-status-19362.md) — source: <https://www.aptologia.com/us/studies/employment-status/19362>
+- [Employment and Unemployment in ZIP Code 19363 (Oxford, PA): 3.7% Unemployed](employment-status-19363.md) — source: <https://www.aptologia.com/us/studies/employment-status/19363>
+- [Employment and Unemployment in ZIP Code 19372 (Thorndale, PA): 2.8% Unemployed](employment-status-19372.md) — source: <https://www.aptologia.com/us/studies/employment-status/19372>
+- [Employment and Unemployment in ZIP Code 19373 (Thornton, PA): 5.1% Unemployed](employment-status-19373.md) — source: <https://www.aptologia.com/us/studies/employment-status/19373>
+- [Employment and Unemployment in ZIP Code 19390 (West Grove, PA)](employment-status-19390.md) — source: <https://www.aptologia.com/us/studies/employment-status/19390>
+- [Employment and Unemployment in ZIP Code 19453 (Mont Clare, PA)](employment-status-19453.md) — source: <https://www.aptologia.com/us/studies/employment-status/19453>
+- [Employment and Unemployment in ZIP Code 19454 (North Wales, PA)](employment-status-19454.md) — source: <https://www.aptologia.com/us/studies/employment-status/19454>
+- [Employment and Unemployment in ZIP Code 19462 (Plymouth Meeting, PA)](employment-status-19462.md) — source: <https://www.aptologia.com/us/studies/employment-status/19462>
+- [Employment and Unemployment in ZIP Code 19464 (Pottstown, PA): 5.2% Unemployed](employment-status-19464.md) — source: <https://www.aptologia.com/us/studies/employment-status/19464>
+- [Employment and Unemployment in ZIP Code 19465 (Pottstown, PA): 5.5% Unemployed](employment-status-19465.md) — source: <https://www.aptologia.com/us/studies/employment-status/19465>
+- [Employment and Unemployment in ZIP Code 19468 (Royersford, PA)](employment-status-19468.md) — source: <https://www.aptologia.com/us/studies/employment-status/19468>
+- [Employment and Unemployment in ZIP Code 19492 (Zieglerville, PA)](employment-status-19492.md) — source: <https://www.aptologia.com/us/studies/employment-status/19492>
+- [Employment and Unemployment in ZIP Code 19506 (Bernville, PA): 2.4% Unemployed](employment-status-19506.md) — source: <https://www.aptologia.com/us/studies/employment-status/19506>
+- [Employment and Unemployment in ZIP Code 19512 (Boyertown, PA): 3.7% Unemployed](employment-status-19512.md) — source: <https://www.aptologia.com/us/studies/employment-status/19512>
+- [Employment and Unemployment in ZIP Code 19522 (Fleetwood, PA): 3.6% Unemployed](employment-status-19522.md) — source: <https://www.aptologia.com/us/studies/employment-status/19522>
+- [Employment and Unemployment in ZIP Code 19525 (Gilbertsville, PA)](employment-status-19525.md) — source: <https://www.aptologia.com/us/studies/employment-status/19525>
+- [Employment and Unemployment in ZIP Code 19526 (Hamburg, PA): 3.4% Unemployed](employment-status-19526.md) — source: <https://www.aptologia.com/us/studies/employment-status/19526>
+- [Employment and Unemployment in ZIP Code 19529 (Kempton, PA): 3.0% Unemployed](employment-status-19529.md) — source: <https://www.aptologia.com/us/studies/employment-status/19529>
+- [Employment and Unemployment in ZIP Code 19530 (Kutztown, PA): 5.9% Unemployed](employment-status-19530.md) — source: <https://www.aptologia.com/us/studies/employment-status/19530>
+- [Employment and Unemployment in ZIP Code 19547 (Oley, PA): 1.5% Unemployed](employment-status-19547.md) — source: <https://www.aptologia.com/us/studies/employment-status/19547>
+- [Employment and Unemployment in ZIP Code 19551 (Robesonia, PA): 1.6% Unemployed](employment-status-19551.md) — source: <https://www.aptologia.com/us/studies/employment-status/19551>
+- [Employment and Unemployment in ZIP Code 19562 (Topton, PA): 3.8% Unemployed](employment-status-19562.md) — source: <https://www.aptologia.com/us/studies/employment-status/19562>
+- [Employment and Unemployment in ZIP Code 19606 (Reading, PA): 5.5% Unemployed](employment-status-19606.md) — source: <https://www.aptologia.com/us/studies/employment-status/19606>
+- [Employment and Unemployment in ZIP Code 19607 (Reading, PA): 3.7% Unemployed](employment-status-19607.md) — source: <https://www.aptologia.com/us/studies/employment-status/19607>
+- [Employment and Unemployment in ZIP Code 19610 (Reading, PA): 2.2% Unemployed](employment-status-19610.md) — source: <https://www.aptologia.com/us/studies/employment-status/19610>
+- [Employment and Unemployment in ZIP Code 19706 (Delaware City, DE)](employment-status-19706.md) — source: <https://www.aptologia.com/us/studies/employment-status/19706>
+- [Employment and Unemployment in ZIP Code 19734 (Townsend, DE): 3.2% Unemployed](employment-status-19734.md) — source: <https://www.aptologia.com/us/studies/employment-status/19734>
+- [Employment and Unemployment in ZIP Code 19802 (Wilmington, DE)](employment-status-19802.md) — source: <https://www.aptologia.com/us/studies/employment-status/19802>
+- [Employment and Unemployment in ZIP Code 19808 (Wilmington, DE)](employment-status-19808.md) — source: <https://www.aptologia.com/us/studies/employment-status/19808>
+- [Employment and Unemployment in ZIP Code 19904 (Dover, DE): 5.8% Unemployed](employment-status-19904.md) — source: <https://www.aptologia.com/us/studies/employment-status/19904>
+- [Employment and Unemployment in ZIP Code 19930 (Bethany Beach, DE)](employment-status-19930.md) — source: <https://www.aptologia.com/us/studies/employment-status/19930>
+- [Employment and Unemployment in ZIP Code 19938 (Clayton, DE): 2.1% Unemployed](employment-status-19938.md) — source: <https://www.aptologia.com/us/studies/employment-status/19938>
+- [Employment and Unemployment in ZIP Code 19939 (Dagsboro, DE): 2.7% Unemployed](employment-status-19939.md) — source: <https://www.aptologia.com/us/studies/employment-status/19939>
+- [Employment and Unemployment in ZIP Code 19943 (Felton, DE): 4.5% Unemployed](employment-status-19943.md) — source: <https://www.aptologia.com/us/studies/employment-status/19943>
+- [Employment and Unemployment in ZIP Code 19947 (Georgetown, DE)](employment-status-19947.md) — source: <https://www.aptologia.com/us/studies/employment-status/19947>
+- [Employment and Unemployment in ZIP Code 19953 (Hartly, DE): 13.8% Unemployed](employment-status-19953.md) — source: <https://www.aptologia.com/us/studies/employment-status/19953>
+- [Employment and Unemployment in ZIP Code 19954 (Houston, DE): 4.6% Unemployed](employment-status-19954.md) — source: <https://www.aptologia.com/us/studies/employment-status/19954>
+- [Employment and Unemployment in ZIP Code 19962 (Magnolia, DE): 5.9% Unemployed](employment-status-19962.md) — source: <https://www.aptologia.com/us/studies/employment-status/19962>
+- [Employment and Unemployment in ZIP Code 19963 (Milford, DE): 4.2% Unemployed](employment-status-19963.md) — source: <https://www.aptologia.com/us/studies/employment-status/19963>
+- [Employment and Unemployment in ZIP Code 19968 (Milton, DE): 7.8% Unemployed](employment-status-19968.md) — source: <https://www.aptologia.com/us/studies/employment-status/19968>
+- [Employment and Unemployment in ZIP Code 19971 (Rehoboth Beach, DE)](employment-status-19971.md) — source: <https://www.aptologia.com/us/studies/employment-status/19971>
+- [Employment and Unemployment in ZIP Code 20002 (Washington, DC)](employment-status-20002.md) — source: <https://www.aptologia.com/us/studies/employment-status/20002>
+- [Employment and Unemployment in ZIP Code 20004 (Washington, DC)](employment-status-20004.md) — source: <https://www.aptologia.com/us/studies/employment-status/20004>
+- [Employment and Unemployment in ZIP Code 20010 (Washington, DC)](employment-status-20010.md) — source: <https://www.aptologia.com/us/studies/employment-status/20010>
+- [Employment and Unemployment in ZIP Code 20019 (Washington, DC)](employment-status-20019.md) — source: <https://www.aptologia.com/us/studies/employment-status/20019>
+- [Employment and Unemployment in ZIP Code 20024 (Washington, DC)](employment-status-20024.md) — source: <https://www.aptologia.com/us/studies/employment-status/20024>
+- [Employment and Unemployment in ZIP Code 20036 (Washington, DC)](employment-status-20036.md) — source: <https://www.aptologia.com/us/studies/employment-status/20036>
+- [Employment and Unemployment in ZIP Code 20106 (Amissville, VA)](employment-status-20106.md) — source: <https://www.aptologia.com/us/studies/employment-status/20106>
+- [Employment and Unemployment in ZIP Code 20120 (Centreville, VA)](employment-status-20120.md) — source: <https://www.aptologia.com/us/studies/employment-status/20120>
+- [Employment and Unemployment in ZIP Code 20132 (Purcellville, VA)](employment-status-20132.md) — source: <https://www.aptologia.com/us/studies/employment-status/20132>
+- [Employment and Unemployment in ZIP Code 20135 (Bluemont, VA): 1.8% Unemployed](employment-status-20135.md) — source: <https://www.aptologia.com/us/studies/employment-status/20135>
+- [Employment and Unemployment in ZIP Code 20136 (Bristow, VA): 4.1% Unemployed](employment-status-20136.md) — source: <https://www.aptologia.com/us/studies/employment-status/20136>
+- [Employment and Unemployment in ZIP Code 20137 (Broad Run, VA): 5.2% Unemployed](employment-status-20137.md) — source: <https://www.aptologia.com/us/studies/employment-status/20137>
+- [Employment and Unemployment in ZIP Code 20144 (Delaplane, VA): 1.8% Unemployed](employment-status-20144.md) — source: <https://www.aptologia.com/us/studies/employment-status/20144>
+- [Employment and Unemployment in ZIP Code 20169 (Haymarket, VA): 2.4% Unemployed](employment-status-20169.md) — source: <https://www.aptologia.com/us/studies/employment-status/20169>
+- [Employment and Unemployment in ZIP Code 20194 (Reston, VA): 4.0% Unemployed](employment-status-20194.md) — source: <https://www.aptologia.com/us/studies/employment-status/20194>
+- [Employment and Unemployment in ZIP Code 20601 (Waldorf, MD): 5.1% Unemployed](employment-status-20601.md) — source: <https://www.aptologia.com/us/studies/employment-status/20601>
+- [Employment and Unemployment in ZIP Code 20613 (Brandywine, MD)](employment-status-20613.md) — source: <https://www.aptologia.com/us/studies/employment-status/20613>
+- [Employment and Unemployment in ZIP Code 20622 (Charlotte Hall, MD)](employment-status-20622.md) — source: <https://www.aptologia.com/us/studies/employment-status/20622>
+- [Employment and Unemployment in ZIP Code 20623 (Cheltenham, MD)](employment-status-20623.md) — source: <https://www.aptologia.com/us/studies/employment-status/20623>
+- [Employment and Unemployment in ZIP Code 20625 (Cobb Island, MD)](employment-status-20625.md) — source: <https://www.aptologia.com/us/studies/employment-status/20625>
+- [Employment and Unemployment in ZIP Code 20629 (Dowell, MD): 0.0% Unemployed](employment-status-20629.md) — source: <https://www.aptologia.com/us/studies/employment-status/20629>
+- [Employment and Unemployment in ZIP Code 20645 (Issue, MD): 0.0% Unemployed](employment-status-20645.md) — source: <https://www.aptologia.com/us/studies/employment-status/20645>
+- [Employment and Unemployment in ZIP Code 20646 (La Plata, MD): 3.3% Unemployed](employment-status-20646.md) — source: <https://www.aptologia.com/us/studies/employment-status/20646>
+- [Employment and Unemployment in ZIP Code 20650 (Leonardtown, MD)](employment-status-20650.md) — source: <https://www.aptologia.com/us/studies/employment-status/20650>
+- [Employment and Unemployment in ZIP Code 20657 (Lusby, MD): 2.8% Unemployed](employment-status-20657.md) — source: <https://www.aptologia.com/us/studies/employment-status/20657>
+- [Employment and Unemployment in ZIP Code 20658 (Marbury, MD): 1.5% Unemployed](employment-status-20658.md) — source: <https://www.aptologia.com/us/studies/employment-status/20658>
+- [Employment and Unemployment in ZIP Code 20659 (Mechanicsville, MD)](employment-status-20659.md) — source: <https://www.aptologia.com/us/studies/employment-status/20659>
+- [Employment and Unemployment in ZIP Code 20670 (Patuxent River, MD)](employment-status-20670.md) — source: <https://www.aptologia.com/us/studies/employment-status/20670>
+- [Employment and Unemployment in ZIP Code 20674 (Piney Point, MD)](employment-status-20674.md) — source: <https://www.aptologia.com/us/studies/employment-status/20674>
+- [Employment and Unemployment in ZIP Code 20678 (Prince Frederick, MD)](employment-status-20678.md) — source: <https://www.aptologia.com/us/studies/employment-status/20678>
+- [Employment and Unemployment in ZIP Code 20684 (Saint Inigoes, MD)](employment-status-20684.md) — source: <https://www.aptologia.com/us/studies/employment-status/20684>
+- [Employment and Unemployment in ZIP Code 20686 (Saint Marys City, MD)](employment-status-20686.md) — source: <https://www.aptologia.com/us/studies/employment-status/20686>
+- [Employment and Unemployment in ZIP Code 20689 (Sunderland, MD)](employment-status-20689.md) — source: <https://www.aptologia.com/us/studies/employment-status/20689>
+- [Employment and Unemployment in ZIP Code 20690 (Tall Timbers, MD)](employment-status-20690.md) — source: <https://www.aptologia.com/us/studies/employment-status/20690>
+- [Employment and Unemployment in ZIP Code 20693 (Welcome, MD): 1.3% Unemployed](employment-status-20693.md) — source: <https://www.aptologia.com/us/studies/employment-status/20693>
+- [Employment and Unemployment in ZIP Code 20695 (White Plains, MD)](employment-status-20695.md) — source: <https://www.aptologia.com/us/studies/employment-status/20695>
+- [Employment and Unemployment in ZIP Code 20708 (Laurel, MD): 7.7% Unemployed](employment-status-20708.md) — source: <https://www.aptologia.com/us/studies/employment-status/20708>
+- [Employment and Unemployment in ZIP Code 20710 (Bladensburg, MD)](employment-status-20710.md) — source: <https://www.aptologia.com/us/studies/employment-status/20710>
+- [Employment and Unemployment in ZIP Code 20711 (Lothian, MD): 7.6% Unemployed](employment-status-20711.md) — source: <https://www.aptologia.com/us/studies/employment-status/20711>
+- [Employment and Unemployment in ZIP Code 20712 (Mount Rainier, MD)](employment-status-20712.md) — source: <https://www.aptologia.com/us/studies/employment-status/20712>
+- [Employment and Unemployment in ZIP Code 20714 (North Beach, MD)](employment-status-20714.md) — source: <https://www.aptologia.com/us/studies/employment-status/20714>
+- [Employment and Unemployment in ZIP Code 20721 (Bowie, MD): 5.5% Unemployed](employment-status-20721.md) — source: <https://www.aptologia.com/us/studies/employment-status/20721>
+- [Employment and Unemployment in ZIP Code 20723 (Laurel, MD): 2.0% Unemployed](employment-status-20723.md) — source: <https://www.aptologia.com/us/studies/employment-status/20723>
+- [Employment and Unemployment in ZIP Code 20724 (Laurel, MD): 5.4% Unemployed](employment-status-20724.md) — source: <https://www.aptologia.com/us/studies/employment-status/20724>
+- [Employment and Unemployment in ZIP Code 20732 (Chesapeake Beach, MD)](employment-status-20732.md) — source: <https://www.aptologia.com/us/studies/employment-status/20732>
+- [Employment and Unemployment in ZIP Code 20744 (Fort Washington, MD)](employment-status-20744.md) — source: <https://www.aptologia.com/us/studies/employment-status/20744>
+- [Employment and Unemployment in ZIP Code 20748 (Temple Hills, MD)](employment-status-20748.md) — source: <https://www.aptologia.com/us/studies/employment-status/20748>
+- [Employment and Unemployment in ZIP Code 20755 (Fort George G Meade, MD)](employment-status-20755.md) — source: <https://www.aptologia.com/us/studies/employment-status/20755>
+- [Employment and Unemployment in ZIP Code 20758 (Friendship, MD)](employment-status-20758.md) — source: <https://www.aptologia.com/us/studies/employment-status/20758>
+- [Employment and Unemployment in ZIP Code 20759 (Fulton, MD): 1.5% Unemployed](employment-status-20759.md) — source: <https://www.aptologia.com/us/studies/employment-status/20759>
+- [Employment and Unemployment in ZIP Code 20764 (Shady Side, MD)](employment-status-20764.md) — source: <https://www.aptologia.com/us/studies/employment-status/20764>
+- [Employment and Unemployment in ZIP Code 20774 (Upper Marlboro, MD)](employment-status-20774.md) — source: <https://www.aptologia.com/us/studies/employment-status/20774>
+- [Employment and Unemployment in ZIP Code 20779 (Tracys Landing, MD)](employment-status-20779.md) — source: <https://www.aptologia.com/us/studies/employment-status/20779>
+- [Employment and Unemployment in ZIP Code 20785 (Hyattsville, MD)](employment-status-20785.md) — source: <https://www.aptologia.com/us/studies/employment-status/20785>
+- [Employment and Unemployment in ZIP Code 20794 (Jessup, MD): 4.2% Unemployed](employment-status-20794.md) — source: <https://www.aptologia.com/us/studies/employment-status/20794>
+- [Employment and Unemployment in ZIP Code 20816 (Bethesda, MD): 5.1% Unemployed](employment-status-20816.md) — source: <https://www.aptologia.com/us/studies/employment-status/20816>
+- [Employment and Unemployment in ZIP Code 20833 (Brookeville, MD)](employment-status-20833.md) — source: <https://www.aptologia.com/us/studies/employment-status/20833>
+- [Employment and Unemployment in ZIP Code 20851 (Rockville, MD): 3.0% Unemployed](employment-status-20851.md) — source: <https://www.aptologia.com/us/studies/employment-status/20851>
+- [Employment and Unemployment in ZIP Code 20861 (Ashton, MD): 0.0% Unemployed](employment-status-20861.md) — source: <https://www.aptologia.com/us/studies/employment-status/20861>
+- [Employment and Unemployment in ZIP Code 20866 (Burtonsville, MD)](employment-status-20866.md) — source: <https://www.aptologia.com/us/studies/employment-status/20866>
+- [Employment and Unemployment in ZIP Code 20876 (Germantown, MD)](employment-status-20876.md) — source: <https://www.aptologia.com/us/studies/employment-status/20876>
+- [Employment and Unemployment in ZIP Code 20880 (Washington Grove, MD)](employment-status-20880.md) — source: <https://www.aptologia.com/us/studies/employment-status/20880>
+- [Employment and Unemployment in ZIP Code 20901 (Silver Spring, MD)](employment-status-20901.md) — source: <https://www.aptologia.com/us/studies/employment-status/20901>
+- [Employment and Unemployment in ZIP Code 21005 (Aberdeen Proving Ground, MD)](employment-status-21005.md) — source: <https://www.aptologia.com/us/studies/employment-status/21005>
+- [Employment and Unemployment in ZIP Code 21009 (Abingdon, MD): 3.7% Unemployed](employment-status-21009.md) — source: <https://www.aptologia.com/us/studies/employment-status/21009>
+- [Employment and Unemployment in ZIP Code 21012 (Arnold, MD): 2.7% Unemployed](employment-status-21012.md) — source: <https://www.aptologia.com/us/studies/employment-status/21012>
+- [Employment and Unemployment in ZIP Code 21017 (Belcamp, MD): 2.3% Unemployed](employment-status-21017.md) — source: <https://www.aptologia.com/us/studies/employment-status/21017>
+- [Employment and Unemployment in ZIP Code 21029 (Clarksville, MD)](employment-status-21029.md) — source: <https://www.aptologia.com/us/studies/employment-status/21029>
+- [Employment and Unemployment in ZIP Code 21034 (Darlington, MD)](employment-status-21034.md) — source: <https://www.aptologia.com/us/studies/employment-status/21034>
+- [Employment and Unemployment in ZIP Code 21036 (Dayton, MD): 7.5% Unemployed](employment-status-21036.md) — source: <https://www.aptologia.com/us/studies/employment-status/21036>
+- [Employment and Unemployment in ZIP Code 21046 (Columbia, MD): 2.7% Unemployed](employment-status-21046.md) — source: <https://www.aptologia.com/us/studies/employment-status/21046>
+- [Employment and Unemployment in ZIP Code 21048 (Finksburg, MD): 3.1% Unemployed](employment-status-21048.md) — source: <https://www.aptologia.com/us/studies/employment-status/21048>
+- [Employment and Unemployment in ZIP Code 21050 (Forest Hill, MD)](employment-status-21050.md) — source: <https://www.aptologia.com/us/studies/employment-status/21050>
+- [Employment and Unemployment in ZIP Code 21057 (Glen Arm, MD): 1.7% Unemployed](employment-status-21057.md) — source: <https://www.aptologia.com/us/studies/employment-status/21057>
+- [Employment and Unemployment in ZIP Code 21061 (Glen Burnie, MD)](employment-status-21061.md) — source: <https://www.aptologia.com/us/studies/employment-status/21061>
+- [Employment and Unemployment in ZIP Code 21074 (Hampstead, MD): 3.5% Unemployed](employment-status-21074.md) — source: <https://www.aptologia.com/us/studies/employment-status/21074>
+- [Employment and Unemployment in ZIP Code 21076 (Hanover, MD): 4.7% Unemployed](employment-status-21076.md) — source: <https://www.aptologia.com/us/studies/employment-status/21076>
+- [Employment and Unemployment in ZIP Code 21082 (Hydes, MD): 0.0% Unemployed](employment-status-21082.md) — source: <https://www.aptologia.com/us/studies/employment-status/21082>
+- [Employment and Unemployment in ZIP Code 21104 (Marriottsville, MD)](employment-status-21104.md) — source: <https://www.aptologia.com/us/studies/employment-status/21104>
+- [Employment and Unemployment in ZIP Code 21120 (Parkton, MD): 1.7% Unemployed](employment-status-21120.md) — source: <https://www.aptologia.com/us/studies/employment-status/21120>
+- [Employment and Unemployment in ZIP Code 21131 (Phoenix, MD): 3.9% Unemployed](employment-status-21131.md) — source: <https://www.aptologia.com/us/studies/employment-status/21131>
+- [Employment and Unemployment in ZIP Code 21136 (Reisterstown, MD)](employment-status-21136.md) — source: <https://www.aptologia.com/us/studies/employment-status/21136>
+- [Employment and Unemployment in ZIP Code 21144 (Severn, MD): 4.0% Unemployed](employment-status-21144.md) — source: <https://www.aptologia.com/us/studies/employment-status/21144>
+- [Employment and Unemployment in ZIP Code 21152 (Sparks Glencoe, MD)](employment-status-21152.md) — source: <https://www.aptologia.com/us/studies/employment-status/21152>
+- [Employment and Unemployment in ZIP Code 21155 (Upperco, MD): 3.0% Unemployed](employment-status-21155.md) — source: <https://www.aptologia.com/us/studies/employment-status/21155>
+- [Employment and Unemployment in ZIP Code 21204 (Towson, MD): 3.8% Unemployed](employment-status-21204.md) — source: <https://www.aptologia.com/us/studies/employment-status/21204>
+- [Employment and Unemployment in ZIP Code 21208 (Pikesville, MD)](employment-status-21208.md) — source: <https://www.aptologia.com/us/studies/employment-status/21208>
+- [Employment and Unemployment in ZIP Code 21213 (Baltimore, MD): 7.4% Unemployed](employment-status-21213.md) — source: <https://www.aptologia.com/us/studies/employment-status/21213>
+- [Employment and Unemployment in ZIP Code 21214 (Baltimore, MD): 6.1% Unemployed](employment-status-21214.md) — source: <https://www.aptologia.com/us/studies/employment-status/21214>
+- [Employment and Unemployment in ZIP Code 21217 (Baltimore, MD)](employment-status-21217.md) — source: <https://www.aptologia.com/us/studies/employment-status/21217>
+- [Employment and Unemployment in ZIP Code 21221 (Essex, MD): 6.2% Unemployed](employment-status-21221.md) — source: <https://www.aptologia.com/us/studies/employment-status/21221>
+- [Employment and Unemployment in ZIP Code 21224 (Baltimore, MD): 4.0% Unemployed](employment-status-21224.md) — source: <https://www.aptologia.com/us/studies/employment-status/21224>
+- [Employment and Unemployment in ZIP Code 21226 (Curtis Bay, MD)](employment-status-21226.md) — source: <https://www.aptologia.com/us/studies/employment-status/21226>
+- [Employment and Unemployment in ZIP Code 21228 (Catonsville, MD)](employment-status-21228.md) — source: <https://www.aptologia.com/us/studies/employment-status/21228>
+- [Employment and Unemployment in ZIP Code 21230 (Baltimore, MD): 3.8% Unemployed](employment-status-21230.md) — source: <https://www.aptologia.com/us/studies/employment-status/21230>
+- [Employment and Unemployment in ZIP Code 21250 (Baltimore, MD): 4.6% Unemployed](employment-status-21250.md) — source: <https://www.aptologia.com/us/studies/employment-status/21250>
+- [Employment and Unemployment in ZIP Code 21524 (Corriganville, MD)](employment-status-21524.md) — source: <https://www.aptologia.com/us/studies/employment-status/21524>
+- [Employment and Unemployment in ZIP Code 21530 (Flintstone, MD)](employment-status-21530.md) — source: <https://www.aptologia.com/us/studies/employment-status/21530>
+- [Employment and Unemployment in ZIP Code 21531 (Friendsville, MD)](employment-status-21531.md) — source: <https://www.aptologia.com/us/studies/employment-status/21531>
+- [Employment and Unemployment in ZIP Code 21532 (Frostburg, MD): 5.6% Unemployed](employment-status-21532.md) — source: <https://www.aptologia.com/us/studies/employment-status/21532>
+- [Employment and Unemployment in ZIP Code 21536 (Grantsville, MD)](employment-status-21536.md) — source: <https://www.aptologia.com/us/studies/employment-status/21536>
+- [Employment and Unemployment in ZIP Code 21538 (Kitzmiller, MD)](employment-status-21538.md) — source: <https://www.aptologia.com/us/studies/employment-status/21538>
+- [Employment and Unemployment in ZIP Code 21539 (Lonaconing, MD)](employment-status-21539.md) — source: <https://www.aptologia.com/us/studies/employment-status/21539>
+- [Employment and Unemployment in ZIP Code 21541 (Mc Henry, MD): 6.0% Unemployed](employment-status-21541.md) — source: <https://www.aptologia.com/us/studies/employment-status/21541>
+- [Employment and Unemployment in ZIP Code 21545 (Mount Savage, MD)](employment-status-21545.md) — source: <https://www.aptologia.com/us/studies/employment-status/21545>
+- [Employment and Unemployment in ZIP Code 21555 (Oldtown, MD): 7.6% Unemployed](employment-status-21555.md) — source: <https://www.aptologia.com/us/studies/employment-status/21555>
+- [Employment and Unemployment in ZIP Code 21623 (Church Hill, MD)](employment-status-21623.md) — source: <https://www.aptologia.com/us/studies/employment-status/21623>
+- [Employment and Unemployment in ZIP Code 21629 (Denton, MD): 8.5% Unemployed](employment-status-21629.md) — source: <https://www.aptologia.com/us/studies/employment-status/21629>
+- [Employment and Unemployment in ZIP Code 21631 (East New Market, MD)](employment-status-21631.md) — source: <https://www.aptologia.com/us/studies/employment-status/21631>
+- [Employment and Unemployment in ZIP Code 21635 (Galena, MD): 3.1% Unemployed](employment-status-21635.md) — source: <https://www.aptologia.com/us/studies/employment-status/21635>
+- [Employment and Unemployment in ZIP Code 21638 (Grasonville, MD)](employment-status-21638.md) — source: <https://www.aptologia.com/us/studies/employment-status/21638>
+- [Employment and Unemployment in ZIP Code 21639 (Greensboro, MD)](employment-status-21639.md) — source: <https://www.aptologia.com/us/studies/employment-status/21639>
+- [Employment and Unemployment in ZIP Code 21640 (Henderson, MD): 2.1% Unemployed](employment-status-21640.md) — source: <https://www.aptologia.com/us/studies/employment-status/21640>
+- [Employment and Unemployment in ZIP Code 21645 (Kennedyville, MD)](employment-status-21645.md) — source: <https://www.aptologia.com/us/studies/employment-status/21645>
+- [Employment and Unemployment in ZIP Code 21658 (Queenstown, MD)](employment-status-21658.md) — source: <https://www.aptologia.com/us/studies/employment-status/21658>
+- [Employment and Unemployment in ZIP Code 21663 (Saint Michaels, MD)](employment-status-21663.md) — source: <https://www.aptologia.com/us/studies/employment-status/21663>
+- [Employment and Unemployment in ZIP Code 21666 (Stevensville, MD)](employment-status-21666.md) — source: <https://www.aptologia.com/us/studies/employment-status/21666>
+- [Employment and Unemployment in ZIP Code 21668 (Sudlersville, MD)](employment-status-21668.md) — source: <https://www.aptologia.com/us/studies/employment-status/21668>
+- [Employment and Unemployment in ZIP Code 21671 (Tilghman, MD): 14.0% Unemployed](employment-status-21671.md) — source: <https://www.aptologia.com/us/studies/employment-status/21671>
+- [Employment and Unemployment in ZIP Code 21702 (Frederick, MD): 3.3% Unemployed](employment-status-21702.md) — source: <https://www.aptologia.com/us/studies/employment-status/21702>
+- [Employment and Unemployment in ZIP Code 21719 (Cascade, MD): 2.0% Unemployed](employment-status-21719.md) — source: <https://www.aptologia.com/us/studies/employment-status/21719>
+- [Employment and Unemployment in ZIP Code 21727 (Emmitsburg, MD)](employment-status-21727.md) — source: <https://www.aptologia.com/us/studies/employment-status/21727>
+- [Employment and Unemployment in ZIP Code 21733 (Fairplay, MD): 0.0% Unemployed](employment-status-21733.md) — source: <https://www.aptologia.com/us/studies/employment-status/21733>
+- [Employment and Unemployment in ZIP Code 21737 (Glenelg, MD): 0.2% Unemployed](employment-status-21737.md) — source: <https://www.aptologia.com/us/studies/employment-status/21737>
+- [Employment and Unemployment in ZIP Code 21750 (Hancock, MD): 2.1% Unemployed](employment-status-21750.md) — source: <https://www.aptologia.com/us/studies/employment-status/21750>
+- [Employment and Unemployment in ZIP Code 21755 (Jefferson, MD): 2.1% Unemployed](employment-status-21755.md) — source: <https://www.aptologia.com/us/studies/employment-status/21755>
+- [Employment and Unemployment in ZIP Code 21766 (Little Orleans, MD)](employment-status-21766.md) — source: <https://www.aptologia.com/us/studies/employment-status/21766>
+- [Employment and Unemployment in ZIP Code 21769 (Middletown, MD)](employment-status-21769.md) — source: <https://www.aptologia.com/us/studies/employment-status/21769>
+- [Employment and Unemployment in ZIP Code 21776 (New Windsor, MD)](employment-status-21776.md) — source: <https://www.aptologia.com/us/studies/employment-status/21776>
+- [Employment and Unemployment in ZIP Code 21793 (Walkersville, MD)](employment-status-21793.md) — source: <https://www.aptologia.com/us/studies/employment-status/21793>
+- [Employment and Unemployment in ZIP Code 21797 (Woodbine, MD): 4.2% Unemployed](employment-status-21797.md) — source: <https://www.aptologia.com/us/studies/employment-status/21797>
+- [Employment and Unemployment in ZIP Code 21811 (Berlin, MD): 5.8% Unemployed](employment-status-21811.md) — source: <https://www.aptologia.com/us/studies/employment-status/21811>
+- [Employment and Unemployment in ZIP Code 21817 (Crisfield, MD): 8.2% Unemployed](employment-status-21817.md) — source: <https://www.aptologia.com/us/studies/employment-status/21817>
+- [Employment and Unemployment in ZIP Code 21826 (Fruitland, MD): 3.6% Unemployed](employment-status-21826.md) — source: <https://www.aptologia.com/us/studies/employment-status/21826>
+- [Employment and Unemployment in ZIP Code 21830 (Hebron, MD): 4.9% Unemployed](employment-status-21830.md) — source: <https://www.aptologia.com/us/studies/employment-status/21830>
+- [Employment and Unemployment in ZIP Code 21842 (Ocean City, MD)](employment-status-21842.md) — source: <https://www.aptologia.com/us/studies/employment-status/21842>
+- [Employment and Unemployment in ZIP Code 21849 (Parsonsburg, MD)](employment-status-21849.md) — source: <https://www.aptologia.com/us/studies/employment-status/21849>
+- [Employment and Unemployment in ZIP Code 21851 (Pocomoke City, MD)](employment-status-21851.md) — source: <https://www.aptologia.com/us/studies/employment-status/21851>
+- [Employment and Unemployment in ZIP Code 21856 (Quantico, MD): 13.8% Unemployed](employment-status-21856.md) — source: <https://www.aptologia.com/us/studies/employment-status/21856>
+- [Employment and Unemployment in ZIP Code 21861 (Sharptown, MD): 3.5% Unemployed](employment-status-21861.md) — source: <https://www.aptologia.com/us/studies/employment-status/21861>
+- [Employment and Unemployment in ZIP Code 21874 (Willards, MD): 8.4% Unemployed](employment-status-21874.md) — source: <https://www.aptologia.com/us/studies/employment-status/21874>
+- [Employment and Unemployment in ZIP Code 21903 (Perryville, MD)](employment-status-21903.md) — source: <https://www.aptologia.com/us/studies/employment-status/21903>
+- [Employment and Unemployment in ZIP Code 21911 (Rising Sun, MD)](employment-status-21911.md) — source: <https://www.aptologia.com/us/studies/employment-status/21911>
+- [Employment and Unemployment in ZIP Code 21913 (Cecilton, MD): 1.6% Unemployed](employment-status-21913.md) — source: <https://www.aptologia.com/us/studies/employment-status/21913>
+- [Employment and Unemployment in ZIP Code 21915 (Chesapeake City, MD)](employment-status-21915.md) — source: <https://www.aptologia.com/us/studies/employment-status/21915>
+- [Employment and Unemployment in ZIP Code 21919 (Earleville, MD)](employment-status-21919.md) — source: <https://www.aptologia.com/us/studies/employment-status/21919>
+- [Employment and Unemployment in ZIP Code 21921 (Elkton, MD): 4.5% Unemployed](employment-status-21921.md) — source: <https://www.aptologia.com/us/studies/employment-status/21921>
+- [Employment and Unemployment in ZIP Code 22003 (Annandale, VA): 4.7% Unemployed](employment-status-22003.md) — source: <https://www.aptologia.com/us/studies/employment-status/22003>
+- [Employment and Unemployment in ZIP Code 22026 (Dumfries, VA): 5.4% Unemployed](employment-status-22026.md) — source: <https://www.aptologia.com/us/studies/employment-status/22026>
+- [Employment and Unemployment in ZIP Code 22030 (Fairfax, VA): 5.2% Unemployed](employment-status-22030.md) — source: <https://www.aptologia.com/us/studies/employment-status/22030>
+- [Employment and Unemployment in ZIP Code 22039 (Fairfax Station, VA)](employment-status-22039.md) — source: <https://www.aptologia.com/us/studies/employment-status/22039>
+- [Employment and Unemployment in ZIP Code 22046 (Falls Church, VA)](employment-status-22046.md) — source: <https://www.aptologia.com/us/studies/employment-status/22046>
+- [Employment and Unemployment in ZIP Code 22060 (Fort Belvoir, VA)](employment-status-22060.md) — source: <https://www.aptologia.com/us/studies/employment-status/22060>
+- [Employment and Unemployment in ZIP Code 22101 (Mc Lean, VA): 2.3% Unemployed](employment-status-22101.md) — source: <https://www.aptologia.com/us/studies/employment-status/22101>
+- [Employment and Unemployment in ZIP Code 22134 (Quantico, VA): 5.1% Unemployed](employment-status-22134.md) — source: <https://www.aptologia.com/us/studies/employment-status/22134>
+- [Employment and Unemployment in ZIP Code 22182 (Vienna, VA): 2.4% Unemployed](employment-status-22182.md) — source: <https://www.aptologia.com/us/studies/employment-status/22182>
+- [Employment and Unemployment in ZIP Code 22192 (Woodbridge, VA)](employment-status-22192.md) — source: <https://www.aptologia.com/us/studies/employment-status/22192>
+- [Employment and Unemployment in ZIP Code 22202 (Arlington, VA): 2.2% Unemployed](employment-status-22202.md) — source: <https://www.aptologia.com/us/studies/employment-status/22202>
+- [Employment and Unemployment in ZIP Code 22209 (Arlington, VA): 4.6% Unemployed](employment-status-22209.md) — source: <https://www.aptologia.com/us/studies/employment-status/22209>
+- [Employment and Unemployment in ZIP Code 22211 (Fort Myer, VA)](employment-status-22211.md) — source: <https://www.aptologia.com/us/studies/employment-status/22211>
+- [Employment and Unemployment in ZIP Code 22301 (Alexandria, VA)](employment-status-22301.md) — source: <https://www.aptologia.com/us/studies/employment-status/22301>
+- [Employment and Unemployment in ZIP Code 22302 (Alexandria, VA)](employment-status-22302.md) — source: <https://www.aptologia.com/us/studies/employment-status/22302>
+- [Employment and Unemployment in ZIP Code 22303 (Alexandria, VA)](employment-status-22303.md) — source: <https://www.aptologia.com/us/studies/employment-status/22303>
+- [Employment and Unemployment in ZIP Code 22304 (Alexandria, VA)](employment-status-22304.md) — source: <https://www.aptologia.com/us/studies/employment-status/22304>
+- [Employment and Unemployment in ZIP Code 22305 (Alexandria, VA)](employment-status-22305.md) — source: <https://www.aptologia.com/us/studies/employment-status/22305>
+- [Employment and Unemployment in ZIP Code 22306 (Alexandria, VA)](employment-status-22306.md) — source: <https://www.aptologia.com/us/studies/employment-status/22306>
+- [Employment and Unemployment in ZIP Code 22315 (Alexandria, VA)](employment-status-22315.md) — source: <https://www.aptologia.com/us/studies/employment-status/22315>
+- [Employment and Unemployment in ZIP Code 22407 (Fredericksburg, VA)](employment-status-22407.md) — source: <https://www.aptologia.com/us/studies/employment-status/22407>
+- [Employment and Unemployment in ZIP Code 22435 (Callao, VA): 0.0% Unemployed](employment-status-22435.md) — source: <https://www.aptologia.com/us/studies/employment-status/22435>
+- [Employment and Unemployment in ZIP Code 22437 (Center Cross, VA)](employment-status-22437.md) — source: <https://www.aptologia.com/us/studies/employment-status/22437>
+- [Employment and Unemployment in ZIP Code 22469 (Hague, VA): 2.1% Unemployed](employment-status-22469.md) — source: <https://www.aptologia.com/us/studies/employment-status/22469>
+- [Employment and Unemployment in ZIP Code 22488 (Kinsale, VA): 0.0% Unemployed](employment-status-22488.md) — source: <https://www.aptologia.com/us/studies/employment-status/22488>
+- [Employment and Unemployment in ZIP Code 22503 (Lancaster, VA)](employment-status-22503.md) — source: <https://www.aptologia.com/us/studies/employment-status/22503>
+- [Employment and Unemployment in ZIP Code 22508 (Locust Grove, VA)](employment-status-22508.md) — source: <https://www.aptologia.com/us/studies/employment-status/22508>
+- [Employment and Unemployment in ZIP Code 22539 (Reedville, VA): 0.0% Unemployed](employment-status-22539.md) — source: <https://www.aptologia.com/us/studies/employment-status/22539>
+- [Employment and Unemployment in ZIP Code 22556 (Stafford, VA): 4.9% Unemployed](employment-status-22556.md) — source: <https://www.aptologia.com/us/studies/employment-status/22556>
+- [Employment and Unemployment in ZIP Code 22602 (Winchester, VA)](employment-status-22602.md) — source: <https://www.aptologia.com/us/studies/employment-status/22602>
+- [Employment and Unemployment in ZIP Code 22620 (Boyce, VA): 2.3% Unemployed](employment-status-22620.md) — source: <https://www.aptologia.com/us/studies/employment-status/22620>
+- [Employment and Unemployment in ZIP Code 22642 (Linden, VA): 4.2% Unemployed](employment-status-22642.md) — source: <https://www.aptologia.com/us/studies/employment-status/22642>
+- [Employment and Unemployment in ZIP Code 22650 (Rileyville, VA)](employment-status-22650.md) — source: <https://www.aptologia.com/us/studies/employment-status/22650>
+- [Employment and Unemployment in ZIP Code 22652 (Fort Valley, VA)](employment-status-22652.md) — source: <https://www.aptologia.com/us/studies/employment-status/22652>
+- [Employment and Unemployment in ZIP Code 22655 (Stephens City, VA)](employment-status-22655.md) — source: <https://www.aptologia.com/us/studies/employment-status/22655>
+- [Employment and Unemployment in ZIP Code 22656 (Stephenson, VA)](employment-status-22656.md) — source: <https://www.aptologia.com/us/studies/employment-status/22656>
+- [Employment and Unemployment in ZIP Code 22657 (Strasburg, VA): 4.2% Unemployed](employment-status-22657.md) — source: <https://www.aptologia.com/us/studies/employment-status/22657>
+- [Employment and Unemployment in ZIP Code 22715 (Brightwood, VA)](employment-status-22715.md) — source: <https://www.aptologia.com/us/studies/employment-status/22715>
+- [Employment and Unemployment in ZIP Code 22736 (Richardsville, VA)](employment-status-22736.md) — source: <https://www.aptologia.com/us/studies/employment-status/22736>
+- [Employment and Unemployment in ZIP Code 22802 (Harrisonburg, VA)](employment-status-22802.md) — source: <https://www.aptologia.com/us/studies/employment-status/22802>
+- [Employment and Unemployment in ZIP Code 22812 (Bridgewater, VA)](employment-status-22812.md) — source: <https://www.aptologia.com/us/studies/employment-status/22812>
+- [Employment and Unemployment in ZIP Code 22815 (Broadway, VA): 2.3% Unemployed](employment-status-22815.md) — source: <https://www.aptologia.com/us/studies/employment-status/22815>
+- [Employment and Unemployment in ZIP Code 22821 (Dayton, VA): 1.6% Unemployed](employment-status-22821.md) — source: <https://www.aptologia.com/us/studies/employment-status/22821>
+- [Employment and Unemployment in ZIP Code 22834 (Linville, VA): 0.0% Unemployed](employment-status-22834.md) — source: <https://www.aptologia.com/us/studies/employment-status/22834>
+- [Employment and Unemployment in ZIP Code 22835 (Luray, VA): 4.8% Unemployed](employment-status-22835.md) — source: <https://www.aptologia.com/us/studies/employment-status/22835>
+- [Employment and Unemployment in ZIP Code 22840 (Mc Gaheysville, VA)](employment-status-22840.md) — source: <https://www.aptologia.com/us/studies/employment-status/22840>
+- [Employment and Unemployment in ZIP Code 22842 (Mount Jackson, VA)](employment-status-22842.md) — source: <https://www.aptologia.com/us/studies/employment-status/22842>
+- [Employment and Unemployment in ZIP Code 22849 (Shenandoah, VA)](employment-status-22849.md) — source: <https://www.aptologia.com/us/studies/employment-status/22849>
+- [Employment and Unemployment in ZIP Code 22853 (Timberville, VA)](employment-status-22853.md) — source: <https://www.aptologia.com/us/studies/employment-status/22853>
+- [Employment and Unemployment in ZIP Code 22902 (Charlottesville, VA)](employment-status-22902.md) — source: <https://www.aptologia.com/us/studies/employment-status/22902>
+- [Employment and Unemployment in ZIP Code 22904 (Charlottesville, VA)](employment-status-22904.md) — source: <https://www.aptologia.com/us/studies/employment-status/22904>
+- [Employment and Unemployment in ZIP Code 22911 (Charlottesville, VA)](employment-status-22911.md) — source: <https://www.aptologia.com/us/studies/employment-status/22911>
+- [Employment and Unemployment in ZIP Code 22920 (Afton, VA): 0.0% Unemployed](employment-status-22920.md) — source: <https://www.aptologia.com/us/studies/employment-status/22920>
+- [Employment and Unemployment in ZIP Code 22942 (Gordonsville, VA)](employment-status-22942.md) — source: <https://www.aptologia.com/us/studies/employment-status/22942>
+- [Employment and Unemployment in ZIP Code 22947 (Keswick, VA): 4.5% Unemployed](employment-status-22947.md) — source: <https://www.aptologia.com/us/studies/employment-status/22947>
+- [Employment and Unemployment in ZIP Code 22952 (Lyndhurst, VA): 3.5% Unemployed](employment-status-22952.md) — source: <https://www.aptologia.com/us/studies/employment-status/22952>
+- [Employment and Unemployment in ZIP Code 22960 (Orange, VA): 3.4% Unemployed](employment-status-22960.md) — source: <https://www.aptologia.com/us/studies/employment-status/22960>
+- [Employment and Unemployment in ZIP Code 22974 (Troy, VA): 1.1% Unemployed](employment-status-22974.md) — source: <https://www.aptologia.com/us/studies/employment-status/22974>
+- [Employment and Unemployment in ZIP Code 23004 (Arvonia, VA): 0.0% Unemployed](employment-status-23004.md) — source: <https://www.aptologia.com/us/studies/employment-status/23004>
+- [Employment and Unemployment in ZIP Code 23009 (Aylett, VA): 1.5% Unemployed](employment-status-23009.md) — source: <https://www.aptologia.com/us/studies/employment-status/23009>
+- [Employment and Unemployment in ZIP Code 23025 (Cardinal, VA): 0.0% Unemployed](employment-status-23025.md) — source: <https://www.aptologia.com/us/studies/employment-status/23025>
+- [Employment and Unemployment in ZIP Code 23027 (Cartersville, VA)](employment-status-23027.md) — source: <https://www.aptologia.com/us/studies/employment-status/23027>
+- [Employment and Unemployment in ZIP Code 23030 (Charles City, VA)](employment-status-23030.md) — source: <https://www.aptologia.com/us/studies/employment-status/23030>
+- [Employment and Unemployment in ZIP Code 23038 (Columbia, VA): 2.4% Unemployed](employment-status-23038.md) — source: <https://www.aptologia.com/us/studies/employment-status/23038>
+- [Employment and Unemployment in ZIP Code 23040 (Cumberland, VA)](employment-status-23040.md) — source: <https://www.aptologia.com/us/studies/employment-status/23040>
+- [Employment and Unemployment in ZIP Code 23043 (Deltaville, VA)](employment-status-23043.md) — source: <https://www.aptologia.com/us/studies/employment-status/23043>
+- [Employment and Unemployment in ZIP Code 23047 (Doswell, VA): 1.6% Unemployed](employment-status-23047.md) — source: <https://www.aptologia.com/us/studies/employment-status/23047>
+- [Employment and Unemployment in ZIP Code 23055 (Fork Union, VA)](employment-status-23055.md) — source: <https://www.aptologia.com/us/studies/employment-status/23055>
+- [Employment and Unemployment in ZIP Code 23059 (Glen Allen, VA)](employment-status-23059.md) — source: <https://www.aptologia.com/us/studies/employment-status/23059>
+- [Employment and Unemployment in ZIP Code 23069 (Hanover, VA): 3.5% Unemployed](employment-status-23069.md) — source: <https://www.aptologia.com/us/studies/employment-status/23069>
+- [Employment and Unemployment in ZIP Code 23070 (Hardyville, VA)](employment-status-23070.md) — source: <https://www.aptologia.com/us/studies/employment-status/23070>
+- [Employment and Unemployment in ZIP Code 23072 (Hayes, VA): 3.1% Unemployed](employment-status-23072.md) — source: <https://www.aptologia.com/us/studies/employment-status/23072>
+- [Employment and Unemployment in ZIP Code 23076 (Hudgins, VA): 6.4% Unemployed](employment-status-23076.md) — source: <https://www.aptologia.com/us/studies/employment-status/23076>
+- [Employment and Unemployment in ZIP Code 23089 (Lanexa, VA): 0.5% Unemployed](employment-status-23089.md) — source: <https://www.aptologia.com/us/studies/employment-status/23089>
+- [Employment and Unemployment in ZIP Code 23092 (Locust Hill, VA)](employment-status-23092.md) — source: <https://www.aptologia.com/us/studies/employment-status/23092>
+- [Employment and Unemployment in ZIP Code 23103 (Manakin Sabot, VA)](employment-status-23103.md) — source: <https://www.aptologia.com/us/studies/employment-status/23103>
+- [Employment and Unemployment in ZIP Code 23106 (Manquin, VA): 2.3% Unemployed](employment-status-23106.md) — source: <https://www.aptologia.com/us/studies/employment-status/23106>
+- [Employment and Unemployment in ZIP Code 23111 (Mechanicsville, VA)](employment-status-23111.md) — source: <https://www.aptologia.com/us/studies/employment-status/23111>
+- [Employment and Unemployment in ZIP Code 23117 (Mineral, VA): 5.7% Unemployed](employment-status-23117.md) — source: <https://www.aptologia.com/us/studies/employment-status/23117>
+- [Employment and Unemployment in ZIP Code 23123 (New Canton, VA)](employment-status-23123.md) — source: <https://www.aptologia.com/us/studies/employment-status/23123>
+- [Employment and Unemployment in ZIP Code 23124 (New Kent, VA): 0.6% Unemployed](employment-status-23124.md) — source: <https://www.aptologia.com/us/studies/employment-status/23124>
+- [Employment and Unemployment in ZIP Code 23140 (Providence Forge, VA)](employment-status-23140.md) — source: <https://www.aptologia.com/us/studies/employment-status/23140>
+- [Employment and Unemployment in ZIP Code 23141 (Quinton, VA): 3.8% Unemployed](employment-status-23141.md) — source: <https://www.aptologia.com/us/studies/employment-status/23141>
+- [Employment and Unemployment in ZIP Code 23175 (Urbanna, VA): 0.0% Unemployed](employment-status-23175.md) — source: <https://www.aptologia.com/us/studies/employment-status/23175>
+- [Employment and Unemployment in ZIP Code 23177 (Walkerton, VA): 0.0% Unemployed](employment-status-23177.md) — source: <https://www.aptologia.com/us/studies/employment-status/23177>
+- [Employment and Unemployment in ZIP Code 23219 (Richmond, VA): 4.4% Unemployed](employment-status-23219.md) — source: <https://www.aptologia.com/us/studies/employment-status/23219>
+- [Employment and Unemployment in ZIP Code 23220 (Richmond, VA): 6.8% Unemployed](employment-status-23220.md) — source: <https://www.aptologia.com/us/studies/employment-status/23220>
+- [Employment and Unemployment in ZIP Code 23222 (Richmond, VA): 5.4% Unemployed](employment-status-23222.md) — source: <https://www.aptologia.com/us/studies/employment-status/23222>
+- [Employment and Unemployment in ZIP Code 23223 (Richmond, VA): 6.2% Unemployed](employment-status-23223.md) — source: <https://www.aptologia.com/us/studies/employment-status/23223>
+- [Employment and Unemployment in ZIP Code 23226 (Richmond, VA): 1.8% Unemployed](employment-status-23226.md) — source: <https://www.aptologia.com/us/studies/employment-status/23226>
+- [Employment and Unemployment in ZIP Code 23228 (Henrico, VA): 3.5% Unemployed](employment-status-23228.md) — source: <https://www.aptologia.com/us/studies/employment-status/23228>
+- [Employment and Unemployment in ZIP Code 23235 (Richmond, VA): 3.9% Unemployed](employment-status-23235.md) — source: <https://www.aptologia.com/us/studies/employment-status/23235>
+- [Employment and Unemployment in ZIP Code 23294 (Henrico, VA): 4.8% Unemployed](employment-status-23294.md) — source: <https://www.aptologia.com/us/studies/employment-status/23294>
+- [Employment and Unemployment in ZIP Code 23314 (Carrollton, VA)](employment-status-23314.md) — source: <https://www.aptologia.com/us/studies/employment-status/23314>
+- [Employment and Unemployment in ZIP Code 23322 (Chesapeake, VA)](employment-status-23322.md) — source: <https://www.aptologia.com/us/studies/employment-status/23322>
+- [Employment and Unemployment in ZIP Code 23337 (Wallops Island, VA)](employment-status-23337.md) — source: <https://www.aptologia.com/us/studies/employment-status/23337>
+- [Employment and Unemployment in ZIP Code 23359 (Hallwood, VA): 0.2% Unemployed](employment-status-23359.md) — source: <https://www.aptologia.com/us/studies/employment-status/23359>
+- [Employment and Unemployment in ZIP Code 23415 (New Church, VA)](employment-status-23415.md) — source: <https://www.aptologia.com/us/studies/employment-status/23415>
+- [Employment and Unemployment in ZIP Code 23418 (Onley, VA): 4.3% Unemployed](employment-status-23418.md) — source: <https://www.aptologia.com/us/studies/employment-status/23418>
+- [Employment and Unemployment in ZIP Code 23421 (Parksley, VA): 0.4% Unemployed](employment-status-23421.md) — source: <https://www.aptologia.com/us/studies/employment-status/23421>
+- [Employment and Unemployment in ZIP Code 23430 (Smithfield, VA)](employment-status-23430.md) — source: <https://www.aptologia.com/us/studies/employment-status/23430>
+- [Employment and Unemployment in ZIP Code 23437 (Suffolk, VA): 3.6% Unemployed](employment-status-23437.md) — source: <https://www.aptologia.com/us/studies/employment-status/23437>
+- [Employment and Unemployment in ZIP Code 23438 (Suffolk, VA): 3.1% Unemployed](employment-status-23438.md) — source: <https://www.aptologia.com/us/studies/employment-status/23438>
+- [Employment and Unemployment in ZIP Code 23462 (Virginia Beach, VA)](employment-status-23462.md) — source: <https://www.aptologia.com/us/studies/employment-status/23462>
+- [Employment and Unemployment in ZIP Code 23487 (Windsor, VA): 2.9% Unemployed](employment-status-23487.md) — source: <https://www.aptologia.com/us/studies/employment-status/23487>
+- [Employment and Unemployment in ZIP Code 23502 (Norfolk, VA): 6.8% Unemployed](employment-status-23502.md) — source: <https://www.aptologia.com/us/studies/employment-status/23502>
+- [Employment and Unemployment in ZIP Code 23503 (Norfolk, VA): 4.0% Unemployed](employment-status-23503.md) — source: <https://www.aptologia.com/us/studies/employment-status/23503>
+- [Employment and Unemployment in ZIP Code 23504 (Norfolk, VA): 12.3% Unemployed](employment-status-23504.md) — source: <https://www.aptologia.com/us/studies/employment-status/23504>
+- [Employment and Unemployment in ZIP Code 23509 (Norfolk, VA): 6.2% Unemployed](employment-status-23509.md) — source: <https://www.aptologia.com/us/studies/employment-status/23509>
+- [Employment and Unemployment in ZIP Code 23510 (Norfolk, VA): 5.6% Unemployed](employment-status-23510.md) — source: <https://www.aptologia.com/us/studies/employment-status/23510>
+- [Employment and Unemployment in ZIP Code 23513 (Norfolk, VA): 5.1% Unemployed](employment-status-23513.md) — source: <https://www.aptologia.com/us/studies/employment-status/23513>
+- [Employment and Unemployment in ZIP Code 23551 (Norfolk, VA): 0.0% Unemployed](employment-status-23551.md) — source: <https://www.aptologia.com/us/studies/employment-status/23551>
+- [Employment and Unemployment in ZIP Code 23602 (Newport News, VA)](employment-status-23602.md) — source: <https://www.aptologia.com/us/studies/employment-status/23602>
+- [Employment and Unemployment in ZIP Code 23604 (Fort Eustis, VA)](employment-status-23604.md) — source: <https://www.aptologia.com/us/studies/employment-status/23604>
+- [Employment and Unemployment in ZIP Code 23605 (Newport News, VA)](employment-status-23605.md) — source: <https://www.aptologia.com/us/studies/employment-status/23605>
+- [Employment and Unemployment in ZIP Code 23606 (Newport News, VA)](employment-status-23606.md) — source: <https://www.aptologia.com/us/studies/employment-status/23606>
+- [Employment and Unemployment in ZIP Code 23663 (Hampton, VA): 6.5% Unemployed](employment-status-23663.md) — source: <https://www.aptologia.com/us/studies/employment-status/23663>
+- [Employment and Unemployment in ZIP Code 23664 (Hampton, VA): 5.1% Unemployed](employment-status-23664.md) — source: <https://www.aptologia.com/us/studies/employment-status/23664>
+- [Employment and Unemployment in ZIP Code 23668 (Hampton, VA): 22.3% Unemployed](employment-status-23668.md) — source: <https://www.aptologia.com/us/studies/employment-status/23668>
+- [Employment and Unemployment in ZIP Code 23669 (Hampton, VA): 6.7% Unemployed](employment-status-23669.md) — source: <https://www.aptologia.com/us/studies/employment-status/23669>
+- [Employment and Unemployment in ZIP Code 23692 (Yorktown, VA): 3.7% Unemployed](employment-status-23692.md) — source: <https://www.aptologia.com/us/studies/employment-status/23692>
+- [Employment and Unemployment in ZIP Code 23704 (Portsmouth, VA)](employment-status-23704.md) — source: <https://www.aptologia.com/us/studies/employment-status/23704>
+- [Employment and Unemployment in ZIP Code 23707 (Portsmouth, VA)](employment-status-23707.md) — source: <https://www.aptologia.com/us/studies/employment-status/23707>
+- [Employment and Unemployment in ZIP Code 23824 (Blackstone, VA)](employment-status-23824.md) — source: <https://www.aptologia.com/us/studies/employment-status/23824>
+- [Employment and Unemployment in ZIP Code 23830 (Carson, VA): 3.8% Unemployed](employment-status-23830.md) — source: <https://www.aptologia.com/us/studies/employment-status/23830>
+- [Employment and Unemployment in ZIP Code 23832 (Chesterfield, VA)](employment-status-23832.md) — source: <https://www.aptologia.com/us/studies/employment-status/23832>
+- [Employment and Unemployment in ZIP Code 23837 (Courtland, VA): 6.4% Unemployed](employment-status-23837.md) — source: <https://www.aptologia.com/us/studies/employment-status/23837>
+- [Employment and Unemployment in ZIP Code 23847 (Emporia, VA): 4.2% Unemployed](employment-status-23847.md) — source: <https://www.aptologia.com/us/studies/employment-status/23847>
+- [Employment and Unemployment in ZIP Code 23851 (Franklin, VA): 6.8% Unemployed](employment-status-23851.md) — source: <https://www.aptologia.com/us/studies/employment-status/23851>
+- [Employment and Unemployment in ZIP Code 23867 (Jarratt, VA): 9.4% Unemployed](employment-status-23867.md) — source: <https://www.aptologia.com/us/studies/employment-status/23867>
+- [Employment and Unemployment in ZIP Code 23868 (Lawrenceville, VA)](employment-status-23868.md) — source: <https://www.aptologia.com/us/studies/employment-status/23868>
+- [Employment and Unemployment in ZIP Code 23875 (Prince George, VA)](employment-status-23875.md) — source: <https://www.aptologia.com/us/studies/employment-status/23875>
+- [Employment and Unemployment in ZIP Code 23878 (Sedley, VA): 6.7% Unemployed](employment-status-23878.md) — source: <https://www.aptologia.com/us/studies/employment-status/23878>
+- [Employment and Unemployment in ZIP Code 23897 (Yale, VA): 0.2% Unemployed](employment-status-23897.md) — source: <https://www.aptologia.com/us/studies/employment-status/23897>
+- [Employment and Unemployment in ZIP Code 23898 (Zuni, VA): 0.9% Unemployed](employment-status-23898.md) — source: <https://www.aptologia.com/us/studies/employment-status/23898>
+- [Employment and Unemployment in ZIP Code 23901 (Farmville, VA): 2.7% Unemployed](employment-status-23901.md) — source: <https://www.aptologia.com/us/studies/employment-status/23901>
+- [Employment and Unemployment in ZIP Code 23909 (Farmville, VA): 0.0% Unemployed](employment-status-23909.md) — source: <https://www.aptologia.com/us/studies/employment-status/23909>
+- [Employment and Unemployment in ZIP Code 23915 (Baskerville, VA)](employment-status-23915.md) — source: <https://www.aptologia.com/us/studies/employment-status/23915>
+- [Employment and Unemployment in ZIP Code 23927 (Clarksville, VA)](employment-status-23927.md) — source: <https://www.aptologia.com/us/studies/employment-status/23927>
+- [Employment and Unemployment in ZIP Code 23937 (Drakes Branch, VA)](employment-status-23937.md) — source: <https://www.aptologia.com/us/studies/employment-status/23937>
+- [Employment and Unemployment in ZIP Code 23942 (Green Bay, VA): 0.0% Unemployed](employment-status-23942.md) — source: <https://www.aptologia.com/us/studies/employment-status/23942>
+- [Employment and Unemployment in ZIP Code 23944 (Kenbridge, VA): 1.9% Unemployed](employment-status-23944.md) — source: <https://www.aptologia.com/us/studies/employment-status/23944>
+- [Employment and Unemployment in ZIP Code 23947 (Keysville, VA): 6.7% Unemployed](employment-status-23947.md) — source: <https://www.aptologia.com/us/studies/employment-status/23947>
+- [Employment and Unemployment in ZIP Code 23964 (Red Oak, VA): 2.1% Unemployed](employment-status-23964.md) — source: <https://www.aptologia.com/us/studies/employment-status/23964>
+- [Employment and Unemployment in ZIP Code 24016 (Roanoke, VA): 7.8% Unemployed](employment-status-24016.md) — source: <https://www.aptologia.com/us/studies/employment-status/24016>
+- [Employment and Unemployment in ZIP Code 24054 (Axton, VA): 5.2% Unemployed](employment-status-24054.md) — source: <https://www.aptologia.com/us/studies/employment-status/24054>
+- [Employment and Unemployment in ZIP Code 24055 (Bassett, VA): 3.8% Unemployed](employment-status-24055.md) — source: <https://www.aptologia.com/us/studies/employment-status/24055>
+- [Employment and Unemployment in ZIP Code 24060 (Blacksburg, VA)](employment-status-24060.md) — source: <https://www.aptologia.com/us/studies/employment-status/24060>
+- [Employment and Unemployment in ZIP Code 24069 (Cascade, VA): 4.0% Unemployed](employment-status-24069.md) — source: <https://www.aptologia.com/us/studies/employment-status/24069>
+- [Employment and Unemployment in ZIP Code 24073 (Christiansburg, VA)](employment-status-24073.md) — source: <https://www.aptologia.com/us/studies/employment-status/24073>
+- [Employment and Unemployment in ZIP Code 24077 (Cloverdale, VA)](employment-status-24077.md) — source: <https://www.aptologia.com/us/studies/employment-status/24077>
+- [Employment and Unemployment in ZIP Code 24085 (Eagle Rock, VA)](employment-status-24085.md) — source: <https://www.aptologia.com/us/studies/employment-status/24085>
+- [Employment and Unemployment in ZIP Code 24087 (Elliston, VA): 13.6% Unemployed](employment-status-24087.md) — source: <https://www.aptologia.com/us/studies/employment-status/24087>
+- [Employment and Unemployment in ZIP Code 24088 (Ferrum, VA): 3.1% Unemployed](employment-status-24088.md) — source: <https://www.aptologia.com/us/studies/employment-status/24088>
+- [Employment and Unemployment in ZIP Code 24090 (Fincastle, VA): 0.7% Unemployed](employment-status-24090.md) — source: <https://www.aptologia.com/us/studies/employment-status/24090>
+- [Employment and Unemployment in ZIP Code 24092 (Glade Hill, VA)](employment-status-24092.md) — source: <https://www.aptologia.com/us/studies/employment-status/24092>
+- [Employment and Unemployment in ZIP Code 24095 (Goodview, VA): 2.6% Unemployed](employment-status-24095.md) — source: <https://www.aptologia.com/us/studies/employment-status/24095>
+- [Employment and Unemployment in ZIP Code 24102 (Henry, VA): 0.0% Unemployed](employment-status-24102.md) — source: <https://www.aptologia.com/us/studies/employment-status/24102>
+- [Employment and Unemployment in ZIP Code 24112 (Martinsville, VA)](employment-status-24112.md) — source: <https://www.aptologia.com/us/studies/employment-status/24112>
+- [Employment and Unemployment in ZIP Code 24121 (Moneta, VA): 3.9% Unemployed](employment-status-24121.md) — source: <https://www.aptologia.com/us/studies/employment-status/24121>
+- [Employment and Unemployment in ZIP Code 24128 (Newport, VA): 0.0% Unemployed](employment-status-24128.md) — source: <https://www.aptologia.com/us/studies/employment-status/24128>
+- [Employment and Unemployment in ZIP Code 24137 (Penhook, VA): 0.5% Unemployed](employment-status-24137.md) — source: <https://www.aptologia.com/us/studies/employment-status/24137>
+- [Employment and Unemployment in ZIP Code 24138 (Pilot, VA): 6.2% Unemployed](employment-status-24138.md) — source: <https://www.aptologia.com/us/studies/employment-status/24138>
+- [Employment and Unemployment in ZIP Code 24139 (Pittsville, VA)](employment-status-24139.md) — source: <https://www.aptologia.com/us/studies/employment-status/24139>
+- [Employment and Unemployment in ZIP Code 24141 (Radford, VA): 6.5% Unemployed](employment-status-24141.md) — source: <https://www.aptologia.com/us/studies/employment-status/24141>
+- [Employment and Unemployment in ZIP Code 24147 (Rich Creek, VA)](employment-status-24147.md) — source: <https://www.aptologia.com/us/studies/employment-status/24147>
+- [Employment and Unemployment in ZIP Code 24150 (Ripplemead, VA)](employment-status-24150.md) — source: <https://www.aptologia.com/us/studies/employment-status/24150>
+- [Employment and Unemployment in ZIP Code 24151 (Rocky Mount, VA)](employment-status-24151.md) — source: <https://www.aptologia.com/us/studies/employment-status/24151>
+- [Employment and Unemployment in ZIP Code 24153 (Salem, VA): 4.0% Unemployed](employment-status-24153.md) — source: <https://www.aptologia.com/us/studies/employment-status/24153>
+- [Employment and Unemployment in ZIP Code 24161 (Sandy Level, VA)](employment-status-24161.md) — source: <https://www.aptologia.com/us/studies/employment-status/24161>
+- [Employment and Unemployment in ZIP Code 24162 (Shawsville, VA)](employment-status-24162.md) — source: <https://www.aptologia.com/us/studies/employment-status/24162>
+- [Employment and Unemployment in ZIP Code 24171 (Stuart, VA): 2.5% Unemployed](employment-status-24171.md) — source: <https://www.aptologia.com/us/studies/employment-status/24171>
+- [Employment and Unemployment in ZIP Code 24216 (Appalachia, VA)](employment-status-24216.md) — source: <https://www.aptologia.com/us/studies/employment-status/24216>
+- [Employment and Unemployment in ZIP Code 24219 (Big Stone Gap, VA)](employment-status-24219.md) — source: <https://www.aptologia.com/us/studies/employment-status/24219>
+- [Employment and Unemployment in ZIP Code 24221 (Blackwater, VA)](employment-status-24221.md) — source: <https://www.aptologia.com/us/studies/employment-status/24221>
+- [Employment and Unemployment in ZIP Code 24237 (Dante, VA): 12.4% Unemployed](employment-status-24237.md) — source: <https://www.aptologia.com/us/studies/employment-status/24237>
+- [Employment and Unemployment in ZIP Code 24243 (Dryden, VA): 8.6% Unemployed](employment-status-24243.md) — source: <https://www.aptologia.com/us/studies/employment-status/24243>
+- [Employment and Unemployment in ZIP Code 24245 (Dungannon, VA): 1.2% Unemployed](employment-status-24245.md) — source: <https://www.aptologia.com/us/studies/employment-status/24245>
+- [Employment and Unemployment in ZIP Code 24250 (Fort Blackmore, VA)](employment-status-24250.md) — source: <https://www.aptologia.com/us/studies/employment-status/24250>
+- [Employment and Unemployment in ZIP Code 24260 (Honaker, VA): 4.9% Unemployed](employment-status-24260.md) — source: <https://www.aptologia.com/us/studies/employment-status/24260>
+- [Employment and Unemployment in ZIP Code 24273 (Norton, VA): 7.5% Unemployed](employment-status-24273.md) — source: <https://www.aptologia.com/us/studies/employment-status/24273>
+- [Employment and Unemployment in ZIP Code 24277 (Pennington Gap, VA)](employment-status-24277.md) — source: <https://www.aptologia.com/us/studies/employment-status/24277>
+- [Employment and Unemployment in ZIP Code 24282 (Saint Charles, VA)](employment-status-24282.md) — source: <https://www.aptologia.com/us/studies/employment-status/24282>
+- [Employment and Unemployment in ZIP Code 24290 (Weber City, VA)](employment-status-24290.md) — source: <https://www.aptologia.com/us/studies/employment-status/24290>
+- [Employment and Unemployment in ZIP Code 24301 (Pulaski, VA): 4.4% Unemployed](employment-status-24301.md) — source: <https://www.aptologia.com/us/studies/employment-status/24301>
+- [Employment and Unemployment in ZIP Code 24324 (Draper, VA): 0.0% Unemployed](employment-status-24324.md) — source: <https://www.aptologia.com/us/studies/employment-status/24324>
+- [Employment and Unemployment in ZIP Code 24330 (Fries, VA): 4.4% Unemployed](employment-status-24330.md) — source: <https://www.aptologia.com/us/studies/employment-status/24330>
+- [Employment and Unemployment in ZIP Code 24340 (Glade Spring, VA)](employment-status-24340.md) — source: <https://www.aptologia.com/us/studies/employment-status/24340>
+- [Employment and Unemployment in ZIP Code 24343 (Hillsville, VA)](employment-status-24343.md) — source: <https://www.aptologia.com/us/studies/employment-status/24343>
+- [Employment and Unemployment in ZIP Code 24348 (Independence, VA)](employment-status-24348.md) — source: <https://www.aptologia.com/us/studies/employment-status/24348>
+- [Employment and Unemployment in ZIP Code 24352 (Laurel Fork, VA)](employment-status-24352.md) — source: <https://www.aptologia.com/us/studies/employment-status/24352>
+- [Employment and Unemployment in ZIP Code 24354 (Marion, VA): 3.4% Unemployed](employment-status-24354.md) — source: <https://www.aptologia.com/us/studies/employment-status/24354>
+- [Employment and Unemployment in ZIP Code 24361 (Meadowview, VA)](employment-status-24361.md) — source: <https://www.aptologia.com/us/studies/employment-status/24361>
+- [Employment and Unemployment in ZIP Code 24430 (Craigsville, VA)](employment-status-24430.md) — source: <https://www.aptologia.com/us/studies/employment-status/24430>
+- [Employment and Unemployment in ZIP Code 24445 (Hot Springs, VA)](employment-status-24445.md) — source: <https://www.aptologia.com/us/studies/employment-status/24445>
+- [Employment and Unemployment in ZIP Code 24459 (Middlebrook, VA)](employment-status-24459.md) — source: <https://www.aptologia.com/us/studies/employment-status/24459>
+- [Employment and Unemployment in ZIP Code 24467 (Mount Sidney, VA)](employment-status-24467.md) — source: <https://www.aptologia.com/us/studies/employment-status/24467>
+- [Employment and Unemployment in ZIP Code 24477 (Stuarts Draft, VA)](employment-status-24477.md) — source: <https://www.aptologia.com/us/studies/employment-status/24477>
+- [Employment and Unemployment in ZIP Code 24486 (Weyers Cave, VA)](employment-status-24486.md) — source: <https://www.aptologia.com/us/studies/employment-status/24486>
+- [Employment and Unemployment in ZIP Code 24502 (Lynchburg, VA): 3.1% Unemployed](employment-status-24502.md) — source: <https://www.aptologia.com/us/studies/employment-status/24502>
+- [Employment and Unemployment in ZIP Code 24515 (Lynchburg, VA)](employment-status-24515.md) — source: <https://www.aptologia.com/us/studies/employment-status/24515>
+- [Employment and Unemployment in ZIP Code 24521 (Amherst, VA): 4.9% Unemployed](employment-status-24521.md) — source: <https://www.aptologia.com/us/studies/employment-status/24521>
+- [Employment and Unemployment in ZIP Code 24526 (Big Island, VA)](employment-status-24526.md) — source: <https://www.aptologia.com/us/studies/employment-status/24526>
+- [Employment and Unemployment in ZIP Code 24527 (Blairs, VA): 0.9% Unemployed](employment-status-24527.md) — source: <https://www.aptologia.com/us/studies/employment-status/24527>
+- [Employment and Unemployment in ZIP Code 24549 (Dry Fork, VA): 2.4% Unemployed](employment-status-24549.md) — source: <https://www.aptologia.com/us/studies/employment-status/24549>
+- [Employment and Unemployment in ZIP Code 24550 (Evington, VA): 3.6% Unemployed](employment-status-24550.md) — source: <https://www.aptologia.com/us/studies/employment-status/24550>
+- [Employment and Unemployment in ZIP Code 24558 (Halifax, VA): 3.5% Unemployed](employment-status-24558.md) — source: <https://www.aptologia.com/us/studies/employment-status/24558>
+- [Employment and Unemployment in ZIP Code 24563 (Hurt, VA): 5.5% Unemployed](employment-status-24563.md) — source: <https://www.aptologia.com/us/studies/employment-status/24563>
+- [Employment and Unemployment in ZIP Code 24565 (Java, VA): 12.6% Unemployed](employment-status-24565.md) — source: <https://www.aptologia.com/us/studies/employment-status/24565>
+- [Employment and Unemployment in ZIP Code 24571 (Lynch Station, VA)](employment-status-24571.md) — source: <https://www.aptologia.com/us/studies/employment-status/24571>
+- [Employment and Unemployment in ZIP Code 24577 (Nathalie, VA): 8.5% Unemployed](employment-status-24577.md) — source: <https://www.aptologia.com/us/studies/employment-status/24577>
+- [Employment and Unemployment in ZIP Code 24595 (Sweet Briar, VA)](employment-status-24595.md) — source: <https://www.aptologia.com/us/studies/employment-status/24595>
+- [Employment and Unemployment in ZIP Code 24598 (Virgilina, VA): 0.0% Unemployed](employment-status-24598.md) — source: <https://www.aptologia.com/us/studies/employment-status/24598>
+- [Employment and Unemployment in ZIP Code 24605 (Bluefield, VA): 2.5% Unemployed](employment-status-24605.md) — source: <https://www.aptologia.com/us/studies/employment-status/24605>
+- [Employment and Unemployment in ZIP Code 24614 (Grundy, VA): 2.2% Unemployed](employment-status-24614.md) — source: <https://www.aptologia.com/us/studies/employment-status/24614>
+- [Employment and Unemployment in ZIP Code 24622 (Jewell Ridge, VA)](employment-status-24622.md) — source: <https://www.aptologia.com/us/studies/employment-status/24622>
+- [Employment and Unemployment in ZIP Code 24639 (Raven, VA): 6.5% Unemployed](employment-status-24639.md) — source: <https://www.aptologia.com/us/studies/employment-status/24639>
+- [Employment and Unemployment in ZIP Code 24646 (Rowe, VA): 6.6% Unemployed](employment-status-24646.md) — source: <https://www.aptologia.com/us/studies/employment-status/24646>
+- [Employment and Unemployment in ZIP Code 24649 (Swords Creek, VA)](employment-status-24649.md) — source: <https://www.aptologia.com/us/studies/employment-status/24649>
+- [Employment and Unemployment in ZIP Code 24651 (Tazewell, VA): 3.0% Unemployed](employment-status-24651.md) — source: <https://www.aptologia.com/us/studies/employment-status/24651>
+- [Employment and Unemployment in ZIP Code 24712 (Athens, WV): 2.9% Unemployed](employment-status-24712.md) — source: <https://www.aptologia.com/us/studies/employment-status/24712>

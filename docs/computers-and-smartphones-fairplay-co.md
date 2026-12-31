@@ -1,0 +1,86 @@
+---
+title: "Computers and Smartphones at Home in Fairplay, CO"
+description: "In Fairplay, CO, 10.2% of households have a smartphone as their only computer. That is 0.7 percentage points above the U.S. share (9.5%). It also stan"
+---
+
+# Computers and Smartphones at Home in Fairplay, CO
+
+In Fairplay, CO, 10.2% of households have a smartphone as their only computer. That is 0.7 percentage points above the U.S. share (9.5%). It also stands ou
+
+In Fairplay, CO, 10.2% of households have a smartphone as their only computer. That is 0.7 percentage points above the U.S. share (9.5%). It also stands out…
+
+In Fairplay, CO, 10.2% of households have a smartphone as their only computer. That is 0.7 percentage points above the U.S. share (9.5%).
+
+It also stands out on “Tablet”: 74.6%, against 64.2% nationwide.
+
+Fairplay has the 65th highest share of 211 Colorado cities and towns.
+
+## How it compares
+
+Fairplay 10.2% Park County 10.2% Colorado 6.3% United States 9.5%
+
+## The full picture in Fairplay
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 83.3% Smartphone 91.4% Tablet 74.6% Other computer 0.0% No computer at all 6.5% Group Households Share Colorado U.S.
+
+Desktop or laptop 555 83.3% 87.1% 80.3%
+
+Smartphone 609 91.4% 93.4% 91.0%
+
+Tablet 497 74.6% 68.0% 64.2%
+
+Other computer 0 0.0% 2.6% 2.6%
+
+No computer at all 43 6.5% 2.8% 4.5%
+
+## Where Fairplay falls among Colorado cities and towns
+
+Each bar counts Colorado cities and towns. The purple bar is where Fairplay falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 196 Colorado cities and towns with 1,000 or more residents, those with a higher median rent tend to have a lower share of households with only a smartphone (correlation -0.65). Fairplay's median rent is $2,166. Going by that alone, you would expect its share of households with only a smartphone to be about 4.3%. It is 10.2%.
+
+↑ Share of households with only a smartphone (0.0% to 33.5%) Median rent ($490 to $3,216) → Each dot is one of the Colorado cities and towns. The purple dot is Fairplay. Two things moving together does not mean one causes the other.
+
+## Fairplay's statistical twins
+
+We compared Fairplay with 219 other Colorado cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Brighton.
+
+City or town Residents Share of households with only a smartphone
+
+Fairplay 1,067 10.2%
+
+Brighton 42,059 5.9%
+
+Northglenn 38,014 8.4%
+
+Commerce City 66,445 5.6%
+
+Loveland 78,410 7.8%
+
+Westminster 115,484 5.3%
+
+## What else is unusual about Fairplay
+
+Measure Fairplay Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 22.3% lower than about 99%
+
+Share of commuters who leave before 6 a.m. 45.3% higher than about 99%
+
+Share of households that moved in since 2020 44.7% higher than about 99%
+
+Share of homes built since 2010 35.0% higher than about 97%
+
+Share of homes with nine or more rooms 0.8% lower than about 97%
+
+Share of renters paying $2,000 or more 73.3% higher than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/fairplay-co](https://www.aptologia.com/us/studies/computers-and-smartphones/fairplay-co)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

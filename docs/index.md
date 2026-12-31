@@ -38001,3 +38001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in ZIP Code 96719 (Hawi, HI): 4.3% Unemployed](employment-status-96719.md) — source: <https://www.aptologia.com/us/studies/employment-status/96719>
 - [Employment and Unemployment in ZIP Code 96722 (Princeville, HI)](employment-status-96722.md) — source: <https://www.aptologia.com/us/studies/employment-status/96722>
 - [Employment and Unemployment in ZIP Code 96732 (Kahului, HI): 2.9% Unemployed](employment-status-96732.md) — source: <https://www.aptologia.com/us/studies/employment-status/96732>
+- [Employment and Unemployment in ZIP Code 96741 (Kalaheo, HI): 4.8% Unemployed](employment-status-96741.md) — source: <https://www.aptologia.com/us/studies/employment-status/96741>
+- [Employment and Unemployment in ZIP Code 96744 (Kaneohe, HI): 4.1% Unemployed](employment-status-96744.md) — source: <https://www.aptologia.com/us/studies/employment-status/96744>
+- [Employment and Unemployment in ZIP Code 96747 (Kaumakani, HI): 2.8% Unemployed](employment-status-96747.md) — source: <https://www.aptologia.com/us/studies/employment-status/96747>
+- [Employment and Unemployment in ZIP Code 96749 (Keaau, HI): 2.5% Unemployed](employment-status-96749.md) — source: <https://www.aptologia.com/us/studies/employment-status/96749>
+- [Employment and Unemployment in ZIP Code 96755 (Kapaau, HI): 3.5% Unemployed](employment-status-96755.md) — source: <https://www.aptologia.com/us/studies/employment-status/96755>
+- [Employment and Unemployment in ZIP Code 96756 (Koloa, HI): 6.1% Unemployed](employment-status-96756.md) — source: <https://www.aptologia.com/us/studies/employment-status/96756>
+- [Employment and Unemployment in ZIP Code 96757 (Kualapuu, HI): 12.1% Unemployed](employment-status-96757.md) — source: <https://www.aptologia.com/us/studies/employment-status/96757>
+- [Employment and Unemployment in ZIP Code 96762 (Laie, HI): 6.1% Unemployed](employment-status-96762.md) — source: <https://www.aptologia.com/us/studies/employment-status/96762>
+- [Employment and Unemployment in ZIP Code 96777 (Pahala, HI): 12.7% Unemployed](employment-status-96777.md) — source: <https://www.aptologia.com/us/studies/employment-status/96777>
+- [Employment and Unemployment in ZIP Code 96786 (Wahiawa, HI): 5.9% Unemployed](employment-status-96786.md) — source: <https://www.aptologia.com/us/studies/employment-status/96786>
+- [Employment and Unemployment in ZIP Code 96793 (Wailuku, HI): 3.8% Unemployed](employment-status-96793.md) — source: <https://www.aptologia.com/us/studies/employment-status/96793>
+- [Employment and Unemployment in ZIP Code 96795 (Waimanalo, HI): 4.8% Unemployed](employment-status-96795.md) — source: <https://www.aptologia.com/us/studies/employment-status/96795>
+- [Employment and Unemployment in ZIP Code 96814 (Honolulu, HI): 5.4% Unemployed](employment-status-96814.md) — source: <https://www.aptologia.com/us/studies/employment-status/96814>
+- [Employment and Unemployment in ZIP Code 96817 (Honolulu, HI): 5.5% Unemployed](employment-status-96817.md) — source: <https://www.aptologia.com/us/studies/employment-status/96817>
+- [Employment and Unemployment in ZIP Code 96848 (Honolulu, HI): 0.0% Unemployed](employment-status-96848.md) — source: <https://www.aptologia.com/us/studies/employment-status/96848>
+- [Employment and Unemployment in ZIP Code 96860 (FPO AA, HI): 0.0% Unemployed](employment-status-96860.md) — source: <https://www.aptologia.com/us/studies/employment-status/96860>
+- [Employment and Unemployment in ZIP Code 97002 (Aurora, OR): 4.1% Unemployed](employment-status-97002.md) — source: <https://www.aptologia.com/us/studies/employment-status/97002>
+- [Employment and Unemployment in ZIP Code 97003 (Beaverton, OR): 3.8% Unemployed](employment-status-97003.md) — source: <https://www.aptologia.com/us/studies/employment-status/97003>
+- [Employment and Unemployment in ZIP Code 97004 (Beavercreek, OR)](employment-status-97004.md) — source: <https://www.aptologia.com/us/studies/employment-status/97004>
+- [Employment and Unemployment in ZIP Code 97009 (Boring, OR): 6.4% Unemployed](employment-status-97009.md) — source: <https://www.aptologia.com/us/studies/employment-status/97009>
+- [Employment and Unemployment in ZIP Code 97014 (Cascade Locks, OR)](employment-status-97014.md) — source: <https://www.aptologia.com/us/studies/employment-status/97014>
+- [Employment and Unemployment in ZIP Code 97016 (Clatskanie, OR)](employment-status-97016.md) — source: <https://www.aptologia.com/us/studies/employment-status/97016>
+- [Employment and Unemployment in ZIP Code 97019 (Corbett, OR): 4.0% Unemployed](employment-status-97019.md) — source: <https://www.aptologia.com/us/studies/employment-status/97019>
+- [Employment and Unemployment in ZIP Code 97026 (Gervais, OR): 5.5% Unemployed](employment-status-97026.md) — source: <https://www.aptologia.com/us/studies/employment-status/97026>
+- [Employment and Unemployment in ZIP Code 97034 (Lake Oswego, OR)](employment-status-97034.md) — source: <https://www.aptologia.com/us/studies/employment-status/97034>
+- [Employment and Unemployment in ZIP Code 97035 (Lake Oswego, OR)](employment-status-97035.md) — source: <https://www.aptologia.com/us/studies/employment-status/97035>
+- [Employment and Unemployment in ZIP Code 97041 (Mount Hood Parkdale, OR)](employment-status-97041.md) — source: <https://www.aptologia.com/us/studies/employment-status/97041>
+- [Employment and Unemployment in ZIP Code 97045 (Oregon City, OR)](employment-status-97045.md) — source: <https://www.aptologia.com/us/studies/employment-status/97045>
+- [Employment and Unemployment in ZIP Code 97054 (Deer Island, OR)](employment-status-97054.md) — source: <https://www.aptologia.com/us/studies/employment-status/97054>
+- [Employment and Unemployment in ZIP Code 97063 (Tygh Valley, OR)](employment-status-97063.md) — source: <https://www.aptologia.com/us/studies/employment-status/97063>
+- [Employment and Unemployment in ZIP Code 97068 (West Linn, OR): 4.2% Unemployed](employment-status-97068.md) — source: <https://www.aptologia.com/us/studies/employment-status/97068>
+- [Employment and Unemployment in ZIP Code 97107 (Bay City, OR): 5.0% Unemployed](employment-status-97107.md) — source: <https://www.aptologia.com/us/studies/employment-status/97107>
+- [Employment and Unemployment in ZIP Code 97110 (Cannon Beach, OR)](employment-status-97110.md) — source: <https://www.aptologia.com/us/studies/employment-status/97110>
+- [Employment and Unemployment in ZIP Code 97113 (Cornelius, OR): 5.0% Unemployed](employment-status-97113.md) — source: <https://www.aptologia.com/us/studies/employment-status/97113>
+- [Employment and Unemployment in ZIP Code 97117 (Gales Creek, OR)](employment-status-97117.md) — source: <https://www.aptologia.com/us/studies/employment-status/97117>
+- [Employment and Unemployment in ZIP Code 97119 (Gaston, OR): 2.8% Unemployed](employment-status-97119.md) — source: <https://www.aptologia.com/us/studies/employment-status/97119>
+- [Employment and Unemployment in ZIP Code 97121 (Hammond, OR): 8.0% Unemployed](employment-status-97121.md) — source: <https://www.aptologia.com/us/studies/employment-status/97121>
+- [Employment and Unemployment in ZIP Code 97124 (Hillsboro, OR): 4.6% Unemployed](employment-status-97124.md) — source: <https://www.aptologia.com/us/studies/employment-status/97124>
+- [Employment and Unemployment in ZIP Code 97127 (Lafayette, OR): 8.1% Unemployed](employment-status-97127.md) — source: <https://www.aptologia.com/us/studies/employment-status/97127>
+- [Employment and Unemployment in ZIP Code 97130 (Manzanita, OR)](employment-status-97130.md) — source: <https://www.aptologia.com/us/studies/employment-status/97130>
+- [Employment and Unemployment in ZIP Code 97133 (North Plains, OR)](employment-status-97133.md) — source: <https://www.aptologia.com/us/studies/employment-status/97133>
+- [Employment and Unemployment in ZIP Code 97137 (Saint Paul, OR)](employment-status-97137.md) — source: <https://www.aptologia.com/us/studies/employment-status/97137>
+- [Employment and Unemployment in ZIP Code 97141 (Tillamook, OR): 3.6% Unemployed](employment-status-97141.md) — source: <https://www.aptologia.com/us/studies/employment-status/97141>
+- [Employment and Unemployment in ZIP Code 97201 (Portland, OR): 7.1% Unemployed](employment-status-97201.md) — source: <https://www.aptologia.com/us/studies/employment-status/97201>
+- [Employment and Unemployment in ZIP Code 97202 (Portland, OR): 7.8% Unemployed](employment-status-97202.md) — source: <https://www.aptologia.com/us/studies/employment-status/97202>
+- [Employment and Unemployment in ZIP Code 97203 (Portland, OR): 6.8% Unemployed](employment-status-97203.md) — source: <https://www.aptologia.com/us/studies/employment-status/97203>
+- [Employment and Unemployment in ZIP Code 97205 (Portland, OR): 6.2% Unemployed](employment-status-97205.md) — source: <https://www.aptologia.com/us/studies/employment-status/97205>
+- [Employment and Unemployment in ZIP Code 97213 (Portland, OR): 4.7% Unemployed](employment-status-97213.md) — source: <https://www.aptologia.com/us/studies/employment-status/97213>
+- [Employment and Unemployment in ZIP Code 97218 (Portland, OR): 9.3% Unemployed](employment-status-97218.md) — source: <https://www.aptologia.com/us/studies/employment-status/97218>
+- [Employment and Unemployment in ZIP Code 97219 (Portland, OR): 3.7% Unemployed](employment-status-97219.md) — source: <https://www.aptologia.com/us/studies/employment-status/97219>
+- [Employment and Unemployment in ZIP Code 97227 (Portland, OR): 7.1% Unemployed](employment-status-97227.md) — source: <https://www.aptologia.com/us/studies/employment-status/97227>
+- [Employment and Unemployment in ZIP Code 97236 (Portland, OR): 7.7% Unemployed](employment-status-97236.md) — source: <https://www.aptologia.com/us/studies/employment-status/97236>
+- [Employment and Unemployment in ZIP Code 97266 (Portland, OR): 6.0% Unemployed](employment-status-97266.md) — source: <https://www.aptologia.com/us/studies/employment-status/97266>
+- [Employment and Unemployment in ZIP Code 97305 (Salem, OR): 6.8% Unemployed](employment-status-97305.md) — source: <https://www.aptologia.com/us/studies/employment-status/97305>
+- [Employment and Unemployment in ZIP Code 97330 (Corvallis, OR): 7.1% Unemployed](employment-status-97330.md) — source: <https://www.aptologia.com/us/studies/employment-status/97330>
+- [Employment and Unemployment in ZIP Code 97331 (Corvallis, OR)](employment-status-97331.md) — source: <https://www.aptologia.com/us/studies/employment-status/97331>
+- [Employment and Unemployment in ZIP Code 97341 (Depoe Bay, OR)](employment-status-97341.md) — source: <https://www.aptologia.com/us/studies/employment-status/97341>
+- [Employment and Unemployment in ZIP Code 97348 (Halsey, OR): 6.3% Unemployed](employment-status-97348.md) — source: <https://www.aptologia.com/us/studies/employment-status/97348>
+- [Employment and Unemployment in ZIP Code 97351 (Independence, OR)](employment-status-97351.md) — source: <https://www.aptologia.com/us/studies/employment-status/97351>
+- [Employment and Unemployment in ZIP Code 97360 (Mill City, OR)](employment-status-97360.md) — source: <https://www.aptologia.com/us/studies/employment-status/97360>
+- [Employment and Unemployment in ZIP Code 97362 (Mount Angel, OR)](employment-status-97362.md) — source: <https://www.aptologia.com/us/studies/employment-status/97362>
+- [Employment and Unemployment in ZIP Code 97380 (Siletz, OR): 15.1% Unemployed](employment-status-97380.md) — source: <https://www.aptologia.com/us/studies/employment-status/97380>
+- [Employment and Unemployment in ZIP Code 97381 (Silverton, OR): 3.1% Unemployed](employment-status-97381.md) — source: <https://www.aptologia.com/us/studies/employment-status/97381>
+- [Employment and Unemployment in ZIP Code 97383 (Stayton, OR): 3.9% Unemployed](employment-status-97383.md) — source: <https://www.aptologia.com/us/studies/employment-status/97383>
+- [Employment and Unemployment in ZIP Code 97388 (Gleneden Beach, OR)](employment-status-97388.md) — source: <https://www.aptologia.com/us/studies/employment-status/97388>
+- [Employment and Unemployment in ZIP Code 97389 (Tangent, OR): 10.7% Unemployed](employment-status-97389.md) — source: <https://www.aptologia.com/us/studies/employment-status/97389>
+- [Employment and Unemployment in ZIP Code 97391 (Toledo, OR): 10.4% Unemployed](employment-status-97391.md) — source: <https://www.aptologia.com/us/studies/employment-status/97391>
+- [Employment and Unemployment in ZIP Code 97401 (Eugene, OR): 9.0% Unemployed](employment-status-97401.md) — source: <https://www.aptologia.com/us/studies/employment-status/97401>
+- [Employment and Unemployment in ZIP Code 97412 (Blachly, OR): 1.7% Unemployed](employment-status-97412.md) — source: <https://www.aptologia.com/us/studies/employment-status/97412>
+- [Employment and Unemployment in ZIP Code 97416 (Camas Valley, OR)](employment-status-97416.md) — source: <https://www.aptologia.com/us/studies/employment-status/97416>
+- [Employment and Unemployment in ZIP Code 97419 (Cheshire, OR): 1.5% Unemployed](employment-status-97419.md) — source: <https://www.aptologia.com/us/studies/employment-status/97419>
+- [Employment and Unemployment in ZIP Code 97431 (Dexter, OR): 4.4% Unemployed](employment-status-97431.md) — source: <https://www.aptologia.com/us/studies/employment-status/97431>
+- [Employment and Unemployment in ZIP Code 97439 (Florence, OR): 7.0% Unemployed](employment-status-97439.md) — source: <https://www.aptologia.com/us/studies/employment-status/97439>
+- [Employment and Unemployment in ZIP Code 97442 (Glendale, OR): 5.8% Unemployed](employment-status-97442.md) — source: <https://www.aptologia.com/us/studies/employment-status/97442>
+- [Employment and Unemployment in ZIP Code 97446 (Harrisburg, OR)](employment-status-97446.md) — source: <https://www.aptologia.com/us/studies/employment-status/97446>
+- [Employment and Unemployment in ZIP Code 97457 (Myrtle Creek, OR)](employment-status-97457.md) — source: <https://www.aptologia.com/us/studies/employment-status/97457>
+- [Employment and Unemployment in ZIP Code 97458 (Myrtle Point, OR)](employment-status-97458.md) — source: <https://www.aptologia.com/us/studies/employment-status/97458>
+- [Employment and Unemployment in ZIP Code 97466 (Powers, OR): 15.0% Unemployed](employment-status-97466.md) — source: <https://www.aptologia.com/us/studies/employment-status/97466>
+- [Employment and Unemployment in ZIP Code 97469 (Riddle, OR): 12.1% Unemployed](employment-status-97469.md) — source: <https://www.aptologia.com/us/studies/employment-status/97469>
+- [Employment and Unemployment in ZIP Code 97479 (Sutherlin, OR): 6.9% Unemployed](employment-status-97479.md) — source: <https://www.aptologia.com/us/studies/employment-status/97479>
+- [Employment and Unemployment in ZIP Code 97486 (Umpqua, OR): 10.1% Unemployed](employment-status-97486.md) — source: <https://www.aptologia.com/us/studies/employment-status/97486>
+- [Employment and Unemployment in ZIP Code 97499 (Yoncalla, OR): 7.9% Unemployed](employment-status-97499.md) — source: <https://www.aptologia.com/us/studies/employment-status/97499>
+- [Employment and Unemployment in ZIP Code 97501 (Medford, OR): 5.8% Unemployed](employment-status-97501.md) — source: <https://www.aptologia.com/us/studies/employment-status/97501>
+- [Employment and Unemployment in ZIP Code 97520 (Ashland, OR): 6.3% Unemployed](employment-status-97520.md) — source: <https://www.aptologia.com/us/studies/employment-status/97520>
+- [Employment and Unemployment in ZIP Code 97524 (Eagle Point, OR)](employment-status-97524.md) — source: <https://www.aptologia.com/us/studies/employment-status/97524>
+- [Employment and Unemployment in ZIP Code 97530 (Jacksonville, OR)](employment-status-97530.md) — source: <https://www.aptologia.com/us/studies/employment-status/97530>
+- [Employment and Unemployment in ZIP Code 97540 (Talent, OR): 4.9% Unemployed](employment-status-97540.md) — source: <https://www.aptologia.com/us/studies/employment-status/97540>
+- [Employment and Unemployment in ZIP Code 97703 (Bend, OR): 5.7% Unemployed](employment-status-97703.md) — source: <https://www.aptologia.com/us/studies/employment-status/97703>
+- [Employment and Unemployment in ZIP Code 97733 (Crescent, OR): 0.0% Unemployed](employment-status-97733.md) — source: <https://www.aptologia.com/us/studies/employment-status/97733>
+- [Employment and Unemployment in ZIP Code 97739 (La Pine, OR): 7.4% Unemployed](employment-status-97739.md) — source: <https://www.aptologia.com/us/studies/employment-status/97739>
+- [Employment and Unemployment in ZIP Code 97741 (Madras, OR): 7.7% Unemployed](employment-status-97741.md) — source: <https://www.aptologia.com/us/studies/employment-status/97741>
+- [Employment and Unemployment in ZIP Code 97756 (Redmond, OR): 4.1% Unemployed](employment-status-97756.md) — source: <https://www.aptologia.com/us/studies/employment-status/97756>
+- [Employment and Unemployment in ZIP Code 97810 (Adams, OR): 2.2% Unemployed](employment-status-97810.md) — source: <https://www.aptologia.com/us/studies/employment-status/97810>
+- [Employment and Unemployment in ZIP Code 97823 (Condon, OR): 0.0% Unemployed](employment-status-97823.md) — source: <https://www.aptologia.com/us/studies/employment-status/97823>
+- [Employment and Unemployment in ZIP Code 97824 (Cove, OR): 7.3% Unemployed](employment-status-97824.md) — source: <https://www.aptologia.com/us/studies/employment-status/97824>
+- [Employment and Unemployment in ZIP Code 97827 (Elgin, OR): 4.1% Unemployed](employment-status-97827.md) — source: <https://www.aptologia.com/us/studies/employment-status/97827>
+- [Employment and Unemployment in ZIP Code 97828 (Enterprise, OR)](employment-status-97828.md) — source: <https://www.aptologia.com/us/studies/employment-status/97828>
+- [Employment and Unemployment in ZIP Code 97830 (Fossil, OR): 3.2% Unemployed](employment-status-97830.md) — source: <https://www.aptologia.com/us/studies/employment-status/97830>
+- [Employment and Unemployment in ZIP Code 97836 (Heppner, OR): 1.9% Unemployed](employment-status-97836.md) — source: <https://www.aptologia.com/us/studies/employment-status/97836>
+- [Employment and Unemployment in ZIP Code 97862 (Milton Freewater, OR)](employment-status-97862.md) — source: <https://www.aptologia.com/us/studies/employment-status/97862>
+- [Employment and Unemployment in ZIP Code 97867 (North Powder, OR)](employment-status-97867.md) — source: <https://www.aptologia.com/us/studies/employment-status/97867>
+- [Employment and Unemployment in ZIP Code 97875 (Stanfield, OR): 4.0% Unemployed](employment-status-97875.md) — source: <https://www.aptologia.com/us/studies/employment-status/97875>
+- [Employment and Unemployment in ZIP Code 97901 (Adrian, OR): 0.4% Unemployed](employment-status-97901.md) — source: <https://www.aptologia.com/us/studies/employment-status/97901>
+- [Employment and Unemployment in ZIP Code 97913 (Nyssa, OR): 8.0% Unemployed](employment-status-97913.md) — source: <https://www.aptologia.com/us/studies/employment-status/97913>
+- [Employment and Unemployment in ZIP Code 97918 (Vale, OR): 3.6% Unemployed](employment-status-97918.md) — source: <https://www.aptologia.com/us/studies/employment-status/97918>
+- [Employment and Unemployment in ZIP Code 98001 (Auburn, WA): 6.5% Unemployed](employment-status-98001.md) — source: <https://www.aptologia.com/us/studies/employment-status/98001>
+- [Employment and Unemployment in ZIP Code 98010 (Black Diamond, WA)](employment-status-98010.md) — source: <https://www.aptologia.com/us/studies/employment-status/98010>
+- [Employment and Unemployment in ZIP Code 98011 (Bothell, WA): 3.9% Unemployed](employment-status-98011.md) — source: <https://www.aptologia.com/us/studies/employment-status/98011>
+- [Employment and Unemployment in ZIP Code 98012 (Bothell, WA): 4.0% Unemployed](employment-status-98012.md) — source: <https://www.aptologia.com/us/studies/employment-status/98012>
+- [Employment and Unemployment in ZIP Code 98019 (Duvall, WA): 3.0% Unemployed](employment-status-98019.md) — source: <https://www.aptologia.com/us/studies/employment-status/98019>
+- [Employment and Unemployment in ZIP Code 98020 (Edmonds, WA): 6.0% Unemployed](employment-status-98020.md) — source: <https://www.aptologia.com/us/studies/employment-status/98020>
+- [Employment and Unemployment in ZIP Code 98022 (Enumclaw, WA): 4.5% Unemployed](employment-status-98022.md) — source: <https://www.aptologia.com/us/studies/employment-status/98022>
+- [Employment and Unemployment in ZIP Code 98026 (Edmonds, WA): 3.7% Unemployed](employment-status-98026.md) — source: <https://www.aptologia.com/us/studies/employment-status/98026>
+- [Employment and Unemployment in ZIP Code 98031 (Kent, WA): 6.6% Unemployed](employment-status-98031.md) — source: <https://www.aptologia.com/us/studies/employment-status/98031>
+- [Employment and Unemployment in ZIP Code 98034 (Kirkland, WA): 4.6% Unemployed](employment-status-98034.md) — source: <https://www.aptologia.com/us/studies/employment-status/98034>
+- [Employment and Unemployment in ZIP Code 98036 (Lynnwood, WA): 4.8% Unemployed](employment-status-98036.md) — source: <https://www.aptologia.com/us/studies/employment-status/98036>
+- [Employment and Unemployment in ZIP Code 98043 (Mountlake Terrace, WA)](employment-status-98043.md) — source: <https://www.aptologia.com/us/studies/employment-status/98043>
+- [Employment and Unemployment in ZIP Code 98047 (Pacific, WA): 4.8% Unemployed](employment-status-98047.md) — source: <https://www.aptologia.com/us/studies/employment-status/98047>
+- [Employment and Unemployment in ZIP Code 98055 (Renton, WA): 5.2% Unemployed](employment-status-98055.md) — source: <https://www.aptologia.com/us/studies/employment-status/98055>
+- [Employment and Unemployment in ZIP Code 98057 (Renton, WA): 3.8% Unemployed](employment-status-98057.md) — source: <https://www.aptologia.com/us/studies/employment-status/98057>
+- [Employment and Unemployment in ZIP Code 98065 (Snoqualmie, WA)](employment-status-98065.md) — source: <https://www.aptologia.com/us/studies/employment-status/98065>
+- [Employment and Unemployment in ZIP Code 98074 (Sammamish, WA): 3.3% Unemployed](employment-status-98074.md) — source: <https://www.aptologia.com/us/studies/employment-status/98074>
+- [Employment and Unemployment in ZIP Code 98075 (Sammamish, WA): 2.7% Unemployed](employment-status-98075.md) — source: <https://www.aptologia.com/us/studies/employment-status/98075>
+- [Employment and Unemployment in ZIP Code 98101 (Seattle, WA): 3.8% Unemployed](employment-status-98101.md) — source: <https://www.aptologia.com/us/studies/employment-status/98101>
+- [Employment and Unemployment in ZIP Code 98102 (Seattle, WA): 4.3% Unemployed](employment-status-98102.md) — source: <https://www.aptologia.com/us/studies/employment-status/98102>
+- [Employment and Unemployment in ZIP Code 98104 (Seattle, WA): 9.7% Unemployed](employment-status-98104.md) — source: <https://www.aptologia.com/us/studies/employment-status/98104>
+- [Employment and Unemployment in ZIP Code 98106 (Seattle, WA): 4.2% Unemployed](employment-status-98106.md) — source: <https://www.aptologia.com/us/studies/employment-status/98106>
+- [Employment and Unemployment in ZIP Code 98126 (Seattle, WA): 6.0% Unemployed](employment-status-98126.md) — source: <https://www.aptologia.com/us/studies/employment-status/98126>
+- [Employment and Unemployment in ZIP Code 98134 (Seattle, WA): 20.5% Unemployed](employment-status-98134.md) — source: <https://www.aptologia.com/us/studies/employment-status/98134>
+- [Employment and Unemployment in ZIP Code 98136 (Seattle, WA): 3.9% Unemployed](employment-status-98136.md) — source: <https://www.aptologia.com/us/studies/employment-status/98136>
+- [Employment and Unemployment in ZIP Code 98178 (Seattle, WA): 6.1% Unemployed](employment-status-98178.md) — source: <https://www.aptologia.com/us/studies/employment-status/98178>
+- [Employment and Unemployment in ZIP Code 98199 (Seattle, WA): 2.8% Unemployed](employment-status-98199.md) — source: <https://www.aptologia.com/us/studies/employment-status/98199>
+- [Employment and Unemployment in ZIP Code 98203 (Everett, WA): 4.5% Unemployed](employment-status-98203.md) — source: <https://www.aptologia.com/us/studies/employment-status/98203>
+- [Employment and Unemployment in ZIP Code 98229 (Bellingham, WA)](employment-status-98229.md) — source: <https://www.aptologia.com/us/studies/employment-status/98229>
+- [Employment and Unemployment in ZIP Code 98230 (Blaine, WA): 4.4% Unemployed](employment-status-98230.md) — source: <https://www.aptologia.com/us/studies/employment-status/98230>
+- [Employment and Unemployment in ZIP Code 98236 (Clinton, WA): 4.1% Unemployed](employment-status-98236.md) — source: <https://www.aptologia.com/us/studies/employment-status/98236>
+- [Employment and Unemployment in ZIP Code 98237 (Concrete, WA): 10.0% Unemployed](employment-status-98237.md) — source: <https://www.aptologia.com/us/studies/employment-status/98237>
+- [Employment and Unemployment in ZIP Code 98240 (Custer, WA): 8.0% Unemployed](employment-status-98240.md) — source: <https://www.aptologia.com/us/studies/employment-status/98240>
+- [Employment and Unemployment in ZIP Code 98241 (Darrington, WA)](employment-status-98241.md) — source: <https://www.aptologia.com/us/studies/employment-status/98241>
+- [Employment and Unemployment in ZIP Code 98245 (Eastsound, WA): 7.2% Unemployed](employment-status-98245.md) — source: <https://www.aptologia.com/us/studies/employment-status/98245>
+- [Employment and Unemployment in ZIP Code 98248 (Ferndale, WA): 3.1% Unemployed](employment-status-98248.md) — source: <https://www.aptologia.com/us/studies/employment-status/98248>
+- [Employment and Unemployment in ZIP Code 98251 (Gold Bar, WA): 7.5% Unemployed](employment-status-98251.md) — source: <https://www.aptologia.com/us/studies/employment-status/98251>
+- [Employment and Unemployment in ZIP Code 98253 (Greenbank, WA): 3.5% Unemployed](employment-status-98253.md) — source: <https://www.aptologia.com/us/studies/employment-status/98253>
+- [Employment and Unemployment in ZIP Code 98260 (Langley, WA): 2.4% Unemployed](employment-status-98260.md) — source: <https://www.aptologia.com/us/studies/employment-status/98260>
+- [Employment and Unemployment in ZIP Code 98261 (Lopez Island, WA)](employment-status-98261.md) — source: <https://www.aptologia.com/us/studies/employment-status/98261>
+- [Employment and Unemployment in ZIP Code 98262 (Lummi Island, WA)](employment-status-98262.md) — source: <https://www.aptologia.com/us/studies/employment-status/98262>
+- [Employment and Unemployment in ZIP Code 98264 (Lynden, WA): 3.4% Unemployed](employment-status-98264.md) — source: <https://www.aptologia.com/us/studies/employment-status/98264>
+- [Employment and Unemployment in ZIP Code 98277 (Oak Harbor, WA)](employment-status-98277.md) — source: <https://www.aptologia.com/us/studies/employment-status/98277>
+- [Employment and Unemployment in ZIP Code 98281 (Point Roberts, WA)](employment-status-98281.md) — source: <https://www.aptologia.com/us/studies/employment-status/98281>
+- [Employment and Unemployment in ZIP Code 98282 (Camano Island, WA)](employment-status-98282.md) — source: <https://www.aptologia.com/us/studies/employment-status/98282>
+- [Employment and Unemployment in ZIP Code 98284 (Sedro Woolley, WA)](employment-status-98284.md) — source: <https://www.aptologia.com/us/studies/employment-status/98284>
+- [Employment and Unemployment in ZIP Code 98294 (Sultan, WA): 1.1% Unemployed](employment-status-98294.md) — source: <https://www.aptologia.com/us/studies/employment-status/98294>
+- [Employment and Unemployment in ZIP Code 98295 (Sumas, WA): 2.7% Unemployed](employment-status-98295.md) — source: <https://www.aptologia.com/us/studies/employment-status/98295>
+- [Employment and Unemployment in ZIP Code 98303 (Anderson Island, WA)](employment-status-98303.md) — source: <https://www.aptologia.com/us/studies/employment-status/98303>
+- [Employment and Unemployment in ZIP Code 98314 (Bremerton, WA): 0.0% Unemployed](employment-status-98314.md) — source: <https://www.aptologia.com/us/studies/employment-status/98314>
+- [Employment and Unemployment in ZIP Code 98321 (Buckley, WA): 4.1% Unemployed](employment-status-98321.md) — source: <https://www.aptologia.com/us/studies/employment-status/98321>
+- [Employment and Unemployment in ZIP Code 98325 (Chimacum, WA): 4.9% Unemployed](employment-status-98325.md) — source: <https://www.aptologia.com/us/studies/employment-status/98325>
+- [Employment and Unemployment in ZIP Code 98326 (Clallam Bay, WA)](employment-status-98326.md) — source: <https://www.aptologia.com/us/studies/employment-status/98326>
+- [Employment and Unemployment in ZIP Code 98327 (Dupont, WA): 6.2% Unemployed](employment-status-98327.md) — source: <https://www.aptologia.com/us/studies/employment-status/98327>
+- [Employment and Unemployment in ZIP Code 98332 (Gig Harbor, WA)](employment-status-98332.md) — source: <https://www.aptologia.com/us/studies/employment-status/98332>
+- [Employment and Unemployment in ZIP Code 98336 (Glenoma, WA): 0.0% Unemployed](employment-status-98336.md) — source: <https://www.aptologia.com/us/studies/employment-status/98336>
+- [Employment and Unemployment in ZIP Code 98337 (Bremerton, WA): 5.9% Unemployed](employment-status-98337.md) — source: <https://www.aptologia.com/us/studies/employment-status/98337>
+- [Employment and Unemployment in ZIP Code 98339 (Port Hadlock, WA)](employment-status-98339.md) — source: <https://www.aptologia.com/us/studies/employment-status/98339>
+- [Employment and Unemployment in ZIP Code 98346 (Kingston, WA): 4.0% Unemployed](employment-status-98346.md) — source: <https://www.aptologia.com/us/studies/employment-status/98346>
+- [Employment and Unemployment in ZIP Code 98354 (Milton, WA): 5.3% Unemployed](employment-status-98354.md) — source: <https://www.aptologia.com/us/studies/employment-status/98354>
+- [Employment and Unemployment in ZIP Code 98358 (Nordland, WA): 0.0% Unemployed](employment-status-98358.md) — source: <https://www.aptologia.com/us/studies/employment-status/98358>
+- [Employment and Unemployment in ZIP Code 98359 (Olalla, WA): 4.9% Unemployed](employment-status-98359.md) — source: <https://www.aptologia.com/us/studies/employment-status/98359>
+- [Employment and Unemployment in ZIP Code 98365 (Port Ludlow, WA)](employment-status-98365.md) — source: <https://www.aptologia.com/us/studies/employment-status/98365>
+- [Employment and Unemployment in ZIP Code 98371 (Puyallup, WA): 4.5% Unemployed](employment-status-98371.md) — source: <https://www.aptologia.com/us/studies/employment-status/98371>
+- [Employment and Unemployment in ZIP Code 98374 (Puyallup, WA): 5.6% Unemployed](employment-status-98374.md) — source: <https://www.aptologia.com/us/studies/employment-status/98374>
+- [Employment and Unemployment in ZIP Code 98380 (Seabeck, WA): 5.6% Unemployed](employment-status-98380.md) — source: <https://www.aptologia.com/us/studies/employment-status/98380>
+- [Employment and Unemployment in ZIP Code 98382 (Sequim, WA): 4.3% Unemployed](employment-status-98382.md) — source: <https://www.aptologia.com/us/studies/employment-status/98382>
+- [Employment and Unemployment in ZIP Code 98391 (Bonney Lake, WA)](employment-status-98391.md) — source: <https://www.aptologia.com/us/studies/employment-status/98391>
+- [Employment and Unemployment in ZIP Code 98394 (Vaughn, WA): 7.6% Unemployed](employment-status-98394.md) — source: <https://www.aptologia.com/us/studies/employment-status/98394>
+- [Employment and Unemployment in ZIP Code 98396 (Wilkeson, WA): 4.5% Unemployed](employment-status-98396.md) — source: <https://www.aptologia.com/us/studies/employment-status/98396>
+- [Employment and Unemployment in ZIP Code 98405 (Tacoma, WA): 4.0% Unemployed](employment-status-98405.md) — source: <https://www.aptologia.com/us/studies/employment-status/98405>
+- [Employment and Unemployment in ZIP Code 98407 (Tacoma, WA): 3.3% Unemployed](employment-status-98407.md) — source: <https://www.aptologia.com/us/studies/employment-status/98407>
+- [Employment and Unemployment in ZIP Code 98408 (Tacoma, WA): 9.9% Unemployed](employment-status-98408.md) — source: <https://www.aptologia.com/us/studies/employment-status/98408>
+- [Employment and Unemployment in ZIP Code 98424 (Tacoma, WA): 5.4% Unemployed](employment-status-98424.md) — source: <https://www.aptologia.com/us/studies/employment-status/98424>
+- [Employment and Unemployment in ZIP Code 98430 (Camp Murray, WA)](employment-status-98430.md) — source: <https://www.aptologia.com/us/studies/employment-status/98430>
+- [Employment and Unemployment in ZIP Code 98439 (Lakewood, WA): 13.7% Unemployed](employment-status-98439.md) — source: <https://www.aptologia.com/us/studies/employment-status/98439>
+- [Employment and Unemployment in ZIP Code 98443 (Tacoma, WA): 4.1% Unemployed](employment-status-98443.md) — source: <https://www.aptologia.com/us/studies/employment-status/98443>
+- [Employment and Unemployment in ZIP Code 98445 (Tacoma, WA): 6.2% Unemployed](employment-status-98445.md) — source: <https://www.aptologia.com/us/studies/employment-status/98445>
+- [Employment and Unemployment in ZIP Code 98447 (Tacoma, WA): 11.1% Unemployed](employment-status-98447.md) — source: <https://www.aptologia.com/us/studies/employment-status/98447>
+- [Employment and Unemployment in ZIP Code 98467 (University Place, WA)](employment-status-98467.md) — source: <https://www.aptologia.com/us/studies/employment-status/98467>
+- [Employment and Unemployment in ZIP Code 98499 (Lakewood, WA): 6.3% Unemployed](employment-status-98499.md) — source: <https://www.aptologia.com/us/studies/employment-status/98499>
+- [Employment and Unemployment in ZIP Code 98564 (Mossyrock, WA): 4.7% Unemployed](employment-status-98564.md) — source: <https://www.aptologia.com/us/studies/employment-status/98564>
+- [Employment and Unemployment in ZIP Code 98568 (Oakville, WA): 3.3% Unemployed](employment-status-98568.md) — source: <https://www.aptologia.com/us/studies/employment-status/98568>
+- [Employment and Unemployment in ZIP Code 98569 (Ocean Shores, WA)](employment-status-98569.md) — source: <https://www.aptologia.com/us/studies/employment-status/98569>
+- [Employment and Unemployment in ZIP Code 98572 (Pe Ell, WA): 9.8% Unemployed](employment-status-98572.md) — source: <https://www.aptologia.com/us/studies/employment-status/98572>
+- [Employment and Unemployment in ZIP Code 98577 (Raymond, WA): 4.5% Unemployed](employment-status-98577.md) — source: <https://www.aptologia.com/us/studies/employment-status/98577>
+- [Employment and Unemployment in ZIP Code 98589 (Tenino, WA): 5.6% Unemployed](employment-status-98589.md) — source: <https://www.aptologia.com/us/studies/employment-status/98589>
+- [Employment and Unemployment in ZIP Code 98596 (Winlock, WA): 7.1% Unemployed](employment-status-98596.md) — source: <https://www.aptologia.com/us/studies/employment-status/98596>
+- [Employment and Unemployment in ZIP Code 98601 (Amboy, WA): 2.6% Unemployed](employment-status-98601.md) — source: <https://www.aptologia.com/us/studies/employment-status/98601>
+- [Employment and Unemployment in ZIP Code 98604 (Battle Ground, WA)](employment-status-98604.md) — source: <https://www.aptologia.com/us/studies/employment-status/98604>
+- [Employment and Unemployment in ZIP Code 98612 (Cathlamet, WA): 3.2% Unemployed](employment-status-98612.md) — source: <https://www.aptologia.com/us/studies/employment-status/98612>
+- [Employment and Unemployment in ZIP Code 98620 (Goldendale, WA)](employment-status-98620.md) — source: <https://www.aptologia.com/us/studies/employment-status/98620>
+- [Employment and Unemployment in ZIP Code 98631 (Long Beach, WA)](employment-status-98631.md) — source: <https://www.aptologia.com/us/studies/employment-status/98631>
+- [Employment and Unemployment in ZIP Code 98635 (Lyle, WA): 0.0% Unemployed](employment-status-98635.md) — source: <https://www.aptologia.com/us/studies/employment-status/98635>
+- [Employment and Unemployment in ZIP Code 98638 (Naselle, WA): 4.1% Unemployed](employment-status-98638.md) — source: <https://www.aptologia.com/us/studies/employment-status/98638>
+- [Employment and Unemployment in ZIP Code 98642 (Ridgefield, WA)](employment-status-98642.md) — source: <https://www.aptologia.com/us/studies/employment-status/98642>
+- [Employment and Unemployment in ZIP Code 98645 (Silverlake, WA)](employment-status-98645.md) — source: <https://www.aptologia.com/us/studies/employment-status/98645>
+- [Employment and Unemployment in ZIP Code 98649 (Toutle, WA): 2.6% Unemployed](employment-status-98649.md) — source: <https://www.aptologia.com/us/studies/employment-status/98649>
+- [Employment and Unemployment in ZIP Code 98651 (Underwood, WA): 3.0% Unemployed](employment-status-98651.md) — source: <https://www.aptologia.com/us/studies/employment-status/98651>
+- [Employment and Unemployment in ZIP Code 98665 (Vancouver, WA): 7.3% Unemployed](employment-status-98665.md) — source: <https://www.aptologia.com/us/studies/employment-status/98665>
+- [Employment and Unemployment in ZIP Code 98672 (White Salmon, WA)](employment-status-98672.md) — source: <https://www.aptologia.com/us/studies/employment-status/98672>
+- [Employment and Unemployment in ZIP Code 98674 (Woodland, WA): 2.8% Unemployed](employment-status-98674.md) — source: <https://www.aptologia.com/us/studies/employment-status/98674>
+- [Employment and Unemployment in ZIP Code 98675 (Yacolt, WA): 1.7% Unemployed](employment-status-98675.md) — source: <https://www.aptologia.com/us/studies/employment-status/98675>
+- [Employment and Unemployment in ZIP Code 98683 (Vancouver, WA): 6.5% Unemployed](employment-status-98683.md) — source: <https://www.aptologia.com/us/studies/employment-status/98683>
+- [Employment and Unemployment in ZIP Code 98685 (Vancouver, WA): 3.8% Unemployed](employment-status-98685.md) — source: <https://www.aptologia.com/us/studies/employment-status/98685>
+- [Employment and Unemployment in ZIP Code 98802 (East Wenatchee, WA)](employment-status-98802.md) — source: <https://www.aptologia.com/us/studies/employment-status/98802>
+- [Employment and Unemployment in ZIP Code 98822 (Entiat, WA): 5.0% Unemployed](employment-status-98822.md) — source: <https://www.aptologia.com/us/studies/employment-status/98822>
+- [Employment and Unemployment in ZIP Code 98823 (Ephrata, WA): 4.5% Unemployed](employment-status-98823.md) — source: <https://www.aptologia.com/us/studies/employment-status/98823>
+- [Employment and Unemployment in ZIP Code 98831 (Manson, WA): 17.3% Unemployed](employment-status-98831.md) — source: <https://www.aptologia.com/us/studies/employment-status/98831>
+- [Employment and Unemployment in ZIP Code 98844 (Oroville, WA): 3.8% Unemployed](employment-status-98844.md) — source: <https://www.aptologia.com/us/studies/employment-status/98844>
+- [Employment and Unemployment in ZIP Code 98847 (Peshastin, WA): 7.1% Unemployed](employment-status-98847.md) — source: <https://www.aptologia.com/us/studies/employment-status/98847>
+- [Employment and Unemployment in ZIP Code 98848 (Quincy, WA): 6.1% Unemployed](employment-status-98848.md) — source: <https://www.aptologia.com/us/studies/employment-status/98848>
+- [Employment and Unemployment in ZIP Code 98850 (Rock Island, WA)](employment-status-98850.md) — source: <https://www.aptologia.com/us/studies/employment-status/98850>
+- [Employment and Unemployment in ZIP Code 98851 (Soap Lake, WA): 9.2% Unemployed](employment-status-98851.md) — source: <https://www.aptologia.com/us/studies/employment-status/98851>
+- [Employment and Unemployment in ZIP Code 98856 (Twisp, WA): 8.7% Unemployed](employment-status-98856.md) — source: <https://www.aptologia.com/us/studies/employment-status/98856>
+- [Employment and Unemployment in ZIP Code 98903 (Yakima, WA): 10.1% Unemployed](employment-status-98903.md) — source: <https://www.aptologia.com/us/studies/employment-status/98903>
+- [Employment and Unemployment in ZIP Code 98908 (Yakima, WA): 5.3% Unemployed](employment-status-98908.md) — source: <https://www.aptologia.com/us/studies/employment-status/98908>
+- [Employment and Unemployment in ZIP Code 98922 (Cle Elum, WA): 2.4% Unemployed](employment-status-98922.md) — source: <https://www.aptologia.com/us/studies/employment-status/98922>
+- [Employment and Unemployment in ZIP Code 98926 (Ellensburg, WA)](employment-status-98926.md) — source: <https://www.aptologia.com/us/studies/employment-status/98926>
+- [Employment and Unemployment in ZIP Code 98933 (Harrah, WA): 8.4% Unemployed](employment-status-98933.md) — source: <https://www.aptologia.com/us/studies/employment-status/98933>
+- [Employment and Unemployment in ZIP Code 98936 (Moxee, WA): 2.3% Unemployed](employment-status-98936.md) — source: <https://www.aptologia.com/us/studies/employment-status/98936>
+- [Employment and Unemployment in ZIP Code 98953 (Zillah, WA): 4.0% Unemployed](employment-status-98953.md) — source: <https://www.aptologia.com/us/studies/employment-status/98953>
+- [Employment and Unemployment in ZIP Code 99001 (Airway Heights, WA)](employment-status-99001.md) — source: <https://www.aptologia.com/us/studies/employment-status/99001>
+- [Employment and Unemployment in ZIP Code 99003 (Chattaroy, WA): 1.8% Unemployed](employment-status-99003.md) — source: <https://www.aptologia.com/us/studies/employment-status/99003>
+- [Employment and Unemployment in ZIP Code 99006 (Deer Park, WA): 7.7% Unemployed](employment-status-99006.md) — source: <https://www.aptologia.com/us/studies/employment-status/99006>
+- [Employment and Unemployment in ZIP Code 99012 (Fairfield, WA)](employment-status-99012.md) — source: <https://www.aptologia.com/us/studies/employment-status/99012>
+- [Employment and Unemployment in ZIP Code 99016 (Greenacres, WA)](employment-status-99016.md) — source: <https://www.aptologia.com/us/studies/employment-status/99016>
+- [Employment and Unemployment in ZIP Code 99025 (Newman Lake, WA)](employment-status-99025.md) — source: <https://www.aptologia.com/us/studies/employment-status/99025>
+- [Employment and Unemployment in ZIP Code 99027 (Otis Orchards, WA)](employment-status-99027.md) — source: <https://www.aptologia.com/us/studies/employment-status/99027>
+- [Employment and Unemployment in ZIP Code 99029 (Reardan, WA): 13.1% Unemployed](employment-status-99029.md) — source: <https://www.aptologia.com/us/studies/employment-status/99029>
+- [Employment and Unemployment in ZIP Code 99037 (Veradale, WA): 5.2% Unemployed](employment-status-99037.md) — source: <https://www.aptologia.com/us/studies/employment-status/99037>
+- [Employment and Unemployment in ZIP Code 99101 (Addy, WA): 4.4% Unemployed](employment-status-99101.md) — source: <https://www.aptologia.com/us/studies/employment-status/99101>
+- [Employment and Unemployment in ZIP Code 99109 (Chewelah, WA): 9.4% Unemployed](employment-status-99109.md) — source: <https://www.aptologia.com/us/studies/employment-status/99109>
+- [Employment and Unemployment in ZIP Code 99110 (Clayton, WA): 0.0% Unemployed](employment-status-99110.md) — source: <https://www.aptologia.com/us/studies/employment-status/99110>
+- [Employment and Unemployment in ZIP Code 99116 (Coulee Dam, WA)](employment-status-99116.md) — source: <https://www.aptologia.com/us/studies/employment-status/99116>
+- [Employment and Unemployment in ZIP Code 99119 (Cusick, WA): 6.5% Unemployed](employment-status-99119.md) — source: <https://www.aptologia.com/us/studies/employment-status/99119>
+- [Employment and Unemployment in ZIP Code 99129 (Fruitland, WA)](employment-status-99129.md) — source: <https://www.aptologia.com/us/studies/employment-status/99129>
+- [Employment and Unemployment in ZIP Code 99130 (Garfield, WA): 2.9% Unemployed](employment-status-99130.md) — source: <https://www.aptologia.com/us/studies/employment-status/99130>
+- [Employment and Unemployment in ZIP Code 99134 (Harrington, WA)](employment-status-99134.md) — source: <https://www.aptologia.com/us/studies/employment-status/99134>
+- [Employment and Unemployment in ZIP Code 99163 (Pullman, WA): 8.1% Unemployed](employment-status-99163.md) — source: <https://www.aptologia.com/us/studies/employment-status/99163>
+- [Employment and Unemployment in ZIP Code 99167 (Rice, WA): 0.6% Unemployed](employment-status-99167.md) — source: <https://www.aptologia.com/us/studies/employment-status/99167>
+- [Employment and Unemployment in ZIP Code 99169 (Ritzville, WA): 2.1% Unemployed](employment-status-99169.md) — source: <https://www.aptologia.com/us/studies/employment-status/99169>
+- [Employment and Unemployment in ZIP Code 99173 (Springdale, WA)](employment-status-99173.md) — source: <https://www.aptologia.com/us/studies/employment-status/99173>
+- [Employment and Unemployment in ZIP Code 99203 (Spokane, WA): 4.4% Unemployed](employment-status-99203.md) — source: <https://www.aptologia.com/us/studies/employment-status/99203>
+- [Employment and Unemployment in ZIP Code 99204 (Spokane, WA): 6.1% Unemployed](employment-status-99204.md) — source: <https://www.aptologia.com/us/studies/employment-status/99204>
+- [Employment and Unemployment in ZIP Code 99301 (Pasco, WA): 5.1% Unemployed](employment-status-99301.md) — source: <https://www.aptologia.com/us/studies/employment-status/99301>
+- [Employment and Unemployment in ZIP Code 99320 (Benton City, WA)](employment-status-99320.md) — source: <https://www.aptologia.com/us/studies/employment-status/99320>
+- [Employment and Unemployment in ZIP Code 99321 (Beverly, WA): 0.0% Unemployed](employment-status-99321.md) — source: <https://www.aptologia.com/us/studies/employment-status/99321>
+- [Employment and Unemployment in ZIP Code 99338 (Kennewick, WA): 4.4% Unemployed](employment-status-99338.md) — source: <https://www.aptologia.com/us/studies/employment-status/99338>
+- [Employment and Unemployment in ZIP Code 99341 (Lind, WA): 0.9% Unemployed](employment-status-99341.md) — source: <https://www.aptologia.com/us/studies/employment-status/99341>
+- [Employment and Unemployment in ZIP Code 99344 (Othello, WA): 3.6% Unemployed](employment-status-99344.md) — source: <https://www.aptologia.com/us/studies/employment-status/99344>
+- [Employment and Unemployment in ZIP Code 99350 (Prosser, WA): 8.2% Unemployed](employment-status-99350.md) — source: <https://www.aptologia.com/us/studies/employment-status/99350>
+- [Employment and Unemployment in ZIP Code 99403 (Clarkston, WA): 5.2% Unemployed](employment-status-99403.md) — source: <https://www.aptologia.com/us/studies/employment-status/99403>
+- [Employment and Unemployment in ZIP Code 99504 (Anchorage, AK): 6.0% Unemployed](employment-status-99504.md) — source: <https://www.aptologia.com/us/studies/employment-status/99504>
+- [Employment and Unemployment in ZIP Code 99515 (Anchorage, AK): 3.6% Unemployed](employment-status-99515.md) — source: <https://www.aptologia.com/us/studies/employment-status/99515>
+- [Employment and Unemployment in ZIP Code 99553 (Akutan, AK): 4.9% Unemployed](employment-status-99553.md) — source: <https://www.aptologia.com/us/studies/employment-status/99553>
+- [Employment and Unemployment in ZIP Code 99556 (Anchor Point, AK)](employment-status-99556.md) — source: <https://www.aptologia.com/us/studies/employment-status/99556>
+- [Employment and Unemployment in ZIP Code 99567 (Chugiak, AK): 3.5% Unemployed](employment-status-99567.md) — source: <https://www.aptologia.com/us/studies/employment-status/99567>
+- [Employment and Unemployment in ZIP Code 99573 (Copper Center, AK)](employment-status-99573.md) — source: <https://www.aptologia.com/us/studies/employment-status/99573>
+- [Employment and Unemployment in ZIP Code 99581 (Emmonak, AK): 7.5% Unemployed](employment-status-99581.md) — source: <https://www.aptologia.com/us/studies/employment-status/99581>
+- [Employment and Unemployment in ZIP Code 99603 (Homer, AK): 6.8% Unemployed](employment-status-99603.md) — source: <https://www.aptologia.com/us/studies/employment-status/99603>
+- [Employment and Unemployment in ZIP Code 99604 (Hooper Bay, AK)](employment-status-99604.md) — source: <https://www.aptologia.com/us/studies/employment-status/99604>
+- [Employment and Unemployment in ZIP Code 99623 (Wasilla, AK): 5.5% Unemployed](employment-status-99623.md) — source: <https://www.aptologia.com/us/studies/employment-status/99623>
+- [Employment and Unemployment in ZIP Code 99645 (Palmer, AK): 5.0% Unemployed](employment-status-99645.md) — source: <https://www.aptologia.com/us/studies/employment-status/99645>
+- [Employment and Unemployment in ZIP Code 99654 (Wasilla, AK): 6.1% Unemployed](employment-status-99654.md) — source: <https://www.aptologia.com/us/studies/employment-status/99654>
+- [Employment and Unemployment in ZIP Code 99658 (Saint Marys, AK)](employment-status-99658.md) — source: <https://www.aptologia.com/us/studies/employment-status/99658>
+- [Employment and Unemployment in ZIP Code 99661 (Sand Point, AK)](employment-status-99661.md) — source: <https://www.aptologia.com/us/studies/employment-status/99661>
+- [Employment and Unemployment in ZIP Code 99664 (Seward, AK): 4.1% Unemployed](employment-status-99664.md) — source: <https://www.aptologia.com/us/studies/employment-status/99664>
+- [Employment and Unemployment in ZIP Code 99672 (Sterling, AK): 5.0% Unemployed](employment-status-99672.md) — source: <https://www.aptologia.com/us/studies/employment-status/99672>
+- [Employment and Unemployment in ZIP Code 99674 (Sutton, AK): 9.0% Unemployed](employment-status-99674.md) — source: <https://www.aptologia.com/us/studies/employment-status/99674>
+- [Employment and Unemployment in ZIP Code 99683 (Trapper Creek, AK)](employment-status-99683.md) — source: <https://www.aptologia.com/us/studies/employment-status/99683>
+- [Employment and Unemployment in ZIP Code 99703 (Fort Wainwright, AK)](employment-status-99703.md) — source: <https://www.aptologia.com/us/studies/employment-status/99703>
+- [Employment and Unemployment in ZIP Code 99737 (Delta Junction, AK)](employment-status-99737.md) — source: <https://www.aptologia.com/us/studies/employment-status/99737>
+- [Employment and Unemployment in ZIP Code 99740 (Fort Yukon, AK)](employment-status-99740.md) — source: <https://www.aptologia.com/us/studies/employment-status/99740>
+- [Employment and Unemployment in ZIP Code 99755 (Denali National Park, AK)](employment-status-99755.md) — source: <https://www.aptologia.com/us/studies/employment-status/99755>
+- [Employment and Unemployment in ZIP Code 99761 (Noatak, AK): 33.2% Unemployed](employment-status-99761.md) — source: <https://www.aptologia.com/us/studies/employment-status/99761>
+- [Employment and Unemployment in ZIP Code 99762 (Nome, AK): 9.1% Unemployed](employment-status-99762.md) — source: <https://www.aptologia.com/us/studies/employment-status/99762>
+- [Employment and Unemployment in ZIP Code 99775 (Fairbanks, AK)](employment-status-99775.md) — source: <https://www.aptologia.com/us/studies/employment-status/99775>
+- [Employment and Unemployment in ZIP Code 99824 (Douglas, AK): 3.5% Unemployed](employment-status-99824.md) — source: <https://www.aptologia.com/us/studies/employment-status/99824>
+- [Employment and Unemployment in ZIP Code 99833 (Petersburg, AK)](employment-status-99833.md) — source: <https://www.aptologia.com/us/studies/employment-status/99833>
+- [Employment and Unemployment in Abbottstown, PA: 4.1% Unemployed](employment-status-abbottstown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/abbottstown-pa>
+- [Employment and Unemployment in Aberdeen, MD: 5.7% Unemployed](employment-status-aberdeen-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/aberdeen-md>
+- [Employment and Unemployment in Aberdeen, MS: 5.7% Unemployed](employment-status-aberdeen-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/aberdeen-ms>
+- [Employment and Unemployment in Aberdeen Proving Ground, MD: 3.4% Unemployed](employment-status-aberdeen-proving-ground-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/aberdeen-proving-ground-md>
+- [Employment and Unemployment in Abilene, KS: 3.2% Unemployed](employment-status-abilene-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/abilene-ks>
+- [Employment and Unemployment in Abingdon, IL: 10.3% Unemployed](employment-status-abingdon-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/abingdon-il>
+- [Employment and Unemployment in Abington, MA: 6.0% Unemployed](employment-status-abington-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/abington-ma>
+- [Employment and Unemployment in Acres Green, CO: 1.0% Unemployed](employment-status-acres-green-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/acres-green-co>
+- [Employment and Unemployment in Acushnet Center, MA: 7.9% Unemployed](employment-status-acushnet-center-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/acushnet-center-ma>
+- [Employment and Unemployment in Ada, OH: 8.9% Unemployed](employment-status-ada-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ada-oh>
+- [Employment and Unemployment in Ada, OK: 4.3% Unemployed](employment-status-ada-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/ada-ok>
+- [Employment and Unemployment in Adair County, MO: 4.1% Unemployed](employment-status-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/adair-county-mo>
+- [Employment and Unemployment in Adams Center, NY: 0.0% Unemployed](employment-status-adams-center-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/adams-center-ny>
+- [Employment and Unemployment in Adams County, ID: 7.4% Unemployed](employment-status-adams-county-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/adams-county-id>
+- [Employment and Unemployment in Adams County, IL: 3.9% Unemployed](employment-status-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/adams-county-il>
+- [Employment and Unemployment in Adams County, ND: 2.2% Unemployed](employment-status-adams-county-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/adams-county-nd>
+- [Employment and Unemployment in Adams, TN: 4.6% Unemployed](employment-status-adams-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/adams-tn>
+- [Employment and Unemployment in Adamstown, MD: 1.2% Unemployed](employment-status-adamstown-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/adamstown-md>
+- [Employment and Unemployment in Addis, LA: 1.8% Unemployed](employment-status-addis-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/addis-la>
+- [Employment and Unemployment in Addison, AL: 0.0% Unemployed](employment-status-addison-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/addison-al>
+- [Employment and Unemployment in Addison, TX: 2.8% Unemployed](employment-status-addison-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/addison-tx>
+- [Employment and Unemployment in Addyston, OH: 6.1% Unemployed](employment-status-addyston-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/addyston-oh>
+- [Employment and Unemployment in Adrian, MO: 10.7% Unemployed](employment-status-adrian-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/adrian-mo>
+- [Employment and Unemployment in Afton, IA: 2.9% Unemployed](employment-status-afton-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/afton-ia>
+- [Employment and Unemployment in Afton, NY: 15.5% Unemployed](employment-status-afton-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/afton-ny>
+- [Employment and Unemployment in Afton, OK: 4.7% Unemployed](employment-status-afton-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/afton-ok>
+- [Employment and Unemployment in Agency, MO: 2.9% Unemployed](employment-status-agency-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/agency-mo>
+- [Employment and Unemployment in Agency Village, SD: 9.2% Unemployed](employment-status-agency-village-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/agency-village-sd>
+- [Employment and Unemployment in Agua Dulce, CA: 9.8% Unemployed](employment-status-agua-dulce-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/agua-dulce-ca>
+- [Employment and Unemployment in Agua Dulce, TX: 5.4% Unemployed](employment-status-agua-dulce-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/agua-dulce-tx>
+- [Employment and Unemployment in Ahoskie, NC: 11.7% Unemployed](employment-status-ahoskie-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/ahoskie-nc>
+- [Employment and Unemployment in Ahuimanu, HI: 2.6% Unemployed](employment-status-ahuimanu-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/ahuimanu-hi>
+- [Employment and Unemployment in Airway Heights, WA: 8.9% Unemployed](employment-status-airway-heights-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/airway-heights-wa>
+- [Employment and Unemployment in Aitkin County, MN: 5.8% Unemployed](employment-status-aitkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/aitkin-county-mn>
+- [Employment and Unemployment in Aitkin, MN: 4.0% Unemployed](employment-status-aitkin-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/aitkin-mn>
+- [Employment and Unemployment in Akron, IA: 1.7% Unemployed](employment-status-akron-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/akron-ia>
+- [Employment and Unemployment in Akwesasne, NY: 9.3% Unemployed](employment-status-akwesasne-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/akwesasne-ny>
+- [Employment and Unemployment in Alachua County, FL: 4.4% Unemployed](employment-status-alachua-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/alachua-county-fl>
+- [Employment and Unemployment in Alachua, FL: 1.4% Unemployed](employment-status-alachua-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/alachua-fl>
+- [Employment and Unemployment in Alafaya, FL: 4.9% Unemployed](employment-status-alafaya-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/alafaya-fl>
+- [Employment and Unemployment in Alamo, CA: 3.6% Unemployed](employment-status-alamo-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/alamo-ca>
+- [Employment and Unemployment in Alamo Heights, TX: 2.2% Unemployed](employment-status-alamo-heights-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/alamo-heights-tx>
+- [Employment and Unemployment in Alamosa, CO: 4.4% Unemployed](employment-status-alamosa-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/alamosa-co>
+- [Employment and Unemployment in Albany, GA: 11.2% Unemployed](employment-status-albany-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/albany-ga>
+- [Employment and Unemployment in Albany, IL: 6.5% Unemployed](employment-status-albany-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/albany-il>
+- [Employment and Unemployment in Albany, KY: 3.3% Unemployed](employment-status-albany-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/albany-ky>
+- [Employment and Unemployment in Albany, NY: 7.8% Unemployed](employment-status-albany-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/albany-ny>
+- [Employment and Unemployment in Albany, OH: 1.4% Unemployed](employment-status-albany-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/albany-oh>
+- [Employment and Unemployment in Albany, WI: 0.7% Unemployed](employment-status-albany-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/albany-wi>
+- [Employment and Unemployment in Albemarle, NC: 5.6% Unemployed](employment-status-albemarle-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/albemarle-nc>
+- [Employment and Unemployment in Albert City, IA: 5.8% Unemployed](employment-status-albert-city-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/albert-city-ia>
+- [Employment and Unemployment in Albion, IA: 2.3% Unemployed](employment-status-albion-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/albion-ia>
+- [Employment and Unemployment in Albion, IL: 10.2% Unemployed](employment-status-albion-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/albion-il>
+- [Employment and Unemployment in Alcester, SD: 1.2% Unemployed](employment-status-alcester-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/alcester-sd>
+- [Employment and Unemployment in Alden, IA: 2.1% Unemployed](employment-status-alden-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/alden-ia>
+- [Employment and Unemployment in Alden, MN: 8.4% Unemployed](employment-status-alden-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/alden-mn>
+- [Employment and Unemployment in Alden, NY: 5.7% Unemployed](employment-status-alden-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/alden-ny>
+- [Employment and Unemployment in Alderton, WA: 11.8% Unemployed](employment-status-alderton-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/alderton-wa>
+- [Employment and Unemployment in Alderwood Manor, WA: 6.0% Unemployed](employment-status-alderwood-manor-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/alderwood-manor-wa>
+- [Employment and Unemployment in Alexander City, AL: 6.4% Unemployed](employment-status-alexander-city-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexander-city-al>
+- [Employment and Unemployment in Alexander County, IL: 6.5% Unemployed](employment-status-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexander-county-il>
+- [Employment and Unemployment in Alexandria Bay, NY: 11.9% Unemployed](employment-status-alexandria-bay-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexandria-bay-ny>
+- [Employment and Unemployment in Alexandria city, VA: 3.3% Unemployed](employment-status-alexandria-city-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexandria-city-va>
+- [Employment and Unemployment in Alexandria, IN: 7.2% Unemployed](employment-status-alexandria-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexandria-in>
+- [Employment and Unemployment in Alexandria, LA: 5.2% Unemployed](employment-status-alexandria-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexandria-la>
+- [Employment and Unemployment in Alexandria, TN: 8.4% Unemployed](employment-status-alexandria-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexandria-tn>
+- [Employment and Unemployment in Alexis, IL: 7.7% Unemployed](employment-status-alexis-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexis-il>
+- [Employment and Unemployment in Alexis, NC: 3.4% Unemployed](employment-status-alexis-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/alexis-nc>
+- [Employment and Unemployment in Algona, WA: 9.4% Unemployed](employment-status-algona-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/algona-wa>
+- [Employment and Unemployment in Algood, TN: 0.7% Unemployed](employment-status-algood-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/algood-tn>
+- [Employment and Unemployment in Alhambra Valley, CA: 9.7% Unemployed](employment-status-alhambra-valley-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/alhambra-valley-ca>
+- [Employment and Unemployment in Aliceville, AL: 13.8% Unemployed](employment-status-aliceville-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/aliceville-al>
+- [Employment and Unemployment in Allamakee County, IA: 2.5% Unemployed](employment-status-allamakee-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/allamakee-county-ia>
+- [Employment and Unemployment in Allardt, TN: 14.6% Unemployed](employment-status-allardt-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/allardt-tn>
+- [Employment and Unemployment in Allegan, MI: 3.7% Unemployed](employment-status-allegan-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/allegan-mi>
+- [Employment and Unemployment in Allegany County, MD: 5.0% Unemployed](employment-status-allegany-county-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/allegany-county-md>
+- [Employment and Unemployment in Allegany County, NY: 7.1% Unemployed](employment-status-allegany-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/allegany-county-ny>
+- [Employment and Unemployment in Alleghany County, VA: 2.3% Unemployed](employment-status-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/alleghany-county-va>
+- [Employment and Unemployment in Allen Park, MI: 4.8% Unemployed](employment-status-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/allen-park-mi>
+- [Employment and Unemployment in Allendale County, SC: 8.5% Unemployed](employment-status-allendale-county-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/allendale-county-sc>
+- [Employment and Unemployment in Allendale, MI: 7.6% Unemployed](employment-status-allendale-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/allendale-mi>
+- [Employment and Unemployment in Allendale, SC: 2.3% Unemployed](employment-status-allendale-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/allendale-sc>
+- [Employment and Unemployment in Allenhurst, GA: 4.7% Unemployed](employment-status-allenhurst-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/allenhurst-ga>
+- [Employment and Unemployment in Allenspark, CO: 1.3% Unemployed](employment-status-allenspark-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/allenspark-co>
+- [Employment and Unemployment in Allenton, WI: 11.1% Unemployed](employment-status-allenton-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/allenton-wi>
+- [Employment and Unemployment in Alloway, NJ: 0.0% Unemployed](employment-status-alloway-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/alloway-nj>
+- [Employment and Unemployment in Allyn, WA: 6.6% Unemployed](employment-status-allyn-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/allyn-wa>
+- [Employment and Unemployment in Alma, AR: 7.6% Unemployed](employment-status-alma-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/alma-ar>
+- [Employment and Unemployment in Alma Center, WI: 10.6% Unemployed](employment-status-alma-center-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/alma-center-wi>
+- [Employment and Unemployment in Alma, KS: 3.3% Unemployed](employment-status-alma-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/alma-ks>
+- [Employment and Unemployment in Alma, MI: 6.9% Unemployed](employment-status-alma-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/alma-mi>
+- [Employment and Unemployment in Alma, NE: 1.3% Unemployed](employment-status-alma-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/alma-ne>
+- [Employment and Unemployment in Almedia, PA: 2.8% Unemployed](employment-status-almedia-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/almedia-pa>
+- [Employment and Unemployment in Alondra Park, CA: 5.5% Unemployed](employment-status-alondra-park-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/alondra-park-ca>
+- [Employment and Unemployment in Alpena, MI: 6.4% Unemployed](employment-status-alpena-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/alpena-mi>
+- [Employment and Unemployment in Alpha, IL: 2.1% Unemployed](employment-status-alpha-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/alpha-il>
+- [Employment and Unemployment in Alpha, NJ: 2.4% Unemployed](employment-status-alpha-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/alpha-nj>
+- [Employment and Unemployment in Alpine, CA: 3.0% Unemployed](employment-status-alpine-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/alpine-ca>
+- [Employment and Unemployment in Alpine, TX: 4.1% Unemployed](employment-status-alpine-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/alpine-tx>
+- [Employment and Unemployment in Alsip, IL: 8.9% Unemployed](employment-status-alsip-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/alsip-il>
+- [Employment and Unemployment in Altadena, CA: 6.4% Unemployed](employment-status-altadena-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/altadena-ca>
+- [Employment and Unemployment in Altamont, OR: 7.4% Unemployed](employment-status-altamont-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/altamont-or>
+- [Employment and Unemployment in Altamonte Springs, FL: 5.1% Unemployed](employment-status-altamonte-springs-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/altamonte-springs-fl>
+- [Employment and Unemployment in Altavista, VA: 7.9% Unemployed](employment-status-altavista-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/altavista-va>
+- [Employment and Unemployment in Alto Bonito Heights, TX: 0.0% Unemployed](employment-status-alto-bonito-heights-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/alto-bonito-heights-tx>
+- [Employment and Unemployment in Alto, GA: 2.7% Unemployed](employment-status-alto-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/alto-ga>
+- [Employment and Unemployment in Alto, TX: 6.4% Unemployed](employment-status-alto-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/alto-tx>
+- [Employment and Unemployment in Alton, MO: 6.7% Unemployed](employment-status-alton-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/alton-mo>
+- [Employment and Unemployment in Altoona, PA: 6.8% Unemployed](employment-status-altoona-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/altoona-pa>
+- [Employment and Unemployment in Altus, AR: 7.7% Unemployed](employment-status-altus-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/altus-ar>
+- [Employment and Unemployment in Alvarado, TX: 5.0% Unemployed](employment-status-alvarado-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/alvarado-tx>
+- [Employment and Unemployment in Alvin, TX: 4.1% Unemployed](employment-status-alvin-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/alvin-tx>
+- [Employment and Unemployment in Alvord, TX: 8.3% Unemployed](employment-status-alvord-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/alvord-tx>
+- [Employment and Unemployment in Amador Pines, CA: 4.8% Unemployed](employment-status-amador-pines-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/amador-pines-ca>
+- [Employment and Unemployment in Amana, IA: 0.0% Unemployed](employment-status-amana-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/amana-ia>
+- [Employment and Unemployment in American Canyon, CA: 5.6% Unemployed](employment-status-american-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/american-canyon-ca>
+- [Employment and Unemployment in American Falls, ID: 7.3% Unemployed](employment-status-american-falls-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/american-falls-id>
+- [Employment and Unemployment in Americus, GA: 5.4% Unemployed](employment-status-americus-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/americus-ga>
+- [Employment and Unemployment in Amityville, NY: 3.1% Unemployed](employment-status-amityville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/amityville-ny>
+- [Employment and Unemployment in Ampere North, NJ: 4.2% Unemployed](employment-status-ampere-north-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/ampere-north-nj>
+- [Employment and Unemployment in Amsterdam, NY: 6.7% Unemployed](employment-status-amsterdam-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/amsterdam-ny>
+- [Employment and Unemployment in Anacoco, LA: 3.7% Unemployed](employment-status-anacoco-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/anacoco-la>
+- [Employment and Unemployment in Anaconda-Deer Lodge County, MT: 3.4% Unemployed](employment-status-anaconda-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/anaconda-deer-lodge-county-mt>
+- [Employment and Unemployment in Anacortes, WA: 4.2% Unemployed](employment-status-anacortes-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/anacortes-wa>
+- [Employment and Unemployment in Anadarko, OK: 6.2% Unemployed](employment-status-anadarko-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/anadarko-ok>
+- [Employment and Unemployment in Anahola, HI: 3.0% Unemployed](employment-status-anahola-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/anahola-hi>
+- [Employment and Unemployment in Anahuac, TX: 4.5% Unemployed](employment-status-anahuac-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/anahuac-tx>
+- [Employment and Unemployment in Anderson County, SC: 5.3% Unemployed](employment-status-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/anderson-county-sc>
+- [Employment and Unemployment in Anderson, NJ: 0.0% Unemployed](employment-status-anderson-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/anderson-nj>
+- [Employment and Unemployment in Anderson, SC: 6.8% Unemployed](employment-status-anderson-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/anderson-sc>
+- [Employment and Unemployment in Andover, NY: 10.1% Unemployed](employment-status-andover-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/andover-ny>
+- [Employment and Unemployment in Andover, OH: 7.2% Unemployed](employment-status-andover-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/andover-oh>
+- [Employment and Unemployment in Andrews County, TX: 3.3% Unemployed](employment-status-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/andrews-county-tx>
+- [Employment and Unemployment in Andrews, FL: 0.0% Unemployed](employment-status-andrews-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/andrews-fl>
+- [Employment and Unemployment in Andrews, NC: 5.5% Unemployed](employment-status-andrews-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/andrews-nc>
+- [Employment and Unemployment in Andrews, SC: 1.3% Unemployed](employment-status-andrews-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/andrews-sc>
+- [Employment and Unemployment in Andrews, TX: 3.7% Unemployed](employment-status-andrews-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/andrews-tx>
+- [Employment and Unemployment in Androscoggin County, ME: 4.3% Unemployed](employment-status-androscoggin-county-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/androscoggin-county-me>
+- [Employment and Unemployment in Angelica, NY: 4.8% Unemployed](employment-status-angelica-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/angelica-ny>
+- [Employment and Unemployment in Angleton, TX: 1.7% Unemployed](employment-status-angleton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/angleton-tx>
+- [Employment and Unemployment in Angola, NY: 3.0% Unemployed](employment-status-angola-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/angola-ny>
+- [Employment and Unemployment in Angola on the Lake, NY: 10.9% Unemployed](employment-status-angola-on-the-lake-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/angola-on-the-lake-ny>
+- [Employment and Unemployment in Anita, IA: 1.5% Unemployed](employment-status-anita-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/anita-ia>
+- [Employment and Unemployment in Ankeny, IA: 1.9% Unemployed](employment-status-ankeny-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/ankeny-ia>
+- [Employment and Unemployment in Anna Maria, FL: 0.0% Unemployed](employment-status-anna-maria-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/anna-maria-fl>
+- [Employment and Unemployment in Annapolis, MD: 3.7% Unemployed](employment-status-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/annapolis-md>
+- [Employment and Unemployment in Annetta South, TX: 2.4% Unemployed](employment-status-annetta-south-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/annetta-south-tx>
+- [Employment and Unemployment in Anoka, MN: 4.8% Unemployed](employment-status-anoka-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/anoka-mn>
+- [Employment and Unemployment in Anson, TX: 5.7% Unemployed](employment-status-anson-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/anson-tx>
+- [Employment and Unemployment in Antelope, CA: 8.5% Unemployed](employment-status-antelope-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/antelope-ca>
+- [Employment and Unemployment in Anthony, TX: 8.1% Unemployed](employment-status-anthony-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/anthony-tx>
+- [Employment and Unemployment in Antioch, GA: 4.4% Unemployed](employment-status-antioch-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/antioch-ga>
+- [Employment and Unemployment in Antlers, OK: 8.6% Unemployed](employment-status-antlers-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/antlers-ok>
+- [Employment and Unemployment in Anton, TX: 4.7% Unemployed](employment-status-anton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/anton-tx>
+- [Employment and Unemployment in Anza, CA: 11.1% Unemployed](employment-status-anza-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/anza-ca>
+- [Employment and Unemployment in Apache Junction, AZ: 6.5% Unemployed](employment-status-apache-junction-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/apache-junction-az>
+- [Employment and Unemployment in Apache, OK: 2.0% Unemployed](employment-status-apache-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/apache-ok>
+- [Employment and Unemployment in Apalachicola, FL: 5.0% Unemployed](employment-status-apalachicola-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/apalachicola-fl>
+- [Employment and Unemployment in Apollo Beach, FL: 4.2% Unemployed](employment-status-apollo-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/apollo-beach-fl>
+- [Employment and Unemployment in Apopka, FL: 3.8% Unemployed](employment-status-apopka-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/apopka-fl>
+- [Employment and Unemployment in Appanoose County, IA: 3.9% Unemployed](employment-status-appanoose-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/appanoose-county-ia>
+- [Employment and Unemployment in Apple Canyon Lake, IL: 7.8% Unemployed](employment-status-apple-canyon-lake-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/apple-canyon-lake-il>
+- [Employment and Unemployment in Apple Valley, CA: 7.5% Unemployed](employment-status-apple-valley-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/apple-valley-ca>
+- [Employment and Unemployment in Apple Valley, UT: 8.0% Unemployed](employment-status-apple-valley-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/apple-valley-ut>
+- [Employment and Unemployment in Applewood, CO: 4.5% Unemployed](employment-status-applewood-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/applewood-co>
+- [Employment and Unemployment in Appling County, GA: 3.1% Unemployed](employment-status-appling-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/appling-county-ga>
+- [Employment and Unemployment in Aptos, CA: 5.4% Unemployed](employment-status-aptos-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/aptos-ca>
+- [Employment and Unemployment in Aptos Hills-Larkin Valley, CA: 1.0% Unemployed](employment-status-aptos-hills-larkin-valley-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/aptos-hills-larkin-valley-ca>
+- [Employment and Unemployment in Aquia Harbour, VA: 3.2% Unemployed](employment-status-aquia-harbour-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/aquia-harbour-va>
+- [Employment and Unemployment in Aragon, GA: 14.4% Unemployed](employment-status-aragon-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/aragon-ga>
+- [Employment and Unemployment in Arapaho, OK: 6.5% Unemployed](employment-status-arapaho-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/arapaho-ok>
+- [Employment and Unemployment in Arapahoe, WY: 12.3% Unemployed](employment-status-arapahoe-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/arapahoe-wy>
+- [Employment and Unemployment in Arbon Valley, ID: 8.6% Unemployed](employment-status-arbon-valley-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/arbon-valley-id>
+- [Employment and Unemployment in Arcadia, FL: 5.7% Unemployed](employment-status-arcadia-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/arcadia-fl>
+- [Employment and Unemployment in Arcadia, IA: 2.0% Unemployed](employment-status-arcadia-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/arcadia-ia>
+- [Employment and Unemployment in Arcadia, LA: 4.4% Unemployed](employment-status-arcadia-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/arcadia-la>
+- [Employment and Unemployment in Arcanum, OH: 1.0% Unemployed](employment-status-arcanum-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/arcanum-oh>
+- [Employment and Unemployment in Arcata, CA: 11.9% Unemployed](employment-status-arcata-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/arcata-ca>
+- [Employment and Unemployment in Archbold, OH: 4.5% Unemployed](employment-status-archbold-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/archbold-oh>
+- [Employment and Unemployment in Arcola, TX: 11.2% Unemployed](employment-status-arcola-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/arcola-tx>
+- [Employment and Unemployment in Ardmore, IN: 3.7% Unemployed](employment-status-ardmore-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/ardmore-in>
+- [Employment and Unemployment in Ardsley, NY: 5.7% Unemployed](employment-status-ardsley-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/ardsley-ny>
+- [Employment and Unemployment in Arena, WI: 0.8% Unemployed](employment-status-arena-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/arena-wi>
+- [Employment and Unemployment in Arizona City, AZ: 4.4% Unemployed](employment-status-arizona-city-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/arizona-city-az>
+- [Employment and Unemployment in Arizona Village, AZ: 14.6% Unemployed](employment-status-arizona-village-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/arizona-village-az>
+- [Employment and Unemployment in Arkoma, OK: 7.8% Unemployed](employment-status-arkoma-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/arkoma-ok>
+- [Employment and Unemployment in Arkwright, SC: 11.1% Unemployed](employment-status-arkwright-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/arkwright-sc>
+- [Employment and Unemployment in Arlington, GA: 3.1% Unemployed](employment-status-arlington-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/arlington-ga>
+- [Employment and Unemployment in Arlington, MA: 2.9% Unemployed](employment-status-arlington-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/arlington-ma>
+- [Employment and Unemployment in Arlington, OH: 2.8% Unemployed](employment-status-arlington-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/arlington-oh>
+- [Employment and Unemployment in Arlington, SD: 1.4% Unemployed](employment-status-arlington-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/arlington-sd>
+- [Employment and Unemployment in Arlington, VA: 3.3% Unemployed](employment-status-arlington-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/arlington-va>
+- [Employment and Unemployment in Arlington, VT: 7.3% Unemployed](employment-status-arlington-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/arlington-vt>
+- [Employment and Unemployment in Armada, MI: 3.8% Unemployed](employment-status-armada-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/armada-mi>
+- [Employment and Unemployment in Armstrong County, TX: 1.2% Unemployed](employment-status-armstrong-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/armstrong-county-tx>
+- [Employment and Unemployment in Armstrong, IA: 6.3% Unemployed](employment-status-armstrong-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/armstrong-ia>
+- [Employment and Unemployment in Arnold Line, MS: 0.0% Unemployed](employment-status-arnold-line-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/arnold-line-ms>
+- [Employment and Unemployment in Arnold, PA: 9.9% Unemployed](employment-status-arnold-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/arnold-pa>
+- [Employment and Unemployment in Aroma Park, IL: 4.2% Unemployed](employment-status-aroma-park-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/aroma-park-il>
+- [Employment and Unemployment in Arroyo Colorado Estates, TX: 12.2% Unemployed](employment-status-arroyo-colorado-estates-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/arroyo-colorado-estates-tx>
+- [Employment and Unemployment in Artesia, CA: 10.0% Unemployed](employment-status-artesia-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/artesia-ca>
+- [Employment and Unemployment in Arthur, IL: 6.3% Unemployed](employment-status-arthur-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/arthur-il>
+- [Employment and Unemployment in Arthurtown, SC: 14.1% Unemployed](employment-status-arthurtown-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/arthurtown-sc>
+- [Employment and Unemployment in Artondale, WA: 2.7% Unemployed](employment-status-artondale-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/artondale-wa>
+- [Employment and Unemployment in Arvin, CA: 14.0% Unemployed](employment-status-arvin-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/arvin-ca>
+- [Employment and Unemployment in Ascension Parish, LA: 4.4% Unemployed](employment-status-ascension-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/ascension-parish-la>
+- [Employment and Unemployment in Ash Flat, AR: 4.6% Unemployed](employment-status-ash-flat-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/ash-flat-ar>
+- [Employment and Unemployment in Ash Grove, MO: 4.0% Unemployed](employment-status-ash-grove-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/ash-grove-mo>
+- [Employment and Unemployment in Ashburn, VA: 3.2% Unemployed](employment-status-ashburn-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashburn-va>
+- [Employment and Unemployment in Ashford, AL: 3.0% Unemployed](employment-status-ashford-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashford-al>
+- [Employment and Unemployment in Ashland, MO: 1.8% Unemployed](employment-status-ashland-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashland-mo>
+- [Employment and Unemployment in Ashland, NE: 2.9% Unemployed](employment-status-ashland-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashland-ne>
+- [Employment and Unemployment in Ashland, NH: 2.8% Unemployed](employment-status-ashland-nh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashland-nh>
+- [Employment and Unemployment in Ashley County, AR: 5.5% Unemployed](employment-status-ashley-county-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashley-county-ar>
+- [Employment and Unemployment in Ashley, ND: 0.0% Unemployed](employment-status-ashley-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashley-nd>
+- [Employment and Unemployment in Ashmore, IL: 14.1% Unemployed](employment-status-ashmore-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashmore-il>
+- [Employment and Unemployment in Ashtabula County, OH: 6.6% Unemployed](employment-status-ashtabula-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashtabula-county-oh>
+- [Employment and Unemployment in Ashton, IL: 9.9% Unemployed](employment-status-ashton-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/ashton-il>
+- [Employment and Unemployment in Asotin, WA: 3.8% Unemployed](employment-status-asotin-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/asotin-wa>
+- [Employment and Unemployment in Aspermont, TX: 4.6% Unemployed](employment-status-aspermont-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/aspermont-tx>
+- [Employment and Unemployment in Assumption Parish, LA: 4.8% Unemployed](employment-status-assumption-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/assumption-parish-la>
+- [Employment and Unemployment in Astatula, FL: 6.0% Unemployed](employment-status-astatula-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/astatula-fl>
+- [Employment and Unemployment in Astoria, OR: 5.3% Unemployed](employment-status-astoria-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/astoria-or>
+- [Employment and Unemployment in Atascadero, CA: 4.6% Unemployed](employment-status-atascadero-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/atascadero-ca>
+- [Employment and Unemployment in Atchison, KS: 5.3% Unemployed](employment-status-atchison-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/atchison-ks>
+- [Employment and Unemployment in Athens, MI: 2.4% Unemployed](employment-status-athens-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/athens-mi>
+- [Employment and Unemployment in Athens, NY: 5.6% Unemployed](employment-status-athens-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/athens-ny>
+- [Employment and Unemployment in Athens, OH: 8.2% Unemployed](employment-status-athens-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/athens-oh>
+- [Employment and Unemployment in Athens, PA: 9.4% Unemployed](employment-status-athens-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/athens-pa>
+- [Employment and Unemployment in Athol, ID: 7.6% Unemployed](employment-status-athol-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/athol-id>
+- [Employment and Unemployment in Athol, MA: 8.6% Unemployed](employment-status-athol-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/athol-ma>
+- [Employment and Unemployment in Atkins, IA: 2.5% Unemployed](employment-status-atkins-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/atkins-ia>
+- [Employment and Unemployment in Atkinson County, GA: 4.8% Unemployed](employment-status-atkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/atkinson-county-ga>
+- [Employment and Unemployment in Atkinson, NE: 1.5% Unemployed](employment-status-atkinson-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/atkinson-ne>
+- [Employment and Unemployment in Atlanta, IN: 7.7% Unemployed](employment-status-atlanta-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/atlanta-in>
+- [Employment and Unemployment in Atlantic Beach, NY: 3.1% Unemployed](employment-status-atlantic-beach-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/atlantic-beach-ny>
+- [Employment and Unemployment in Atmore, AL: 18.2% Unemployed](employment-status-atmore-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/atmore-al>
+- [Employment and Unemployment in Atoka County, OK: 4.6% Unemployed](employment-status-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/atoka-county-ok>
+- [Employment and Unemployment in Attala County, MS: 5.4% Unemployed](employment-status-attala-county-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/attala-county-ms>
+- [Employment and Unemployment in Attalla, AL: 5.5% Unemployed](employment-status-attalla-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/attalla-al>
+- [Employment and Unemployment in Attica, IN: 5.5% Unemployed](employment-status-attica-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/attica-in>
+- [Employment and Unemployment in Attica, MI: 0.0% Unemployed](employment-status-attica-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/attica-mi>
+- [Employment and Unemployment in Attleboro, MA: 4.7% Unemployed](employment-status-attleboro-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/attleboro-ma>
+- [Employment and Unemployment in Atwater, OH: 2.8% Unemployed](employment-status-atwater-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/atwater-oh>
+- [Employment and Unemployment in Atwood, KS: 0.6% Unemployed](employment-status-atwood-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/atwood-ks>
+- [Employment and Unemployment in Atwood, TN: 12.5% Unemployed](employment-status-atwood-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/atwood-tn>
+- [Employment and Unemployment in Au Gres, MI: 15.7% Unemployed](employment-status-au-gres-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/au-gres-mi>
+- [Employment and Unemployment in Auburn, IL: 5.2% Unemployed](employment-status-auburn-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/auburn-il>
+- [Employment and Unemployment in Auburn, NE: 4.1% Unemployed](employment-status-auburn-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/auburn-ne>
+- [Employment and Unemployment in Audrain County, MO: 4.3% Unemployed](employment-status-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/audrain-county-mo>
+- [Employment and Unemployment in Audubon County, IA: 1.3% Unemployed](employment-status-audubon-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/audubon-county-ia>
+- [Employment and Unemployment in Audubon, IA: 2.4% Unemployed](employment-status-audubon-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/audubon-ia>
+- [Employment and Unemployment in August, CA: 10.9% Unemployed](employment-status-august-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/august-ca>
+- [Employment and Unemployment in Augusta, KS: 4.2% Unemployed](employment-status-augusta-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/augusta-ks>
+- [Employment and Unemployment in Augusta, MI: 9.0% Unemployed](employment-status-augusta-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/augusta-mi>
+- [Employment and Unemployment in Augusta, WI: 1.3% Unemployed](employment-status-augusta-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/augusta-wi>
+- [Employment and Unemployment in Aurora, OH: 3.9% Unemployed](employment-status-aurora-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/aurora-oh>
+- [Employment and Unemployment in Aurora, OR: 2.1% Unemployed](employment-status-aurora-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/aurora-or>
+- [Employment and Unemployment in Austell, GA: 5.5% Unemployed](employment-status-austell-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/austell-ga>
+- [Employment and Unemployment in Austintown, OH: 4.5% Unemployed](employment-status-austintown-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/austintown-oh>
+- [Employment and Unemployment in Autauga County, AL: 2.4% Unemployed](employment-status-autauga-county-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/autauga-county-al>
+- [Employment and Unemployment in Avalon, CA: 0.0% Unemployed](employment-status-avalon-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/avalon-ca>
+- [Employment and Unemployment in Aventura, FL: 4.7% Unemployed](employment-status-aventura-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/aventura-fl>
+- [Employment and Unemployment in Avery County, NC: 4.8% Unemployed](employment-status-avery-county-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/avery-county-nc>
+- [Employment and Unemployment in Aviston, IL: 1.9% Unemployed](employment-status-aviston-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/aviston-il>
+- [Employment and Unemployment in Avoca, NY: 4.4% Unemployed](employment-status-avoca-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/avoca-ny>
+- [Employment and Unemployment in Avon-by-the-Sea, NJ: 8.7% Unemployed](employment-status-avon-by-the-sea-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/avon-by-the-sea-nj>
+- [Employment and Unemployment in Avon, NY: 4.6% Unemployed](employment-status-avon-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/avon-ny>
+- [Employment and Unemployment in Avonia, PA: 1.1% Unemployed](employment-status-avonia-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/avonia-pa>
+- [Employment and Unemployment in Avra Valley, AZ: 13.4% Unemployed](employment-status-avra-valley-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/avra-valley-az>
+- [Employment and Unemployment in Axtell, NE: 0.5% Unemployed](employment-status-axtell-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/axtell-ne>
+- [Employment and Unemployment in Ayden, NC: 6.7% Unemployed](employment-status-ayden-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/ayden-nc>
+- [Employment and Unemployment in Azle, TX: 4.1% Unemployed](employment-status-azle-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/azle-tx>
+- [Employment and Unemployment in Aztec, NM: 4.5% Unemployed](employment-status-aztec-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/aztec-nm>
+- [Employment and Unemployment in Babson Park, FL: 0.0% Unemployed](employment-status-babson-park-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/babson-park-fl>
+- [Employment and Unemployment in Bacon County, GA: 2.6% Unemployed](employment-status-bacon-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/bacon-county-ga>
+- [Employment and Unemployment in Bad Axe, MI: 5.6% Unemployed](employment-status-bad-axe-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/bad-axe-mi>
+- [Employment and Unemployment in Baden, MD: 7.5% Unemployed](employment-status-baden-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/baden-md>
+- [Employment and Unemployment in Bagley, MN: 6.6% Unemployed](employment-status-bagley-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/bagley-mn>
+- [Employment and Unemployment in Bainbridge, GA: 9.8% Unemployed](employment-status-bainbridge-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/bainbridge-ga>
+- [Employment and Unemployment in Bainbridge, OH: 10.1% Unemployed](employment-status-bainbridge-oh-3903604.md) — source: <https://www.aptologia.com/us/studies/employment-status/bainbridge-oh-3903604>
+- [Employment and Unemployment in Baker City, OR: 7.2% Unemployed](employment-status-baker-city-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/baker-city-or>
+- [Employment and Unemployment in Baker County, OR: 5.6% Unemployed](employment-status-baker-county-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/baker-county-or>
+- [Employment and Unemployment in Bakersfield, CA: 7.0% Unemployed](employment-status-bakersfield-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bakersfield-ca>
+- [Employment and Unemployment in Bala Cynwyd, PA: 5.1% Unemployed](employment-status-bala-cynwyd-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bala-cynwyd-pa>
+- [Employment and Unemployment in Baldwin City, KS: 6.1% Unemployed](employment-status-baldwin-city-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/baldwin-city-ks>
+- [Employment and Unemployment in Baldwin County, AL: 3.0% Unemployed](employment-status-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/baldwin-county-al>
+- [Employment and Unemployment in Baldwin, FL: 8.9% Unemployed](employment-status-baldwin-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/baldwin-fl>
+- [Employment and Unemployment in Baldwin, PA: 1.9% Unemployed](employment-status-baldwin-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/baldwin-pa>
+- [Employment and Unemployment in Baldwin, WI: 0.3% Unemployed](employment-status-baldwin-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/baldwin-wi>
+- [Employment and Unemployment in Baldwinville, MA: 21.1% Unemployed](employment-status-baldwinville-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/baldwinville-ma>
+- [Employment and Unemployment in Ball Ground, GA: 1.8% Unemployed](employment-status-ball-ground-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/ball-ground-ga>
+- [Employment and Unemployment in Ball Pond, CT: 3.4% Unemployed](employment-status-ball-pond-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/ball-pond-ct>
+- [Employment and Unemployment in Ballard, CA: 9.5% Unemployed](employment-status-ballard-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/ballard-ca>
+- [Employment and Unemployment in Ballard, UT: 8.0% Unemployed](employment-status-ballard-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/ballard-ut>
+- [Employment and Unemployment in Ballenger Creek, MD: 2.7% Unemployed](employment-status-ballenger-creek-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/ballenger-creek-md>
+- [Employment and Unemployment in Ballinger, TX: 5.2% Unemployed](employment-status-ballinger-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/ballinger-tx>
+- [Employment and Unemployment in Ballplay, AL: 8.4% Unemployed](employment-status-ballplay-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/ballplay-al>
+- [Employment and Unemployment in Bally, PA: 1.2% Unemployed](employment-status-bally-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bally-pa>
+- [Employment and Unemployment in Balm, FL: 9.2% Unemployed](employment-status-balm-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/balm-fl>
+- [Employment and Unemployment in Baltic, CT: 3.4% Unemployed](employment-status-baltic-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/baltic-ct>
+- [Employment and Unemployment in Baltimore Highlands, MD: 6.5% Unemployed](employment-status-baltimore-highlands-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/baltimore-highlands-md>
+- [Employment and Unemployment in Bamberg, SC: 21.8% Unemployed](employment-status-bamberg-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/bamberg-sc>
+- [Employment and Unemployment in Baneberry, TN: 0.0% Unemployed](employment-status-baneberry-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/baneberry-tn>
+- [Employment and Unemployment in Banks County, GA: 2.9% Unemployed](employment-status-banks-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/banks-county-ga>
+- [Employment and Unemployment in Banks, OR: 8.2% Unemployed](employment-status-banks-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/banks-or>
+- [Employment and Unemployment in Banner County, NE: 3.7% Unemployed](employment-status-banner-county-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/banner-county-ne>
+- [Employment and Unemployment in Bantam, CT: 6.1% Unemployed](employment-status-bantam-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/bantam-ct>
+- [Employment and Unemployment in Baraboo, WI: 2.9% Unemployed](employment-status-baraboo-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/baraboo-wi>
+- [Employment and Unemployment in Baraga, MI: 1.5% Unemployed](employment-status-baraga-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/baraga-mi>
+- [Employment and Unemployment in Barberton, OH: 4.2% Unemployed](employment-status-barberton-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/barberton-oh>
+- [Employment and Unemployment in Barberton, WA: 3.8% Unemployed](employment-status-barberton-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/barberton-wa>
+- [Employment and Unemployment in Barbour County, WV: 8.5% Unemployed](employment-status-barbour-county-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/barbour-county-wv>
+- [Employment and Unemployment in Barclay, NJ: 2.5% Unemployed](employment-status-barclay-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/barclay-nj>
+- [Employment and Unemployment in Bargaintown, NJ: 8.8% Unemployed](employment-status-bargaintown-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/bargaintown-nj>
+- [Employment and Unemployment in Bargersville, IN: 6.7% Unemployed](employment-status-bargersville-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/bargersville-in>
+- [Employment and Unemployment in Barker Ten Mile, NC: 2.4% Unemployed](employment-status-barker-ten-mile-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/barker-ten-mile-nc>
+- [Employment and Unemployment in Barnes Lake, MI: 3.7% Unemployed](employment-status-barnes-lake-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/barnes-lake-mi>
+- [Employment and Unemployment in Baroda, MI: 2.2% Unemployed](employment-status-baroda-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/baroda-mi>
+- [Employment and Unemployment in Barre, MA: 0.0% Unemployed](employment-status-barre-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/barre-ma>
+- [Employment and Unemployment in Barre, VT: 4.5% Unemployed](employment-status-barre-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/barre-vt>
+- [Employment and Unemployment in Barrington Hills, IL: 3.0% Unemployed](employment-status-barrington-hills-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/barrington-hills-il>
+- [Employment and Unemployment in Barron County, WI: 2.8% Unemployed](employment-status-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/barron-county-wi>
+- [Employment and Unemployment in Barry County, MO: 4.6% Unemployed](employment-status-barry-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/barry-county-mo>
+- [Employment and Unemployment in Barstow, CA: 11.9% Unemployed](employment-status-barstow-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/barstow-ca>
+- [Employment and Unemployment in Bartlesville, OK: 4.4% Unemployed](employment-status-bartlesville-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/bartlesville-ok>
+- [Employment and Unemployment in Barton, VT: 9.6% Unemployed](employment-status-barton-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/barton-vt>
+- [Employment and Unemployment in Barview, OR: 5.1% Unemployed](employment-status-barview-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/barview-or>
+- [Employment and Unemployment in Basalt, CO: 3.4% Unemployed](employment-status-basalt-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/basalt-co>
+- [Employment and Unemployment in Basehor, KS: 6.3% Unemployed](employment-status-basehor-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/basehor-ks>
+- [Employment and Unemployment in Bastrop County, TX: 4.3% Unemployed](employment-status-bastrop-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bastrop-county-tx>
+- [Employment and Unemployment in Batavia, IL: 2.5% Unemployed](employment-status-batavia-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/batavia-il>
+- [Employment and Unemployment in Batavia, NY: 5.5% Unemployed](employment-status-batavia-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/batavia-ny>
+- [Employment and Unemployment in Bath, MI: 6.0% Unemployed](employment-status-bath-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/bath-mi>
+- [Employment and Unemployment in Bath, NY: 6.7% Unemployed](employment-status-bath-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/bath-ny>
+- [Employment and Unemployment in Battle Ground, IN: 4.2% Unemployed](employment-status-battle-ground-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/battle-ground-in>
+- [Employment and Unemployment in Battle Lake, MN: 7.2% Unemployed](employment-status-battle-lake-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/battle-lake-mn>
+- [Employment and Unemployment in Battlefield, MO: 2.1% Unemployed](employment-status-battlefield-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/battlefield-mo>
+- [Employment and Unemployment in Baudette, MN: 0.4% Unemployed](employment-status-baudette-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/baudette-mn>
+- [Employment and Unemployment in Bauxite, AR: 1.4% Unemployed](employment-status-bauxite-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/bauxite-ar>
+- [Employment and Unemployment in Baxley, GA: 9.0% Unemployed](employment-status-baxley-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/baxley-ga>
+- [Employment and Unemployment in Baxter County, AR: 6.3% Unemployed](employment-status-baxter-county-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/baxter-county-ar>
+- [Employment and Unemployment in Baxter Estates, NY: 3.1% Unemployed](employment-status-baxter-estates-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/baxter-estates-ny>
+- [Employment and Unemployment in Baxter, MN: 2.3% Unemployed](employment-status-baxter-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/baxter-mn>
+- [Employment and Unemployment in Baxter Springs, KS: 5.6% Unemployed](employment-status-baxter-springs-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/baxter-springs-ks>
+- [Employment and Unemployment in Bay, AR: 2.1% Unemployed](employment-status-bay-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/bay-ar>
+- [Employment and Unemployment in Bay City, OR: 3.3% Unemployed](employment-status-bay-city-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/bay-city-or>
+- [Employment and Unemployment in Bay City, TX: 13.3% Unemployed](employment-status-bay-city-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bay-city-tx>
+- [Employment and Unemployment in Bay County, FL: 3.9% Unemployed](employment-status-bay-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/bay-county-fl>
+- [Employment and Unemployment in Bay Shore, MI: 2.5% Unemployed](employment-status-bay-shore-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/bay-shore-mi>
+- [Employment and Unemployment in Bay View, WA: 0.0% Unemployed](employment-status-bay-view-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bay-view-wa>
+- [Employment and Unemployment in Bayfield, CO: 6.5% Unemployed](employment-status-bayfield-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/bayfield-co>
+- [Employment and Unemployment in Bayshore Gardens, FL: 11.4% Unemployed](employment-status-bayshore-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/bayshore-gardens-fl>
+- [Employment and Unemployment in Bayside Gardens, OR: 8.9% Unemployed](employment-status-bayside-gardens-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/bayside-gardens-or>
+- [Employment and Unemployment in Bayside, WI: 2.7% Unemployed](employment-status-bayside-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/bayside-wi>
+- [Employment and Unemployment in Baytown, TX: 10.2% Unemployed](employment-status-baytown-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/baytown-tx>
+- [Employment and Unemployment in Bayview CDP (Humboldt County), CA](employment-status-bayview-cdp-humboldt-county-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bayview-cdp-humboldt-county-ca>
+- [Employment and Unemployment in Beach Haven, NJ: 2.5% Unemployed](employment-status-beach-haven-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/beach-haven-nj>
+- [Employment and Unemployment in Beach Haven West, NJ: 3.6% Unemployed](employment-status-beach-haven-west-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/beach-haven-west-nj>
+- [Employment and Unemployment in Beacon, NY: 7.3% Unemployed](employment-status-beacon-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/beacon-ny>
+- [Employment and Unemployment in Beacon Square, FL: 5.8% Unemployed](employment-status-beacon-square-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/beacon-square-fl>
+- [Employment and Unemployment in Beale AFB, CA: 9.0% Unemployed](employment-status-beale-afb-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/beale-afb-ca>
+- [Employment and Unemployment in Bear River City, UT: 2.8% Unemployed](employment-status-bear-river-city-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/bear-river-city-ut>
+- [Employment and Unemployment in Beaufort, NC: 5.7% Unemployed](employment-status-beaufort-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaufort-nc>
+- [Employment and Unemployment in Beaumont, CA: 4.9% Unemployed](employment-status-beaumont-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaumont-ca>
+- [Employment and Unemployment in Beaumont, MS: 1.2% Unemployed](employment-status-beaumont-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaumont-ms>
+- [Employment and Unemployment in Beauxart Gardens, TX: 0.0% Unemployed](employment-status-beauxart-gardens-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/beauxart-gardens-tx>
+- [Employment and Unemployment in Beaver County, PA: 5.3% Unemployed](employment-status-beaver-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-county-pa>
+- [Employment and Unemployment in Beaver County, UT: 1.7% Unemployed](employment-status-beaver-county-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-county-ut>
+- [Employment and Unemployment in Beaver Dam, AZ: 6.8% Unemployed](employment-status-beaver-dam-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-dam-az>
+- [Employment and Unemployment in Beaver Dam, KY: 12.5% Unemployed](employment-status-beaver-dam-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-dam-ky>
+- [Employment and Unemployment in Beaver Dam Lake, NY: 8.7% Unemployed](employment-status-beaver-dam-lake-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-dam-lake-ny>
+- [Employment and Unemployment in Beaver Lake, NE: 3.0% Unemployed](employment-status-beaver-lake-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-lake-ne>
+- [Employment and Unemployment in Beaver Meadows, PA: 8.2% Unemployed](employment-status-beaver-meadows-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-meadows-pa>
+- [Employment and Unemployment in Beaver, OK: 0.9% Unemployed](employment-status-beaver-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-ok>
+- [Employment and Unemployment in Beaver, PA: 7.2% Unemployed](employment-status-beaver-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaver-pa>
+- [Employment and Unemployment in Beaverdale, IA: 1.7% Unemployed](employment-status-beaverdale-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaverdale-ia>
+- [Employment and Unemployment in Beaverton, OR: 4.4% Unemployed](employment-status-beaverton-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/beaverton-or>
+- [Employment and Unemployment in Beckemeyer, IL: 9.9% Unemployed](employment-status-beckemeyer-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/beckemeyer-il>
+- [Employment and Unemployment in Beckham County, OK: 7.9% Unemployed](employment-status-beckham-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/beckham-county-ok>
+- [Employment and Unemployment in Beckville, TX: 0.0% Unemployed](employment-status-beckville-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/beckville-tx>
+- [Employment and Unemployment in Bedford, IA: 7.0% Unemployed](employment-status-bedford-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/bedford-ia>
+- [Employment and Unemployment in Bedford, NY: 6.0% Unemployed](employment-status-bedford-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/bedford-ny>
+- [Employment and Unemployment in Bedford, VA: 5.1% Unemployed](employment-status-bedford-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/bedford-va>
+- [Employment and Unemployment in Bee Ridge, FL: 1.3% Unemployed](employment-status-bee-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/bee-ridge-fl>
+- [Employment and Unemployment in Beebe, AR: 2.8% Unemployed](employment-status-beebe-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/beebe-ar>
+- [Employment and Unemployment in Beech Creek, PA: 7.1% Unemployed](employment-status-beech-creek-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/beech-creek-pa>
+- [Employment and Unemployment in Beech Island, SC: 15.7% Unemployed](employment-status-beech-island-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/beech-island-sc>
+- [Employment and Unemployment in Beech Mountain, NC: 8.3% Unemployed](employment-status-beech-mountain-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/beech-mountain-nc>
+- [Employment and Unemployment in Beechmont, KY: 0.0% Unemployed](employment-status-beechmont-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/beechmont-ky>
+- [Employment and Unemployment in Beechwood Village, KY: 1.9% Unemployed](employment-status-beechwood-village-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/beechwood-village-ky>
+- [Employment and Unemployment in Beemer, NE: 6.3% Unemployed](employment-status-beemer-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/beemer-ne>
+- [Employment and Unemployment in Beersheba Springs, TN: 3.2% Unemployed](employment-status-beersheba-springs-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/beersheba-springs-tn>
+- [Employment and Unemployment in Beeville, TX: 5.1% Unemployed](employment-status-beeville-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/beeville-tx>
+- [Employment and Unemployment in Beggs, OK: 1.5% Unemployed](employment-status-beggs-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/beggs-ok>
+- [Employment and Unemployment in Bel Air, MD: 4.4% Unemployed](employment-status-bel-air-md-2405550.md) — source: <https://www.aptologia.com/us/studies/employment-status/bel-air-md-2405550>
+- [Employment and Unemployment in Bel Air North, MD: 3.2% Unemployed](employment-status-bel-air-north-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/bel-air-north-md>
+- [Employment and Unemployment in Bel-Ridge, MO: 15.9% Unemployed](employment-status-bel-ridge-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/bel-ridge-mo>
+- [Employment and Unemployment in Belen, NM: 8.0% Unemployed](employment-status-belen-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/belen-nm>
+- [Employment and Unemployment in Belgium, WI: 5.2% Unemployed](employment-status-belgium-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/belgium-wi>
+- [Employment and Unemployment in Belhaven, NC: 12.5% Unemployed](employment-status-belhaven-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/belhaven-nc>
+- [Employment and Unemployment in Belington, WV: 5.7% Unemployed](employment-status-belington-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/belington-wv>
+- [Employment and Unemployment in Bell Hill, WA: 6.5% Unemployed](employment-status-bell-hill-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bell-hill-wa>
+- [Employment and Unemployment in Bella Vista, CA: 8.5% Unemployed](employment-status-bella-vista-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bella-vista-ca>
+- [Employment and Unemployment in Belle Chasse, LA: 2.5% Unemployed](employment-status-belle-chasse-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/belle-chasse-la>
+- [Employment and Unemployment in Belle Isle, FL: 5.5% Unemployed](employment-status-belle-isle-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/belle-isle-fl>
+- [Employment and Unemployment in Belle Meade, TN: 0.3% Unemployed](employment-status-belle-meade-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/belle-meade-tn>
+- [Employment and Unemployment in Belle Terre, NY: 6.6% Unemployed](employment-status-belle-terre-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/belle-terre-ny>
+- [Employment and Unemployment in Belleair Bluffs, FL: 4.6% Unemployed](employment-status-belleair-bluffs-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/belleair-bluffs-fl>
+- [Employment and Unemployment in Bellemeade, KY: 3.4% Unemployed](employment-status-bellemeade-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellemeade-ky>
+- [Employment and Unemployment in Belleville, MI: 9.7% Unemployed](employment-status-belleville-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/belleville-mi>
+- [Employment and Unemployment in Bellevue, ID: 5.2% Unemployed](employment-status-bellevue-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellevue-id>
+- [Employment and Unemployment in Bellevue, KY: 2.2% Unemployed](employment-status-bellevue-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellevue-ky>
+- [Employment and Unemployment in Bellflower, CA: 7.6% Unemployed](employment-status-bellflower-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellflower-ca>
+- [Employment and Unemployment in Bellingham, MA: 11.1% Unemployed](employment-status-bellingham-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellingham-ma>
+- [Employment and Unemployment in Bellingham, WA: 5.6% Unemployed](employment-status-bellingham-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellingham-wa>
+- [Employment and Unemployment in Bellmawr, NJ: 4.0% Unemployed](employment-status-bellmawr-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellmawr-nj>
+- [Employment and Unemployment in Bellows Falls, VT: 11.7% Unemployed](employment-status-bellows-falls-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellows-falls-vt>
+- [Employment and Unemployment in Bells, TN: 2.7% Unemployed](employment-status-bells-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/bells-tn>
+- [Employment and Unemployment in Bells, TX: 7.8% Unemployed](employment-status-bells-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bells-tx>
+- [Employment and Unemployment in Bellview, FL: 5.6% Unemployed](employment-status-bellview-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellview-fl>
+- [Employment and Unemployment in Bellwood, IL: 6.3% Unemployed](employment-status-bellwood-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellwood-il>
+- [Employment and Unemployment in Bellwood, PA: 3.6% Unemployed](employment-status-bellwood-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bellwood-pa>
+- [Employment and Unemployment in Belmont County, OH: 5.4% Unemployed](employment-status-belmont-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/belmont-county-oh>
+- [Employment and Unemployment in Belmont, NC: 4.0% Unemployed](employment-status-belmont-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/belmont-nc>
+- [Employment and Unemployment in Belmont, NH: 0.0% Unemployed](employment-status-belmont-nh.md) — source: <https://www.aptologia.com/us/studies/employment-status/belmont-nh>
+- [Employment and Unemployment in Belmont, NY: 4.7% Unemployed](employment-status-belmont-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/belmont-ny>
+- [Employment and Unemployment in Belmont, PA: 2.3% Unemployed](employment-status-belmont-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/belmont-pa>
+- [Employment and Unemployment in Belmont, VA: 1.1% Unemployed](employment-status-belmont-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/belmont-va>
+- [Employment and Unemployment in Beloit, OH: 0.4% Unemployed](employment-status-beloit-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/beloit-oh>
+- [Employment and Unemployment in Belpre, OH: 3.1% Unemployed](employment-status-belpre-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/belpre-oh>
+- [Employment and Unemployment in Belton, SC: 7.0% Unemployed](employment-status-belton-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/belton-sc>
+- [Employment and Unemployment in Beltsville, MD: 8.1% Unemployed](employment-status-beltsville-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/beltsville-md>
+- [Employment and Unemployment in Belvidere, IL: 7.0% Unemployed](employment-status-belvidere-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/belvidere-il>
+- [Employment and Unemployment in Belvidere, NJ: 4.0% Unemployed](employment-status-belvidere-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/belvidere-nj>
+- [Employment and Unemployment in Belwood, NC: 1.7% Unemployed](employment-status-belwood-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/belwood-nc>
+- [Employment and Unemployment in Bement, IL: 1.3% Unemployed](employment-status-bement-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/bement-il>
+- [Employment and Unemployment in Ben Lomond, CA: 11.6% Unemployed](employment-status-ben-lomond-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/ben-lomond-ca>
+- [Employment and Unemployment in Ben Wheeler, TX: 0.0% Unemployed](employment-status-ben-wheeler-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/ben-wheeler-tx>
+- [Employment and Unemployment in Benavides, TX: 0.0% Unemployed](employment-status-benavides-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/benavides-tx>
+- [Employment and Unemployment in Bend, CA: 0.0% Unemployed](employment-status-bend-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bend-ca>
+- [Employment and Unemployment in Benjamin, UT: 2.8% Unemployed](employment-status-benjamin-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/benjamin-ut>
+- [Employment and Unemployment in Bennett County, SD: 10.0% Unemployed](employment-status-bennett-county-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/bennett-county-sd>
+- [Employment and Unemployment in Bennington, NE: 3.0% Unemployed](employment-status-bennington-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/bennington-ne>
+- [Employment and Unemployment in Bennington, VT: 5.4% Unemployed](employment-status-bennington-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/bennington-vt>
+- [Employment and Unemployment in Bensenville, IL: 5.6% Unemployed](employment-status-bensenville-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/bensenville-il>
+- [Employment and Unemployment in Bensville, MD: 3.9% Unemployed](employment-status-bensville-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/bensville-md>
+- [Employment and Unemployment in Bentleyville, OH: 2.9% Unemployed](employment-status-bentleyville-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/bentleyville-oh>
+- [Employment and Unemployment in Benton County, AR: 3.1% Unemployed](employment-status-benton-county-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-county-ar>
+- [Employment and Unemployment in Benton County, MS: 3.1% Unemployed](employment-status-benton-county-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-county-ms>
+- [Employment and Unemployment in Benton County, OR: 7.0% Unemployed](employment-status-benton-county-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-county-or>
+- [Employment and Unemployment in Benton County, WA: 5.3% Unemployed](employment-status-benton-county-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-county-wa>
+- [Employment and Unemployment in Benton Harbor, MI: 21.6% Unemployed](employment-status-benton-harbor-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-harbor-mi>
+- [Employment and Unemployment in Benton, IL: 3.9% Unemployed](employment-status-benton-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-il>
+- [Employment and Unemployment in Benton, LA: 4.1% Unemployed](employment-status-benton-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-la>
+- [Employment and Unemployment in Benton, MO: 1.8% Unemployed](employment-status-benton-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-mo>
+- [Employment and Unemployment in Benton, MS: 18.8% Unemployed](employment-status-benton-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-ms>
+- [Employment and Unemployment in Benton Park, CA: 6.7% Unemployed](employment-status-benton-park-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/benton-park-ca>
+- [Employment and Unemployment in Berea, KY: 4.2% Unemployed](employment-status-berea-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/berea-ky>
+- [Employment and Unemployment in Bergen County, NJ: 5.8% Unemployed](employment-status-bergen-county-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/bergen-county-nj>
+- [Employment and Unemployment in Berino, NM: 7.8% Unemployed](employment-status-berino-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/berino-nm>
+- [Employment and Unemployment in Berkeley County, WV: 4.7% Unemployed](employment-status-berkeley-county-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/berkeley-county-wv>
+- [Employment and Unemployment in Berkley, MI: 2.2% Unemployed](employment-status-berkley-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/berkley-mi>
+- [Employment and Unemployment in Berne, IN: 4.0% Unemployed](employment-status-berne-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/berne-in>
+- [Employment and Unemployment in Bernville, PA: 1.1% Unemployed](employment-status-bernville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bernville-pa>
+- [Employment and Unemployment in Berry College, GA: 7.2% Unemployed](employment-status-berry-college-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/berry-college-ga>
+- [Employment and Unemployment in Berry Creek, CA: 19.9% Unemployed](employment-status-berry-creek-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/berry-creek-ca>
+- [Employment and Unemployment in Berryville, AR: 8.5% Unemployed](employment-status-berryville-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/berryville-ar>
+- [Employment and Unemployment in Bertram, TX: 2.7% Unemployed](employment-status-bertram-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bertram-tx>
+- [Employment and Unemployment in Bertrand, NE: 0.0% Unemployed](employment-status-bertrand-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/bertrand-ne>
+- [Employment and Unemployment in Berwick, ME: 0.2% Unemployed](employment-status-berwick-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/berwick-me>
+- [Employment and Unemployment in Berwick, PA: 6.6% Unemployed](employment-status-berwick-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/berwick-pa>
+- [Employment and Unemployment in Berwyn, IL: 6.9% Unemployed](employment-status-berwyn-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/berwyn-il>
+- [Employment and Unemployment in Bessemer, PA: 5.2% Unemployed](employment-status-bessemer-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bessemer-pa>
+- [Employment and Unemployment in Bethany Beach, DE: 1.7% Unemployed](employment-status-bethany-beach-de.md) — source: <https://www.aptologia.com/us/studies/employment-status/bethany-beach-de>
+- [Employment and Unemployment in Bethel Acres, OK: 2.3% Unemployed](employment-status-bethel-acres-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/bethel-acres-ok>
+- [Employment and Unemployment in Bethlehem, GA: 4.3% Unemployed](employment-status-bethlehem-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/bethlehem-ga>
+- [Employment and Unemployment in Beverly, MA: 4.4% Unemployed](employment-status-beverly-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/beverly-ma>
+- [Employment and Unemployment in Beverly, NJ: 2.5% Unemployed](employment-status-beverly-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/beverly-nj>
+- [Employment and Unemployment in Beverly, WV: 9.3% Unemployed](employment-status-beverly-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/beverly-wv>
+- [Employment and Unemployment in Bexar County, TX: 5.8% Unemployed](employment-status-bexar-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bexar-county-tx>
+- [Employment and Unemployment in Bicknell, IN: 2.6% Unemployed](employment-status-bicknell-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/bicknell-in>
+- [Employment and Unemployment in Big Bass Lake, PA: 2.6% Unemployed](employment-status-big-bass-lake-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-bass-lake-pa>
+- [Employment and Unemployment in Big Bend, WI: 0.6% Unemployed](employment-status-big-bend-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-bend-wi>
+- [Employment and Unemployment in Big Lake, AK: 3.1% Unemployed](employment-status-big-lake-ak.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-lake-ak>
+- [Employment and Unemployment in Big Lake, MN: 3.2% Unemployed](employment-status-big-lake-mn-2705752.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-lake-mn-2705752>
+- [Employment and Unemployment in Big Lake, TX: 5.6% Unemployed](employment-status-big-lake-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-lake-tx>
+- [Employment and Unemployment in Big Pine, CA: 3.2% Unemployed](employment-status-big-pine-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-pine-ca>
+- [Employment and Unemployment in Big Rapids, MI: 4.3% Unemployed](employment-status-big-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-rapids-mi>
+- [Employment and Unemployment in Big Sandy, TX: 15.1% Unemployed](employment-status-big-sandy-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-sandy-tx>
+- [Employment and Unemployment in Big Stone County, MN: 1.8% Unemployed](employment-status-big-stone-county-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-stone-county-mn>
+- [Employment and Unemployment in Big Stone Gap, VA: 7.0% Unemployed](employment-status-big-stone-gap-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-stone-gap-va>
+- [Employment and Unemployment in Big Timber, MT: 3.7% Unemployed](employment-status-big-timber-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/big-timber-mt>
+- [Employment and Unemployment in Bigfork, MT: 1.8% Unemployed](employment-status-bigfork-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/bigfork-mt>
+- [Employment and Unemployment in Billings County, ND: 2.1% Unemployed](employment-status-billings-county-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/billings-county-nd>
+- [Employment and Unemployment in Billings, MO: 5.6% Unemployed](employment-status-billings-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/billings-mo>
+- [Employment and Unemployment in Billington Heights, NY: 10.1% Unemployed](employment-status-billington-heights-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/billington-heights-ny>
+- [Employment and Unemployment in Bingen, WA: 2.4% Unemployed](employment-status-bingen-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bingen-wa>
+- [Employment and Unemployment in Bird Island, MN: 2.5% Unemployed](employment-status-bird-island-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/bird-island-mn>
+- [Employment and Unemployment in Birnamwood, WI: 2.7% Unemployed](employment-status-birnamwood-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/birnamwood-wi>
+- [Employment and Unemployment in Bisbee, AZ: 13.6% Unemployed](employment-status-bisbee-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/bisbee-az>
+- [Employment and Unemployment in Bishop, CA: 0.3% Unemployed](employment-status-bishop-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bishop-ca>
+- [Employment and Unemployment in Bismarck, MO: 7.6% Unemployed](employment-status-bismarck-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/bismarck-mo>
+- [Employment and Unemployment in Biwabik, MN: 5.8% Unemployed](employment-status-biwabik-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/biwabik-mn>
+- [Employment and Unemployment in Bixby, OK: 3.7% Unemployed](employment-status-bixby-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/bixby-ok>
+- [Employment and Unemployment in Black Creek, NC: 10.5% Unemployed](employment-status-black-creek-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/black-creek-nc>
+- [Employment and Unemployment in Black Creek, WI: 4.1% Unemployed](employment-status-black-creek-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/black-creek-wi>
+- [Employment and Unemployment in Black Eagle, MT: 1.8% Unemployed](employment-status-black-eagle-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/black-eagle-mt>
+- [Employment and Unemployment in Blacksburg, SC: 10.5% Unemployed](employment-status-blacksburg-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/blacksburg-sc>
+- [Employment and Unemployment in Blackwood, NJ: 4.1% Unemployed](employment-status-blackwood-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/blackwood-nj>
+- [Employment and Unemployment in Bladenboro, NC: 3.6% Unemployed](employment-status-bladenboro-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/bladenboro-nc>
+- [Employment and Unemployment in Blaine, WA: 5.5% Unemployed](employment-status-blaine-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/blaine-wa>
+- [Employment and Unemployment in Blair County, PA: 4.4% Unemployed](employment-status-blair-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/blair-county-pa>
+- [Employment and Unemployment in Blair, WI: 3.8% Unemployed](employment-status-blair-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/blair-wi>
+- [Employment and Unemployment in Blairs, VA: 0.0% Unemployed](employment-status-blairs-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/blairs-va>
+- [Employment and Unemployment in Blairsville, GA: 2.6% Unemployed](employment-status-blairsville-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/blairsville-ga>
+- [Employment and Unemployment in Blakely, GA: 4.2% Unemployed](employment-status-blakely-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/blakely-ga>
+- [Employment and Unemployment in Blakely, PA: 5.3% Unemployed](employment-status-blakely-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/blakely-pa>
+- [Employment and Unemployment in Blanchard, LA: 8.5% Unemployed](employment-status-blanchard-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/blanchard-la>
+- [Employment and Unemployment in Blanco, TX: 2.2% Unemployed](employment-status-blanco-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/blanco-tx>
+- [Employment and Unemployment in Blanding, UT: 3.4% Unemployed](employment-status-blanding-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/blanding-ut>
+- [Employment and Unemployment in Bloomfield, NM: 5.7% Unemployed](employment-status-bloomfield-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/bloomfield-nm>
+- [Employment and Unemployment in Bloomfield, PA: 2.9% Unemployed](employment-status-bloomfield-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bloomfield-pa>
+- [Employment and Unemployment in Bloomington, IL: 2.7% Unemployed](employment-status-bloomington-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/bloomington-il>
+- [Employment and Unemployment in Bloomington, MN: 4.8% Unemployed](employment-status-bloomington-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/bloomington-mn>
+- [Employment and Unemployment in Bloomville, OH: 2.2% Unemployed](employment-status-bloomville-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/bloomville-oh>
+- [Employment and Unemployment in Blue Grass, IA: 6.0% Unemployed](employment-status-blue-grass-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-grass-ia>
+- [Employment and Unemployment in Blue Hills, CT: 3.9% Unemployed](employment-status-blue-hills-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-hills-ct>
+- [Employment and Unemployment in Blue Jay, OH: 0.0% Unemployed](employment-status-blue-jay-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-jay-oh>
+- [Employment and Unemployment in Blue Mound, IL: 5.1% Unemployed](employment-status-blue-mound-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-mound-il>
+- [Employment and Unemployment in Blue Mounds, WI: 4.1% Unemployed](employment-status-blue-mounds-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-mounds-wi>
+- [Employment and Unemployment in Blue Ridge, AZ: 0.0% Unemployed](employment-status-blue-ridge-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-ridge-az>
+- [Employment and Unemployment in Blue Ridge, GA: 0.0% Unemployed](employment-status-blue-ridge-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-ridge-ga>
+- [Employment and Unemployment in Blue Ridge Manor, KY: 3.5% Unemployed](employment-status-blue-ridge-manor-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-ridge-manor-ky>
+- [Employment and Unemployment in Blue Ridge Shores, VA: 0.0% Unemployed](employment-status-blue-ridge-shores-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-ridge-shores-va>
+- [Employment and Unemployment in Blue Ridge Summit, PA: 3.1% Unemployed](employment-status-blue-ridge-summit-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-ridge-summit-pa>
+- [Employment and Unemployment in Blue Ridge, TX: 2.8% Unemployed](employment-status-blue-ridge-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/blue-ridge-tx>
+- [Employment and Unemployment in Bluff City, TN: 6.8% Unemployed](employment-status-bluff-city-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/bluff-city-tn>
+- [Employment and Unemployment in Bluffton, OH: 9.3% Unemployed](employment-status-bluffton-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/bluffton-oh>
+- [Employment and Unemployment in Blythe, GA: 5.5% Unemployed](employment-status-blythe-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/blythe-ga>
+- [Employment and Unemployment in Blythewood, SC: 5.0% Unemployed](employment-status-blythewood-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/blythewood-sc>
+- [Employment and Unemployment in Boalsburg, PA: 4.8% Unemployed](employment-status-boalsburg-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/boalsburg-pa>
+- [Employment and Unemployment in Bodfish, CA: 17.3% Unemployed](employment-status-bodfish-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bodfish-ca>
+- [Employment and Unemployment in Bogart, GA: 1.3% Unemployed](employment-status-bogart-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/bogart-ga>
+- [Employment and Unemployment in Bogata, TX: 1.5% Unemployed](employment-status-bogata-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bogata-tx>
+- [Employment and Unemployment in Bogota, NJ: 7.1% Unemployed](employment-status-bogota-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/bogota-nj>
+- [Employment and Unemployment in Bohemia, NY: 3.1% Unemployed](employment-status-bohemia-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/bohemia-ny>
+- [Employment and Unemployment in Bohners Lake, WI: 6.9% Unemployed](employment-status-bohners-lake-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/bohners-lake-wi>
+- [Employment and Unemployment in Boiling Springs, SC: 3.5% Unemployed](employment-status-boiling-springs-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/boiling-springs-sc>
+- [Employment and Unemployment in Boissevain, VA: 20.0% Unemployed](employment-status-boissevain-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/boissevain-va>
+- [Employment and Unemployment in Bolindale, OH: 0.5% Unemployed](employment-status-bolindale-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/bolindale-oh>
+- [Employment and Unemployment in Bolingbrook, IL: 5.7% Unemployed](employment-status-bolingbrook-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/bolingbrook-il>
+- [Employment and Unemployment in Bolivar County, MS: 7.1% Unemployed](employment-status-bolivar-county-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/bolivar-county-ms>
+- [Employment and Unemployment in Bolivar, NY: 9.0% Unemployed](employment-status-bolivar-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/bolivar-ny>
+- [Employment and Unemployment in Bolivar Peninsula, TX: 0.0% Unemployed](employment-status-bolivar-peninsula-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bolivar-peninsula-tx>
+- [Employment and Unemployment in Bonanza, GA: 11.2% Unemployed](employment-status-bonanza-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonanza-ga>
+- [Employment and Unemployment in Bond County, IL: 4.5% Unemployed](employment-status-bond-county-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/bond-county-il>
+- [Employment and Unemployment in Bond, MS: 21.7% Unemployed](employment-status-bond-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/bond-ms>
+- [Employment and Unemployment in Bonduel, WI: 1.3% Unemployed](employment-status-bonduel-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonduel-wi>
+- [Employment and Unemployment in Bonham, TX: 9.4% Unemployed](employment-status-bonham-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonham-tx>
+- [Employment and Unemployment in Bonita, CA: 4.8% Unemployed](employment-status-bonita-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonita-ca>
+- [Employment and Unemployment in Bonne Terre, MO: 4.5% Unemployed](employment-status-bonne-terre-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonne-terre-mo>
+- [Employment and Unemployment in Bonnetsville, NC: 3.1% Unemployed](employment-status-bonnetsville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonnetsville-nc>
+- [Employment and Unemployment in Bonney Lake, WA: 3.6% Unemployed](employment-status-bonney-lake-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonney-lake-wa>
+- [Employment and Unemployment in Bonsall, CA: 4.7% Unemployed](employment-status-bonsall-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bonsall-ca>
+- [Employment and Unemployment in Booker, TX: 5.4% Unemployed](employment-status-booker-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/booker-tx>
+- [Employment and Unemployment in Boone County, IN: 2.8% Unemployed](employment-status-boone-county-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/boone-county-in>
+- [Employment and Unemployment in Boone County, MO: 3.8% Unemployed](employment-status-boone-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/boone-county-mo>
+- [Employment and Unemployment in Boonsboro, MD: 2.6% Unemployed](employment-status-boonsboro-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/boonsboro-md>
+- [Employment and Unemployment in Boonville, IN: 2.6% Unemployed](employment-status-boonville-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/boonville-in>
+- [Employment and Unemployment in Boonville, MO: 5.8% Unemployed](employment-status-boonville-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/boonville-mo>
+- [Employment and Unemployment in Borden, IN: 0.2% Unemployed](employment-status-borden-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/borden-in>
+- [Employment and Unemployment in Bordentown, NJ: 5.6% Unemployed](employment-status-bordentown-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/bordentown-nj>
+- [Employment and Unemployment in Boring, OR: 6.0% Unemployed](employment-status-boring-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/boring-or>
+- [Employment and Unemployment in Bosque Farms, NM: 5.9% Unemployed](employment-status-bosque-farms-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/bosque-farms-nm>
+- [Employment and Unemployment in Bossier City, LA: 6.5% Unemployed](employment-status-bossier-city-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/bossier-city-la>
+- [Employment and Unemployment in Boston, GA: 4.0% Unemployed](employment-status-boston-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/boston-ga>
+- [Employment and Unemployment in Boston, MA: 6.1% Unemployed](employment-status-boston-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/boston-ma>
+- [Employment and Unemployment in Boswell, IN: 0.6% Unemployed](employment-status-boswell-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/boswell-in>
+- [Employment and Unemployment in Boswell, OK: 6.6% Unemployed](employment-status-boswell-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/boswell-ok>
+- [Employment and Unemployment in Boswell's Corner, VA: 0.0% Unemployed](employment-status-boswells-corner-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/boswells-corner-va>
+- [Employment and Unemployment in Botetourt County, VA: 2.4% Unemployed](employment-status-botetourt-county-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/botetourt-county-va>
+- [Employment and Unemployment in Bothell East, WA: 2.8% Unemployed](employment-status-bothell-east-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bothell-east-wa>
+- [Employment and Unemployment in Boulder Canyon, SD: 0.0% Unemployed](employment-status-boulder-canyon-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/boulder-canyon-sd>
+- [Employment and Unemployment in Boulder, CO: 6.0% Unemployed](employment-status-boulder-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/boulder-co>
+- [Employment and Unemployment in Boulevard, CA: 0.0% Unemployed](employment-status-boulevard-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/boulevard-ca>
+- [Employment and Unemployment in Boulevard Park, WA: 4.6% Unemployed](employment-status-boulevard-park-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/boulevard-park-wa>
+- [Employment and Unemployment in Bountiful, UT: 3.1% Unemployed](employment-status-bountiful-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/bountiful-ut>
+- [Employment and Unemployment in Bourbon County, KS: 5.3% Unemployed](employment-status-bourbon-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/bourbon-county-ks>
+- [Employment and Unemployment in Bourbonnais, IL: 6.1% Unemployed](employment-status-bourbonnais-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/bourbonnais-il>
+- [Employment and Unemployment in Bouse, AZ: 4.5% Unemployed](employment-status-bouse-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/bouse-az>
+- [Employment and Unemployment in Boutte, LA: 13.0% Unemployed](employment-status-boutte-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/boutte-la>
+- [Employment and Unemployment in Bovina, TX: 1.7% Unemployed](employment-status-bovina-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bovina-tx>
+- [Employment and Unemployment in Bowdon, GA: 2.7% Unemployed](employment-status-bowdon-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowdon-ga>
+- [Employment and Unemployment in Bowie, MD: 4.7% Unemployed](employment-status-bowie-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowie-md>
+- [Employment and Unemployment in Bowie, TX: 6.2% Unemployed](employment-status-bowie-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowie-tx>
+- [Employment and Unemployment in Bowleys Quarters, MD: 2.9% Unemployed](employment-status-bowleys-quarters-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowleys-quarters-md>
+- [Employment and Unemployment in Bowling Green, MD: 5.7% Unemployed](employment-status-bowling-green-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowling-green-md>
+- [Employment and Unemployment in Bowling Green, VA: 7.5% Unemployed](employment-status-bowling-green-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowling-green-va>
+- [Employment and Unemployment in Bowman, SC: 12.9% Unemployed](employment-status-bowman-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowman-sc>
+- [Employment and Unemployment in Bowmansville, PA: 4.1% Unemployed](employment-status-bowmansville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bowmansville-pa>
+- [Employment and Unemployment in Box Elder County, UT: 3.2% Unemployed](employment-status-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/box-elder-county-ut>
+- [Employment and Unemployment in Boxford, MA: 3.4% Unemployed](employment-status-boxford-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/boxford-ma>
+- [Employment and Unemployment in Boyce, LA: 6.4% Unemployed](employment-status-boyce-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/boyce-la>
+- [Employment and Unemployment in Boyce, VA: 5.8% Unemployed](employment-status-boyce-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/boyce-va>
+- [Employment and Unemployment in Boyd County, KY: 6.4% Unemployed](employment-status-boyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/boyd-county-ky>
+- [Employment and Unemployment in Boyd, TX: 3.1% Unemployed](employment-status-boyd-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/boyd-tx>
+- [Employment and Unemployment in Boyes Hot Springs, CA: 3.4% Unemployed](employment-status-boyes-hot-springs-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/boyes-hot-springs-ca>
+- [Employment and Unemployment in Bradenton Beach, FL: 2.7% Unemployed](employment-status-bradenton-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/bradenton-beach-fl>
+- [Employment and Unemployment in Bradenton, FL: 6.3% Unemployed](employment-status-bradenton-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/bradenton-fl>
+- [Employment and Unemployment in Bradford, RI: 4.5% Unemployed](employment-status-bradford-ri.md) — source: <https://www.aptologia.com/us/studies/employment-status/bradford-ri>
+- [Employment and Unemployment in Bradford, VT: 4.1% Unemployed](employment-status-bradford-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/bradford-vt>
+- [Employment and Unemployment in Bradley, ME: 2.0% Unemployed](employment-status-bradley-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/bradley-me>
+- [Employment and Unemployment in Bradley, WV: 5.0% Unemployed](employment-status-bradley-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/bradley-wv>
+- [Employment and Unemployment in Brady Lake, OH: 20.0% Unemployed](employment-status-brady-lake-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/brady-lake-oh>
+- [Employment and Unemployment in Brady, TX: 10.0% Unemployed](employment-status-brady-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/brady-tx>
+- [Employment and Unemployment in Brady, WA: 0.0% Unemployed](employment-status-brady-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brady-wa>
+- [Employment and Unemployment in Braidwood, IL: 2.5% Unemployed](employment-status-braidwood-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/braidwood-il>
+- [Employment and Unemployment in Branchville, SC: 8.5% Unemployed](employment-status-branchville-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/branchville-sc>
+- [Employment and Unemployment in Brandon, SD: 1.2% Unemployed](employment-status-brandon-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/brandon-sd>
+- [Employment and Unemployment in Brandon, WI: 2.4% Unemployed](employment-status-brandon-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/brandon-wi>
+- [Employment and Unemployment in Brandywine Bay, NC: 12.1% Unemployed](employment-status-brandywine-bay-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/brandywine-bay-nc>
+- [Employment and Unemployment in Brantleyville, AL: 13.0% Unemployed](employment-status-brantleyville-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/brantleyville-al>
+- [Employment and Unemployment in Braselton, GA: 3.4% Unemployed](employment-status-braselton-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/braselton-ga>
+- [Employment and Unemployment in Bray, OK: 2.4% Unemployed](employment-status-bray-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/bray-ok>
+- [Employment and Unemployment in Brazoria County, TX: 4.7% Unemployed](employment-status-brazoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/brazoria-county-tx>
+- [Employment and Unemployment in Breckenridge, MI: 7.5% Unemployed](employment-status-breckenridge-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/breckenridge-mi>
+- [Employment and Unemployment in Breckenridge, MN: 6.8% Unemployed](employment-status-breckenridge-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/breckenridge-mn>
+- [Employment and Unemployment in Bremen, IN: 0.5% Unemployed](employment-status-bremen-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/bremen-in>
+- [Employment and Unemployment in Bremen, OH: 5.0% Unemployed](employment-status-bremen-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/bremen-oh>
+- [Employment and Unemployment in Brenda, AZ: 0.0% Unemployed](employment-status-brenda-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/brenda-az>
+- [Employment and Unemployment in Brent, FL: 6.0% Unemployed](employment-status-brent-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/brent-fl>
+- [Employment and Unemployment in Brentwood, PA: 5.0% Unemployed](employment-status-brentwood-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brentwood-pa>
+- [Employment and Unemployment in Brentwood, TN: 2.6% Unemployed](employment-status-brentwood-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/brentwood-tn>
+- [Employment and Unemployment in Bret Harte, CA: 10.9% Unemployed](employment-status-bret-harte-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/bret-harte-ca>
+- [Employment and Unemployment in Brewer, ME: 1.4% Unemployed](employment-status-brewer-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/brewer-me>
+- [Employment and Unemployment in Brewerton, NY: 9.3% Unemployed](employment-status-brewerton-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/brewerton-ny>
+- [Employment and Unemployment in Brewster County, TX: 3.0% Unemployed](employment-status-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/brewster-county-tx>
+- [Employment and Unemployment in Brewster, MA: 8.8% Unemployed](employment-status-brewster-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/brewster-ma>
+- [Employment and Unemployment in Brewster, OH: 1.4% Unemployed](employment-status-brewster-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/brewster-oh>
+- [Employment and Unemployment in Brewton, AL: 4.3% Unemployed](employment-status-brewton-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/brewton-al>
+- [Employment and Unemployment in Bridgehampton, NY: 0.0% Unemployed](employment-status-bridgehampton-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgehampton-ny>
+- [Employment and Unemployment in Bridgeport, NY: 6.2% Unemployed](employment-status-bridgeport-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgeport-ny>
+- [Employment and Unemployment in Bridgeport, OH: 5.8% Unemployed](employment-status-bridgeport-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgeport-oh>
+- [Employment and Unemployment in Bridgeport, PA: 3.1% Unemployed](employment-status-bridgeport-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgeport-pa>
+- [Employment and Unemployment in Bridgeton, NJ: 5.8% Unemployed](employment-status-bridgeton-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgeton-nj>
+- [Employment and Unemployment in Bridgetown, MS: 5.8% Unemployed](employment-status-bridgetown-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgetown-ms>
+- [Employment and Unemployment in Bridgeville, DE: 5.8% Unemployed](employment-status-bridgeville-de.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgeville-de>
+- [Employment and Unemployment in Bridgman, MI: 2.4% Unemployed](employment-status-bridgman-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/bridgman-mi>
+- [Employment and Unemployment in Brier, WA: 3.3% Unemployed](employment-status-brier-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brier-wa>
+- [Employment and Unemployment in Brighton, AL: 18.0% Unemployed](employment-status-brighton-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/brighton-al>
+- [Employment and Unemployment in Brighton, MI: 2.9% Unemployed](employment-status-brighton-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/brighton-mi>
+- [Employment and Unemployment in Brighton, TN: 7.7% Unemployed](employment-status-brighton-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/brighton-tn>
+- [Employment and Unemployment in Brightwood, VA: 5.6% Unemployed](employment-status-brightwood-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/brightwood-va>
+- [Employment and Unemployment in Brinkley, AR: 16.7% Unemployed](employment-status-brinkley-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/brinkley-ar>
+- [Employment and Unemployment in Brinnon, WA: 1.0% Unemployed](employment-status-brinnon-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brinnon-wa>
+- [Employment and Unemployment in Briscoe County, TX: 1.0% Unemployed](employment-status-briscoe-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/briscoe-county-tx>
+- [Employment and Unemployment in Bristol, FL: 1.6% Unemployed](employment-status-bristol-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/bristol-fl>
+- [Employment and Unemployment in Bristol, TX: 6.3% Unemployed](employment-status-bristol-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/bristol-tx>
+- [Employment and Unemployment in Bristol, VT: 2.7% Unemployed](employment-status-bristol-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/bristol-vt>
+- [Employment and Unemployment in Britton, MI: 1.2% Unemployed](employment-status-britton-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/britton-mi>
+- [Employment and Unemployment in Britton, SD: 0.0% Unemployed](employment-status-britton-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/britton-sd>
+- [Employment and Unemployment in Broadmoor, CA: 2.8% Unemployed](employment-status-broadmoor-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/broadmoor-ca>
+- [Employment and Unemployment in Broadview, IL: 6.5% Unemployed](employment-status-broadview-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/broadview-il>
+- [Employment and Unemployment in Brockton, MA: 8.6% Unemployed](employment-status-brockton-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/brockton-ma>
+- [Employment and Unemployment in Brockway, PA: 2.8% Unemployed](employment-status-brockway-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brockway-pa>
+- [Employment and Unemployment in Brodhead, KY: 4.9% Unemployed](employment-status-brodhead-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/brodhead-ky>
+- [Employment and Unemployment in Brodheadsville, PA: 6.6% Unemployed](employment-status-brodheadsville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brodheadsville-pa>
+- [Employment and Unemployment in Brogden, NC: 9.3% Unemployed](employment-status-brogden-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/brogden-nc>
+- [Employment and Unemployment in Broken Arrow, OK: 4.2% Unemployed](employment-status-broken-arrow-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/broken-arrow-ok>
+- [Employment and Unemployment in Bromley, KY: 1.4% Unemployed](employment-status-bromley-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/bromley-ky>
+- [Employment and Unemployment in Bronx County, NY: 11.4% Unemployed](employment-status-bronx-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/bronx-county-ny>
+- [Employment and Unemployment in Brook Highland, AL: 0.6% Unemployed](employment-status-brook-highland-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/brook-highland-al>
+- [Employment and Unemployment in Brookfield Center, OH: 3.5% Unemployed](employment-status-brookfield-center-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookfield-center-oh>
+- [Employment and Unemployment in Brookhaven, GA: 3.2% Unemployed](employment-status-brookhaven-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookhaven-ga>
+- [Employment and Unemployment in Brookhaven, NY: 6.8% Unemployed](employment-status-brookhaven-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookhaven-ny>
+- [Employment and Unemployment in Brookhaven, PA: 3.5% Unemployed](employment-status-brookhaven-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookhaven-pa>
+- [Employment and Unemployment in Brookhaven, WV: 7.0% Unemployed](employment-status-brookhaven-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookhaven-wv>
+- [Employment and Unemployment in Brooklet, GA: 1.4% Unemployed](employment-status-brooklet-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/brooklet-ga>
+- [Employment and Unemployment in Brooklyn, CT: 0.0% Unemployed](employment-status-brooklyn-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/brooklyn-ct>
+- [Employment and Unemployment in Brooklyn Park, MN: 4.0% Unemployed](employment-status-brooklyn-park-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/brooklyn-park-mn>
+- [Employment and Unemployment in Brookmont, MD: 3.0% Unemployed](employment-status-brookmont-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookmont-md>
+- [Employment and Unemployment in Brookport, IL: 8.7% Unemployed](employment-status-brookport-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookport-il>
+- [Employment and Unemployment in Brookside, AL: 3.9% Unemployed](employment-status-brookside-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookside-al>
+- [Employment and Unemployment in Brookston, IN: 0.6% Unemployed](employment-status-brookston-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookston-in>
+- [Employment and Unemployment in Brooktrails, CA: 4.6% Unemployed](employment-status-brooktrails-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/brooktrails-ca>
+- [Employment and Unemployment in Brookville, NY: 7.8% Unemployed](employment-status-brookville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookville-ny>
+- [Employment and Unemployment in Brookville, PA: 6.4% Unemployed](employment-status-brookville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/brookville-pa>
+- [Employment and Unemployment in Broomall, PA: 3.3% Unemployed](employment-status-broomall-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/broomall-pa>
+- [Employment and Unemployment in Broome County, NY: 7.1% Unemployed](employment-status-broome-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/broome-county-ny>
+- [Employment and Unemployment in Browerville, MN: 13.8% Unemployed](employment-status-browerville-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/browerville-mn>
+- [Employment and Unemployment in Brown County, OH: 4.9% Unemployed](employment-status-brown-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/brown-county-oh>
+- [Employment and Unemployment in Brown County, SD: 3.3% Unemployed](employment-status-brown-county-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/brown-county-sd>
+- [Employment and Unemployment in Brown Station, MD: 1.2% Unemployed](employment-status-brown-station-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/brown-station-md>
+- [Employment and Unemployment in Brownfield, TX: 5.1% Unemployed](employment-status-brownfield-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/brownfield-tx>
+- [Employment and Unemployment in Browning, MT: 17.3% Unemployed](employment-status-browning-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/browning-mt>
+- [Employment and Unemployment in Browns Point, WA: 1.0% Unemployed](employment-status-browns-point-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/browns-point-wa>
+- [Employment and Unemployment in Brownsboro, TX: 3.2% Unemployed](employment-status-brownsboro-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/brownsboro-tx>
+- [Employment and Unemployment in Brownstown, PA: 8.1% Unemployed](employment-status-brownstown-pa-4209416.md) — source: <https://www.aptologia.com/us/studies/employment-status/brownstown-pa-4209416>
+- [Employment and Unemployment in Brownsville, FL: 7.5% Unemployed](employment-status-brownsville-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/brownsville-fl>
+- [Employment and Unemployment in Browntown, PA: 0.6% Unemployed](employment-status-browntown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/browntown-pa>
+- [Employment and Unemployment in Brownville, NY: 0.0% Unemployed](employment-status-brownville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/brownville-ny>
+- [Employment and Unemployment in Brunswick, GA: 7.6% Unemployed](employment-status-brunswick-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/brunswick-ga>
+- [Employment and Unemployment in Brunswick, ME: 4.6% Unemployed](employment-status-brunswick-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/brunswick-me>
+- [Employment and Unemployment in Brunswick, MO: 6.7% Unemployed](employment-status-brunswick-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/brunswick-mo>
+- [Employment and Unemployment in Brunswick, NC: 33.6% Unemployed](employment-status-brunswick-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/brunswick-nc>
+- [Employment and Unemployment in Brunswick, OH: 2.0% Unemployed](employment-status-brunswick-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/brunswick-oh>
+- [Employment and Unemployment in Bryan County, GA: 5.3% Unemployed](employment-status-bryan-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/bryan-county-ga>
+- [Employment and Unemployment in Bryan County, OK: 4.6% Unemployed](employment-status-bryan-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/bryan-county-ok>
+- [Employment and Unemployment in Bryn Mawr-Skyway, WA: 7.9% Unemployed](employment-status-bryn-mawr-skyway-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/bryn-mawr-skyway-wa>
+- [Employment and Unemployment in Buchanan Dam, TX: 0.0% Unemployed](employment-status-buchanan-dam-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/buchanan-dam-tx>
+- [Employment and Unemployment in Buchanan, VA: 6.6% Unemployed](employment-status-buchanan-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/buchanan-va>
+- [Employment and Unemployment in Buckhannon, WV: 4.7% Unemployed](employment-status-buckhannon-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/buckhannon-wv>
+- [Employment and Unemployment in Buckhead Ridge, FL: 4.2% Unemployed](employment-status-buckhead-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/buckhead-ridge-fl>
+- [Employment and Unemployment in Buckley, WA: 4.5% Unemployed](employment-status-buckley-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/buckley-wa>

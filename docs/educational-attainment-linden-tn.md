@@ -1,0 +1,92 @@
+---
+title: "Educational Attainment in Linden, TN: 12.0% Hold a Bachelor's"
+description: "In Linden, TN, 12.0% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High school o"
+---
+
+# Educational Attainment in Linden, TN: 12.0% Hold a Bachelor's
+
+In Linden, TN, 12.0% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High school or GED
+
+In Linden, TN, 12.0% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High school or GED”…
+
+## Educational Attainment in Linden, TN
+
+In Linden, TN, 12.0% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 60.8%, against 26.0% nationwide.
+
+Linden has the 76th lowest share of 342 Tennessee cities and towns.
+
+## How it compares
+
+Linden 12.0% Perry County 14.2% Tennessee 31.1% United States 35.7%
+
+## The full picture in Linden
+
+The dark line marks the U.S. share.
+
+No high school diploma 13.7% High school or GED 60.8% Some college, no degree 8.4% Associate's 5.1% Bachelor's 7.2% Master's 4.2% Professional or doctorate 0.6% Group Adults Share Tennessee U.S.
+
+No high school diploma 111 13.7% 10.0% 10.4%
+
+High school or GED 492 60.8% 31.2% 26.0%
+
+Some college, no degree 68 8.4% 19.9% 19.1%
+
+Associate's 41 5.1% 7.9% 8.8%
+
+Bachelor's 58 7.2% 19.4% 21.6%
+
+Master's 34 4.2% 8.3% 10.1%
+
+Professional or doctorate 5 0.6% 3.4% 4.0%
+
+## Where Linden falls among Tennessee cities and towns
+
+Each bar counts Tennessee cities and towns. The purple bar is where Linden falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 305 Tennessee cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.85). Linden's share of workers in management, science and arts is 28.3%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 17.2%. It is 12.0%.
+
+↑ Share of adults with a bachelor's degree (4.6% to 80.7%) Share of workers in management, science and arts (12.2% to 73.1%) → Each dot is one of the Tennessee cities and towns; 153 of 305 are drawn. The purple dot is Linden. Two things moving together does not mean one causes the other.
+
+## Linden's statistical twins
+
+We compared Linden with 304 other Tennessee cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Harriman.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Linden 1,122 12.0%
+
+Harriman 6,090 14.6%
+
+Paris 10,338 21.1%
+
+Fayetteville 7,057 19.3%
+
+Rockwood 5,566 8.8%
+
+Humboldt 7,787 16.6%
+
+## What else is unusual about Linden
+
+Measure Linden Against U.S. cities and towns
+
+Share of residents who came from another state 8.8% higher than about 98%
+
+Share of workers who work from home 1.3% lower than about 97%
+
+Median rent $699 lower than about 96%
+
+Share of households with only a smartphone 23.7% higher than about 94%
+
+Share of homes with nine or more rooms 2.1% lower than about 94%
+
+Median home value $103,300 lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/linden-tn](https://www.aptologia.com/us/studies/educational-attainment/linden-tn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

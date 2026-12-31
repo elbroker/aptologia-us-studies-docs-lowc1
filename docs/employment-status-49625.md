@@ -1,0 +1,100 @@
+---
+title: "Employment and Unemployment in ZIP Code 49625 (Copemish, MI): 4.6% Unemployed"
+description: "In ZIP Code 49625 (Copemish, MI), 4.6% of the civilian labor force is unemployed. That is 0.7 percentage points below the U.S. share (5.2%). It also s"
+---
+
+# Employment and Unemployment in ZIP Code 49625 (Copemish, MI): 4.6% Unemployed
+
+In ZIP Code 49625 (Copemish, MI), 4.6% of the civilian labor force is unemployed. That is 0.7 percentage points below the U.S. share (5.2%). It also stands
+
+## Employment and Unemployment in ZIP Code 49625 (Copemish, MI)
+
+In ZIP Code 49625 (Copemish, MI), 4.6% of the civilian labor force is unemployed. That is 0.7 percentage points below the U.S. share (5.2%).
+
+It also stands out on “Not in the labor force”: 51.1%, against 36.5% nationwide.
+
+ZIP 49625 has the 419th lowest share of 868 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 49625 4.6% Manistee County 6.4% Michigan 5.7% United States 5.2%
+
+## The full picture in ZIP 49625
+
+The dark line marks the U.S. share.
+
+Employed 46.7% Unemployed 2.2% Armed forces 0.0% Not in the labor force 51.1% Group Residents Share Michigan U.S.
+
+Employed 564 46.7% 57.7% 59.7%
+
+Unemployed 27 2.2% 3.5% 3.3%
+
+Armed forces 0 0.0% 0.1% 0.5%
+
+Not in the labor force 618 51.1% 38.7% 36.5%
+
+## Where ZIP 49625 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49625 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 813 Michigan ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher unemployment rate (correlation 0.48). ZIP 49625's share of households without a car is 2.2%. Going by that alone, you would expect its unemployment rate to be about 4.3%. It is 4.6%, close to what you would expect.
+
+↑ Unemployment rate (0.4% to 16.9%) Share of households without a car (0.3% to 24.2%) → Each dot is one of the Michigan ZIP codes; 204 of 813 are drawn. The purple dot is ZIP 49625. Two things moving together does not mean one causes the other.
+
+## ZIP 49625's statistical twins
+
+We compared ZIP 49625 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 49055.
+
+ZIP code Residents Unemployment rate
+
+ZIP 49625 1,565 4.6%
+
+ZIP 49055 5,941 3.2%
+
+ZIP 48414 2,488 4.5%
+
+ZIP 49668 3,301 6.9%
+
+ZIP 48733 1,648 4.6%
+
+ZIP 49262 1,258 1.0%
+
+## What else is unusual about ZIP 49625
+
+Measure ZIP 49625 Against U.S. ZIP codes
+
+Share of homes heated with electricity 3.5% lower than about 99%
+
+Share of vacant homes kept for seasonal use 96.5% higher than about 99%
+
+Share of households that rent 8.1% lower than about 95%
+
+## Highest and lowest in Manistee County
+
+ZIP code Unemployment rate
+
+ZIP 49613 13.5%
+
+ZIP 49645 12.9%
+
+ZIP 49689 9.3%
+
+ZIP 49619 8.9%
+
+ZIP 49660 5.4%
+
+ZIP 49625 4.6%
+
+ZIP 49614 3.6%
+
+ZIP 49675 1.2%
+
+8 ZIP codes in Manistee County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/49625](https://www.aptologia.com/us/studies/employment-status/49625)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,82 @@
+---
+title: "Educational Attainment in Franklin, VA: 27.3% Hold a Bachelor's"
+description: "In Franklin, VA, 27.3% of adults hold a bachelor's degree or higher. That is 8.4 percentage points below the U.S. share (35.7%). It also stands out on"
+---
+
+# Educational Attainment in Franklin, VA: 27.3% Hold a Bachelor's
+
+In Franklin, VA, 27.3% of adults hold a bachelor's degree or higher. That is 8.4 percentage points below the U.S. share (35.7%). It also stands out on “Hig
+
+In Franklin, VA, 27.3% of adults hold a bachelor's degree or higher. That is 8.4 percentage points below the U.S. share (35.7%). It also stands out on “High…
+
+## Educational Attainment in Franklin, VA
+
+In Franklin, VA, 27.3% of adults hold a bachelor's degree or higher. That is 8.4 percentage points below the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 32.6%, against 26.0% nationwide.
+
+Franklin has the 161st lowest share of 427 Virginia cities and towns.
+
+## How it compares
+
+Franklin 27.3% Franklin city 27.3% Virginia 42.2% United States 35.7%
+
+## The full picture in Franklin
+
+The dark line marks the U.S. share.
+
+No high school diploma 13.8% High school or GED 32.6% Some college, no degree 19.9% Associate's 6.4% Bachelor's 16.7% Master's 7.5% Professional or doctorate 3.1% Group Adults Share Virginia U.S.
+
+No high school diploma 770 13.8% 8.4% 10.4%
+
+High school or GED 1,824 32.6% 23.9% 26.0%
+
+Some college, no degree 1,111 19.9% 17.7% 19.1%
+
+Associate's 359 6.4% 7.8% 8.8%
+
+Bachelor's 936 16.7% 23.7% 21.6%
+
+Master's 417 7.5% 13.7% 10.1%
+
+Professional or doctorate 174 3.1% 4.8% 4.0%
+
+## Where Franklin falls among Virginia cities and towns
+
+Each bar counts Virginia cities and towns. The purple bar is where Franklin falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 379 Virginia cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.91). Franklin's share of workers in management, science and arts is 39.3%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 32.5%. It is 27.3%.
+
+↑ Share of adults with a bachelor's degree (6.2% to 85.3%) Share of workers in management, science and arts (16.2% to 81.1%) → Each dot is one of the Virginia cities and towns; 190 of 379 are drawn. The purple dot is Franklin. Two things moving together does not mean one causes the other.
+
+## Franklin's statistical twins
+
+We compared Franklin with 378 other Virginia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Bowling Green.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Franklin 8,250 27.3%
+
+Bowling Green 1,561 24.0%
+
+Elkton 3,006 17.6%
+
+Hopewell 22,959 13.7%
+
+Galax 6,726 19.1%
+
+Newport News 184,216 30.6%
+
+## What else is unusual about Franklin
+
+Measure Franklin Against U.S. cities and towns
+
+Share of workers in education and health care 35.1% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/franklin-va](https://www.aptologia.com/us/studies/educational-attainment/franklin-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,114 @@
+---
+title: "Educational Attainment in Green Island, NY: 26.5% Hold a Bachelor's"
+description: "In Green Island, NY, 26.5% of adults hold a bachelor's degree or higher. That is 9.2 percentage points below the U.S. share (35.7%). It also stands ou"
+---
+
+# Educational Attainment in Green Island, NY: 26.5% Hold a Bachelor's
+
+In Green Island, NY, 26.5% of adults hold a bachelor's degree or higher. That is 9.2 percentage points below the U.S. share (35.7%). It also stands out on…
+
+## Educational Attainment in Green Island, NY
+
+In Green Island, NY, 26.5% of adults hold a bachelor's degree or higher. That is 9.2 percentage points below the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 35.9%, against 26.0% nationwide.
+
+Green Island has the 272nd lowest share of 946 New York cities and towns.
+
+## How it compares
+
+Green Island 26.5% Albany County 46.4% New York 40.2% United States 35.7%
+
+## The full picture in Green Island
+
+The dark line marks the U.S. share.
+
+No high school diploma 9.2% High school or GED 35.9% Some college, no degree 18.2% Associate's 10.2% Bachelor's 13.6% Master's 7.7% Professional or doctorate 5.1% Group Adults Share New York U.S.
+
+No high school diploma 199 9.2% 12.0% 10.4%
+
+High school or GED 780 35.9% 24.3% 26.0%
+
+Some college, no degree 395 18.2% 14.6% 19.1%
+
+Associate's 221 10.2% 8.8% 8.8%
+
+Bachelor's 296 13.6% 22.4% 21.6%
+
+Master's 168 7.7% 12.9% 10.1%
+
+Professional or doctorate 111 5.1% 5.0% 4.0%
+
+## Where Green Island falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Green Island falls. The ends group the lowest and highest 1%.
+
+## Green Island breaks a New York pattern
+
+Across 848 New York cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.83). Green Island's share of workers in management, science and arts is 49.7%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 45.1%. It is 26.5%, much lower than expected.
+
+↑ Share of adults with a bachelor's degree (10.8% to 86.1%) Share of workers in management, science and arts (20.4% to 77.5%) → Each dot is one of the New York cities and towns; 212 of 848 are drawn. The purple dot is Green Island. Two things moving together does not mean one causes the other.
+
+## Green Island's statistical twins
+
+We compared Green Island with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Troy.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Green Island 2,970 26.5%
+
+Troy 51,033 37.3%
+
+Cohoes 18,159 27.6%
+
+Albany 100,492 45.3%
+
+Rochester 208,772 30.0%
+
+Schenectady 68,847 25.4%
+
+## What else is unusual about Green Island
+
+Measure Green Island Against U.S. cities and towns
+
+Share of households that rent 75.7% higher than about 99%
+
+Share of one-person households 49.5% higher than about 98%
+
+Share of households without a car 18.5% higher than about 97%
+
+Share of households that moved in since 2020 38.2% higher than about 96%
+
+Share of homes with four or more bedrooms 7.0% lower than about 94%
+
+## Highest and lowest in Albany County
+
+City or town Share of adults with a bachelor's degree
+
+Loudonville 62.9%
+
+Voorheesville 53.0%
+
+Altamont 50.9%
+
+Westmere 50.4%
+
+Latham 48.4%
+
+Colonie 35.7%
+
+Cohoes 27.6%
+
+Green Island 26.5%
+
+Ravena 24.4%
+
+Watervliet 17.8%
+
+13 cities and towns in Albany County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/green-island-ny](https://www.aptologia.com/us/studies/educational-attainment/green-island-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

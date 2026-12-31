@@ -1,0 +1,102 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 31622 (Alapaha, GA)"
+description: "In ZIP Code 31622 (Alapaha, GA), 26.9% of households have a smartphone as their only computer. That is 2.8 times the U.S. share (9.5%). It also stands"
+---
+
+# Computers and Smartphones at Home in ZIP Code 31622 (Alapaha, GA)
+
+In ZIP Code 31622 (Alapaha, GA), 26.9% of households have a smartphone as their only computer. That is 2.8 times the U.S. share (9.5%). It also stands out
+
+In ZIP Code 31622 (Alapaha, GA), 26.9% of households have a smartphone as their only computer. That is 2.8 times the U.S. share (9.5%). It also stands out on…
+
+In ZIP Code 31622 (Alapaha, GA), 26.9% of households have a smartphone as their only computer. That is 2.8 times the U.S. share (9.5%).
+
+It also stands out on “Desktop or laptop”: 52.1%, against 80.3% nationwide.
+
+It is higher than in about 97% of U.S. ZIP codes.
+
+ZIP 31622 has the 34th highest share of 590 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 31622 26.9% Berrien County 21.2% Georgia 9.7% United States 9.5%
+
+## The full picture in ZIP 31622
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 52.1% Smartphone 83.6% Tablet 45.4% Other computer 4.2% No computer at all 11.6% Group Households Share Georgia U.S.
+
+Desktop or laptop 372 52.1% 80.7% 80.3%
+
+Smartphone 597 83.6% 92.1% 91.0%
+
+Tablet 324 45.4% 65.1% 64.2%
+
+Other computer 30 4.2% 2.5% 2.6%
+
+No computer at all 83 11.6% 4.2% 4.5%
+
+## Where ZIP 31622 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 31622 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 601 Georgia ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a lower share of households with only a smartphone (correlation -0.70). ZIP 31622's median home value is $104,500. Going by that alone, you would expect its share of households with only a smartphone to be about 18.9%. It is 26.9%.
+
+↑ Share of households with only a smartphone (1.3% to 34.1%) Median home value ($63,100 to $727,200) → Each dot is one of the Georgia ZIP codes; 201 of 601 are drawn. The purple dot is ZIP 31622. Two things moving together does not mean one causes the other.
+
+## ZIP 31622's statistical twins
+
+We compared ZIP 31622 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 39819.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 31622 1,844 26.9%
+
+ZIP 39819 12,140 13.6%
+
+ZIP 31554 7,393 13.8%
+
+ZIP 31779 8,599 20.0%
+
+ZIP 31543 4,935 30.7%
+
+ZIP 31555 2,926 29.8%
+
+## What else is unusual about ZIP 31622
+
+Measure ZIP 31622 Against U.S. ZIP codes
+
+Median rent $623 lower than about 99%
+
+Share of homes heated with electricity 88.8% higher than about 96%
+
+Unemployment rate 12.0% higher than about 95%
+
+Share of homes with four or more bedrooms 7.6% lower than about 95%
+
+Median home value $104,500 lower than about 95%
+
+Share of residents without health insurance 18.3% higher than about 94%
+
+## Highest and lowest in Berrien County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 31622 26.9%
+
+ZIP 31749 25.4%
+
+ZIP 31639 21.8%
+
+ZIP 31645 8.4%
+
+4 ZIP codes in Berrien County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/31622](https://www.aptologia.com/us/studies/computers-and-smartphones/31622)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -7001,3 +7001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Commute Time in Kingston, TN: 7.4% Travel an Hour or More](commute-time-kingston-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/kingston-tn>
 - [Commute Time in Kingstowne, VA: 11.9% Travel an Hour or More](commute-time-kingstowne-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/kingstowne-va>
 - [Commute Time in Kingstree, SC: 14.9% Travel an Hour or More](commute-time-kingstree-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/kingstree-sc>
+- [Commute Time in Kingsville, TX: 5.4% Travel an Hour or More](commute-time-kingsville-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/kingsville-tx>
+- [Commute Time in Kinsley, KS: 6.9% Travel an Hour or More](commute-time-kinsley-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/kinsley-ks>
+- [Commute Time in Kiowa County, CO: 6.7% Travel an Hour or More](commute-time-kiowa-county-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/kiowa-county-co>
+- [Commute Time in Kirby, TX: 4.2% Travel an Hour or More](commute-time-kirby-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/kirby-tx>
+- [Commute Time in Kirbyville, TX: 23.2% Travel an Hour or More](commute-time-kirbyville-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/kirbyville-tx>
+- [Commute Time in Kirkland, IL: 14.9% Travel an Hour or More](commute-time-kirkland-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/kirkland-il>
+- [Commute Time in Kittery, ME: 2.5% Travel an Hour or More](commute-time-kittery-me.md) — source: <https://www.aptologia.com/us/studies/commute-time/kittery-me>
+- [Commute Time in Kittitas County, WA: 12.3% Travel an Hour or More](commute-time-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/kittitas-county-wa>
+- [Commute Time in Kittson County, MN: 4.9% Travel an Hour or More](commute-time-kittson-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/kittson-county-mn>
+- [Commute Time in Knightsen, CA: 38.1% Travel an Hour or More](commute-time-knightsen-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/knightsen-ca>
+- [Commute Time in Kremmling, CO: 9.2% Travel an Hour or More](commute-time-kremmling-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/kremmling-co>
+- [Commute Time in La Cañada Flintridge, CA: 10.9% Travel an Hour or More](commute-time-la-canada-flintridge-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-canada-flintridge-ca>
+- [Commute Time in La Center, WA: 7.8% Travel an Hour or More](commute-time-la-center-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-center-wa>
+- [Commute Time in La Cresta, CA: 4.9% Travel an Hour or More](commute-time-la-cresta-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-cresta-ca>
+- [Commute Time in La Crosse, KS: 2.1% Travel an Hour or More](commute-time-la-crosse-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-crosse-ks>
+- [Commute Time in La Follette, TN: 8.6% Travel an Hour or More](commute-time-la-follette-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-follette-tn>
+- [Commute Time in La Grange, NC: 8.4% Travel an Hour or More](commute-time-la-grange-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-grange-nc>
+- [Commute Time in La Harpe, IL: 11.7% Travel an Hour or More](commute-time-la-harpe-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-harpe-il>
+- [Commute Time in La Huerta, NM: 3.2% Travel an Hour or More](commute-time-la-huerta-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-huerta-nm>
+- [Commute Time in La Marque, TX: 7.9% Travel an Hour or More](commute-time-la-marque-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-marque-tx>
+- [Commute Time in La Mesilla, NM: 6.5% Travel an Hour or More](commute-time-la-mesilla-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-mesilla-nm>
+- [Commute Time in La Monte, MO: 3.3% Travel an Hour or More](commute-time-la-monte-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-monte-mo>
+- [Commute Time in La Plata, NM: 0.0% Travel an Hour or More](commute-time-la-plata-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-plata-nm>
+- [Commute Time in La Porte, TX: 7.0% Travel an Hour or More](commute-time-la-porte-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-porte-tx>
+- [Commute Time in La Presa, CA: 7.2% Travel an Hour or More](commute-time-la-presa-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-presa-ca>
+- [Commute Time in La Quinta, CA: 11.0% Travel an Hour or More](commute-time-la-quinta-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-quinta-ca>
+- [Commute Time in La Riviera, CA: 8.6% Travel an Hour or More](commute-time-la-riviera-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-riviera-ca>
+- [Commute Time in La Verkin, UT: 5.5% Travel an Hour or More](commute-time-la-verkin-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-verkin-ut>
+- [Commute Time in La Villita, NM: 28.2% Travel an Hour or More](commute-time-la-villita-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/la-villita-nm>
+- [Commute Time in LaBarque Creek, MO: 10.7% Travel an Hour or More](commute-time-labarque-creek-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/labarque-creek-mo>
+- [Commute Time in Lackawanna, NY: 3.3% Travel an Hour or More](commute-time-lackawanna-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/lackawanna-ny>
+- [Commute Time in Ladera Heights, CA: 9.5% Travel an Hour or More](commute-time-ladera-heights-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/ladera-heights-ca>
+- [Commute Time in Laflin, PA: 3.8% Travel an Hour or More](commute-time-laflin-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/laflin-pa>
+- [Commute Time in LaGrange, OH: 2.4% Travel an Hour or More](commute-time-lagrange-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/lagrange-oh>
+- [Commute Time in Laguna Beach, FL: 1.8% Travel an Hour or More](commute-time-laguna-beach-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/laguna-beach-fl>
+- [Commute Time in Laguna Hills, CA: 9.1% Travel an Hour or More](commute-time-laguna-hills-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/laguna-hills-ca>
+- [Commute Time in Lagunitas-Forest Knolls, CA: 10.5% Travel an Hour or More](commute-time-lagunitas-forest-knolls-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lagunitas-forest-knolls-ca>
+- [Commute Time in Lake Arbor, MD: 19.4% Travel an Hour or More](commute-time-lake-arbor-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-arbor-md>
+- [Commute Time in Lake Barrington, IL: 10.4% Travel an Hour or More](commute-time-lake-barrington-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-barrington-il>
+- [Commute Time in Lake Bluff, IL: 13.0% Travel an Hour or More](commute-time-lake-bluff-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-bluff-il>
+- [Commute Time in Lake Brownwood, TX: 16.5% Travel an Hour or More](commute-time-lake-brownwood-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-brownwood-tx>
+- [Commute Time in Lake Butler, FL: 7.9% Travel an Hour or More](commute-time-lake-butler-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-butler-fl>
+- [Commute Time in Lake California, CA: 2.8% Travel an Hour or More](commute-time-lake-california-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-california-ca>
+- [Commute Time in Lake Camelot, IL: 10.1% Travel an Hour or More](commute-time-lake-camelot-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-camelot-il>
+- [Commute Time in Lake City, GA: 2.8% Travel an Hour or More](commute-time-lake-city-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-city-ga>
+- [Commute Time in Lake City, PA: 2.9% Travel an Hour or More](commute-time-lake-city-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-city-pa>
+- [Commute Time in Lake Clarke Shores, FL: 4.2% Travel an Hour or More](commute-time-lake-clarke-shores-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-clarke-shores-fl>
+- [Commute Time in Lake Colorado City, TX: 8.7% Travel an Hour or More](commute-time-lake-colorado-city-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-colorado-city-tx>
+- [Commute Time in Lake Dallas, TX: 5.0% Travel an Hour or More](commute-time-lake-dallas-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-dallas-tx>
+- [Commute Time in Lake Don Pedro, CA: 47.8% Travel an Hour or More](commute-time-lake-don-pedro-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-don-pedro-ca>
+- [Commute Time in Lake Dunlap, TX: 22.2% Travel an Hour or More](commute-time-lake-dunlap-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-dunlap-tx>
+- [Commute Time in Lake Erie Beach, NY: 9.2% Travel an Hour or More](commute-time-lake-erie-beach-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-erie-beach-ny>
+- [Commute Time in Lake Geneva, WI: 5.5% Travel an Hour or More](commute-time-lake-geneva-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-geneva-wi>
+- [Commute Time in Lake Hamilton, AR: 9.8% Travel an Hour or More](commute-time-lake-hamilton-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-hamilton-ar>
+- [Commute Time in Lake Heritage, PA: 12.3% Travel an Hour or More](commute-time-lake-heritage-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-heritage-pa>
+- [Commute Time in Lake Holiday, VA: 15.1% Travel an Hour or More](commute-time-lake-holiday-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-holiday-va>
+- [Commute Time in Lake Holm, WA: 16.3% Travel an Hour or More](commute-time-lake-holm-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-holm-wa>
+- [Commute Time in Lake Isabella, CA: 9.4% Travel an Hour or More](commute-time-lake-isabella-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-isabella-ca>
+- [Commute Time in Lake Kiowa, TX: 17.7% Travel an Hour or More](commute-time-lake-kiowa-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-kiowa-tx>
+- [Commute Time in Lake Los Angeles, CA: 26.3% Travel an Hour or More](commute-time-lake-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-los-angeles-ca>
+- [Commute Time in Lake Lotawana, MO: 3.4% Travel an Hour or More](commute-time-lake-lotawana-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-lotawana-mo>
+- [Commute Time in Lake Magdalene, FL: 5.7% Travel an Hour or More](commute-time-lake-magdalene-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-magdalene-fl>
+- [Commute Time in Lake Mary Jane, FL: 4.2% Travel an Hour or More](commute-time-lake-mary-jane-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-mary-jane-fl>
+- [Commute Time in Lake Mills, WI: 6.6% Travel an Hour or More](commute-time-lake-mills-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-mills-wi>
+- [Commute Time in Lake Montezuma, AZ: 3.2% Travel an Hour or More](commute-time-lake-montezuma-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-montezuma-az>
+- [Commute Time in Lake Norman of Catawba, NC: 13.8% Travel an Hour or More](commute-time-lake-norman-of-catawba-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-norman-of-catawba-nc>
+- [Commute Time in Lake Norman of Iredell, NC: 10.3% Travel an Hour or More](commute-time-lake-norman-of-iredell-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-norman-of-iredell-nc>
+- [Commute Time in Lake Odessa, MI: 2.8% Travel an Hour or More](commute-time-lake-odessa-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-odessa-mi>
+- [Commute Time in Lake of the Pines, CA: 11.7% Travel an Hour or More](commute-time-lake-of-the-pines-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-of-the-pines-ca>
+- [Commute Time in Lake of the Woods, AZ: 4.3% Travel an Hour or More](commute-time-lake-of-the-woods-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-of-the-woods-az>
+- [Commute Time in Lake Ozark, MO: 6.7% Travel an Hour or More](commute-time-lake-ozark-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-ozark-mo>
+- [Commute Time in Lake Panasoffkee, FL: 10.2% Travel an Hour or More](commute-time-lake-panasoffkee-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-panasoffkee-fl>
+- [Commute Time in Lake Park, GA: 3.1% Travel an Hour or More](commute-time-lake-park-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-park-ga>
+- [Commute Time in Lake Park, IA: 5.4% Travel an Hour or More](commute-time-lake-park-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-park-ia>
+- [Commute Time in Lake Park, NC: 7.2% Travel an Hour or More](commute-time-lake-park-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-park-nc>
+- [Commute Time in Lake Ronkonkoma, NY: 11.8% Travel an Hour or More](commute-time-lake-ronkonkoma-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-ronkonkoma-ny>
+- [Commute Time in Lake Station, IN: 9.6% Travel an Hour or More](commute-time-lake-station-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-station-in>
+- [Commute Time in Lake Victoria, MI: 7.8% Travel an Hour or More](commute-time-lake-victoria-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-victoria-mi>
+- [Commute Time in Lake Wazeecha, WI: 3.2% Travel an Hour or More](commute-time-lake-wazeecha-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-wazeecha-wi>
+- [Commute Time in Lake Wildwood, CA: 12.1% Travel an Hour or More](commute-time-lake-wildwood-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-wildwood-ca>
+- [Commute Time in Lake Wisconsin, WI: 6.9% Travel an Hour or More](commute-time-lake-wisconsin-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-wisconsin-wi>
+- [Commute Time in Lake Worth, TX: 7.5% Travel an Hour or More](commute-time-lake-worth-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lake-worth-tx>
+- [Commute Time in Lakeland, GA: 7.3% Travel an Hour or More](commute-time-lakeland-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakeland-ga>
+- [Commute Time in Lakeland South, WA: 11.5% Travel an Hour or More](commute-time-lakeland-south-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakeland-south-wa>
+- [Commute Time in Lakeland Village, CA: 26.3% Travel an Hour or More](commute-time-lakeland-village-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakeland-village-ca>
+- [Commute Time in Lakemoor, IL: 18.9% Travel an Hour or More](commute-time-lakemoor-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakemoor-il>
+- [Commute Time in Lakes of the North, MI: 25.9% Travel an Hour or More](commute-time-lakes-of-the-north-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakes-of-the-north-mi>
+- [Commute Time in Lakeshore, LA: 4.8% Travel an Hour or More](commute-time-lakeshore-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakeshore-la>
+- [Commute Time in Lakeside, FL: 5.9% Travel an Hour or More](commute-time-lakeside-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakeside-fl>
+- [Commute Time in Lakeside, MT: 9.1% Travel an Hour or More](commute-time-lakeside-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakeside-mt>
+- [Commute Time in Lakeview, NY: 30.6% Travel an Hour or More](commute-time-lakeview-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakeview-ny>
+- [Commute Time in Lakewood, NY: 7.6% Travel an Hour or More](commute-time-lakewood-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/lakewood-ny>
+- [Commute Time in Lamar, AR: 4.6% Travel an Hour or More](commute-time-lamar-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/lamar-ar>
+- [Commute Time in Lamar, CO: 3.5% Travel an Hour or More](commute-time-lamar-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/lamar-co>
+- [Commute Time in Lamesa, TX: 14.2% Travel an Hour or More](commute-time-lamesa-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lamesa-tx>
+- [Commute Time in Lamont, CA: 7.0% Travel an Hour or More](commute-time-lamont-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lamont-ca>
+- [Commute Time in Lampeter, PA: 15.9% Travel an Hour or More](commute-time-lampeter-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lampeter-pa>
+- [Commute Time in Landen, OH: 2.1% Travel an Hour or More](commute-time-landen-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/landen-oh>
+- [Commute Time in Landing, NJ: 24.9% Travel an Hour or More](commute-time-landing-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/landing-nj>
+- [Commute Time in Landisville, PA: 3.9% Travel an Hour or More](commute-time-landisville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/landisville-pa>
+- [Commute Time in Landmark, AR: 4.1% Travel an Hour or More](commute-time-landmark-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/landmark-ar>
+- [Commute Time in Langdon, ND: 3.7% Travel an Hour or More](commute-time-langdon-nd.md) — source: <https://www.aptologia.com/us/studies/commute-time/langdon-nd>
+- [Commute Time in Langley Park, MD: 21.9% Travel an Hour or More](commute-time-langley-park-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/langley-park-md>
+- [Commute Time in Langley, SC: 1.1% Travel an Hour or More](commute-time-langley-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/langley-sc>
+- [Commute Time in Lansdowne, MD: 10.9% Travel an Hour or More](commute-time-lansdowne-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/lansdowne-md>
+- [Commute Time in Lansdowne, PA: 9.1% Travel an Hour or More](commute-time-lansdowne-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lansdowne-pa>
+- [Commute Time in Lansing, IA: 11.3% Travel an Hour or More](commute-time-lansing-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/lansing-ia>
+- [Commute Time in Lansing, IL: 14.0% Travel an Hour or More](commute-time-lansing-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lansing-il>
+- [Commute Time in Lapel, IN: 1.8% Travel an Hour or More](commute-time-lapel-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/lapel-in>
+- [Commute Time in Larch Way, WA: 7.8% Travel an Hour or More](commute-time-larch-way-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/larch-way-wa>
+- [Commute Time in Larchwood, IA: 7.8% Travel an Hour or More](commute-time-larchwood-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/larchwood-ia>
+- [Commute Time in Larkfield-Wikiup, CA: 5.4% Travel an Hour or More](commute-time-larkfield-wikiup-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/larkfield-wikiup-ca>
+- [Commute Time in Las Lomas, CA: 3.5% Travel an Hour or More](commute-time-las-lomas-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/las-lomas-ca>
+- [Commute Time in LaSalle, IL: 8.4% Travel an Hour or More](commute-time-lasalle-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lasalle-il>
+- [Commute Time in Lasara, TX: 8.6% Travel an Hour or More](commute-time-lasara-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lasara-tx>
+- [Commute Time in Latham, NY: 3.3% Travel an Hour or More](commute-time-latham-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/latham-ny>
+- [Commute Time in Lathrop, CA: 33.9% Travel an Hour or More](commute-time-lathrop-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lathrop-ca>
+- [Commute Time in Lathrop, MO: 3.0% Travel an Hour or More](commute-time-lathrop-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/lathrop-mo>
+- [Commute Time in Lathrup Village, MI: 7.0% Travel an Hour or More](commute-time-lathrup-village-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lathrup-village-mi>
+- [Commute Time in Laurel Hollow, NY: 34.3% Travel an Hour or More](commute-time-laurel-hollow-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/laurel-hollow-ny>
+- [Commute Time in Laurel, VA: 6.5% Travel an Hour or More](commute-time-laurel-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/laurel-va>
+- [Commute Time in Laurens, IA: 18.4% Travel an Hour or More](commute-time-laurens-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/laurens-ia>
+- [Commute Time in Lawai, HI: 1.5% Travel an Hour or More](commute-time-lawai-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawai-hi>
+- [Commute Time in Lawndale, CA: 6.5% Travel an Hour or More](commute-time-lawndale-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawndale-ca>
+- [Commute Time in Lawnton, PA: 1.8% Travel an Hour or More](commute-time-lawnton-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawnton-pa>
+- [Commute Time in Lawrenceville, NJ: 8.7% Travel an Hour or More](commute-time-lawrenceville-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawrenceville-nj>
+- [Commute Time in Lawrenceville, VA: 12.2% Travel an Hour or More](commute-time-lawrenceville-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawrenceville-va>
+- [Commute Time in Lawson Heights, PA: 4.3% Travel an Hour or More](commute-time-lawson-heights-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawson-heights-pa>
+- [Commute Time in Lawson, MO: 2.3% Travel an Hour or More](commute-time-lawson-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawson-mo>
+- [Commute Time in Lawton, MI: 4.6% Travel an Hour or More](commute-time-lawton-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lawton-mi>
+- [Commute Time in Laymantown, VA: 4.6% Travel an Hour or More](commute-time-laymantown-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/laymantown-va>
+- [Commute Time in Lazy Mountain, AK: 15.5% Travel an Hour or More](commute-time-lazy-mountain-ak.md) — source: <https://www.aptologia.com/us/studies/commute-time/lazy-mountain-ak>
+- [Commute Time in Le Center, MN: 6.4% Travel an Hour or More](commute-time-le-center-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/le-center-mn>
+- [Commute Time in Leachville, AR: 5.2% Travel an Hour or More](commute-time-leachville-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/leachville-ar>
+- [Commute Time in Lealman, FL: 6.5% Travel an Hour or More](commute-time-lealman-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lealman-fl>
+- [Commute Time in Lebanon, IL: 3.2% Travel an Hour or More](commute-time-lebanon-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lebanon-il>
+- [Commute Time in Lebanon Junction, KY: 4.6% Travel an Hour or More](commute-time-lebanon-junction-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/lebanon-junction-ky>
+- [Commute Time in Lebanon, VA: 14.2% Travel an Hour or More](commute-time-lebanon-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/lebanon-va>
+- [Commute Time in Lecanto, FL: 15.1% Travel an Hour or More](commute-time-lecanto-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lecanto-fl>
+- [Commute Time in Ledgewood, NJ: 11.0% Travel an Hour or More](commute-time-ledgewood-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/ledgewood-nj>
+- [Commute Time in Lee, MA: 9.9% Travel an Hour or More](commute-time-lee-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/lee-ma>
+- [Commute Time in Leesville, LA: 5.4% Travel an Hour or More](commute-time-leesville-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/leesville-la>
+- [Commute Time in Leisure City, FL: 17.5% Travel an Hour or More](commute-time-leisure-city-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/leisure-city-fl>
+- [Commute Time in Leisure Village West, NJ: 10.5% Travel an Hour or More](commute-time-leisure-village-west-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/leisure-village-west-nj>
+- [Commute Time in Leisuretowne, NJ: 15.0% Travel an Hour or More](commute-time-leisuretowne-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/leisuretowne-nj>
+- [Commute Time in Leith-Hatfield, PA: 8.0% Travel an Hour or More](commute-time-leith-hatfield-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/leith-hatfield-pa>
+- [Commute Time in Lely Resort, FL: 3.3% Travel an Hour or More](commute-time-lely-resort-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lely-resort-fl>
+- [Commute Time in Lemon Grove, CA: 7.2% Travel an Hour or More](commute-time-lemon-grove-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lemon-grove-ca>
+- [Commute Time in Lemon Hill, CA: 8.0% Travel an Hour or More](commute-time-lemon-hill-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lemon-hill-ca>
+- [Commute Time in Lemoore, CA: 2.3% Travel an Hour or More](commute-time-lemoore-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lemoore-ca>
+- [Commute Time in Lenox, IA: 1.8% Travel an Hour or More](commute-time-lenox-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/lenox-ia>
+- [Commute Time in Lenox, MA: 11.9% Travel an Hour or More](commute-time-lenox-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/lenox-ma>
+- [Commute Time in Leola, PA: 3.7% Travel an Hour or More](commute-time-leola-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/leola-pa>
+- [Commute Time in Leona Valley, CA: 27.4% Travel an Hour or More](commute-time-leona-valley-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/leona-valley-ca>
+- [Commute Time in Leonard, TX: 25.0% Travel an Hour or More](commute-time-leonard-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/leonard-tx>
+- [Commute Time in Leonardo, NJ: 19.5% Travel an Hour or More](commute-time-leonardo-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/leonardo-nj>
+- [Commute Time in Leonia, NJ: 16.2% Travel an Hour or More](commute-time-leonia-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/leonia-nj>
+- [Commute Time in Leoti, KS: 0.5% Travel an Hour or More](commute-time-leoti-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/leoti-ks>
+- [Commute Time in Lesage, WV: 0.0% Travel an Hour or More](commute-time-lesage-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/lesage-wv>
+- [Commute Time in Level Park-Oak Park, MI: 4.5% Travel an Hour or More](commute-time-level-park-oak-park-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/level-park-oak-park-mi>
+- [Commute Time in Lewes, DE: 12.0% Travel an Hour or More](commute-time-lewes-de.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewes-de>
+- [Commute Time in Lewisburg, PA: 2.4% Travel an Hour or More](commute-time-lewisburg-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewisburg-pa>
+- [Commute Time in Lewisport, KY: 8.2% Travel an Hour or More](commute-time-lewisport-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewisport-ky>
+- [Commute Time in Lewiston, CA: 3.9% Travel an Hour or More](commute-time-lewiston-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewiston-ca>
+- [Commute Time in Lewiston, MN: 7.0% Travel an Hour or More](commute-time-lewiston-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewiston-mn>
+- [Commute Time in Lewiston, UT: 3.8% Travel an Hour or More](commute-time-lewiston-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewiston-ut>
+- [Commute Time in Lewistown, IL: 27.9% Travel an Hour or More](commute-time-lewistown-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewistown-il>
+- [Commute Time in Lewistown, PA: 7.4% Travel an Hour or More](commute-time-lewistown-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewistown-pa>
+- [Commute Time in Lewisville, NC: 7.1% Travel an Hour or More](commute-time-lewisville-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/lewisville-nc>
+- [Commute Time in Lexington Hills, CA: 9.6% Travel an Hour or More](commute-time-lexington-hills-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lexington-hills-ca>
+- [Commute Time in Lexington, MO: 1.0% Travel an Hour or More](commute-time-lexington-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/lexington-mo>
+- [Commute Time in Lexington, WA: 9.3% Travel an Hour or More](commute-time-lexington-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lexington-wa>
+- [Commute Time in Libby, MT: 1.4% Travel an Hour or More](commute-time-libby-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/libby-mt>
+- [Commute Time in Liberty borough (Allegheny County), PA](commute-time-liberty-borough-allegheny-county-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/liberty-borough-allegheny-county-pa>
+- [Commute Time in Liberty Hill, TX: 17.2% Travel an Hour or More](commute-time-liberty-hill-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/liberty-hill-tx>
+- [Commute Time in Liberty Lake, WA: 4.3% Travel an Hour or More](commute-time-liberty-lake-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/liberty-lake-wa>
+- [Commute Time in Liberty, NY: 6.6% Travel an Hour or More](commute-time-liberty-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/liberty-ny>
+- [Commute Time in Libertyville, IL: 10.9% Travel an Hour or More](commute-time-libertyville-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/libertyville-il>
+- [Commute Time in Lido Beach, NY: 32.1% Travel an Hour or More](commute-time-lido-beach-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/lido-beach-ny>
+- [Commute Time in Lighthouse Point, FL: 9.2% Travel an Hour or More](commute-time-lighthouse-point-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lighthouse-point-fl>
+- [Commute Time in Lily Lake, IL: 11.1% Travel an Hour or More](commute-time-lily-lake-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lily-lake-il>
+- [Commute Time in Limestone Creek, FL: 22.6% Travel an Hour or More](commute-time-limestone-creek-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/limestone-creek-fl>
+- [Commute Time in Lincoln, AL: 11.6% Travel an Hour or More](commute-time-lincoln-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/lincoln-al>
+- [Commute Time in Lincoln City, OR: 6.6% Travel an Hour or More](commute-time-lincoln-city-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/lincoln-city-or>
+- [Commute Time in Lincoln Park, NJ: 10.8% Travel an Hour or More](commute-time-lincoln-park-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/lincoln-park-nj>
+- [Commute Time in Lincoln Park, NY: 4.3% Travel an Hour or More](commute-time-lincoln-park-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/lincoln-park-ny>
+- [Commute Time in Lincoln Park, PA: 15.5% Travel an Hour or More](commute-time-lincoln-park-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lincoln-park-pa>
+- [Commute Time in Lincoln University, PA: 1.9% Travel an Hour or More](commute-time-lincoln-university-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lincoln-university-pa>
+- [Commute Time in Lincolnwood, IL: 14.4% Travel an Hour or More](commute-time-lincolnwood-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lincolnwood-il>
+- [Commute Time in Linda, CA: 10.6% Travel an Hour or More](commute-time-linda-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/linda-ca>
+- [Commute Time in Lindale, GA: 4.1% Travel an Hour or More](commute-time-lindale-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/lindale-ga>
+- [Commute Time in Lindale, TX: 10.7% Travel an Hour or More](commute-time-lindale-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lindale-tx>
+- [Commute Time in Linden, MI: 7.3% Travel an Hour or More](commute-time-linden-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/linden-mi>
+- [Commute Time in Lindsay, CA: 16.1% Travel an Hour or More](commute-time-lindsay-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lindsay-ca>
+- [Commute Time in Lindsborg, KS: 2.6% Travel an Hour or More](commute-time-lindsborg-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/lindsborg-ks>
+- [Commute Time in Lineville, AL: 3.6% Travel an Hour or More](commute-time-lineville-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/lineville-al>
+- [Commute Time in Linntown, PA: 0.5% Travel an Hour or More](commute-time-linntown-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/linntown-pa>
+- [Commute Time in Linwood, NJ: 7.1% Travel an Hour or More](commute-time-linwood-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/linwood-nj>
+- [Commute Time in Lipscomb, AL: 0.4% Travel an Hour or More](commute-time-lipscomb-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/lipscomb-al>
+- [Commute Time in Lisle, IL: 8.9% Travel an Hour or More](commute-time-lisle-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/lisle-il>
+- [Commute Time in Litchfield Beach, SC: 8.7% Travel an Hour or More](commute-time-litchfield-beach-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/litchfield-beach-sc>
+- [Commute Time in Lithopolis, OH: 6.8% Travel an Hour or More](commute-time-lithopolis-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/lithopolis-oh>
+- [Commute Time in Lititz, PA: 4.6% Travel an Hour or More](commute-time-lititz-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lititz-pa>
+- [Commute Time in Little Chute, WI: 4.4% Travel an Hour or More](commute-time-little-chute-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/little-chute-wi>
+- [Commute Time in Little Elm, TX: 15.7% Travel an Hour or More](commute-time-little-elm-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/little-elm-tx>
+- [Commute Time in Little Falls, NY: 5.0% Travel an Hour or More](commute-time-little-falls-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/little-falls-ny>
+- [Commute Time in Little River-Academy, TX: 7.8% Travel an Hour or More](commute-time-little-river-academy-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/little-river-academy-tx>
+- [Commute Time in Little Silver, NJ: 21.7% Travel an Hour or More](commute-time-little-silver-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/little-silver-nj>
+- [Commute Time in Littlerock, CA: 40.8% Travel an Hour or More](commute-time-littlerock-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/littlerock-ca>
+- [Commute Time in Littleton Common, MA: 14.5% Travel an Hour or More](commute-time-littleton-common-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/littleton-common-ma>
+- [Commute Time in Live Oak, CA: 6.9% Travel an Hour or More](commute-time-live-oak-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/live-oak-ca>
+- [Commute Time in Livermore, CA: 16.5% Travel an Hour or More](commute-time-livermore-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/livermore-ca>
+- [Commute Time in Livermore Falls, ME: 11.9% Travel an Hour or More](commute-time-livermore-falls-me.md) — source: <https://www.aptologia.com/us/studies/commute-time/livermore-falls-me>
+- [Commute Time in Livonia, LA: 11.1% Travel an Hour or More](commute-time-livonia-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/livonia-la>
+- [Commute Time in Llano, TX: 6.4% Travel an Hour or More](commute-time-llano-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/llano-tx>
+- [Commute Time in Loch Lomond, VA: 21.0% Travel an Hour or More](commute-time-loch-lomond-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/loch-lomond-va>
+- [Commute Time in Lock Haven, PA: 6.2% Travel an Hour or More](commute-time-lock-haven-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lock-haven-pa>
+- [Commute Time in Lockney, TX: 0.8% Travel an Hour or More](commute-time-lockney-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lockney-tx>
+- [Commute Time in Lockport, LA: 10.7% Travel an Hour or More](commute-time-lockport-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/lockport-la>
+- [Commute Time in Locust Fork, AL: 11.4% Travel an Hour or More](commute-time-locust-fork-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/locust-fork-al>
+- [Commute Time in Locust, NC: 4.5% Travel an Hour or More](commute-time-locust-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/locust-nc>
+- [Commute Time in Lodi, CA: 7.9% Travel an Hour or More](commute-time-lodi-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lodi-ca>
+- [Commute Time in Lofall, WA: 7.5% Travel an Hour or More](commute-time-lofall-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lofall-wa>
+- [Commute Time in Loma, CO: 0.0% Travel an Hour or More](commute-time-loma-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/loma-co>
+- [Commute Time in Loma Linda, CA: 5.7% Travel an Hour or More](commute-time-loma-linda-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/loma-linda-ca>
+- [Commute Time in Loma Linda, MO: 3.1% Travel an Hour or More](commute-time-loma-linda-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/loma-linda-mo>
+- [Commute Time in Loma Rica, CA: 17.8% Travel an Hour or More](commute-time-loma-rica-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/loma-rica-ca>
+- [Commute Time in Lone Grove, OK: 6.7% Travel an Hour or More](commute-time-lone-grove-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/lone-grove-ok>
+- [Commute Time in Lone Jack, MO: 13.9% Travel an Hour or More](commute-time-lone-jack-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/lone-jack-mo>
+- [Commute Time in Lone Tree, IA: 8.5% Travel an Hour or More](commute-time-lone-tree-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/lone-tree-ia>
+- [Commute Time in Long Branch, VA: 4.9% Travel an Hour or More](commute-time-long-branch-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/long-branch-va>
+- [Commute Time in Longmeadow, MA: 7.3% Travel an Hour or More](commute-time-longmeadow-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/longmeadow-ma>
+- [Commute Time in Longtown, OK: 13.9% Travel an Hour or More](commute-time-longtown-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/longtown-ok>
+- [Commute Time in Lonoke, AR: 2.2% Travel an Hour or More](commute-time-lonoke-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/lonoke-ar>
+- [Commute Time in Loogootee, IN: 6.6% Travel an Hour or More](commute-time-loogootee-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/loogootee-in>
+- [Commute Time in Lookingglass, OR: 0.0% Travel an Hour or More](commute-time-lookingglass-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/lookingglass-or>
+- [Commute Time in Lookout Mountain, TN: 1.0% Travel an Hour or More](commute-time-lookout-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/lookout-mountain-tn>
+- [Commute Time in Lopezville, TX: 9.7% Travel an Hour or More](commute-time-lopezville-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lopezville-tx>
+- [Commute Time in Lordship, CT: 10.5% Travel an Hour or More](commute-time-lordship-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/lordship-ct>
+- [Commute Time in Lordstown, OH: 4.3% Travel an Hour or More](commute-time-lordstown-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/lordstown-oh>
+- [Commute Time in Lorena, TX: 0.5% Travel an Hour or More](commute-time-lorena-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lorena-tx>
+- [Commute Time in Lorton, VA: 11.0% Travel an Hour or More](commute-time-lorton-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/lorton-va>
+- [Commute Time in Los Fresnos, TX: 2.8% Travel an Hour or More](commute-time-los-fresnos-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/los-fresnos-tx>
+- [Commute Time in Lost Hills, CA: 1.7% Travel an Hour or More](commute-time-lost-hills-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lost-hills-ca>
+- [Commute Time in Loudoun Valley Estates, VA: 21.9% Travel an Hour or More](commute-time-loudoun-valley-estates-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/loudoun-valley-estates-va>
+- [Commute Time in Louisa, VA: 14.6% Travel an Hour or More](commute-time-louisa-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/louisa-va>
+- [Commute Time in Louisburg, KS: 2.4% Travel an Hour or More](commute-time-louisburg-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/louisburg-ks>
+- [Commute Time in Louisburg, NC: 9.5% Travel an Hour or More](commute-time-louisburg-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/louisburg-nc>
+- [Commute Time in Louisville, MS: 3.1% Travel an Hour or More](commute-time-louisville-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/louisville-ms>
+- [Commute Time in Loveland Park, OH: 4.5% Travel an Hour or More](commute-time-loveland-park-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/loveland-park-oh>
+- [Commute Time in Lovell, WY: 4.8% Travel an Hour or More](commute-time-lovell-wy.md) — source: <https://www.aptologia.com/us/studies/commute-time/lovell-wy>
+- [Commute Time in Lowell, MI: 11.7% Travel an Hour or More](commute-time-lowell-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/lowell-mi>
+- [Commute Time in Lower Burrell, PA: 5.3% Travel an Hour or More](commute-time-lower-burrell-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lower-burrell-pa>
+- [Commute Time in Lower Grand Lagoon, FL: 7.5% Travel an Hour or More](commute-time-lower-grand-lagoon-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/lower-grand-lagoon-fl>
+- [Commute Time in Lowesville, NC: 10.8% Travel an Hour or More](commute-time-lowesville-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/lowesville-nc>
+- [Commute Time in Loxahatchee Groves, FL: 6.2% Travel an Hour or More](commute-time-loxahatchee-groves-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/loxahatchee-groves-fl>
+- [Commute Time in Lucerne, CA: 19.3% Travel an Hour or More](commute-time-lucerne-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lucerne-ca>
+- [Commute Time in Ludington, MI: 3.9% Travel an Hour or More](commute-time-ludington-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/ludington-mi>
+- [Commute Time in Lugoff, SC: 4.8% Travel an Hour or More](commute-time-lugoff-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/lugoff-sc>
+- [Commute Time in Lusk, WY: 4.0% Travel an Hour or More](commute-time-lusk-wy.md) — source: <https://www.aptologia.com/us/studies/commute-time/lusk-wy>
+- [Commute Time in Lutcher, LA: 6.0% Travel an Hour or More](commute-time-lutcher-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/lutcher-la>
+- [Commute Time in Lyford, TX: 0.9% Travel an Hour or More](commute-time-lyford-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyford-tx>
+- [Commute Time in Lykens, PA: 20.0% Travel an Hour or More](commute-time-lykens-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lykens-pa>
+- [Commute Time in Lyman, MS: 0.0% Travel an Hour or More](commute-time-lyman-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyman-ms>
+- [Commute Time in Lyman, SC: 6.2% Travel an Hour or More](commute-time-lyman-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyman-sc>
+- [Commute Time in Lyman, WY: 8.3% Travel an Hour or More](commute-time-lyman-wy.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyman-wy>
+- [Commute Time in Lynchburg, OH: 13.5% Travel an Hour or More](commute-time-lynchburg-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/lynchburg-oh>
+- [Commute Time in Lynden, WA: 2.4% Travel an Hour or More](commute-time-lynden-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/lynden-wa>
+- [Commute Time in Lyndhurst, OH: 3.2% Travel an Hour or More](commute-time-lyndhurst-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyndhurst-oh>
+- [Commute Time in Lyndonville, VT: 8.1% Travel an Hour or More](commute-time-lyndonville-vt.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyndonville-vt>
+- [Commute Time in Lynwood, CA: 10.7% Travel an Hour or More](commute-time-lynwood-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/lynwood-ca>
+- [Commute Time in Lyons, GA: 4.6% Travel an Hour or More](commute-time-lyons-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyons-ga>
+- [Commute Time in Lyons, NJ: 16.7% Travel an Hour or More](commute-time-lyons-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/lyons-nj>
+- [Commute Time in Macclenny, FL: 9.4% Travel an Hour or More](commute-time-macclenny-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/macclenny-fl>
+- [Commute Time in MacDonnell Heights, NY: 27.7% Travel an Hour or More](commute-time-macdonnell-heights-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/macdonnell-heights-ny>
+- [Commute Time in Machias, WA: 11.4% Travel an Hour or More](commute-time-machias-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/machias-wa>
+- [Commute Time in Mackinaw, IL: 4.2% Travel an Hour or More](commute-time-mackinaw-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/mackinaw-il>
+- [Commute Time in Macon, MO: 7.2% Travel an Hour or More](commute-time-macon-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/macon-mo>
+- [Commute Time in Macungie, PA: 1.6% Travel an Hour or More](commute-time-macungie-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/macungie-pa>
+- [Commute Time in Madison Center, CT: 9.2% Travel an Hour or More](commute-time-madison-center-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/madison-center-ct>
+- [Commute Time in Madison, FL: 14.5% Travel an Hour or More](commute-time-madison-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/madison-fl>
+- [Commute Time in Madison, GA: 4.2% Travel an Hour or More](commute-time-madison-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/madison-ga>
+- [Commute Time in Madison, MN: 4.1% Travel an Hour or More](commute-time-madison-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/madison-mn>
+- [Commute Time in Madison, NC: 2.3% Travel an Hour or More](commute-time-madison-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/madison-nc>
+- [Commute Time in Madison, OH: 3.7% Travel an Hour or More](commute-time-madison-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/madison-oh>
+- [Commute Time in Madison Park, NJ: 15.0% Travel an Hour or More](commute-time-madison-park-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/madison-park-nj>
+- [Commute Time in Maggie Valley, NC: 9.5% Travel an Hour or More](commute-time-maggie-valley-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/maggie-valley-nc>
+- [Commute Time in Magnolia, MS: 5.0% Travel an Hour or More](commute-time-magnolia-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/magnolia-ms>
+- [Commute Time in Magnolia, NJ: 6.7% Travel an Hour or More](commute-time-magnolia-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/magnolia-nj>
+- [Commute Time in Mahinahina, HI: 6.4% Travel an Hour or More](commute-time-mahinahina-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/mahinahina-hi>
+- [Commute Time in Maiden, NC: 4.9% Travel an Hour or More](commute-time-maiden-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/maiden-nc>
+- [Commute Time in Maine, WI: 3.4% Travel an Hour or More](commute-time-maine-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/maine-wi>
+- [Commute Time in Malaga, NJ: 8.7% Travel an Hour or More](commute-time-malaga-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/malaga-nj>
+- [Commute Time in Malibu, CA: 13.8% Travel an Hour or More](commute-time-malibu-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/malibu-ca>
+- [Commute Time in Malta, IL: 7.6% Travel an Hour or More](commute-time-malta-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/malta-il>
+- [Commute Time in Malvern, AL: 5.9% Travel an Hour or More](commute-time-malvern-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/malvern-al>
+- [Commute Time in Manahawkin, NJ: 17.3% Travel an Hour or More](commute-time-manahawkin-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/manahawkin-nj>
+- [Commute Time in Manatee Road, FL: 17.0% Travel an Hour or More](commute-time-manatee-road-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/manatee-road-fl>
+- [Commute Time in Manawa, WI: 1.1% Travel an Hour or More](commute-time-manawa-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/manawa-wi>
+- [Commute Time in Manchester Center, VT: 2.4% Travel an Hour or More](commute-time-manchester-center-vt.md) — source: <https://www.aptologia.com/us/studies/commute-time/manchester-center-vt>
+- [Commute Time in Manchester, GA: 15.1% Travel an Hour or More](commute-time-manchester-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/manchester-ga>
+- [Commute Time in Mango, FL: 16.7% Travel an Hour or More](commute-time-mango-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/mango-fl>
+- [Commute Time in Mangonia Park, FL: 7.2% Travel an Hour or More](commute-time-mangonia-park-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/mangonia-park-fl>
+- [Commute Time in Mangum, OK: 1.1% Travel an Hour or More](commute-time-mangum-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/mangum-ok>
+- [Commute Time in Manhasset Hills, NY: 21.6% Travel an Hour or More](commute-time-manhasset-hills-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/manhasset-hills-ny>
+- [Commute Time in Manhasset, NY: 25.0% Travel an Hour or More](commute-time-manhasset-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/manhasset-ny>
+- [Commute Time in Manhattan Beach, CA: 11.9% Travel an Hour or More](commute-time-manhattan-beach-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/manhattan-beach-ca>
+- [Commute Time in Manhattan, IL: 18.2% Travel an Hour or More](commute-time-manhattan-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/manhattan-il>
+- [Commute Time in Manila, AR: 4.1% Travel an Hour or More](commute-time-manila-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/manila-ar>
+- [Commute Time in Manito, IL: 4.0% Travel an Hour or More](commute-time-manito-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/manito-il>
+- [Commute Time in Manly, IA: 3.3% Travel an Hour or More](commute-time-manly-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/manly-ia>
+- [Commute Time in Mannford, OK: 3.6% Travel an Hour or More](commute-time-mannford-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/mannford-ok>
+- [Commute Time in Mannington, WV: 9.9% Travel an Hour or More](commute-time-mannington-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/mannington-wv>
+- [Commute Time in Manor, PA: 17.9% Travel an Hour or More](commute-time-manor-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/manor-pa>
+- [Commute Time in Mantachie, MS: 4.0% Travel an Hour or More](commute-time-mantachie-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/mantachie-ms>
+- [Commute Time in Manteno, IL: 18.7% Travel an Hour or More](commute-time-manteno-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/manteno-il>
+- [Commute Time in Mantua, VA: 5.3% Travel an Hour or More](commute-time-mantua-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/mantua-va>
+- [Commute Time in Manvel, TX: 9.2% Travel an Hour or More](commute-time-manvel-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/manvel-tx>
+- [Commute Time in Manville, NJ: 10.2% Travel an Hour or More](commute-time-manville-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/manville-nj>
+- [Commute Time in Many, LA: 7.2% Travel an Hour or More](commute-time-many-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/many-la>
+- [Commute Time in Maple Glen, PA: 11.3% Travel an Hour or More](commute-time-maple-glen-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/maple-glen-pa>
+- [Commute Time in Maple Heights-Lake Desire, WA: 3.8% Travel an Hour or More](commute-time-maple-heights-lake-desire-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/maple-heights-lake-desire-wa>
+- [Commute Time in Maple Heights, OH: 4.3% Travel an Hour or More](commute-time-maple-heights-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/maple-heights-oh>
+- [Commute Time in Maplewood, WA: 9.3% Travel an Hour or More](commute-time-maplewood-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/maplewood-wa>
+- [Commute Time in Marble Hill, MO: 11.3% Travel an Hour or More](commute-time-marble-hill-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/marble-hill-mo>
+- [Commute Time in Marcellus, MI: 9.8% Travel an Hour or More](commute-time-marcellus-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/marcellus-mi>
+- [Commute Time in Marengo, IA: 4.1% Travel an Hour or More](commute-time-marengo-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/marengo-ia>
+- [Commute Time in Marengo, IL: 12.6% Travel an Hour or More](commute-time-marengo-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/marengo-il>
+- [Commute Time in Marietta-Alderwood, WA: 2.4% Travel an Hour or More](commute-time-marietta-alderwood-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/marietta-alderwood-wa>
+- [Commute Time in Marietta, OH: 3.2% Travel an Hour or More](commute-time-marietta-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/marietta-oh>
+- [Commute Time in Marietta, PA: 6.0% Travel an Hour or More](commute-time-marietta-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/marietta-pa>
+- [Commute Time in Marin City, CA: 5.2% Travel an Hour or More](commute-time-marin-city-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/marin-city-ca>
+- [Commute Time in Marina del Rey, CA: 14.3% Travel an Hour or More](commute-time-marina-del-rey-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/marina-del-rey-ca>
+- [Commute Time in Marinette, WI: 4.0% Travel an Hour or More](commute-time-marinette-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/marinette-wi>
+- [Commute Time in Marion, KS: 7.6% Travel an Hour or More](commute-time-marion-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/marion-ks>
+- [Commute Time in Marion, MS: 7.2% Travel an Hour or More](commute-time-marion-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/marion-ms>
+- [Commute Time in Marion, NC: 5.2% Travel an Hour or More](commute-time-marion-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/marion-nc>
+- [Commute Time in Marion, NY: 0.0% Travel an Hour or More](commute-time-marion-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/marion-ny>
+- [Commute Time in Marion, VA: 5.8% Travel an Hour or More](commute-time-marion-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/marion-va>
+- [Commute Time in Marionville, MO: 4.5% Travel an Hour or More](commute-time-marionville-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/marionville-mo>
+- [Commute Time in Marked Tree, AR: 14.9% Travel an Hour or More](commute-time-marked-tree-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/marked-tree-ar>
+- [Commute Time in Marlow, OK: 6.8% Travel an Hour or More](commute-time-marlow-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/marlow-ok>
+- [Commute Time in Marmaduke, AR: 3.6% Travel an Hour or More](commute-time-marmaduke-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/marmaduke-ar>
+- [Commute Time in Marriott-Slaterville, UT: 2.4% Travel an Hour or More](commute-time-marriott-slaterville-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/marriott-slaterville-ut>
+- [Commute Time in Mars Hill, NC: 5.1% Travel an Hour or More](commute-time-mars-hill-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/mars-hill-nc>
+- [Commute Time in Marshall, MN: 2.2% Travel an Hour or More](commute-time-marshall-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/marshall-mn>
+- [Commute Time in Marshfield, MO: 2.2% Travel an Hour or More](commute-time-marshfield-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/marshfield-mo>
+- [Commute Time in Mart, TX: 10.9% Travel an Hour or More](commute-time-mart-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/mart-tx>
+- [Commute Time in Martin Lake, MN: 4.7% Travel an Hour or More](commute-time-martin-lake-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/martin-lake-mn>
+- [Commute Time in Martins Ferry, OH: 2.3% Travel an Hour or More](commute-time-martins-ferry-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/martins-ferry-oh>
+- [Commute Time in Marvin, NC: 6.0% Travel an Hour or More](commute-time-marvin-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/marvin-nc>
+- [Commute Time in Maryland City, MD: 8.1% Travel an Hour or More](commute-time-maryland-city-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/maryland-city-md>
+- [Commute Time in Maryville, IL: 5.5% Travel an Hour or More](commute-time-maryville-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/maryville-il>
+- [Commute Time in Mascotte, FL: 11.7% Travel an Hour or More](commute-time-mascotte-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/mascotte-fl>
+- [Commute Time in Mason, MI: 3.7% Travel an Hour or More](commute-time-mason-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/mason-mi>
+- [Commute Time in Masontown, PA: 5.9% Travel an Hour or More](commute-time-masontown-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/masontown-pa>
+- [Commute Time in Massanutten, VA: 7.0% Travel an Hour or More](commute-time-massanutten-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/massanutten-va>
+- [Commute Time in Massapequa Park, NY: 21.7% Travel an Hour or More](commute-time-massapequa-park-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/massapequa-park-ny>
+- [Commute Time in Mathis, TX: 3.0% Travel an Hour or More](commute-time-mathis-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/mathis-tx>
+- [Commute Time in Mattawa, WA: 3.1% Travel an Hour or More](commute-time-mattawa-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mattawa-wa>
+- [Commute Time in Maumee, OH: 3.2% Travel an Hour or More](commute-time-maumee-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/maumee-oh>
+- [Commute Time in Maunawili, HI: 1.0% Travel an Hour or More](commute-time-maunawili-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/maunawili-hi>
+- [Commute Time in Maurertown, VA: 4.8% Travel an Hour or More](commute-time-maurertown-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/maurertown-va>
+- [Commute Time in Maurice, LA: 9.8% Travel an Hour or More](commute-time-maurice-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/maurice-la>
+- [Commute Time in Mauriceville, TX: 8.8% Travel an Hour or More](commute-time-mauriceville-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/mauriceville-tx>
+- [Commute Time in Maybrook, NY: 13.8% Travel an Hour or More](commute-time-maybrook-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/maybrook-ny>
+- [Commute Time in Mayfield, PA: 3.9% Travel an Hour or More](commute-time-mayfield-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mayfield-pa>
+- [Commute Time in Maynard, MA: 8.7% Travel an Hour or More](commute-time-maynard-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/maynard-ma>
+- [Commute Time in Mays Landing, NJ: 15.3% Travel an Hour or More](commute-time-mays-landing-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mays-landing-nj>
+- [Commute Time in Maywood, NJ: 18.3% Travel an Hour or More](commute-time-maywood-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/maywood-nj>
+- [Commute Time in McAdoo, PA: 10.5% Travel an Hour or More](commute-time-mcadoo-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mcadoo-pa>
+- [Commute Time in McArthur, OH: 10.0% Travel an Hour or More](commute-time-mcarthur-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/mcarthur-oh>
+- [Commute Time in McConnell AFB, KS: 0.0% Travel an Hour or More](commute-time-mcconnell-afb-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/mcconnell-afb-ks>
+- [Commute Time in McCool Junction, NE: 1.9% Travel an Hour or More](commute-time-mccool-junction-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/mccool-junction-ne>
+- [Commute Time in McCord, OK: 2.7% Travel an Hour or More](commute-time-mccord-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/mccord-ok>
+- [Commute Time in McCordsville, IN: 8.6% Travel an Hour or More](commute-time-mccordsville-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/mccordsville-in>
+- [Commute Time in McCormick, SC: 5.1% Travel an Hour or More](commute-time-mccormick-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/mccormick-sc>
+- [Commute Time in McCrory, AR: 3.4% Travel an Hour or More](commute-time-mccrory-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/mccrory-ar>
+- [Commute Time in McGregor, FL: 9.8% Travel an Hour or More](commute-time-mcgregor-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/mcgregor-fl>
+- [Commute Time in McGuire AFB, NJ: 2.8% Travel an Hour or More](commute-time-mcguire-afb-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mcguire-afb-nj>
+- [Commute Time in McKee City, NJ: 4.3% Travel an Hour or More](commute-time-mckee-city-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mckee-city-nj>
+- [Commute Time in McKees Rocks, PA: 5.1% Travel an Hour or More](commute-time-mckees-rocks-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mckees-rocks-pa>
+- [Commute Time in McLean County, KY: 11.4% Travel an Hour or More](commute-time-mclean-county-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/mclean-county-ky>
+- [Commute Time in McLoud, OK: 3.1% Travel an Hour or More](commute-time-mcloud-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/mcloud-ok>
+- [Commute Time in McRae-Helena, GA: 5.1% Travel an Hour or More](commute-time-mcrae-helena-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/mcrae-helena-ga>
+- [Commute Time in Mead, WA: 3.2% Travel an Hour or More](commute-time-mead-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mead-wa>
+- [Commute Time in Meadow Glade, WA: 2.3% Travel an Hour or More](commute-time-meadow-glade-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/meadow-glade-wa>
+- [Commute Time in Meadow Vista, CA: 8.2% Travel an Hour or More](commute-time-meadow-vista-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/meadow-vista-ca>
+- [Commute Time in Meadville, PA: 5.2% Travel an Hour or More](commute-time-meadville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/meadville-pa>
+- [Commute Time in Mechanicsburg, OH: 4.0% Travel an Hour or More](commute-time-mechanicsburg-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/mechanicsburg-oh>
+- [Commute Time in Medfield, MA: 19.1% Travel an Hour or More](commute-time-medfield-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/medfield-ma>
+- [Commute Time in Medford, MN: 5.7% Travel an Hour or More](commute-time-medford-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/medford-mn>
+- [Commute Time in Medford, NY: 17.0% Travel an Hour or More](commute-time-medford-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/medford-ny>
+- [Commute Time in Mediapolis, IA: 7.8% Travel an Hour or More](commute-time-mediapolis-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/mediapolis-ia>
+- [Commute Time in Medina, MN: 4.1% Travel an Hour or More](commute-time-medina-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/medina-mn>
+- [Commute Time in Medina, TX: 10.4% Travel an Hour or More](commute-time-medina-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/medina-tx>
+- [Commute Time in Medina, WA: 2.2% Travel an Hour or More](commute-time-medina-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/medina-wa>
+- [Commute Time in Meggett, SC: 10.8% Travel an Hour or More](commute-time-meggett-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/meggett-sc>
+- [Commute Time in Melville, NY: 18.0% Travel an Hour or More](commute-time-melville-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/melville-ny>
+- [Commute Time in Melwood, MD: 13.9% Travel an Hour or More](commute-time-melwood-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/melwood-md>
+- [Commute Time in Menands, NY: 2.4% Travel an Hour or More](commute-time-menands-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/menands-ny>
+- [Commute Time in Mendham, NJ: 15.9% Travel an Hour or More](commute-time-mendham-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mendham-nj>
+- [Commute Time in Mendota Heights, MN: 1.6% Travel an Hour or More](commute-time-mendota-heights-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/mendota-heights-mn>
+- [Commute Time in Mendota, IL: 4.2% Travel an Hour or More](commute-time-mendota-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/mendota-il>
+- [Commute Time in Menominee, MI: 4.8% Travel an Hour or More](commute-time-menominee-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/menominee-mi>
+- [Commute Time in Mercedes, TX: 4.8% Travel an Hour or More](commute-time-mercedes-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/mercedes-tx>
+- [Commute Time in Merchantville, NJ: 4.0% Travel an Hour or More](commute-time-merchantville-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/merchantville-nj>
+- [Commute Time in Meridian Hills, IN: 1.2% Travel an Hour or More](commute-time-meridian-hills-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/meridian-hills-in>
+- [Commute Time in Meridian Station, MS: 0.0% Travel an Hour or More](commute-time-meridian-station-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/meridian-station-ms>
+- [Commute Time in Meridian, TX: 10.9% Travel an Hour or More](commute-time-meridian-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/meridian-tx>
+- [Commute Time in Meridianville, AL: 4.8% Travel an Hour or More](commute-time-meridianville-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/meridianville-al>
+- [Commute Time in Merlin, OR: 7.1% Travel an Hour or More](commute-time-merlin-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/merlin-or>
+- [Commute Time in Merrick, NY: 23.9% Travel an Hour or More](commute-time-merrick-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/merrick-ny>
+- [Commute Time in Merrifield, VA: 8.3% Travel an Hour or More](commute-time-merrifield-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/merrifield-va>
+- [Commute Time in Metropolis, IL: 1.3% Travel an Hour or More](commute-time-metropolis-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/metropolis-il>
+- [Commute Time in Mexico, ME: 13.0% Travel an Hour or More](commute-time-mexico-me.md) — source: <https://www.aptologia.com/us/studies/commute-time/mexico-me>
+- [Commute Time in Miami Lakes, FL: 15.0% Travel an Hour or More](commute-time-miami-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/miami-lakes-fl>
+- [Commute Time in Miami Springs, FL: 9.3% Travel an Hour or More](commute-time-miami-springs-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/miami-springs-fl>
+- [Commute Time in Miamisburg, OH: 8.2% Travel an Hour or More](commute-time-miamisburg-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/miamisburg-oh>
+- [Commute Time in Micco, FL: 5.7% Travel an Hour or More](commute-time-micco-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/micco-fl>
+- [Commute Time in Mickleton, NJ: 5.4% Travel an Hour or More](commute-time-mickleton-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mickleton-nj>
+- [Commute Time in Middleborough Center, MA: 10.6% Travel an Hour or More](commute-time-middleborough-center-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/middleborough-center-ma>
+- [Commute Time in Middleburg Heights, OH: 2.4% Travel an Hour or More](commute-time-middleburg-heights-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/middleburg-heights-oh>
+- [Commute Time in Middlebush, NJ: 18.8% Travel an Hour or More](commute-time-middlebush-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/middlebush-nj>
+- [Commute Time in Middleport, NY: 7.6% Travel an Hour or More](commute-time-middleport-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/middleport-ny>
+- [Commute Time in Middleport, OH: 13.4% Travel an Hour or More](commute-time-middleport-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/middleport-oh>
+- [Commute Time in Middletown, CA: 20.4% Travel an Hour or More](commute-time-middletown-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/middletown-ca>
+- [Commute Time in Middletown, MD: 24.7% Travel an Hour or More](commute-time-middletown-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/middletown-md>
+- [Commute Time in Middletown, PA: 7.8% Travel an Hour or More](commute-time-middletown-pa-4249144.md) — source: <https://www.aptologia.com/us/studies/commute-time/middletown-pa-4249144>
+- [Commute Time in Midland Park, NJ: 12.2% Travel an Hour or More](commute-time-midland-park-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/midland-park-nj>
+- [Commute Time in Midlothian, TX: 11.9% Travel an Hour or More](commute-time-midlothian-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/midlothian-tx>
+- [Commute Time in Midway, GA: 11.7% Travel an Hour or More](commute-time-midway-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/midway-ga>
+- [Commute Time in Milan, IL: 6.5% Travel an Hour or More](commute-time-milan-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/milan-il>
+- [Commute Time in Milford, IN: 5.3% Travel an Hour or More](commute-time-milford-in-1849320.md) — source: <https://www.aptologia.com/us/studies/commute-time/milford-in-1849320>
+- [Commute Time in Milford Square, PA: 13.2% Travel an Hour or More](commute-time-milford-square-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/milford-square-pa>
+- [Commute Time in Milford, UT: 3.8% Travel an Hour or More](commute-time-milford-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/milford-ut>
+- [Commute Time in Mill Hall, PA: 8.1% Travel an Hour or More](commute-time-mill-hall-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mill-hall-pa>
+- [Commute Time in Millbrook, NY: 5.5% Travel an Hour or More](commute-time-millbrook-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/millbrook-ny>
+- [Commute Time in Miller Place, NY: 14.1% Travel an Hour or More](commute-time-miller-place-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/miller-place-ny>
+- [Commute Time in Miller, SD: 1.5% Travel an Hour or More](commute-time-miller-sd.md) — source: <https://www.aptologia.com/us/studies/commute-time/miller-sd>
+- [Commute Time in Millersville, PA: 2.8% Travel an Hour or More](commute-time-millersville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/millersville-pa>
+- [Commute Time in Mills River, NC: 2.5% Travel an Hour or More](commute-time-mills-river-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/mills-river-nc>
+- [Commute Time in Millstadt, IL: 1.4% Travel an Hour or More](commute-time-millstadt-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/millstadt-il>
+- [Commute Time in Millvale, PA: 3.5% Travel an Hour or More](commute-time-millvale-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/millvale-pa>
+- [Commute Time in Millville, DE: 3.7% Travel an Hour or More](commute-time-millville-de.md) — source: <https://www.aptologia.com/us/studies/commute-time/millville-de>
+- [Commute Time in Milton CDP (Ulster County), NY: 8.2% Travel an Hour or More](commute-time-milton-cdp-ulster-county-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/milton-cdp-ulster-county-ny>
+- [Commute Time in Milton, PA: 5.2% Travel an Hour or More](commute-time-milton-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/milton-pa>
+- [Commute Time in Milton, WA: 15.7% Travel an Hour or More](commute-time-milton-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/milton-wa>
+- [Commute Time in Milton, WI: 8.0% Travel an Hour or More](commute-time-milton-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/milton-wi>
+- [Commute Time in Minco, OK: 6.0% Travel an Hour or More](commute-time-minco-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/minco-ok>
+- [Commute Time in Mineola, NY: 19.9% Travel an Hour or More](commute-time-mineola-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/mineola-ny>
+- [Commute Time in Mineola, TX: 15.4% Travel an Hour or More](commute-time-mineola-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/mineola-tx>
+- [Commute Time in Mineral Ridge, OH: 1.8% Travel an Hour or More](commute-time-mineral-ridge-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/mineral-ridge-oh>
+- [Commute Time in Mineral Springs, AR: 4.0% Travel an Hour or More](commute-time-mineral-springs-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/mineral-springs-ar>
+- [Commute Time in Mineral Springs, NC: 12.4% Travel an Hour or More](commute-time-mineral-springs-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/mineral-springs-nc>
+- [Commute Time in Mineralwells, WV: 0.0% Travel an Hour or More](commute-time-mineralwells-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/mineralwells-wv>
+- [Commute Time in Minneapolis, KS: 5.3% Travel an Hour or More](commute-time-minneapolis-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/minneapolis-ks>
+- [Commute Time in Minnehaha, WA: 1.6% Travel an Hour or More](commute-time-minnehaha-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/minnehaha-wa>
+- [Commute Time in Minneola, FL: 6.3% Travel an Hour or More](commute-time-minneola-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/minneola-fl>
+- [Commute Time in Minneota, MN: 1.7% Travel an Hour or More](commute-time-minneota-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/minneota-mn>
+- [Commute Time in Minnetrista, MN: 2.0% Travel an Hour or More](commute-time-minnetrista-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/minnetrista-mn>
+- [Commute Time in Minorca, LA: 0.0% Travel an Hour or More](commute-time-minorca-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/minorca-la>
+- [Commute Time in Mira Monte, CA: 8.4% Travel an Hour or More](commute-time-mira-monte-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/mira-monte-ca>
+- [Commute Time in Mission Canyon, CA: 2.7% Travel an Hour or More](commute-time-mission-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/mission-canyon-ca>
+- [Commute Time in Mission Hills, CA: 12.3% Travel an Hour or More](commute-time-mission-hills-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/mission-hills-ca>
+- [Commute Time in Mission Viejo, CA: 7.5% Travel an Hour or More](commute-time-mission-viejo-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/mission-viejo-ca>
+- [Commute Time in Mokuleia, HI: 13.2% Travel an Hour or More](commute-time-mokuleia-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/mokuleia-hi>
+- [Commute Time in Molino, FL: 12.0% Travel an Hour or More](commute-time-molino-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/molino-fl>
+- [Commute Time in Monarch Mill, SC: 7.9% Travel an Hour or More](commute-time-monarch-mill-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/monarch-mill-sc>
+- [Commute Time in Moncure, NC: 3.8% Travel an Hour or More](commute-time-moncure-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/moncure-nc>
+- [Commute Time in Mondovi, WI: 4.7% Travel an Hour or More](commute-time-mondovi-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/mondovi-wi>
+- [Commute Time in Monette, AR: 1.5% Travel an Hour or More](commute-time-monette-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/monette-ar>
+- [Commute Time in Monmouth Beach, NJ: 25.5% Travel an Hour or More](commute-time-monmouth-beach-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/monmouth-beach-nj>
+- [Commute Time in Monmouth, IL: 5.6% Travel an Hour or More](commute-time-monmouth-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/monmouth-il>
+- [Commute Time in Mono Vista, CA: 17.1% Travel an Hour or More](commute-time-mono-vista-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/mono-vista-ca>
+- [Commute Time in Monon, IN: 4.1% Travel an Hour or More](commute-time-monon-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/monon-in>
+- [Commute Time in Monongahela, PA: 10.3% Travel an Hour or More](commute-time-monongahela-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/monongahela-pa>
+- [Commute Time in Monroe, GA: 15.0% Travel an Hour or More](commute-time-monroe-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/monroe-ga>
+- [Commute Time in Monroe, NY: 19.8% Travel an Hour or More](commute-time-monroe-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/monroe-ny>
+- [Commute Time in Monroe, OH: 1.8% Travel an Hour or More](commute-time-monroe-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/monroe-oh>
+- [Commute Time in Monroeville, AL: 12.8% Travel an Hour or More](commute-time-monroeville-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/monroeville-al>
+- [Commute Time in Monrovia, CA: 13.3% Travel an Hour or More](commute-time-monrovia-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/monrovia-ca>
+- [Commute Time in Montalvin Manor, CA: 18.4% Travel an Hour or More](commute-time-montalvin-manor-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/montalvin-manor-ca>
+- [Commute Time in Montara, CA: 10.2% Travel an Hour or More](commute-time-montara-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/montara-ca>
+- [Commute Time in Monterey, TN: 4.8% Travel an Hour or More](commute-time-monterey-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/monterey-tn>
+- [Commute Time in Montevideo, MN: 5.8% Travel an Hour or More](commute-time-montevideo-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/montevideo-mn>
+- [Commute Time in Montezuma, IA: 1.7% Travel an Hour or More](commute-time-montezuma-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/montezuma-ia>
+- [Commute Time in Montgomery, GA: 2.3% Travel an Hour or More](commute-time-montgomery-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/montgomery-ga>
+- [Commute Time in Montgomery, IL: 12.9% Travel an Hour or More](commute-time-montgomery-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/montgomery-il>
+- [Commute Time in Montgomery, NY: 17.9% Travel an Hour or More](commute-time-montgomery-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/montgomery-ny>
+- [Commute Time in Montgomery, TX: 18.5% Travel an Hour or More](commute-time-montgomery-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/montgomery-tx>
+- [Commute Time in Monticello, IA: 1.5% Travel an Hour or More](commute-time-monticello-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/monticello-ia>
+- [Commute Time in Monticello, LA: 11.7% Travel an Hour or More](commute-time-monticello-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/monticello-la>
+- [Commute Time in Monticello, NY: 6.3% Travel an Hour or More](commute-time-monticello-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/monticello-ny>
+- [Commute Time in Montour Falls, NY: 1.3% Travel an Hour or More](commute-time-montour-falls-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/montour-falls-ny>
+- [Commute Time in Montpelier, IN: 11.9% Travel an Hour or More](commute-time-montpelier-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/montpelier-in>
+- [Commute Time in Montrose, MI: 11.4% Travel an Hour or More](commute-time-montrose-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/montrose-mi>
+- [Commute Time in Montrose, MN: 10.9% Travel an Hour or More](commute-time-montrose-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/montrose-mn>
+- [Commute Time in Montura, FL: 8.4% Travel an Hour or More](commute-time-montura-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/montura-fl>
+- [Commute Time in Montvale, NJ: 13.0% Travel an Hour or More](commute-time-montvale-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/montvale-nj>
+- [Commute Time in Monument Hills, CA: 4.6% Travel an Hour or More](commute-time-monument-hills-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/monument-hills-ca>
+- [Commute Time in Moody AFB, GA: 0.0% Travel an Hour or More](commute-time-moody-afb-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/moody-afb-ga>
+- [Commute Time in Moody, TX: 2.9% Travel an Hour or More](commute-time-moody-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/moody-tx>
+- [Commute Time in Moon Lake, FL: 9.9% Travel an Hour or More](commute-time-moon-lake-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/moon-lake-fl>
+- [Commute Time in Moonachie, NJ: 12.2% Travel an Hour or More](commute-time-moonachie-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/moonachie-nj>
+- [Commute Time in Moore Haven, FL: 11.1% Travel an Hour or More](commute-time-moore-haven-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/moore-haven-fl>
+- [Commute Time in Moorefield, WV: 2.7% Travel an Hour or More](commute-time-moorefield-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/moorefield-wv>
+- [Commute Time in Mooresville, IN: 6.0% Travel an Hour or More](commute-time-mooresville-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/mooresville-in>
+- [Commute Time in Mooreville, MS: 0.0% Travel an Hour or More](commute-time-mooreville-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/mooreville-ms>
+- [Commute Time in Moose Wilson Road, WY: 1.5% Travel an Hour or More](commute-time-moose-wilson-road-wy.md) — source: <https://www.aptologia.com/us/studies/commute-time/moose-wilson-road-wy>
+- [Commute Time in Moosup, CT: 6.8% Travel an Hour or More](commute-time-moosup-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/moosup-ct>
+- [Commute Time in Moravia, NY: 4.3% Travel an Hour or More](commute-time-moravia-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/moravia-ny>
+- [Commute Time in Morgan Hill, CA: 16.1% Travel an Hour or More](commute-time-morgan-hill-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/morgan-hill-ca>
+- [Commute Time in Morganville, NJ: 21.3% Travel an Hour or More](commute-time-morganville-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/morganville-nj>
+- [Commute Time in Moriches, NY: 4.3% Travel an Hour or More](commute-time-moriches-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/moriches-ny>
+- [Commute Time in Morongo Valley, CA: 21.9% Travel an Hour or More](commute-time-morongo-valley-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/morongo-valley-ca>
+- [Commute Time in Morris, MN: 2.3% Travel an Hour or More](commute-time-morris-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/morris-mn>
+- [Commute Time in Morrisville, PA: 9.5% Travel an Hour or More](commute-time-morrisville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/morrisville-pa>
+- [Commute Time in Morrow, GA: 4.6% Travel an Hour or More](commute-time-morrow-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/morrow-ga>
+- [Commute Time in Morton, MS: 7.4% Travel an Hour or More](commute-time-morton-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/morton-ms>
+- [Commute Time in Morton, TX: 7.9% Travel an Hour or More](commute-time-morton-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/morton-tx>
+- [Commute Time in Moundridge, KS: 5.5% Travel an Hour or More](commute-time-moundridge-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/moundridge-ks>
+- [Commute Time in Mounds View, MN: 4.0% Travel an Hour or More](commute-time-mounds-view-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/mounds-view-mn>
+- [Commute Time in Mount Airy, MD: 14.6% Travel an Hour or More](commute-time-mount-airy-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-airy-md>
+- [Commute Time in Mount Arlington, NJ: 16.7% Travel an Hour or More](commute-time-mount-arlington-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-arlington-nj>
+- [Commute Time in Mount Ayr, IA: 8.6% Travel an Hour or More](commute-time-mount-ayr-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-ayr-ia>
+- [Commute Time in Mount Carmel, TN: 3.9% Travel an Hour or More](commute-time-mount-carmel-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-carmel-tn>
+- [Commute Time in Mount Dora, FL: 16.2% Travel an Hour or More](commute-time-mount-dora-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-dora-fl>
+- [Commute Time in Mount Gilead, NC: 12.2% Travel an Hour or More](commute-time-mount-gilead-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-gilead-nc>
+- [Commute Time in Mount Gilead, OH: 9.6% Travel an Hour or More](commute-time-mount-gilead-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-gilead-oh>
+- [Commute Time in Mount Hope, NJ: 11.7% Travel an Hour or More](commute-time-mount-hope-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-hope-nj>
+- [Commute Time in Mount Horeb, WI: 7.1% Travel an Hour or More](commute-time-mount-horeb-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-horeb-wi>
+- [Commute Time in Mount Jackson, VA: 4.7% Travel an Hour or More](commute-time-mount-jackson-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-jackson-va>
+- [Commute Time in Mount Kisco, NY: 16.7% Travel an Hour or More](commute-time-mount-kisco-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-kisco-ny>
+- [Commute Time in Mount Morris, MI: 9.3% Travel an Hour or More](commute-time-mount-morris-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-morris-mi>
+- [Commute Time in Mount Oliver, PA: 6.4% Travel an Hour or More](commute-time-mount-oliver-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-oliver-pa>
+- [Commute Time in Mount Pleasant, PA: 11.3% Travel an Hour or More](commute-time-mount-pleasant-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-pleasant-pa>
+- [Commute Time in Mount Pulaski, IL: 5.3% Travel an Hour or More](commute-time-mount-pulaski-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-pulaski-il>
+- [Commute Time in Mount Repose, OH: 2.0% Travel an Hour or More](commute-time-mount-repose-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-repose-oh>
+- [Commute Time in Mount Shasta, CA: 16.7% Travel an Hour or More](commute-time-mount-shasta-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-shasta-ca>
+- [Commute Time in Mount Sterling, IL: 1.5% Travel an Hour or More](commute-time-mount-sterling-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-sterling-il>
+- [Commute Time in Mount Sterling, KY: 5.8% Travel an Hour or More](commute-time-mount-sterling-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-sterling-ky>
+- [Commute Time in Mount Union, PA: 9.9% Travel an Hour or More](commute-time-mount-union-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-union-pa>
+- [Commute Time in Mount Vernon, IA: 2.4% Travel an Hour or More](commute-time-mount-vernon-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-vernon-ia>
+- [Commute Time in Mount Vernon, MO: 12.1% Travel an Hour or More](commute-time-mount-vernon-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-vernon-mo>
+- [Commute Time in Mount Zion, IL: 5.0% Travel an Hour or More](commute-time-mount-zion-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/mount-zion-il>
+- [Commute Time in Mountain Home, NC: 4.1% Travel an Hour or More](commute-time-mountain-home-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountain-home-nc>
+- [Commute Time in Mountain Lake Park, MD: 5.3% Travel an Hour or More](commute-time-mountain-lake-park-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountain-lake-park-md>
+- [Commute Time in Mountain Lakes, NJ: 23.6% Travel an Hour or More](commute-time-mountain-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountain-lakes-nj>
+- [Commute Time in Mountain Lodge Park, NY: 63.0% Travel an Hour or More](commute-time-mountain-lodge-park-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountain-lodge-park-ny>
+- [Commute Time in Mountain View Acres, CA: 16.7% Travel an Hour or More](commute-time-mountain-view-acres-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountain-view-acres-ca>
+- [Commute Time in Mountain View, MO: 5.0% Travel an Hour or More](commute-time-mountain-view-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountain-view-mo>
+- [Commute Time in Mountain View Ranches, AZ: 1.4% Travel an Hour or More](commute-time-mountain-view-ranches-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountain-view-ranches-az>
+- [Commute Time in Mountainside, NJ: 24.5% Travel an Hour or More](commute-time-mountainside-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountainside-nj>
+- [Commute Time in Mountville, PA: 6.3% Travel an Hour or More](commute-time-mountville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/mountville-pa>
+- [Commute Time in Moxee, WA: 2.1% Travel an Hour or More](commute-time-moxee-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/moxee-wa>
+- [Commute Time in Mukwonago, WI: 1.7% Travel an Hour or More](commute-time-mukwonago-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/mukwonago-wi>
+- [Commute Time in Mulino, OR: 11.9% Travel an Hour or More](commute-time-mulino-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/mulino-or>
+- [Commute Time in Mullica Hill, NJ: 7.3% Travel an Hour or More](commute-time-mullica-hill-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mullica-hill-nj>
+- [Commute Time in Munday, TX: 7.2% Travel an Hour or More](commute-time-munday-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/munday-tx>
+- [Commute Time in Munroe Falls, OH: 1.9% Travel an Hour or More](commute-time-munroe-falls-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/munroe-falls-oh>
+- [Commute Time in Munsons Corners, NY: 10.2% Travel an Hour or More](commute-time-munsons-corners-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/munsons-corners-ny>
+- [Commute Time in Murfreesboro, AR: 8.3% Travel an Hour or More](commute-time-murfreesboro-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/murfreesboro-ar>
+- [Commute Time in Murphy, NC: 1.5% Travel an Hour or More](commute-time-murphy-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/murphy-nc>
+- [Commute Time in Murrells Inlet, SC: 3.6% Travel an Hour or More](commute-time-murrells-inlet-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/murrells-inlet-sc>
+- [Commute Time in Muscoy, CA: 15.0% Travel an Hour or More](commute-time-muscoy-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/muscoy-ca>
+- [Commute Time in Muse, PA: 8.4% Travel an Hour or More](commute-time-muse-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/muse-pa>
+- [Commute Time in Muskegon Heights, MI: 3.7% Travel an Hour or More](commute-time-muskegon-heights-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/muskegon-heights-mi>
+- [Commute Time in Myerstown, PA: 10.1% Travel an Hour or More](commute-time-myerstown-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/myerstown-pa>
+- [Commute Time in Myrtle Grove, FL: 4.6% Travel an Hour or More](commute-time-myrtle-grove-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/myrtle-grove-fl>
+- [Commute Time in Mystic Island, NJ: 16.7% Travel an Hour or More](commute-time-mystic-island-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/mystic-island-nj>
+- [Commute Time in Nacogdoches, TX: 4.5% Travel an Hour or More](commute-time-nacogdoches-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/nacogdoches-tx>
+- [Commute Time in Nahant, MA: 15.9% Travel an Hour or More](commute-time-nahant-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/nahant-ma>
+- [Commute Time in Nambe, NM: 6.3% Travel an Hour or More](commute-time-nambe-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/nambe-nm>
+- [Commute Time in Nanuet, NY: 17.4% Travel an Hour or More](commute-time-nanuet-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/nanuet-ny>
+- [Commute Time in Napa, CA: 8.2% Travel an Hour or More](commute-time-napa-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/napa-ca>
+- [Commute Time in Naples Park, FL: 6.5% Travel an Hour or More](commute-time-naples-park-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/naples-park-fl>
+- [Commute Time in Napoleon, OH: 5.3% Travel an Hour or More](commute-time-napoleon-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/napoleon-oh>
+- [Commute Time in Nappanee, IN: 4.0% Travel an Hour or More](commute-time-nappanee-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/nappanee-in>
+- [Commute Time in Nashua, IA: 7.2% Travel an Hour or More](commute-time-nashua-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/nashua-ia>
+- [Commute Time in Nashville, AR: 3.9% Travel an Hour or More](commute-time-nashville-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/nashville-ar>
+- [Commute Time in Nashville, IL: 10.2% Travel an Hour or More](commute-time-nashville-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/nashville-il>
+- [Commute Time in Nashville, MI: 5.2% Travel an Hour or More](commute-time-nashville-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/nashville-mi>
+- [Commute Time in Nassau Bay, TX: 9.7% Travel an Hour or More](commute-time-nassau-bay-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/nassau-bay-tx>
+- [Commute Time in National Harbor, MD: 15.0% Travel an Hour or More](commute-time-national-harbor-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/national-harbor-md>
+- [Commute Time in Natrona County, WY: 5.3% Travel an Hour or More](commute-time-natrona-county-wy.md) — source: <https://www.aptologia.com/us/studies/commute-time/natrona-county-wy>
+- [Commute Time in Navarre Beach, FL: 10.9% Travel an Hour or More](commute-time-navarre-beach-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/navarre-beach-fl>
+- [Commute Time in Navarre, FL: 10.6% Travel an Hour or More](commute-time-navarre-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/navarre-fl>
+- [Commute Time in Navy Yard City, WA: 4.0% Travel an Hour or More](commute-time-navy-yard-city-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/navy-yard-city-wa>
+- [Commute Time in Neapolis, OH: 14.9% Travel an Hour or More](commute-time-neapolis-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/neapolis-oh>
+- [Commute Time in Needles, CA: 3.4% Travel an Hour or More](commute-time-needles-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/needles-ca>
+- [Commute Time in Negaunee, MI: 2.0% Travel an Hour or More](commute-time-negaunee-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/negaunee-mi>
+- [Commute Time in Nekoosa, WI: 10.1% Travel an Hour or More](commute-time-nekoosa-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/nekoosa-wi>
+- [Commute Time in Neptune Beach, FL: 2.3% Travel an Hour or More](commute-time-neptune-beach-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/neptune-beach-fl>
+- [Commute Time in Neptune City, NJ: 6.8% Travel an Hour or More](commute-time-neptune-city-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/neptune-city-nj>
+- [Commute Time in Nescopeck, PA: 6.9% Travel an Hour or More](commute-time-nescopeck-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/nescopeck-pa>
+- [Commute Time in Netcong, NJ: 6.9% Travel an Hour or More](commute-time-netcong-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/netcong-nj>
+- [Commute Time in Nevada, MO: 4.0% Travel an Hour or More](commute-time-nevada-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/nevada-mo>
+- [Commute Time in Nevada, TX: 43.8% Travel an Hour or More](commute-time-nevada-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/nevada-tx>
+- [Commute Time in New Albany, OH: 4.4% Travel an Hour or More](commute-time-new-albany-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-albany-oh>
+- [Commute Time in New Beaver, PA: 5.6% Travel an Hour or More](commute-time-new-beaver-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-beaver-pa>
+- [Commute Time in New Boston, OH: 6.7% Travel an Hour or More](commute-time-new-boston-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-boston-oh>
+- [Commute Time in New Braunfels, TX: 10.6% Travel an Hour or More](commute-time-new-braunfels-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-braunfels-tx>
+- [Commute Time in New Britain, PA: 9.2% Travel an Hour or More](commute-time-new-britain-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-britain-pa>
+- [Commute Time in New Carrollton, MD: 17.6% Travel an Hour or More](commute-time-new-carrollton-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-carrollton-md>
+- [Commute Time in New Cordell, OK: 8.2% Travel an Hour or More](commute-time-new-cordell-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-cordell-ok>
+- [Commute Time in New Cumberland, PA: 1.8% Travel an Hour or More](commute-time-new-cumberland-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-cumberland-pa>
+- [Commute Time in New Egypt, NJ: 14.9% Travel an Hour or More](commute-time-new-egypt-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-egypt-nj>
+- [Commute Time in New Freedom, PA: 12.0% Travel an Hour or More](commute-time-new-freedom-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-freedom-pa>
+- [Commute Time in New Hartford Center, CT: 0.0% Travel an Hour or More](commute-time-new-hartford-center-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-hartford-center-ct>
+- [Commute Time in New Holstein, WI: 10.3% Travel an Hour or More](commute-time-new-holstein-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-holstein-wi>
+- [Commute Time in New Hope, AL: 3.0% Travel an Hour or More](commute-time-new-hope-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-hope-al>
+- [Commute Time in New Hope, NC: 1.4% Travel an Hour or More](commute-time-new-hope-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-hope-nc>
+- [Commute Time in New Hope, PA: 20.8% Travel an Hour or More](commute-time-new-hope-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-hope-pa>
+- [Commute Time in New Llano, LA: 2.0% Travel an Hour or More](commute-time-new-llano-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-llano-la>
+- [Commute Time in New London, MN: 6.6% Travel an Hour or More](commute-time-new-london-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-london-mn>
+- [Commute Time in New London, WI: 3.3% Travel an Hour or More](commute-time-new-london-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-london-wi>
+- [Commute Time in New Madrid, MO: 4.0% Travel an Hour or More](commute-time-new-madrid-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-madrid-mo>
+- [Commute Time in New Market, AL: 4.8% Travel an Hour or More](commute-time-new-market-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-market-al>
+- [Commute Time in New Market, VA: 2.0% Travel an Hour or More](commute-time-new-market-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-market-va>
+- [Commute Time in New Miami, OH: 5.1% Travel an Hour or More](commute-time-new-miami-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-miami-oh>
+- [Commute Time in New Milford, IL: 1.1% Travel an Hour or More](commute-time-new-milford-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-milford-il>
+- [Commute Time in New Paltz, NY: 4.1% Travel an Hour or More](commute-time-new-paltz-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-paltz-ny>
+- [Commute Time in New Prague, MN: 5.6% Travel an Hour or More](commute-time-new-prague-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-prague-mn>
+- [Commute Time in New Richmond, OH: 1.4% Travel an Hour or More](commute-time-new-richmond-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-richmond-oh>
+- [Commute Time in New Rockford, ND: 0.5% Travel an Hour or More](commute-time-new-rockford-nd.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-rockford-nd>
+- [Commute Time in New Tazewell, TN: 10.0% Travel an Hour or More](commute-time-new-tazewell-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-tazewell-tn>
+- [Commute Time in New Ulm, MN: 2.3% Travel an Hour or More](commute-time-new-ulm-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-ulm-mn>
+- [Commute Time in New Vienna, OH: 13.2% Travel an Hour or More](commute-time-new-vienna-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-vienna-oh>
+- [Commute Time in New Whiteland, IN: 4.9% Travel an Hour or More](commute-time-new-whiteland-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-whiteland-in>
+- [Commute Time in New York Mills, NY: 7.8% Travel an Hour or More](commute-time-new-york-mills-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/new-york-mills-ny>
+- [Commute Time in Newark, AR: 5.5% Travel an Hour or More](commute-time-newark-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/newark-ar>
+- [Commute Time in Newberry, FL: 9.6% Travel an Hour or More](commute-time-newberry-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/newberry-fl>
+- [Commute Time in Newcastle, CA: 1.1% Travel an Hour or More](commute-time-newcastle-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/newcastle-ca>
+- [Commute Time in Newfane, NY: 3.5% Travel an Hour or More](commute-time-newfane-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/newfane-ny>
+- [Commute Time in Newfoundland, NJ: 15.6% Travel an Hour or More](commute-time-newfoundland-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/newfoundland-nj>
+- [Commute Time in Newman, CA: 20.3% Travel an Hour or More](commute-time-newman-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/newman-ca>
+- [Commute Time in Newport Beach, CA: 5.7% Travel an Hour or More](commute-time-newport-beach-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/newport-beach-ca>
+- [Commute Time in Newport, SC: 1.9% Travel an Hour or More](commute-time-newport-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/newport-sc>
+- [Commute Time in Newton, NC: 8.8% Travel an Hour or More](commute-time-newton-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/newton-nc>
+- [Commute Time in Newton, NJ: 8.8% Travel an Hour or More](commute-time-newton-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/newton-nj>
+- [Commute Time in Newtown, OH: 1.2% Travel an Hour or More](commute-time-newtown-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/newtown-oh>
+- [Commute Time in Newtown, PA: 13.7% Travel an Hour or More](commute-time-newtown-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/newtown-pa>
+- [Commute Time in Newville, PA: 1.0% Travel an Hour or More](commute-time-newville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/newville-pa>
+- [Commute Time in Nibley, UT: 5.1% Travel an Hour or More](commute-time-nibley-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/nibley-ut>
+- [Commute Time in Nice, CA: 12.5% Travel an Hour or More](commute-time-nice-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/nice-ca>
+- [Commute Time in Nicollet, MN: 3.9% Travel an Hour or More](commute-time-nicollet-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/nicollet-mn>
+- [Commute Time in Niles, MI: 4.4% Travel an Hour or More](commute-time-niles-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/niles-mi>
+- [Commute Time in Niles, OH: 6.0% Travel an Hour or More](commute-time-niles-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/niles-oh>
+- [Commute Time in Nisswa, MN: 5.0% Travel an Hour or More](commute-time-nisswa-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/nisswa-mn>
+- [Commute Time in Nixon, TX: 14.2% Travel an Hour or More](commute-time-nixon-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/nixon-tx>
+- [Commute Time in Nokomis, IL: 13.3% Travel an Hour or More](commute-time-nokomis-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/nokomis-il>
+- [Commute Time in Norco, LA: 3.9% Travel an Hour or More](commute-time-norco-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/norco-la>
+- [Commute Time in Norcross, GA: 9.0% Travel an Hour or More](commute-time-norcross-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/norcross-ga>
+- [Commute Time in Norfolk, NY: 1.5% Travel an Hour or More](commute-time-norfolk-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/norfolk-ny>
+- [Commute Time in Normandy Park, WA: 4.7% Travel an Hour or More](commute-time-normandy-park-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/normandy-park-wa>
+- [Commute Time in Norris City, IL: 11.9% Travel an Hour or More](commute-time-norris-city-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/norris-city-il>
+- [Commute Time in Norris, TN: 5.4% Travel an Hour or More](commute-time-norris-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/norris-tn>
+- [Commute Time in North Amityville, NY: 14.7% Travel an Hour or More](commute-time-north-amityville-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-amityville-ny>
+- [Commute Time in North Beach, MD: 26.7% Travel an Hour or More](commute-time-north-beach-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-beach-md>
+- [Commute Time in North Belle Vernon, PA: 6.5% Travel an Hour or More](commute-time-north-belle-vernon-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-belle-vernon-pa>
+- [Commute Time in North Braddock, PA: 16.5% Travel an Hour or More](commute-time-north-braddock-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-braddock-pa>
+- [Commute Time in North Branch, MN: 10.0% Travel an Hour or More](commute-time-north-branch-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-branch-mn>
+- [Commute Time in North Brooksville, FL: 12.9% Travel an Hour or More](commute-time-north-brooksville-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-brooksville-fl>
+- [Commute Time in North Chicago, IL: 1.9% Travel an Hour or More](commute-time-north-chicago-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-chicago-il>
+- [Commute Time in North College Hill, OH: 4.5% Travel an Hour or More](commute-time-north-college-hill-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-college-hill-oh>
+- [Commute Time in North Eastham, MA: 9.9% Travel an Hour or More](commute-time-north-eastham-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-eastham-ma>
+- [Commute Time in North El Monte, CA: 3.7% Travel an Hour or More](commute-time-north-el-monte-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-el-monte-ca>
+- [Commute Time in North Fork, CA: 19.1% Travel an Hour or More](commute-time-north-fork-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-fork-ca>
+- [Commute Time in North Gates, NY: 2.4% Travel an Hour or More](commute-time-north-gates-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-gates-ny>
+- [Commute Time in North Great River, NY: 10.1% Travel an Hour or More](commute-time-north-great-river-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-great-river-ny>
+- [Commute Time in North Haledon, NJ: 14.2% Travel an Hour or More](commute-time-north-haledon-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-haledon-nj>
+- [Commute Time in North Industry, OH: 10.1% Travel an Hour or More](commute-time-north-industry-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-industry-oh>
+- [Commute Time in North Kingsville, OH: 7.6% Travel an Hour or More](commute-time-north-kingsville-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-kingsville-oh>
+- [Commute Time in North Lauderdale, FL: 9.7% Travel an Hour or More](commute-time-north-lauderdale-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-lauderdale-fl>
+- [Commute Time in North Lima, OH: 10.3% Travel an Hour or More](commute-time-north-lima-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-lima-oh>
+- [Commute Time in North Manchester, IN: 4.4% Travel an Hour or More](commute-time-north-manchester-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-manchester-in>
+- [Commute Time in North Miami Beach, FL: 9.6% Travel an Hour or More](commute-time-north-miami-beach-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-miami-beach-fl>
+- [Commute Time in North New Hyde Park, NY: 24.7% Travel an Hour or More](commute-time-north-new-hyde-park-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-new-hyde-park-ny>
+- [Commute Time in North Pekin, IL: 3.3% Travel an Hour or More](commute-time-north-pekin-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-pekin-il>
+- [Commute Time in North River Shores, FL: 5.0% Travel an Hour or More](commute-time-north-river-shores-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-river-shores-fl>
+- [Commute Time in North Riverside, IL: 9.4% Travel an Hour or More](commute-time-north-riverside-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-riverside-il>
+- [Commute Time in North Sea, NY: 6.8% Travel an Hour or More](commute-time-north-sea-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-sea-ny>
+- [Commute Time in North Springfield, VA: 5.7% Travel an Hour or More](commute-time-north-springfield-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-springfield-va>
+- [Commute Time in North Syracuse, NY: 3.8% Travel an Hour or More](commute-time-north-syracuse-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-syracuse-ny>
+- [Commute Time in North Tustin, CA: 4.5% Travel an Hour or More](commute-time-north-tustin-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-tustin-ca>
+- [Commute Time in North Vacherie, LA: 20.3% Travel an Hour or More](commute-time-north-vacherie-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-vacherie-la>
+- [Commute Time in North Vernon, IN: 3.3% Travel an Hour or More](commute-time-north-vernon-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-vernon-in>
+- [Commute Time in North Wantagh, NY: 19.0% Travel an Hour or More](commute-time-north-wantagh-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-wantagh-ny>
+- [Commute Time in North Warren, PA: 2.2% Travel an Hour or More](commute-time-north-warren-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-warren-pa>
+- [Commute Time in North Wildwood, NJ: 5.4% Travel an Hour or More](commute-time-north-wildwood-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-wildwood-nj>
+- [Commute Time in North York, PA: 4.2% Travel an Hour or More](commute-time-north-york-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/north-york-pa>
+- [Commute Time in Northfield, MA: 11.4% Travel an Hour or More](commute-time-northfield-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/northfield-ma>
+- [Commute Time in Northlake, SC: 7.9% Travel an Hour or More](commute-time-northlake-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/northlake-sc>
+- [Commute Time in Northlake, TX: 10.9% Travel an Hour or More](commute-time-northlake-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/northlake-tx>
+- [Commute Time in Northlakes, NC: 0.0% Travel an Hour or More](commute-time-northlakes-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/northlakes-nc>
+- [Commute Time in Northport, NY: 20.1% Travel an Hour or More](commute-time-northport-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/northport-ny>
+- [Commute Time in Northview, MI: 2.0% Travel an Hour or More](commute-time-northview-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/northview-mi>
+- [Commute Time in Northville, MI: 4.5% Travel an Hour or More](commute-time-northville-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/northville-mi>
+- [Commute Time in Northwest Harwinton, CT: 9.1% Travel an Hour or More](commute-time-northwest-harwinton-ct.md) — source: <https://www.aptologia.com/us/studies/commute-time/northwest-harwinton-ct>
+- [Commute Time in Northwest Ithaca, NY: 0.0% Travel an Hour or More](commute-time-northwest-ithaca-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/northwest-ithaca-ny>
+- [Commute Time in Norton, OH: 2.3% Travel an Hour or More](commute-time-norton-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/norton-oh>
+- [Commute Time in Norton, VA: 8.6% Travel an Hour or More](commute-time-norton-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/norton-va>
+- [Commute Time in Norwalk, OH: 6.0% Travel an Hour or More](commute-time-norwalk-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/norwalk-oh>
+- [Commute Time in Norwich, NY: 4.5% Travel an Hour or More](commute-time-norwich-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/norwich-ny>
+- [Commute Time in Norwood, NJ: 18.3% Travel an Hour or More](commute-time-norwood-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/norwood-nj>
+- [Commute Time in Norwood, OK: 7.4% Travel an Hour or More](commute-time-norwood-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/norwood-ok>
+- [Commute Time in Norwood, PA: 8.3% Travel an Hour or More](commute-time-norwood-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/norwood-pa>
+- [Commute Time in Novato, CA: 9.2% Travel an Hour or More](commute-time-novato-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/novato-ca>
+- [Commute Time in Nyack, NY: 20.7% Travel an Hour or More](commute-time-nyack-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/nyack-ny>
+- [Commute Time in Oak Brook, IL: 11.2% Travel an Hour or More](commute-time-oak-brook-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-brook-il>
+- [Commute Time in Oak Grove Heights, AR: 8.4% Travel an Hour or More](commute-time-oak-grove-heights-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-grove-heights-ar>
+- [Commute Time in Oak Harbor, OH: 5.8% Travel an Hour or More](commute-time-oak-harbor-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-harbor-oh>
+- [Commute Time in Oak Hill, FL: 7.0% Travel an Hour or More](commute-time-oak-hill-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-hill-fl>
+- [Commute Time in Oak Island, NC: 5.1% Travel an Hour or More](commute-time-oak-island-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-island-nc>
+- [Commute Time in Oak Leaf, TX: 5.3% Travel an Hour or More](commute-time-oak-leaf-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-leaf-tx>
+- [Commute Time in Oak Park Heights, MN: 6.4% Travel an Hour or More](commute-time-oak-park-heights-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-park-heights-mn>
+- [Commute Time in Oak Point, TX: 6.9% Travel an Hour or More](commute-time-oak-point-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-point-tx>
+- [Commute Time in Oak Ridge, NJ: 23.8% Travel an Hour or More](commute-time-oak-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-ridge-nj>
+- [Commute Time in Oak Ridge North, TX: 13.4% Travel an Hour or More](commute-time-oak-ridge-north-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-ridge-north-tx>
+- [Commute Time in Oak Valley, NJ: 6.4% Travel an Hour or More](commute-time-oak-valley-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-valley-nj>
+- [Commute Time in Oak View, CA: 10.3% Travel an Hour or More](commute-time-oak-view-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/oak-view-ca>
+- [Commute Time in Oakboro, NC: 12.5% Travel an Hour or More](commute-time-oakboro-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakboro-nc>
+- [Commute Time in Oakbrook Terrace, IL: 9.1% Travel an Hour or More](commute-time-oakbrook-terrace-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakbrook-terrace-il>
+- [Commute Time in Oakdale, CA: 16.5% Travel an Hour or More](commute-time-oakdale-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakdale-ca>
+- [Commute Time in Oakdale, NY: 6.0% Travel an Hour or More](commute-time-oakdale-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakdale-ny>
+- [Commute Time in Oakdale, PA: 6.4% Travel an Hour or More](commute-time-oakdale-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakdale-pa>
+- [Commute Time in Oakfield, WI: 5.6% Travel an Hour or More](commute-time-oakfield-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakfield-wi>
+- [Commute Time in Oakland CDP (Lawrence County), PA: 2.7% Travel an Hour or More](commute-time-oakland-cdp-lawrence-county-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakland-cdp-lawrence-county-pa>
+- [Commute Time in Oakland City, IN: 4.6% Travel an Hour or More](commute-time-oakland-city-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakland-city-in>
+- [Commute Time in Oakland, IA: 3.6% Travel an Hour or More](commute-time-oakland-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakland-ia>
+- [Commute Time in Oakland, MD: 5.4% Travel an Hour or More](commute-time-oakland-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakland-md>
+- [Commute Time in Oakland, TN: 8.6% Travel an Hour or More](commute-time-oakland-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakland-tn>
+- [Commute Time in Oakley, CA: 31.9% Travel an Hour or More](commute-time-oakley-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakley-ca>
+- [Commute Time in Oaklyn, NJ: 6.6% Travel an Hour or More](commute-time-oaklyn-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/oaklyn-nj>
+- [Commute Time in Oakwood, GA: 8.8% Travel an Hour or More](commute-time-oakwood-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakwood-ga>
+- [Commute Time in Oakwood Hills, IL: 13.1% Travel an Hour or More](commute-time-oakwood-hills-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakwood-hills-il>
+- [Commute Time in Oakwood village (Cuyahoga County), OH](commute-time-oakwood-village-cuyahoga-county-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/oakwood-village-cuyahoga-county-oh>
+- [Commute Time in Oberlin, KS: 4.0% Travel an Hour or More](commute-time-oberlin-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/oberlin-ks>
+- [Commute Time in Oberlin, OH: 2.3% Travel an Hour or More](commute-time-oberlin-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/oberlin-oh>
+- [Commute Time in Ocala Estates, FL: 0.0% Travel an Hour or More](commute-time-ocala-estates-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/ocala-estates-fl>
+- [Commute Time in Occoquan, VA: 11.3% Travel an Hour or More](commute-time-occoquan-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/occoquan-va>
+- [Commute Time in Ocean Acres, NJ: 16.1% Travel an Hour or More](commute-time-ocean-acres-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/ocean-acres-nj>
+- [Commute Time in Ocean Bluff-Brant Rock, MA: 16.8% Travel an Hour or More](commute-time-ocean-bluff-brant-rock-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/ocean-bluff-brant-rock-ma>
+- [Commute Time in Ocean Grove, NJ: 22.1% Travel an Hour or More](commute-time-ocean-grove-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/ocean-grove-nj>
+- [Commute Time in Ocean Pines, MD: 9.3% Travel an Hour or More](commute-time-ocean-pines-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/ocean-pines-md>
+- [Commute Time in Odem, TX: 4.2% Travel an Hour or More](commute-time-odem-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/odem-tx>
+- [Commute Time in Odessa, FL: 15.4% Travel an Hour or More](commute-time-odessa-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/odessa-fl>
+- [Commute Time in Odon, IN: 13.2% Travel an Hour or More](commute-time-odon-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/odon-in>
+- [Commute Time in Oelwein, IA: 5.6% Travel an Hour or More](commute-time-oelwein-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/oelwein-ia>
+- [Commute Time in Ogden, KS: 5.8% Travel an Hour or More](commute-time-ogden-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/ogden-ks>
+- [Commute Time in Ogdensburg, NY: 5.4% Travel an Hour or More](commute-time-ogdensburg-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/ogdensburg-ny>
+- [Commute Time in Oildale, CA: 7.6% Travel an Hour or More](commute-time-oildale-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/oildale-ca>
+- [Commute Time in Okarche, OK: 8.4% Travel an Hour or More](commute-time-okarche-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/okarche-ok>
+- [Commute Time in Okeechobee, FL: 19.6% Travel an Hour or More](commute-time-okeechobee-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/okeechobee-fl>
+- [Commute Time in Okolona, MS: 0.0% Travel an Hour or More](commute-time-okolona-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/okolona-ms>
+- [Commute Time in Old Brookville, NY: 25.3% Travel an Hour or More](commute-time-old-brookville-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/old-brookville-ny>
+- [Commute Time in Old Fig Garden, CA: 5.1% Travel an Hour or More](commute-time-old-fig-garden-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/old-fig-garden-ca>
+- [Commute Time in Old Jefferson, LA: 4.3% Travel an Hour or More](commute-time-old-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/old-jefferson-la>
+- [Commute Time in Old Orchard, PA: 13.9% Travel an Hour or More](commute-time-old-orchard-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/old-orchard-pa>
+- [Commute Time in Old Westbury, NY: 27.5% Travel an Hour or More](commute-time-old-westbury-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/old-westbury-ny>
+- [Commute Time in Oley, PA: 0.0% Travel an Hour or More](commute-time-oley-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/oley-pa>
+- [Commute Time in Olivarez, TX: 6.5% Travel an Hour or More](commute-time-olivarez-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/olivarez-tx>
+- [Commute Time in Olivet, TN: 16.8% Travel an Hour or More](commute-time-olivet-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/olivet-tn>
+- [Commute Time in Onarga, IL: 0.7% Travel an Hour or More](commute-time-onarga-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/onarga-il>
+- [Commute Time in Ontario, OH: 9.8% Travel an Hour or More](commute-time-ontario-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/ontario-oh>
+- [Commute Time in Oolitic, IN: 7.0% Travel an Hour or More](commute-time-oolitic-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/oolitic-in>
+- [Commute Time in Oologah, OK: 6.2% Travel an Hour or More](commute-time-oologah-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/oologah-ok>
+- [Commute Time in Opp, AL: 12.8% Travel an Hour or More](commute-time-opp-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/opp-al>
+- [Commute Time in Orange Beach, AL: 12.8% Travel an Hour or More](commute-time-orange-beach-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/orange-beach-al>
+- [Commute Time in Orange City, FL: 11.7% Travel an Hour or More](commute-time-orange-city-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/orange-city-fl>
+- [Commute Time in Orange Lake, NY: 21.8% Travel an Hour or More](commute-time-orange-lake-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/orange-lake-ny>
+- [Commute Time in Orange, MA: 7.8% Travel an Hour or More](commute-time-orange-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/orange-ma>
+- [Commute Time in Orangeburg, NY: 13.2% Travel an Hour or More](commute-time-orangeburg-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/orangeburg-ny>
+- [Commute Time in Orchard City, CO: 5.0% Travel an Hour or More](commute-time-orchard-city-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/orchard-city-co>
+- [Commute Time in Oregon, WI: 3.7% Travel an Hour or More](commute-time-oregon-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/oregon-wi>
+- [Commute Time in Oreland, PA: 12.9% Travel an Hour or More](commute-time-oreland-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/oreland-pa>
+- [Commute Time in Orinda, CA: 20.5% Travel an Hour or More](commute-time-orinda-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/orinda-ca>
+- [Commute Time in Orland, CA: 2.8% Travel an Hour or More](commute-time-orland-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/orland-ca>
+- [Commute Time in Ormond-by-the-Sea, FL: 11.2% Travel an Hour or More](commute-time-ormond-by-the-sea-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/ormond-by-the-sea-fl>
+- [Commute Time in Orrville, OH: 4.7% Travel an Hour or More](commute-time-orrville-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/orrville-oh>
+- [Commute Time in Ortonville, MN: 1.8% Travel an Hour or More](commute-time-ortonville-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/ortonville-mn>
+- [Commute Time in Orwell, OH: 9.9% Travel an Hour or More](commute-time-orwell-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/orwell-oh>
+- [Commute Time in Osakis, MN: 10.0% Travel an Hour or More](commute-time-osakis-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/osakis-mn>
+- [Commute Time in Osgood, IN: 6.7% Travel an Hour or More](commute-time-osgood-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/osgood-in>
+- [Commute Time in Oskaloosa, KS: 4.6% Travel an Hour or More](commute-time-oskaloosa-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/oskaloosa-ks>
+- [Commute Time in Othello, WA: 4.0% Travel an Hour or More](commute-time-othello-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/othello-wa>
+- [Commute Time in Otsego County, NY: 6.7% Travel an Hour or More](commute-time-otsego-county-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/otsego-county-ny>
+- [Commute Time in Ottawa Hills, OH: 8.1% Travel an Hour or More](commute-time-ottawa-hills-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/ottawa-hills-oh>
+- [Commute Time in Ottawa, OH: 4.6% Travel an Hour or More](commute-time-ottawa-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/ottawa-oh>
+- [Commute Time in Owego, NY: 2.3% Travel an Hour or More](commute-time-owego-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/owego-ny>
+- [Commute Time in Owensville, IN: 1.7% Travel an Hour or More](commute-time-owensville-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/owensville-in>
+- [Commute Time in Owenton, KY: 16.0% Travel an Hour or More](commute-time-owenton-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/owenton-ky>
+- [Commute Time in Owings, MD: 21.6% Travel an Hour or More](commute-time-owings-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/owings-md>
+- [Commute Time in Owingsville, KY: 3.4% Travel an Hour or More](commute-time-owingsville-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/owingsville-ky>
+- [Commute Time in Owosso, MI: 6.8% Travel an Hour or More](commute-time-owosso-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/owosso-mi>
+- [Commute Time in Oxford, NC: 14.8% Travel an Hour or More](commute-time-oxford-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/oxford-nc>
+- [Commute Time in Oxford, PA: 5.6% Travel an Hour or More](commute-time-oxford-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/oxford-pa>
+- [Commute Time in Oxon Hill, MD: 17.4% Travel an Hour or More](commute-time-oxon-hill-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/oxon-hill-md>
+- [Commute Time in Oyster Bay Cove, NY: 27.7% Travel an Hour or More](commute-time-oyster-bay-cove-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/oyster-bay-cove-ny>
+- [Commute Time in Ozona, TX: 10.2% Travel an Hour or More](commute-time-ozona-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/ozona-tx>
+- [Commute Time in Pacific, MO: 6.5% Travel an Hour or More](commute-time-pacific-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/pacific-mo>
+- [Commute Time in Pacifica, CA: 5.3% Travel an Hour or More](commute-time-pacifica-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/pacifica-ca>
+- [Commute Time in Packanack Lake, NJ: 11.3% Travel an Hour or More](commute-time-packanack-lake-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/packanack-lake-nj>
+- [Commute Time in Paddock Lake, WI: 7.8% Travel an Hour or More](commute-time-paddock-lake-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/paddock-lake-wi>
+- [Commute Time in Pagedale, MO: 5.9% Travel an Hour or More](commute-time-pagedale-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/pagedale-mo>
+- [Commute Time in Pageland, SC: 11.7% Travel an Hour or More](commute-time-pageland-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/pageland-sc>
+- [Commute Time in Pahala, HI: 34.5% Travel an Hour or More](commute-time-pahala-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/pahala-hi>
+- [Commute Time in Painesville, OH: 1.4% Travel an Hour or More](commute-time-painesville-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/painesville-oh>
+- [Commute Time in Painted Post, NY: 5.3% Travel an Hour or More](commute-time-painted-post-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/painted-post-ny>
+- [Commute Time in Paintsville, KY: 3.7% Travel an Hour or More](commute-time-paintsville-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/paintsville-ky>
+- [Commute Time in Pajaro, CA: 8.4% Travel an Hour or More](commute-time-pajaro-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/pajaro-ca>
+- [Commute Time in Palm Beach, FL: 7.0% Travel an Hour or More](commute-time-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/palm-beach-fl>
+- [Commute Time in Palm Beach Gardens, FL: 5.4% Travel an Hour or More](commute-time-palm-beach-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/palm-beach-gardens-fl>
+- [Commute Time in Palm Desert, CA: 5.3% Travel an Hour or More](commute-time-palm-desert-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/palm-desert-ca>
+- [Commute Time in Palm River-Clair Mel, FL: 10.5% Travel an Hour or More](commute-time-palm-river-clair-mel-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/palm-river-clair-mel-fl>
+- [Commute Time in Palm Shores, FL: 7.5% Travel an Hour or More](commute-time-palm-shores-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/palm-shores-fl>
+- [Commute Time in Palm Springs, CA: 7.7% Travel an Hour or More](commute-time-palm-springs-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/palm-springs-ca>
+- [Commute Time in Palm Valley, TX: 17.3% Travel an Hour or More](commute-time-palm-valley-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/palm-valley-tx>
+- [Commute Time in Palmetto Bay, FL: 17.8% Travel an Hour or More](commute-time-palmetto-bay-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/palmetto-bay-fl>
+- [Commute Time in Palmetto Estates, FL: 17.5% Travel an Hour or More](commute-time-palmetto-estates-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/palmetto-estates-fl>
+- [Commute Time in Palo, IA: 6.6% Travel an Hour or More](commute-time-palo-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/palo-ia>
+- [Commute Time in Panama City, FL: 5.5% Travel an Hour or More](commute-time-panama-city-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/panama-city-fl>
+- [Commute Time in Pandora, OH: 1.7% Travel an Hour or More](commute-time-pandora-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/pandora-oh>
+- [Commute Time in Panguitch, UT: 7.7% Travel an Hour or More](commute-time-panguitch-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/panguitch-ut>
+- [Commute Time in Panthersville, GA: 12.2% Travel an Hour or More](commute-time-panthersville-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/panthersville-ga>
+- [Commute Time in Paonia, CO: 2.3% Travel an Hour or More](commute-time-paonia-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/paonia-co>
+- [Commute Time in Paradise, PA: 10.9% Travel an Hour or More](commute-time-paradise-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/paradise-pa>
+- [Commute Time in Pardeeville, WI: 9.8% Travel an Hour or More](commute-time-pardeeville-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/pardeeville-wi>
+- [Commute Time in Paris, MO: 3.5% Travel an Hour or More](commute-time-paris-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/paris-mo>
+- [Commute Time in Park City, TN: 6.4% Travel an Hour or More](commute-time-park-city-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/park-city-tn>
+- [Commute Time in Park Falls, WI: 15.6% Travel an Hour or More](commute-time-park-falls-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/park-falls-wi>
+- [Commute Time in Park Forest, IL: 13.7% Travel an Hour or More](commute-time-park-forest-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/park-forest-il>
+- [Commute Time in Park Hill, OK: 7.6% Travel an Hour or More](commute-time-park-hill-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/park-hill-ok>
+- [Commute Time in Park River, ND: 3.9% Travel an Hour or More](commute-time-park-river-nd.md) — source: <https://www.aptologia.com/us/studies/commute-time/park-river-nd>
+- [Commute Time in Parker, TX: 6.1% Travel an Hour or More](commute-time-parker-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/parker-tx>
+- [Commute Time in Parkesburg, PA: 11.6% Travel an Hour or More](commute-time-parkesburg-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/parkesburg-pa>
+- [Commute Time in Parkland, PA: 1.3% Travel an Hour or More](commute-time-parkland-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/parkland-pa>
+- [Commute Time in Parklawn, CA: 11.1% Travel an Hour or More](commute-time-parklawn-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/parklawn-ca>
+- [Commute Time in Parks, AZ: 6.0% Travel an Hour or More](commute-time-parks-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/parks-az>
+- [Commute Time in Parkway, CA: 5.7% Travel an Hour or More](commute-time-parkway-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/parkway-ca>
+- [Commute Time in Parkwood, WA: 10.6% Travel an Hour or More](commute-time-parkwood-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/parkwood-wa>
+- [Commute Time in Parma Heights, OH: 4.6% Travel an Hour or More](commute-time-parma-heights-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/parma-heights-oh>
+- [Commute Time in Parole, MD: 14.8% Travel an Hour or More](commute-time-parole-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/parole-md>
+- [Commute Time in Parowan, UT: 15.8% Travel an Hour or More](commute-time-parowan-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/parowan-ut>
+- [Commute Time in Parsons, TN: 19.4% Travel an Hour or More](commute-time-parsons-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/parsons-tn>
+- [Commute Time in Passapatanzy, VA: 42.5% Travel an Hour or More](commute-time-passapatanzy-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/passapatanzy-va>
+- [Commute Time in Paulina, LA: 8.4% Travel an Hour or More](commute-time-paulina-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/paulina-la>
+- [Commute Time in Paxtang, PA: 4.7% Travel an Hour or More](commute-time-paxtang-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/paxtang-pa>
+- [Commute Time in Paxton, IL: 6.7% Travel an Hour or More](commute-time-paxton-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/paxton-il>
+- [Commute Time in Paxtonia, PA: 3.8% Travel an Hour or More](commute-time-paxtonia-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/paxtonia-pa>
+- [Commute Time in Pea Ridge, FL: 3.7% Travel an Hour or More](commute-time-pea-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/pea-ridge-fl>
+- [Commute Time in Pearl River, LA: 13.4% Travel an Hour or More](commute-time-pearl-river-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/pearl-river-la>
+- [Commute Time in Pearsall, TX: 5.4% Travel an Hour or More](commute-time-pearsall-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/pearsall-tx>
+- [Commute Time in Pearson, GA: 0.0% Travel an Hour or More](commute-time-pearson-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/pearson-ga>
+- [Commute Time in Pebble Creek, FL: 4.2% Travel an Hour or More](commute-time-pebble-creek-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/pebble-creek-fl>
+- [Commute Time in Pekin, IL: 3.4% Travel an Hour or More](commute-time-pekin-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/pekin-il>
+- [Commute Time in Pelahatchie, MS: 1.0% Travel an Hour or More](commute-time-pelahatchie-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/pelahatchie-ms>
+- [Commute Time in Pelham, NY: 19.6% Travel an Hour or More](commute-time-pelham-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/pelham-ny>
+- [Commute Time in Pelican Rapids, MN: 16.0% Travel an Hour or More](commute-time-pelican-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/pelican-rapids-mn>
+- [Commute Time in Pembroke, GA: 13.5% Travel an Hour or More](commute-time-pembroke-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/pembroke-ga>
+- [Commute Time in Pembroke Park, FL: 7.7% Travel an Hour or More](commute-time-pembroke-park-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/pembroke-park-fl>
+- [Commute Time in Pembroke, VA: 4.2% Travel an Hour or More](commute-time-pembroke-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/pembroke-va>
+- [Commute Time in Pen Mar, PA: 4.9% Travel an Hour or More](commute-time-pen-mar-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/pen-mar-pa>
+- [Commute Time in Penbrook, PA: 1.3% Travel an Hour or More](commute-time-penbrook-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/penbrook-pa>
+- [Commute Time in Pender, NE: 9.9% Travel an Hour or More](commute-time-pender-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/pender-ne>
+- [Commute Time in Penn Farms, PA: 2.2% Travel an Hour or More](commute-time-penn-farms-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/penn-farms-pa>
+- [Commute Time in Penn Valley, CA: 37.9% Travel an Hour or More](commute-time-penn-valley-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/penn-valley-ca>
+- [Commute Time in Penns Grove, NJ: 5.2% Travel an Hour or More](commute-time-penns-grove-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/penns-grove-nj>
+- [Commute Time in Pennville, PA: 24.3% Travel an Hour or More](commute-time-pennville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/pennville-pa>
+- [Commute Time in Penrose, CO: 5.5% Travel an Hour or More](commute-time-penrose-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/penrose-co>
+- [Commute Time in Penryn, PA: 5.0% Travel an Hour or More](commute-time-penryn-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/penryn-pa>
+- [Commute Time in Peotone, IL: 13.2% Travel an Hour or More](commute-time-peotone-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/peotone-il>
+- [Commute Time in Pepeekeo, HI: 18.3% Travel an Hour or More](commute-time-pepeekeo-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/pepeekeo-hi>
+- [Commute Time in Perry, FL: 5.7% Travel an Hour or More](commute-time-perry-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/perry-fl>
+- [Commute Time in Perryton, TX: 8.5% Travel an Hour or More](commute-time-perryton-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/perryton-tx>
+- [Commute Time in Perryville, MD: 6.5% Travel an Hour or More](commute-time-perryville-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/perryville-md>
+- [Commute Time in Pevely, MO: 3.0% Travel an Hour or More](commute-time-pevely-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/pevely-mo>
+- [Commute Time in Pewee Valley, KY: 3.5% Travel an Hour or More](commute-time-pewee-valley-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/pewee-valley-ky>
+- [Commute Time in Philipsburg, PA: 1.5% Travel an Hour or More](commute-time-philipsburg-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/philipsburg-pa>
+- [Commute Time in Phillips, WI: 9.7% Travel an Hour or More](commute-time-phillips-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/phillips-wi>
+- [Commute Time in Phillipsburg, KS: 4.8% Travel an Hour or More](commute-time-phillipsburg-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/phillipsburg-ks>
+- [Commute Time in Phoenix, IL: 17.1% Travel an Hour or More](commute-time-phoenix-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/phoenix-il>
+- [Commute Time in Phoenix Lake, CA: 8.6% Travel an Hour or More](commute-time-phoenix-lake-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/phoenix-lake-ca>
+- [Commute Time in Phoenix, OR: 3.6% Travel an Hour or More](commute-time-phoenix-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/phoenix-or>
+- [Commute Time in Picnic Point, WA: 9.2% Travel an Hour or More](commute-time-picnic-point-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/picnic-point-wa>
+- [Commute Time in Piedmont, AL: 8.6% Travel an Hour or More](commute-time-piedmont-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/piedmont-al>
+- [Commute Time in Pierce City, MO: 6.6% Travel an Hour or More](commute-time-pierce-city-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/pierce-city-mo>
+- [Commute Time in Pierce, NE: 2.1% Travel an Hour or More](commute-time-pierce-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/pierce-ne>
+- [Commute Time in Pierre Part, LA: 30.2% Travel an Hour or More](commute-time-pierre-part-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/pierre-part-la>
+- [Commute Time in Pigeon Forge, TN: 4.6% Travel an Hour or More](commute-time-pigeon-forge-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/pigeon-forge-tn>
+- [Commute Time in Pike County, IL: 8.3% Travel an Hour or More](commute-time-pike-county-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/pike-county-il>
+- [Commute Time in Pike Road, AL: 3.4% Travel an Hour or More](commute-time-pike-road-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/pike-road-al>
+- [Commute Time in Pikeville, TN: 4.4% Travel an Hour or More](commute-time-pikeville-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/pikeville-tn>
+- [Commute Time in Pilot Point, TX: 16.3% Travel an Hour or More](commute-time-pilot-point-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/pilot-point-tx>
+- [Commute Time in Pinckney, MI: 10.3% Travel an Hour or More](commute-time-pinckney-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/pinckney-mi>
+- [Commute Time in Pinckneyville, IL: 4.3% Travel an Hour or More](commute-time-pinckneyville-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/pinckneyville-il>
+- [Commute Time in Pine Air, FL: 10.0% Travel an Hour or More](commute-time-pine-air-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/pine-air-fl>
+- [Commute Time in Pine Bluffs, WY: 0.7% Travel an Hour or More](commute-time-pine-bluffs-wy.md) — source: <https://www.aptologia.com/us/studies/commute-time/pine-bluffs-wy>
+- [Commute Time in Pine Brook, NJ: 5.2% Travel an Hour or More](commute-time-pine-brook-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/pine-brook-nj>
+- [Commute Time in Pine Hill, NJ: 10.3% Travel an Hour or More](commute-time-pine-hill-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/pine-hill-nj>
+- [Commute Time in Pine Level, AL: 7.4% Travel an Hour or More](commute-time-pine-level-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/pine-level-al>
+- [Commute Time in Pine Mountain Lake, CA: 20.5% Travel an Hour or More](commute-time-pine-mountain-lake-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/pine-mountain-lake-ca>
+- [Commute Time in Pine Plains, NY: 9.5% Travel an Hour or More](commute-time-pine-plains-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/pine-plains-ny>
+- [Commute Time in Pinetop-Lakeside, AZ: 9.4% Travel an Hour or More](commute-time-pinetop-lakeside-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/pinetop-lakeside-az>
+- [Commute Time in Pineville, KY: 6.8% Travel an Hour or More](commute-time-pineville-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/pineville-ky>
+- [Commute Time in Piney Green, NC: 6.4% Travel an Hour or More](commute-time-piney-green-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/piney-green-nc>
+- [Commute Time in Piney Mountain, VA: 1.8% Travel an Hour or More](commute-time-piney-mountain-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/piney-mountain-va>
+- [Commute Time in Pingree Grove, IL: 7.7% Travel an Hour or More](commute-time-pingree-grove-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/pingree-grove-il>
+- [Commute Time in Pink, OK: 11.0% Travel an Hour or More](commute-time-pink-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/pink-ok>
+- [Commute Time in Pinole, CA: 17.7% Travel an Hour or More](commute-time-pinole-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/pinole-ca>
+- [Commute Time in Pioneer Village, KY: 2.4% Travel an Hour or More](commute-time-pioneer-village-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/pioneer-village-ky>
+- [Commute Time in Pipestone, MN: 2.7% Travel an Hour or More](commute-time-pipestone-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/pipestone-mn>
+- [Commute Time in Pirtleville, AZ: 38.2% Travel an Hour or More](commute-time-pirtleville-az.md) — source: <https://www.aptologia.com/us/studies/commute-time/pirtleville-az>
+- [Commute Time in Piru, CA: 15.5% Travel an Hour or More](commute-time-piru-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/piru-ca>
+- [Commute Time in Pitcairn, PA: 9.6% Travel an Hour or More](commute-time-pitcairn-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/pitcairn-pa>
+- [Commute Time in Pittsburg, TX: 5.0% Travel an Hour or More](commute-time-pittsburg-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/pittsburg-tx>
+- [Commute Time in Pittsfield, NH: 12.4% Travel an Hour or More](commute-time-pittsfield-nh.md) — source: <https://www.aptologia.com/us/studies/commute-time/pittsfield-nh>
+- [Commute Time in Pixley, CA: 10.7% Travel an Hour or More](commute-time-pixley-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/pixley-ca>
+- [Commute Time in Placerville, CA: 8.9% Travel an Hour or More](commute-time-placerville-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/placerville-ca>
+- [Commute Time in Plainsboro Center, NJ: 6.7% Travel an Hour or More](commute-time-plainsboro-center-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/plainsboro-center-nj>
+- [Commute Time in Plainview, TX: 5.7% Travel an Hour or More](commute-time-plainview-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/plainview-tx>
+- [Commute Time in Plainwell, MI: 2.0% Travel an Hour or More](commute-time-plainwell-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/plainwell-mi>
+- [Commute Time in Plant City, FL: 9.7% Travel an Hour or More](commute-time-plant-city-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/plant-city-fl>
+- [Commute Time in Plantation, FL: 5.4% Travel an Hour or More](commute-time-plantation-fl-1257450.md) — source: <https://www.aptologia.com/us/studies/commute-time/plantation-fl-1257450>
+- [Commute Time in Platte City, MO: 2.4% Travel an Hour or More](commute-time-platte-city-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/platte-city-mo>
+- [Commute Time in Platteville, WI: 3.3% Travel an Hour or More](commute-time-platteville-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/platteville-wi>
+- [Commute Time in Plattsburgh West, NY: 1.4% Travel an Hour or More](commute-time-plattsburgh-west-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/plattsburgh-west-ny>
+- [Commute Time in Pleasant Hill, CA: 15.5% Travel an Hour or More](commute-time-pleasant-hill-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/pleasant-hill-ca>
+- [Commute Time in Pleasant Hill, PA: 7.0% Travel an Hour or More](commute-time-pleasant-hill-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/pleasant-hill-pa>
+- [Commute Time in Pleasant Ridge, MI: 4.6% Travel an Hour or More](commute-time-pleasant-ridge-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/pleasant-ridge-mi>
+- [Commute Time in Pleasant View, TN: 9.3% Travel an Hour or More](commute-time-pleasant-view-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/pleasant-view-tn>
+- [Commute Time in Pleasanton, KS: 28.8% Travel an Hour or More](commute-time-pleasanton-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/pleasanton-ks>
+- [Commute Time in Pleasureville, PA: 4.5% Travel an Hour or More](commute-time-pleasureville-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/pleasureville-pa>
+- [Commute Time in Plentywood, MT: 2.4% Travel an Hour or More](commute-time-plentywood-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/plentywood-mt>
+- [Commute Time in Plover, WI: 3.5% Travel an Hour or More](commute-time-plover-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/plover-wi>
+- [Commute Time in Plum Creek, VA: 0.0% Travel an Hour or More](commute-time-plum-creek-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/plum-creek-va>
+- [Commute Time in Plymouth, MA: 12.4% Travel an Hour or More](commute-time-plymouth-ma.md) — source: <https://www.aptologia.com/us/studies/commute-time/plymouth-ma>
+- [Commute Time in Plymouth, MI: 3.7% Travel an Hour or More](commute-time-plymouth-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/plymouth-mi>
+- [Commute Time in Plymouth, WI: 1.9% Travel an Hour or More](commute-time-plymouth-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/plymouth-wi>
+- [Commute Time in Poetry, TX: 11.3% Travel an Hour or More](commute-time-poetry-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/poetry-tx>
+- [Commute Time in Point of Rocks, MD: 33.4% Travel an Hour or More](commute-time-point-of-rocks-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/point-of-rocks-md>
+- [Commute Time in Point Pleasant Beach, NJ: 15.3% Travel an Hour or More](commute-time-point-pleasant-beach-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/point-pleasant-beach-nj>
+- [Commute Time in Pojoaque, NM: 3.7% Travel an Hour or More](commute-time-pojoaque-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/pojoaque-nm>
+- [Commute Time in Poland, OH: 10.1% Travel an Hour or More](commute-time-poland-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/poland-oh>
+- [Commute Time in Polk City, FL: 12.2% Travel an Hour or More](commute-time-polk-city-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/polk-city-fl>
+- [Commute Time in Polk City, IA: 1.6% Travel an Hour or More](commute-time-polk-city-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/polk-city-ia>
+- [Commute Time in Polo, IL: 8.5% Travel an Hour or More](commute-time-polo-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/polo-il>
+- [Commute Time in Pomona, NY: 21.7% Travel an Hour or More](commute-time-pomona-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/pomona-ny>
+- [Commute Time in Pompton Plains, NJ: 12.2% Travel an Hour or More](commute-time-pompton-plains-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/pompton-plains-nj>
+- [Commute Time in Ponce Inlet, FL: 13.2% Travel an Hour or More](commute-time-ponce-inlet-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/ponce-inlet-fl>
+- [Commute Time in Ponderay, ID: 0.4% Travel an Hour or More](commute-time-ponderay-id.md) — source: <https://www.aptologia.com/us/studies/commute-time/ponderay-id>
+- [Commute Time in Poolesville, MD: 12.6% Travel an Hour or More](commute-time-poolesville-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/poolesville-md>
+- [Commute Time in Poplar-Cotton Center, CA: 10.1% Travel an Hour or More](commute-time-poplar-cotton-center-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/poplar-cotton-center-ca>
+- [Commute Time in Port Allen, LA: 6.6% Travel an Hour or More](commute-time-port-allen-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-allen-la>
+- [Commute Time in Port Arthur, TX: 6.8% Travel an Hour or More](commute-time-port-arthur-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-arthur-tx>
+- [Commute Time in Port Barrington, IL: 19.4% Travel an Hour or More](commute-time-port-barrington-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-barrington-il>
+- [Commute Time in Port Clinton, OH: 2.5% Travel an Hour or More](commute-time-port-clinton-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-clinton-oh>
+- [Commute Time in Port Ewen, NY: 10.0% Travel an Hour or More](commute-time-port-ewen-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-ewen-ny>
+- [Commute Time in Port Monmouth, NJ: 18.1% Travel an Hour or More](commute-time-port-monmouth-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-monmouth-nj>
+- [Commute Time in Port Orchard, WA: 13.5% Travel an Hour or More](commute-time-port-orchard-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-orchard-wa>
+- [Commute Time in Port Reading, NJ: 15.6% Travel an Hour or More](commute-time-port-reading-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-reading-nj>
+- [Commute Time in Port Salerno, FL: 9.7% Travel an Hour or More](commute-time-port-salerno-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-salerno-fl>
+- [Commute Time in Port St. Joe, FL: 3.2% Travel an Hour or More](commute-time-port-st-joe-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-st-joe-fl>
+- [Commute Time in Port Washington, NY: 24.8% Travel an Hour or More](commute-time-port-washington-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/port-washington-ny>
+- [Commute Time in Portageville, MO: 2.4% Travel an Hour or More](commute-time-portageville-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/portageville-mo>
+- [Commute Time in Porters Neck, NC: 5.2% Travel an Hour or More](commute-time-porters-neck-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/porters-neck-nc>
+- [Commute Time in Portland, IN: 7.1% Travel an Hour or More](commute-time-portland-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/portland-in>
+- [Commute Time in Portland, TX: 2.7% Travel an Hour or More](commute-time-portland-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/portland-tx>
+- [Commute Time in Post, TX: 9.9% Travel an Hour or More](commute-time-post-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/post-tx>
+- [Commute Time in Poth, TX: 5.1% Travel an Hour or More](commute-time-poth-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/poth-tx>
+- [Commute Time in Potomac Heights, MD: 25.5% Travel an Hour or More](commute-time-potomac-heights-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/potomac-heights-md>
+- [Commute Time in Potomac Mills, VA: 10.7% Travel an Hour or More](commute-time-potomac-mills-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/potomac-mills-va>
+- [Commute Time in Potomac Park, CA: 10.0% Travel an Hour or More](commute-time-potomac-park-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/potomac-park-ca>
+- [Commute Time in Pottsgrove, PA: 10.3% Travel an Hour or More](commute-time-pottsgrove-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/pottsgrove-pa>
+- [Commute Time in Powderly, TX: 0.0% Travel an Hour or More](commute-time-powderly-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/powderly-tx>
+- [Commute Time in Poydras, LA: 18.2% Travel an Hour or More](commute-time-poydras-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/poydras-la>
+- [Commute Time in Prairie du Sac, WI: 4.2% Travel an Hour or More](commute-time-prairie-du-sac-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/prairie-du-sac-wi>
+- [Commute Time in Preakness, NJ: 12.8% Travel an Hour or More](commute-time-preakness-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/preakness-nj>
+- [Commute Time in Presidio, TX: 0.0% Travel an Hour or More](commute-time-presidio-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/presidio-tx>
+- [Commute Time in Prestbury, IL: 26.2% Travel an Hour or More](commute-time-prestbury-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/prestbury-il>
+- [Commute Time in Preston Heights, IL: 5.0% Travel an Hour or More](commute-time-preston-heights-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/preston-heights-il>
+- [Commute Time in Pretty Bayou, FL: 3.5% Travel an Hour or More](commute-time-pretty-bayou-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/pretty-bayou-fl>
+- [Commute Time in Priceville, AL: 6.3% Travel an Hour or More](commute-time-priceville-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/priceville-al>
+- [Commute Time in Primera, TX: 1.1% Travel an Hour or More](commute-time-primera-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/primera-tx>
+- [Commute Time in Princeton, IN: 2.0% Travel an Hour or More](commute-time-princeton-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/princeton-in>
+- [Commute Time in Princeton Junction, NJ: 18.2% Travel an Hour or More](commute-time-princeton-junction-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/princeton-junction-nj>
+- [Commute Time in Princeton, WI: 8.7% Travel an Hour or More](commute-time-princeton-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/princeton-wi>
+- [Commute Time in Princeville, HI: 1.2% Travel an Hour or More](commute-time-princeville-hi.md) — source: <https://www.aptologia.com/us/studies/commute-time/princeville-hi>
+- [Commute Time in Progress Village, FL: 7.3% Travel an Hour or More](commute-time-progress-village-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/progress-village-fl>
+- [Commute Time in Prosperity, WV: 7.2% Travel an Hour or More](commute-time-prosperity-wv.md) — source: <https://www.aptologia.com/us/studies/commute-time/prosperity-wv>
+- [Commute Time in Prosser, WA: 3.8% Travel an Hour or More](commute-time-prosser-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/prosser-wa>
+- [Commute Time in Providence, KY: 6.0% Travel an Hour or More](commute-time-providence-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/providence-ky>
+- [Commute Time in Pulaski, NY: 10.3% Travel an Hour or More](commute-time-pulaski-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/pulaski-ny>
+- [Commute Time in Pulaski, TN: 12.9% Travel an Hour or More](commute-time-pulaski-tn.md) — source: <https://www.aptologia.com/us/studies/commute-time/pulaski-tn>
+- [Commute Time in Pulaski, VA: 5.7% Travel an Hour or More](commute-time-pulaski-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/pulaski-va>
+- [Commute Time in Punxsutawney, PA: 6.4% Travel an Hour or More](commute-time-punxsutawney-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/punxsutawney-pa>
+- [Commute Time in Putnam County, FL: 10.0% Travel an Hour or More](commute-time-putnam-county-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/putnam-county-fl>
+- [Commute Time in Putney, GA: 3.8% Travel an Hour or More](commute-time-putney-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/putney-ga>
+- [Commute Time in Pymatuning Central, PA: 15.9% Travel an Hour or More](commute-time-pymatuning-central-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/pymatuning-central-pa>

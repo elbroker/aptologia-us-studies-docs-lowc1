@@ -22001,3 +22001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Educational Attainment in ZIP Code 49072 (Mendon, MI): 20.1% Hold a Bachelor's](educational-attainment-49072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49072>
 - [Educational Attainment in ZIP Code 49073 (Nashville, MI)](educational-attainment-49073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49073>
 - [Educational Attainment in ZIP Code 49076 (Olivet, MI): 22.8% Hold a Bachelor's](educational-attainment-49076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49076>
+- [Educational Attainment in ZIP Code 49079 (Paw Paw, MI)](educational-attainment-49079.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49079>
+- [Educational Attainment in ZIP Code 49083 (Richland, MI)](educational-attainment-49083.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49083>
+- [Educational Attainment in ZIP Code 49091 (Sturgis, MI)](educational-attainment-49091.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49091>
+- [Educational Attainment in ZIP Code 49093 (Three Rivers, MI)](educational-attainment-49093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49093>
+- [Educational Attainment in ZIP Code 49094 (Union City, MI)](educational-attainment-49094.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49094>
+- [Educational Attainment in ZIP Code 49095 (Vandalia, MI)](educational-attainment-49095.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49095>
+- [Educational Attainment in ZIP Code 49097 (Vicksburg, MI)](educational-attainment-49097.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49097>
+- [Educational Attainment in ZIP Code 49099 (White Pigeon, MI)](educational-attainment-49099.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49099>
+- [Educational Attainment in ZIP Code 49107 (Buchanan, MI)](educational-attainment-49107.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49107>
+- [Educational Attainment in ZIP Code 49111 (Eau Claire, MI)](educational-attainment-49111.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49111>
+- [Educational Attainment in ZIP Code 49125 (Sawyer, MI): 33.1% Hold a Bachelor's](educational-attainment-49125.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49125>
+- [Educational Attainment in ZIP Code 49128 (Three Oaks, MI)](educational-attainment-49128.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49128>
+- [Educational Attainment in ZIP Code 49129 (Union Pier, MI)](educational-attainment-49129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49129>
+- [Educational Attainment in ZIP Code 49236 (Clinton, MI)](educational-attainment-49236.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49236>
+- [Educational Attainment in ZIP Code 49237 (Concord, MI)](educational-attainment-49237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49237>
+- [Educational Attainment in ZIP Code 49238 (Deerfield, MI)](educational-attainment-49238.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49238>
+- [Educational Attainment in ZIP Code 49242 (Hillsdale, MI)](educational-attainment-49242.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49242>
+- [Educational Attainment in ZIP Code 49246 (Horton, MI): 30.9% Hold a Bachelor's](educational-attainment-49246.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49246>
+- [Educational Attainment in ZIP Code 49249 (Jerome, MI): 28.8% Hold a Bachelor's](educational-attainment-49249.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49249>
+- [Educational Attainment in ZIP Code 49250 (Jonesville, MI)](educational-attainment-49250.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49250>
+- [Educational Attainment in ZIP Code 49252 (Litchfield, MI)](educational-attainment-49252.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49252>
+- [Educational Attainment in ZIP Code 49264 (Onondaga, MI)](educational-attainment-49264.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49264>
+- [Educational Attainment in ZIP Code 49267 (Ottawa Lake, MI)](educational-attainment-49267.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49267>
+- [Educational Attainment in ZIP Code 49274 (Reading, MI)](educational-attainment-49274.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49274>
+- [Educational Attainment in ZIP Code 49277 (Rives Junction, MI)](educational-attainment-49277.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49277>
+- [Educational Attainment in ZIP Code 49279 (Sand Creek, MI)](educational-attainment-49279.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49279>
+- [Educational Attainment in ZIP Code 49285 (Stockbridge, MI)](educational-attainment-49285.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49285>
+- [Educational Attainment in ZIP Code 49287 (Tipton, MI): 19.0% Hold a Bachelor's](educational-attainment-49287.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49287>
+- [Educational Attainment in ZIP Code 49302 (Alto, MI): 47.0% Hold a Bachelor's](educational-attainment-49302.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49302>
+- [Educational Attainment in ZIP Code 49303 (Bailey, MI): 18.4% Hold a Bachelor's](educational-attainment-49303.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49303>
+- [Educational Attainment in ZIP Code 49307 (Big Rapids, MI)](educational-attainment-49307.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49307>
+- [Educational Attainment in ZIP Code 49316 (Caledonia, MI)](educational-attainment-49316.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49316>
+- [Educational Attainment in ZIP Code 49321 (Comstock Park, MI)](educational-attainment-49321.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49321>
+- [Educational Attainment in ZIP Code 49322 (Coral, MI): 17.7% Hold a Bachelor's](educational-attainment-49322.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49322>
+- [Educational Attainment in ZIP Code 49325 (Freeport, MI)](educational-attainment-49325.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49325>
+- [Educational Attainment in ZIP Code 49327 (Grant, MI): 16.8% Hold a Bachelor's](educational-attainment-49327.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49327>
+- [Educational Attainment in ZIP Code 49328 (Hopkins, MI)](educational-attainment-49328.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49328>
+- [Educational Attainment in ZIP Code 49333 (Middleville, MI)](educational-attainment-49333.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49333>
+- [Educational Attainment in ZIP Code 49342 (Rodney, MI): 22.3% Hold a Bachelor's](educational-attainment-49342.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49342>
+- [Educational Attainment in ZIP Code 49347 (Trufant, MI)](educational-attainment-49347.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49347>
+- [Educational Attainment in ZIP Code 49402 (Branch, MI): 17.4% Hold a Bachelor's](educational-attainment-49402.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49402>
+- [Educational Attainment in ZIP Code 49406 (Douglas, MI)](educational-attainment-49406.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49406>
+- [Educational Attainment in ZIP Code 49425 (Holton, MI): 11.5% Hold a Bachelor's](educational-attainment-49425.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49425>
+- [Educational Attainment in ZIP Code 49428 (Jenison, MI)](educational-attainment-49428.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49428>
+- [Educational Attainment in ZIP Code 49431 (Ludington, MI)](educational-attainment-49431.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49431>
+- [Educational Attainment in ZIP Code 49436 (Mears, MI): 26.9% Hold a Bachelor's](educational-attainment-49436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49436>
+- [Educational Attainment in ZIP Code 49440 (Muskegon, MI)](educational-attainment-49440.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49440>
+- [Educational Attainment in ZIP Code 49444 (Muskegon, MI)](educational-attainment-49444.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49444>
+- [Educational Attainment in ZIP Code 49449 (Pentwater, MI)](educational-attainment-49449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49449>
+- [Educational Attainment in ZIP Code 49452 (Rothbury, MI)](educational-attainment-49452.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49452>
+- [Educational Attainment in ZIP Code 49459 (Walkerville, MI)](educational-attainment-49459.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49459>
+- [Educational Attainment in ZIP Code 49461 (Whitehall, MI)](educational-attainment-49461.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49461>
+- [Educational Attainment in ZIP Code 49509 (Wyoming, MI)](educational-attainment-49509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49509>
+- [Educational Attainment in ZIP Code 49615 (Bellaire, MI)](educational-attainment-49615.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49615>
+- [Educational Attainment in ZIP Code 49621 (Cedar, MI): 42.6% Hold a Bachelor's](educational-attainment-49621.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49621>
+- [Educational Attainment in ZIP Code 49625 (Copemish, MI)](educational-attainment-49625.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49625>
+- [Educational Attainment in ZIP Code 49632 (Falmouth, MI)](educational-attainment-49632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49632>
+- [Educational Attainment in ZIP Code 49633 (Fife Lake, MI)](educational-attainment-49633.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49633>
+- [Educational Attainment in ZIP Code 49635 (Frankfort, MI)](educational-attainment-49635.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49635>
+- [Educational Attainment in ZIP Code 49643 (Interlochen, MI)](educational-attainment-49643.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49643>
+- [Educational Attainment in ZIP Code 49644 (Irons, MI): 15.1% Hold a Bachelor's](educational-attainment-49644.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49644>
+- [Educational Attainment in ZIP Code 49654 (Leland, MI): 62.2% Hold a Bachelor's](educational-attainment-49654.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49654>
+- [Educational Attainment in ZIP Code 49655 (Leroy, MI): 16.2% Hold a Bachelor's](educational-attainment-49655.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49655>
+- [Educational Attainment in ZIP Code 49656 (Luther, MI): 11.0% Hold a Bachelor's](educational-attainment-49656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49656>
+- [Educational Attainment in ZIP Code 49660 (Manistee, MI)](educational-attainment-49660.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49660>
+- [Educational Attainment in ZIP Code 49664 (Maple City, MI)](educational-attainment-49664.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49664>
+- [Educational Attainment in ZIP Code 49670 (Northport, MI)](educational-attainment-49670.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49670>
+- [Educational Attainment in ZIP Code 49682 (Suttons Bay, MI)](educational-attainment-49682.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49682>
+- [Educational Attainment in ZIP Code 49683 (Thompsonville, MI)](educational-attainment-49683.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49683>
+- [Educational Attainment in ZIP Code 49685 (Traverse City, MI)](educational-attainment-49685.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49685>
+- [Educational Attainment in ZIP Code 49688 (Tustin, MI): 19.7% Hold a Bachelor's](educational-attainment-49688.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49688>
+- [Educational Attainment in ZIP Code 49689 (Wellston, MI)](educational-attainment-49689.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49689>
+- [Educational Attainment in ZIP Code 49690 (Williamsburg, MI)](educational-attainment-49690.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49690>
+- [Educational Attainment in ZIP Code 49709 (Atlanta, MI)](educational-attainment-49709.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49709>
+- [Educational Attainment in ZIP Code 49720 (Charlevoix, MI)](educational-attainment-49720.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49720>
+- [Educational Attainment in ZIP Code 49724 (Dafter, MI): 38.4% Hold a Bachelor's](educational-attainment-49724.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49724>
+- [Educational Attainment in ZIP Code 49726 (Drummond Island, MI)](educational-attainment-49726.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49726>
+- [Educational Attainment in ZIP Code 49735 (Gaylord, MI)](educational-attainment-49735.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49735>
+- [Educational Attainment in ZIP Code 49738 (Grayling, MI)](educational-attainment-49738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49738>
+- [Educational Attainment in ZIP Code 49744 (Herron, MI): 13.2% Hold a Bachelor's](educational-attainment-49744.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49744>
+- [Educational Attainment in ZIP Code 49745 (Hessel, MI): 18.4% Hold a Bachelor's](educational-attainment-49745.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49745>
+- [Educational Attainment in ZIP Code 49753 (Lachine, MI)](educational-attainment-49753.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49753>
+- [Educational Attainment in ZIP Code 49755 (Levering, MI)](educational-attainment-49755.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49755>
+- [Educational Attainment in ZIP Code 49759 (Millersburg, MI)](educational-attainment-49759.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49759>
+- [Educational Attainment in ZIP Code 49776 (Posen, MI): 8.3% Hold a Bachelor's](educational-attainment-49776.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49776>
+- [Educational Attainment in ZIP Code 49783 (Sault Sainte Marie, MI)](educational-attainment-49783.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49783>
+- [Educational Attainment in ZIP Code 49829 (Escanaba, MI)](educational-attainment-49829.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49829>
+- [Educational Attainment in ZIP Code 49847 (Hermansville, MI)](educational-attainment-49847.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49847>
+- [Educational Attainment in ZIP Code 49862 (Munising, MI)](educational-attainment-49862.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49862>
+- [Educational Attainment in ZIP Code 49868 (Newberry, MI)](educational-attainment-49868.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49868>
+- [Educational Attainment in ZIP Code 49870 (Norway, MI): 22.9% Hold a Bachelor's](educational-attainment-49870.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49870>
+- [Educational Attainment in ZIP Code 49876 (Quinnesec, MI)](educational-attainment-49876.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49876>
+- [Educational Attainment in ZIP Code 49880 (Rock, MI): 15.3% Hold a Bachelor's](educational-attainment-49880.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49880>
+- [Educational Attainment in ZIP Code 49887 (Stephenson, MI)](educational-attainment-49887.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49887>
+- [Educational Attainment in ZIP Code 49892 (Vulcan, MI): 31.1% Hold a Bachelor's](educational-attainment-49892.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49892>
+- [Educational Attainment in ZIP Code 49896 (Wilson, MI): 17.4% Hold a Bachelor's](educational-attainment-49896.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49896>
+- [Educational Attainment in ZIP Code 49931 (Houghton, MI)](educational-attainment-49931.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49931>
+- [Educational Attainment in ZIP Code 49938 (Ironwood, MI)](educational-attainment-49938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49938>
+- [Educational Attainment in ZIP Code 49946 (Lanse, MI): 17.5% Hold a Bachelor's](educational-attainment-49946.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49946>
+- [Educational Attainment in ZIP Code 49947 (Marenisco, MI)](educational-attainment-49947.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/49947>
+- [Educational Attainment in ZIP Code 50002 (Adair, IA): 19.3% Hold a Bachelor's](educational-attainment-50002.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50002>
+- [Educational Attainment in ZIP Code 50005 (Albion, IA): 8.8% Hold a Bachelor's](educational-attainment-50005.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50005>
+- [Educational Attainment in ZIP Code 50006 (Alden, IA): 18.7% Hold a Bachelor's](educational-attainment-50006.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50006>
+- [Educational Attainment in ZIP Code 50025 (Audubon, IA)](educational-attainment-50025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50025>
+- [Educational Attainment in ZIP Code 50056 (Colo, IA): 23.4% Hold a Bachelor's](educational-attainment-50056.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50056>
+- [Educational Attainment in ZIP Code 50060 (Corydon, IA)](educational-attainment-50060.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50060>
+- [Educational Attainment in ZIP Code 50062 (Melcher Dallas, IA)](educational-attainment-50062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50062>
+- [Educational Attainment in ZIP Code 50063 (Dallas Center, IA)](educational-attainment-50063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50063>
+- [Educational Attainment in ZIP Code 50069 (De Soto, IA)](educational-attainment-50069.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50069>
+- [Educational Attainment in ZIP Code 50071 (Dows, IA): 20.9% Hold a Bachelor's](educational-attainment-50071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50071>
+- [Educational Attainment in ZIP Code 50076 (Exira, IA): 16.3% Hold a Bachelor's](educational-attainment-50076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50076>
+- [Educational Attainment in ZIP Code 50124 (Huxley, IA): 55.6% Hold a Bachelor's](educational-attainment-50124.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50124>
+- [Educational Attainment in ZIP Code 50129 (Jefferson, IA)](educational-attainment-50129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50129>
+- [Educational Attainment in ZIP Code 50130 (Jewell, IA): 27.3% Hold a Bachelor's](educational-attainment-50130.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50130>
+- [Educational Attainment in ZIP Code 50134 (Kelley, IA): 35.0% Hold a Bachelor's](educational-attainment-50134.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50134>
+- [Educational Attainment in ZIP Code 50150 (Lovilia, IA)](educational-attainment-50150.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50150>
+- [Educational Attainment in ZIP Code 50153 (Lynnville, IA)](educational-attainment-50153.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50153>
+- [Educational Attainment in ZIP Code 50156 (Madrid, IA): 29.8% Hold a Bachelor's](educational-attainment-50156.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50156>
+- [Educational Attainment in ZIP Code 50169 (Mitchellville, IA)](educational-attainment-50169.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50169>
+- [Educational Attainment in ZIP Code 50173 (Montour, IA)](educational-attainment-50173.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50173>
+- [Educational Attainment in ZIP Code 50216 (Panora, IA): 31.9% Hold a Bachelor's](educational-attainment-50216.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50216>
+- [Educational Attainment in ZIP Code 50225 (Pleasantville, IA)](educational-attainment-50225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50225>
+- [Educational Attainment in ZIP Code 50226 (Polk City, IA)](educational-attainment-50226.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50226>
+- [Educational Attainment in ZIP Code 50228 (Prairie City, IA)](educational-attainment-50228.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50228>
+- [Educational Attainment in ZIP Code 50230 (Radcliffe, IA)](educational-attainment-50230.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50230>
+- [Educational Attainment in ZIP Code 50237 (Runnells, IA)](educational-attainment-50237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50237>
+- [Educational Attainment in ZIP Code 50238 (Russell, IA)](educational-attainment-50238.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50238>
+- [Educational Attainment in ZIP Code 50250 (Stuart, IA): 18.1% Hold a Bachelor's](educational-attainment-50250.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50250>
+- [Educational Attainment in ZIP Code 50251 (Sully, IA): 22.2% Hold a Bachelor's](educational-attainment-50251.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50251>
+- [Educational Attainment in ZIP Code 50276 (Woodward, IA)](educational-attainment-50276.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50276>
+- [Educational Attainment in ZIP Code 50421 (Belmond, IA)](educational-attainment-50421.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50421>
+- [Educational Attainment in ZIP Code 50423 (Britt, IA): 26.1% Hold a Bachelor's](educational-attainment-50423.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50423>
+- [Educational Attainment in ZIP Code 50424 (Buffalo Center, IA)](educational-attainment-50424.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50424>
+- [Educational Attainment in ZIP Code 50449 (Klemme, IA): 7.8% Hold a Bachelor's](educational-attainment-50449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50449>
+- [Educational Attainment in ZIP Code 50458 (Nora Springs, IA)](educational-attainment-50458.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50458>
+- [Educational Attainment in ZIP Code 50459 (Northwood, IA)](educational-attainment-50459.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50459>
+- [Educational Attainment in ZIP Code 50468 (Rockford, IA)](educational-attainment-50468.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50468>
+- [Educational Attainment in ZIP Code 50482 (Ventura, IA)](educational-attainment-50482.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50482>
+- [Educational Attainment in ZIP Code 50519 (Bode, IA): 27.2% Hold a Bachelor's](educational-attainment-50519.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50519>
+- [Educational Attainment in ZIP Code 50525 (Clarion, IA)](educational-attainment-50525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50525>
+- [Educational Attainment in ZIP Code 50529 (Dakota City, IA)](educational-attainment-50529.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50529>
+- [Educational Attainment in ZIP Code 50530 (Dayton, IA): 19.3% Hold a Bachelor's](educational-attainment-50530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50530>
+- [Educational Attainment in ZIP Code 50535 (Early, IA): 19.5% Hold a Bachelor's](educational-attainment-50535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50535>
+- [Educational Attainment in ZIP Code 50542 (Goldfield, IA)](educational-attainment-50542.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50542>
+- [Educational Attainment in ZIP Code 50554 (Laurens, IA)](educational-attainment-50554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50554>
+- [Educational Attainment in ZIP Code 50579 (Rockwell City, IA)](educational-attainment-50579.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50579>
+- [Educational Attainment in ZIP Code 50581 (Rolfe, IA): 17.0% Hold a Bachelor's](educational-attainment-50581.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50581>
+- [Educational Attainment in ZIP Code 50595 (Webster City, IA)](educational-attainment-50595.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50595>
+- [Educational Attainment in ZIP Code 50597 (West Bend, IA)](educational-attainment-50597.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50597>
+- [Educational Attainment in ZIP Code 50604 (Aplington, IA)](educational-attainment-50604.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50604>
+- [Educational Attainment in ZIP Code 50616 (Charles City, IA)](educational-attainment-50616.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50616>
+- [Educational Attainment in ZIP Code 50625 (Dumont, IA): 14.7% Hold a Bachelor's](educational-attainment-50625.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50625>
+- [Educational Attainment in ZIP Code 50627 (Eldora, IA): 22.0% Hold a Bachelor's](educational-attainment-50627.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50627>
+- [Educational Attainment in ZIP Code 50628 (Elma, IA): 13.3% Hold a Bachelor's](educational-attainment-50628.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50628>
+- [Educational Attainment in ZIP Code 50630 (Fredericksburg, IA)](educational-attainment-50630.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50630>
+- [Educational Attainment in ZIP Code 50632 (Garwin, IA): 15.2% Hold a Bachelor's](educational-attainment-50632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50632>
+- [Educational Attainment in ZIP Code 50635 (Gladbrook, IA)](educational-attainment-50635.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50635>
+- [Educational Attainment in ZIP Code 50645 (Ionia, IA): 15.6% Hold a Bachelor's](educational-attainment-50645.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50645>
+- [Educational Attainment in ZIP Code 50662 (Oelwein, IA)](educational-attainment-50662.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50662>
+- [Educational Attainment in ZIP Code 50680 (Wellsburg, IA)](educational-attainment-50680.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50680>
+- [Educational Attainment in ZIP Code 50830 (Afton, IA): 15.3% Hold a Bachelor's](educational-attainment-50830.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50830>
+- [Educational Attainment in ZIP Code 50841 (Corning, IA)](educational-attainment-50841.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50841>
+- [Educational Attainment in ZIP Code 50845 (Diagonal, IA)](educational-attainment-50845.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50845>
+- [Educational Attainment in ZIP Code 50858 (Orient, IA): 10.9% Hold a Bachelor's](educational-attainment-50858.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50858>
+- [Educational Attainment in ZIP Code 51023 (Hawarden, IA)](educational-attainment-51023.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51023>
+- [Educational Attainment in ZIP Code 51038 (Merrill, IA)](educational-attainment-51038.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51038>
+- [Educational Attainment in ZIP Code 51047 (Peterson, IA)](educational-attainment-51047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51047>
+- [Educational Attainment in ZIP Code 51055 (Sloan, IA): 27.9% Hold a Bachelor's](educational-attainment-51055.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51055>
+- [Educational Attainment in ZIP Code 51108 (Sioux City, IA)](educational-attainment-51108.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51108>
+- [Educational Attainment in ZIP Code 51109 (Sioux City, IA)](educational-attainment-51109.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51109>
+- [Educational Attainment in ZIP Code 51201 (Sheldon, IA)](educational-attainment-51201.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51201>
+- [Educational Attainment in ZIP Code 51232 (Ashton, IA): 12.7% Hold a Bachelor's](educational-attainment-51232.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51232>
+- [Educational Attainment in ZIP Code 51234 (Boyden, IA): 28.0% Hold a Bachelor's](educational-attainment-51234.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51234>
+- [Educational Attainment in ZIP Code 51247 (Rock Valley, IA)](educational-attainment-51247.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51247>
+- [Educational Attainment in ZIP Code 51351 (Milford, IA)](educational-attainment-51351.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51351>
+- [Educational Attainment in ZIP Code 51355 (Okoboji, IA)](educational-attainment-51355.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51355>
+- [Educational Attainment in ZIP Code 51364 (Terril, IA): 18.7% Hold a Bachelor's](educational-attainment-51364.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51364>
+- [Educational Attainment in ZIP Code 51442 (Denison, IA)](educational-attainment-51442.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51442>
+- [Educational Attainment in ZIP Code 51445 (Ida Grove, IA)](educational-attainment-51445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51445>
+- [Educational Attainment in ZIP Code 51521 (Avoca, IA): 28.0% Hold a Bachelor's](educational-attainment-51521.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51521>
+- [Educational Attainment in ZIP Code 51530 (Earling, IA)](educational-attainment-51530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51530>
+- [Educational Attainment in ZIP Code 51535 (Griswold, IA)](educational-attainment-51535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51535>
+- [Educational Attainment in ZIP Code 51542 (Honey Creek, IA)](educational-attainment-51542.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51542>
+- [Educational Attainment in ZIP Code 51546 (Logan, IA): 26.5% Hold a Bachelor's](educational-attainment-51546.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51546>
+- [Educational Attainment in ZIP Code 51551 (Malvern, IA)](educational-attainment-51551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51551>
+- [Educational Attainment in ZIP Code 51553 (Minden, IA): 26.6% Hold a Bachelor's](educational-attainment-51553.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51553>
+- [Educational Attainment in ZIP Code 51555 (Missouri Valley, IA)](educational-attainment-51555.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51555>
+- [Educational Attainment in ZIP Code 51561 (Pacific Junction, IA)](educational-attainment-51561.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51561>
+- [Educational Attainment in ZIP Code 51566 (Red Oak, IA)](educational-attainment-51566.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51566>
+- [Educational Attainment in ZIP Code 51570 (Shelby, IA): 13.8% Hold a Bachelor's](educational-attainment-51570.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51570>
+- [Educational Attainment in ZIP Code 51601 (Shenandoah, IA)](educational-attainment-51601.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/51601>
+- [Educational Attainment in ZIP Code 52039 (Durango, IA)](educational-attainment-52039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52039>
+- [Educational Attainment in ZIP Code 52042 (Edgewood, IA)](educational-attainment-52042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52042>
+- [Educational Attainment in ZIP Code 52045 (Epworth, IA)](educational-attainment-52045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52045>
+- [Educational Attainment in ZIP Code 52049 (Garnavillo, IA)](educational-attainment-52049.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52049>
+- [Educational Attainment in ZIP Code 52053 (Holy Cross, IA)](educational-attainment-52053.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52053>
+- [Educational Attainment in ZIP Code 52132 (Calmar, IA): 23.1% Hold a Bachelor's](educational-attainment-52132.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52132>
+- [Educational Attainment in ZIP Code 52133 (Castalia, IA)](educational-attainment-52133.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52133>
+- [Educational Attainment in ZIP Code 52135 (Clermont, IA)](educational-attainment-52135.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52135>
+- [Educational Attainment in ZIP Code 52136 (Cresco, IA): 21.5% Hold a Bachelor's](educational-attainment-52136.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52136>
+- [Educational Attainment in ZIP Code 52155 (Lime Springs, IA)](educational-attainment-52155.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52155>
+- [Educational Attainment in ZIP Code 52160 (New Albin, IA)](educational-attainment-52160.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52160>
+- [Educational Attainment in ZIP Code 52162 (Postville, IA)](educational-attainment-52162.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52162>
+- [Educational Attainment in ZIP Code 52171 (Waucoma, IA)](educational-attainment-52171.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52171>
+- [Educational Attainment in ZIP Code 52201 (Ainsworth, IA)](educational-attainment-52201.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52201>
+- [Educational Attainment in ZIP Code 52210 (Brandon, IA)](educational-attainment-52210.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52210>
+- [Educational Attainment in ZIP Code 52213 (Center Point, IA)](educational-attainment-52213.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52213>
+- [Educational Attainment in ZIP Code 52215 (Chelsea, IA): 7.4% Hold a Bachelor's](educational-attainment-52215.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52215>
+- [Educational Attainment in ZIP Code 52224 (Dysart, IA): 23.4% Hold a Bachelor's](educational-attainment-52224.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52224>
+- [Educational Attainment in ZIP Code 52227 (Ely, IA): 39.3% Hold a Bachelor's](educational-attainment-52227.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52227>
+- [Educational Attainment in ZIP Code 52248 (Keota, IA): 18.8% Hold a Bachelor's](educational-attainment-52248.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52248>
+- [Educational Attainment in ZIP Code 52301 (Marengo, IA)](educational-attainment-52301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52301>
+- [Educational Attainment in ZIP Code 52305 (Martelle, IA)](educational-attainment-52305.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52305>
+- [Educational Attainment in ZIP Code 52314 (Mount Vernon, IA)](educational-attainment-52314.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52314>
+- [Educational Attainment in ZIP Code 52315 (Newhall, IA)](educational-attainment-52315.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52315>
+- [Educational Attainment in ZIP Code 52322 (Oxford, IA): 33.5% Hold a Bachelor's](educational-attainment-52322.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52322>
+- [Educational Attainment in ZIP Code 52323 (Oxford Junction, IA)](educational-attainment-52323.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52323>
+- [Educational Attainment in ZIP Code 52327 (Riverside, IA)](educational-attainment-52327.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52327>
+- [Educational Attainment in ZIP Code 52328 (Robins, IA): 58.0% Hold a Bachelor's](educational-attainment-52328.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52328>
+- [Educational Attainment in ZIP Code 52329 (Rowley, IA): 16.8% Hold a Bachelor's](educational-attainment-52329.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52329>
+- [Educational Attainment in ZIP Code 52337 (Stanwood, IA)](educational-attainment-52337.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52337>
+- [Educational Attainment in ZIP Code 52339 (Tama, IA): 14.4% Hold a Bachelor's](educational-attainment-52339.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52339>
+- [Educational Attainment in ZIP Code 52340 (Tiffin, IA): 60.7% Hold a Bachelor's](educational-attainment-52340.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52340>
+- [Educational Attainment in ZIP Code 52341 (Toddville, IA)](educational-attainment-52341.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52341>
+- [Educational Attainment in ZIP Code 52352 (Walker, IA): 23.7% Hold a Bachelor's](educational-attainment-52352.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52352>
+- [Educational Attainment in ZIP Code 52533 (Batavia, IA)](educational-attainment-52533.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52533>
+- [Educational Attainment in ZIP Code 52551 (Douds, IA): 19.4% Hold a Bachelor's](educational-attainment-52551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52551>
+- [Educational Attainment in ZIP Code 52554 (Eldon, IA): 7.3% Hold a Bachelor's](educational-attainment-52554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52554>
+- [Educational Attainment in ZIP Code 52561 (Fremont, IA): 9.7% Hold a Bachelor's](educational-attainment-52561.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52561>
+- [Educational Attainment in ZIP Code 52565 (Keosauqua, IA)](educational-attainment-52565.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52565>
+- [Educational Attainment in ZIP Code 52570 (Milton, IA): 4.3% Hold a Bachelor's](educational-attainment-52570.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52570>
+- [Educational Attainment in ZIP Code 52585 (Richland, IA)](educational-attainment-52585.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52585>
+- [Educational Attainment in ZIP Code 52623 (Danville, IA)](educational-attainment-52623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52623>
+- [Educational Attainment in ZIP Code 52637 (Mediapolis, IA)](educational-attainment-52637.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52637>
+- [Educational Attainment in ZIP Code 52640 (Morning Sun, IA)](educational-attainment-52640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52640>
+- [Educational Attainment in ZIP Code 52656 (West Point, IA)](educational-attainment-52656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52656>
+- [Educational Attainment in ZIP Code 52659 (Winfield, IA)](educational-attainment-52659.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52659>
+- [Educational Attainment in ZIP Code 52726 (Blue Grass, IA)](educational-attainment-52726.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52726>
+- [Educational Attainment in ZIP Code 52730 (Camanche, IA)](educational-attainment-52730.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52730>
+- [Educational Attainment in ZIP Code 52738 (Columbus Junction, IA)](educational-attainment-52738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52738>
+- [Educational Attainment in ZIP Code 52754 (Letts, IA): 20.1% Hold a Bachelor's](educational-attainment-52754.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52754>
+- [Educational Attainment in ZIP Code 52755 (Lone Tree, IA)](educational-attainment-52755.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52755>
+- [Educational Attainment in ZIP Code 52760 (Moscow, IA): 1.7% Hold a Bachelor's](educational-attainment-52760.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52760>
+- [Educational Attainment in ZIP Code 52773 (Walcott, IA)](educational-attainment-52773.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52773>
+- [Educational Attainment in ZIP Code 52777 (Wheatland, IA)](educational-attainment-52777.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52777>
+- [Educational Attainment in ZIP Code 52778 (Wilton, IA): 33.6% Hold a Bachelor's](educational-attainment-52778.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52778>
+- [Educational Attainment in ZIP Code 52801 (Davenport, IA)](educational-attainment-52801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52801>
+- [Educational Attainment in ZIP Code 53004 (Belgium, WI)](educational-attainment-53004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53004>
+- [Educational Attainment in ZIP Code 53007 (Butler, WI): 22.7% Hold a Bachelor's](educational-attainment-53007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53007>
+- [Educational Attainment in ZIP Code 53012 (Cedarburg, WI)](educational-attainment-53012.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53012>
+- [Educational Attainment in ZIP Code 53015 (Cleveland, WI)](educational-attainment-53015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53015>
+- [Educational Attainment in ZIP Code 53018 (Delafield, WI)](educational-attainment-53018.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53018>
+- [Educational Attainment in ZIP Code 53019 (Eden, WI): 28.2% Hold a Bachelor's](educational-attainment-53019.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53019>
+- [Educational Attainment in ZIP Code 53021 (Fredonia, WI)](educational-attainment-53021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53021>
+- [Educational Attainment in ZIP Code 53024 (Grafton, WI)](educational-attainment-53024.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53024>
+- [Educational Attainment in ZIP Code 53027 (Hartford, WI)](educational-attainment-53027.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53027>
+- [Educational Attainment in ZIP Code 53032 (Horicon, WI)](educational-attainment-53032.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53032>
+- [Educational Attainment in ZIP Code 53034 (Hustisford, WI)](educational-attainment-53034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53034>
+- [Educational Attainment in ZIP Code 53038 (Johnson Creek, WI)](educational-attainment-53038.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53038>
+- [Educational Attainment in ZIP Code 53042 (Kiel, WI): 20.3% Hold a Bachelor's](educational-attainment-53042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53042>
+- [Educational Attainment in ZIP Code 53046 (Lannon, WI): 43.8% Hold a Bachelor's](educational-attainment-53046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53046>
+- [Educational Attainment in ZIP Code 53049 (Malone, WI): 23.8% Hold a Bachelor's](educational-attainment-53049.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53049>
+- [Educational Attainment in ZIP Code 53057 (Mount Calvary, WI)](educational-attainment-53057.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53057>
+- [Educational Attainment in ZIP Code 53058 (Nashotah, WI)](educational-attainment-53058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53058>
+- [Educational Attainment in ZIP Code 53070 (Oostburg, WI)](educational-attainment-53070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53070>
+- [Educational Attainment in ZIP Code 53073 (Plymouth, WI)](educational-attainment-53073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53073>
+- [Educational Attainment in ZIP Code 53078 (Rubicon, WI)](educational-attainment-53078.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53078>
+- [Educational Attainment in ZIP Code 53080 (Saukville, WI)](educational-attainment-53080.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53080>
+- [Educational Attainment in ZIP Code 53089 (Sussex, WI): 47.4% Hold a Bachelor's](educational-attainment-53089.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53089>
+- [Educational Attainment in ZIP Code 53091 (Theresa, WI)](educational-attainment-53091.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53091>
+- [Educational Attainment in ZIP Code 53092 (Mequon, WI): 69.6% Hold a Bachelor's](educational-attainment-53092.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53092>
+- [Educational Attainment in ZIP Code 53093 (Waldo, WI): 26.0% Hold a Bachelor's](educational-attainment-53093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53093>
+- [Educational Attainment in ZIP Code 53094 (Watertown, WI)](educational-attainment-53094.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53094>
+- [Educational Attainment in ZIP Code 53097 (Mequon, WI): 64.0% Hold a Bachelor's](educational-attainment-53097.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53097>
+- [Educational Attainment in ZIP Code 53104 (Bristol, WI)](educational-attainment-53104.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53104>
+- [Educational Attainment in ZIP Code 53114 (Darien, WI): 23.1% Hold a Bachelor's](educational-attainment-53114.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53114>
+- [Educational Attainment in ZIP Code 53118 (Dousman, WI)](educational-attainment-53118.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53118>
+- [Educational Attainment in ZIP Code 53120 (East Troy, WI)](educational-attainment-53120.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53120>
+- [Educational Attainment in ZIP Code 53130 (Hales Corners, WI)](educational-attainment-53130.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53130>
+- [Educational Attainment in ZIP Code 53137 (Helenville, WI)](educational-attainment-53137.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53137>
+- [Educational Attainment in ZIP Code 53153 (North Prairie, WI)](educational-attainment-53153.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53153>
+- [Educational Attainment in ZIP Code 53172 (South Milwaukee, WI)](educational-attainment-53172.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53172>
+- [Educational Attainment in ZIP Code 53181 (Twin Lakes, WI)](educational-attainment-53181.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53181>
+- [Educational Attainment in ZIP Code 53183 (Wales, WI): 50.0% Hold a Bachelor's](educational-attainment-53183.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53183>
+- [Educational Attainment in ZIP Code 53191 (Williams Bay, WI)](educational-attainment-53191.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53191>
+- [Educational Attainment in ZIP Code 53206 (Milwaukee, WI)](educational-attainment-53206.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53206>
+- [Educational Attainment in ZIP Code 53228 (Milwaukee, WI)](educational-attainment-53228.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53228>
+- [Educational Attainment in ZIP Code 53503 (Arena, WI): 24.3% Hold a Bachelor's](educational-attainment-53503.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53503>
+- [Educational Attainment in ZIP Code 53507 (Barneveld, WI)](educational-attainment-53507.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53507>
+- [Educational Attainment in ZIP Code 53508 (Belleville, WI)](educational-attainment-53508.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53508>
+- [Educational Attainment in ZIP Code 53510 (Belmont, WI)](educational-attainment-53510.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53510>
+- [Educational Attainment in ZIP Code 53515 (Black Earth, WI)](educational-attainment-53515.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53515>
+- [Educational Attainment in ZIP Code 53518 (Blue River, WI)](educational-attainment-53518.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53518>
+- [Educational Attainment in ZIP Code 53520 (Brodhead, WI)](educational-attainment-53520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53520>
+- [Educational Attainment in ZIP Code 53521 (Brooklyn, WI)](educational-attainment-53521.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53521>
+- [Educational Attainment in ZIP Code 53529 (Dane, WI): 27.6% Hold a Bachelor's](educational-attainment-53529.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53529>
+- [Educational Attainment in ZIP Code 53536 (Evansville, WI)](educational-attainment-53536.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53536>
+- [Educational Attainment in ZIP Code 53543 (Highland, WI)](educational-attainment-53543.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53543>
+- [Educational Attainment in ZIP Code 53544 (Hollandale, WI)](educational-attainment-53544.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53544>
+- [Educational Attainment in ZIP Code 53551 (Lake Mills, WI)](educational-attainment-53551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53551>
+- [Educational Attainment in ZIP Code 53556 (Lone Rock, WI)](educational-attainment-53556.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53556>
+- [Educational Attainment in ZIP Code 53561 (Merrimac, WI)](educational-attainment-53561.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53561>
+- [Educational Attainment in ZIP Code 53565 (Mineral Point, WI)](educational-attainment-53565.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53565>
+- [Educational Attainment in ZIP Code 53569 (Montfort, WI)](educational-attainment-53569.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53569>
+- [Educational Attainment in ZIP Code 53570 (Monticello, WI)](educational-attainment-53570.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53570>
+- [Educational Attainment in ZIP Code 53574 (New Glarus, WI)](educational-attainment-53574.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53574>
+- [Educational Attainment in ZIP Code 53585 (Sharon, WI): 17.8% Hold a Bachelor's](educational-attainment-53585.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53585>
+- [Educational Attainment in ZIP Code 53589 (Stoughton, WI)](educational-attainment-53589.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53589>
+- [Educational Attainment in ZIP Code 53594 (Waterloo, WI)](educational-attainment-53594.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53594>
+- [Educational Attainment in ZIP Code 53597 (Waunakee, WI)](educational-attainment-53597.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53597>
+- [Educational Attainment in ZIP Code 53718 (Madison, WI)](educational-attainment-53718.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53718>
+- [Educational Attainment in ZIP Code 53801 (Bagley, WI): 13.5% Hold a Bachelor's](educational-attainment-53801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53801>
+- [Educational Attainment in ZIP Code 53803 (Benton, WI): 21.8% Hold a Bachelor's](educational-attainment-53803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53803>
+- [Educational Attainment in ZIP Code 53806 (Cassville, WI)](educational-attainment-53806.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53806>
+- [Educational Attainment in ZIP Code 53807 (Cuba City, WI)](educational-attainment-53807.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53807>
+- [Educational Attainment in ZIP Code 53808 (Dickeyville, WI)](educational-attainment-53808.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53808>
+- [Educational Attainment in ZIP Code 53809 (Fennimore, WI)](educational-attainment-53809.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53809>
+- [Educational Attainment in ZIP Code 53811 (Hazel Green, WI)](educational-attainment-53811.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53811>
+- [Educational Attainment in ZIP Code 53816 (Mount Hope, WI)](educational-attainment-53816.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53816>
+- [Educational Attainment in ZIP Code 53820 (Potosi, WI): 22.5% Hold a Bachelor's](educational-attainment-53820.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53820>
+- [Educational Attainment in ZIP Code 53910 (Adams, WI): 13.4% Hold a Bachelor's](educational-attainment-53910.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53910>
+- [Educational Attainment in ZIP Code 53922 (Burnett, WI)](educational-attainment-53922.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53922>
+- [Educational Attainment in ZIP Code 53924 (Cazenovia, WI)](educational-attainment-53924.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53924>
+- [Educational Attainment in ZIP Code 53933 (Fox Lake, WI)](educational-attainment-53933.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53933>
+- [Educational Attainment in ZIP Code 53934 (Friendship, WI)](educational-attainment-53934.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53934>
+- [Educational Attainment in ZIP Code 53943 (Loganville, WI)](educational-attainment-53943.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53943>
+- [Educational Attainment in ZIP Code 53946 (Markesan, WI)](educational-attainment-53946.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53946>
+- [Educational Attainment in ZIP Code 53948 (Mauston, WI)](educational-attainment-53948.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53948>
+- [Educational Attainment in ZIP Code 53954 (Pardeeville, WI)](educational-attainment-53954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53954>
+- [Educational Attainment in ZIP Code 53955 (Poynette, WI)](educational-attainment-53955.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53955>
+- [Educational Attainment in ZIP Code 53956 (Randolph, WI)](educational-attainment-53956.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53956>
+- [Educational Attainment in ZIP Code 53959 (Reedsburg, WI)](educational-attainment-53959.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53959>
+- [Educational Attainment in ZIP Code 53968 (Wonewoc, WI)](educational-attainment-53968.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53968>
+- [Educational Attainment in ZIP Code 54001 (Amery, WI): 28.6% Hold a Bachelor's](educational-attainment-54001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54001>
+- [Educational Attainment in ZIP Code 54004 (Clayton, WI)](educational-attainment-54004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54004>
+- [Educational Attainment in ZIP Code 54017 (New Richmond, WI)](educational-attainment-54017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54017>
+- [Educational Attainment in ZIP Code 54023 (Roberts, WI)](educational-attainment-54023.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54023>
+- [Educational Attainment in ZIP Code 54025 (Somerset, WI)](educational-attainment-54025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54025>
+- [Educational Attainment in ZIP Code 54026 (Star Prairie, WI)](educational-attainment-54026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54026>
+- [Educational Attainment in ZIP Code 54082 (Houlton, WI)](educational-attainment-54082.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54082>
+- [Educational Attainment in ZIP Code 54101 (Abrams, WI): 20.1% Hold a Bachelor's](educational-attainment-54101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54101>
+- [Educational Attainment in ZIP Code 54102 (Amberg, WI): 7.7% Hold a Bachelor's](educational-attainment-54102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54102>
+- [Educational Attainment in ZIP Code 54107 (Bonduel, WI)](educational-attainment-54107.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54107>
+- [Educational Attainment in ZIP Code 54114 (Crivitz, WI)](educational-attainment-54114.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54114>
+- [Educational Attainment in ZIP Code 54126 (Greenleaf, WI)](educational-attainment-54126.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54126>
+- [Educational Attainment in ZIP Code 54128 (Gresham, WI)](educational-attainment-54128.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54128>
+- [Educational Attainment in ZIP Code 54129 (Hilbert, WI)](educational-attainment-54129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54129>
+- [Educational Attainment in ZIP Code 54149 (Mountain, WI)](educational-attainment-54149.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54149>
+- [Educational Attainment in ZIP Code 54150 (Neopit, WI): 12.1% Hold a Bachelor's](educational-attainment-54150.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54150>
+- [Educational Attainment in ZIP Code 54151 (Niagara, WI)](educational-attainment-54151.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54151>
+- [Educational Attainment in ZIP Code 54156 (Pembine, WI)](educational-attainment-54156.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54156>
+- [Educational Attainment in ZIP Code 54157 (Peshtigo, WI)](educational-attainment-54157.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54157>
+- [Educational Attainment in ZIP Code 54159 (Porterfield, WI)](educational-attainment-54159.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54159>
+- [Educational Attainment in ZIP Code 54162 (Pulaski, WI)](educational-attainment-54162.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54162>
+- [Educational Attainment in ZIP Code 54166 (Shawano, WI)](educational-attainment-54166.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54166>
+- [Educational Attainment in ZIP Code 54169 (Sherwood, WI)](educational-attainment-54169.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54169>
+- [Educational Attainment in ZIP Code 54173 (Suamico, WI)](educational-attainment-54173.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54173>
+- [Educational Attainment in ZIP Code 54175 (Townsend, WI)](educational-attainment-54175.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54175>
+- [Educational Attainment in ZIP Code 54177 (Wausaukee, WI)](educational-attainment-54177.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54177>
+- [Educational Attainment in ZIP Code 54202 (Baileys Harbor, WI)](educational-attainment-54202.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54202>
+- [Educational Attainment in ZIP Code 54208 (Denmark, WI)](educational-attainment-54208.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54208>
+- [Educational Attainment in ZIP Code 54213 (Forestville, WI)](educational-attainment-54213.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54213>
+- [Educational Attainment in ZIP Code 54217 (Luxemburg, WI)](educational-attainment-54217.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54217>
+- [Educational Attainment in ZIP Code 54232 (Saint Nazianz, WI)](educational-attainment-54232.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54232>
+- [Educational Attainment in ZIP Code 54235 (Sturgeon Bay, WI)](educational-attainment-54235.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54235>
+- [Educational Attainment in ZIP Code 54241 (Two Rivers, WI)](educational-attainment-54241.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54241>
+- [Educational Attainment in ZIP Code 54245 (Valders, WI)](educational-attainment-54245.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54245>
+- [Educational Attainment in ZIP Code 54408 (Aniwa, WI): 18.4% Hold a Bachelor's](educational-attainment-54408.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54408>
+- [Educational Attainment in ZIP Code 54409 (Antigo, WI): 16.4% Hold a Bachelor's](educational-attainment-54409.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54409>
+- [Educational Attainment in ZIP Code 54412 (Auburndale, WI)](educational-attainment-54412.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54412>
+- [Educational Attainment in ZIP Code 54416 (Bowler, WI): 15.0% Hold a Bachelor's](educational-attainment-54416.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54416>
+- [Educational Attainment in ZIP Code 54422 (Curtiss, WI): 6.7% Hold a Bachelor's](educational-attainment-54422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54422>
+- [Educational Attainment in ZIP Code 54423 (Custer, WI): 35.5% Hold a Bachelor's](educational-attainment-54423.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54423>
+- [Educational Attainment in ZIP Code 54424 (Deerbrook, WI)](educational-attainment-54424.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54424>
+- [Educational Attainment in ZIP Code 54427 (Eland, WI): 21.1% Hold a Bachelor's](educational-attainment-54427.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54427>
+- [Educational Attainment in ZIP Code 54435 (Gleason, WI)](educational-attainment-54435.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54435>
+- [Educational Attainment in ZIP Code 54436 (Granton, WI)](educational-attainment-54436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54436>
+- [Educational Attainment in ZIP Code 54440 (Hatley, WI): 18.5% Hold a Bachelor's](educational-attainment-54440.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54440>
+- [Educational Attainment in ZIP Code 54452 (Merrill, WI)](educational-attainment-54452.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54452>
+- [Educational Attainment in ZIP Code 54460 (Owen, WI): 9.7% Hold a Bachelor's](educational-attainment-54460.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54460>
+- [Educational Attainment in ZIP Code 54466 (Pittsville, WI)](educational-attainment-54466.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54466>
+- [Educational Attainment in ZIP Code 54467 (Plover, WI): 41.0% Hold a Bachelor's](educational-attainment-54467.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54467>
+- [Educational Attainment in ZIP Code 54469 (Port Edwards, WI)](educational-attainment-54469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54469>
+- [Educational Attainment in ZIP Code 54475 (Rudolph, WI)](educational-attainment-54475.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54475>
+- [Educational Attainment in ZIP Code 54488 (Unity, WI): 9.5% Hold a Bachelor's](educational-attainment-54488.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54488>
+- [Educational Attainment in ZIP Code 54489 (Vesper, WI): 16.2% Hold a Bachelor's](educational-attainment-54489.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54489>
+- [Educational Attainment in ZIP Code 54511 (Argonne, WI)](educational-attainment-54511.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54511>
+- [Educational Attainment in ZIP Code 54514 (Butternut, WI)](educational-attainment-54514.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54514>
+- [Educational Attainment in ZIP Code 54515 (Catawba, WI): 6.7% Hold a Bachelor's](educational-attainment-54515.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54515>
+- [Educational Attainment in ZIP Code 54519 (Conover, WI)](educational-attainment-54519.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54519>
+- [Educational Attainment in ZIP Code 54529 (Harshaw, WI)](educational-attainment-54529.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54529>
+- [Educational Attainment in ZIP Code 54530 (Hawkins, WI): 9.4% Hold a Bachelor's](educational-attainment-54530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54530>
+- [Educational Attainment in ZIP Code 54540 (Land O Lakes, WI)](educational-attainment-54540.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54540>
+- [Educational Attainment in ZIP Code 54548 (Minocqua, WI)](educational-attainment-54548.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54548>
+- [Educational Attainment in ZIP Code 54550 (Montreal, WI)](educational-attainment-54550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54550>
+- [Educational Attainment in ZIP Code 54554 (Phelps, WI): 21.3% Hold a Bachelor's](educational-attainment-54554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54554>
+- [Educational Attainment in ZIP Code 54556 (Prentice, WI)](educational-attainment-54556.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54556>
+- [Educational Attainment in ZIP Code 54563 (Tony, WI): 17.2% Hold a Bachelor's](educational-attainment-54563.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54563>
+- [Educational Attainment in ZIP Code 54568 (Woodruff, WI)](educational-attainment-54568.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54568>
+- [Educational Attainment in ZIP Code 54611 (Alma Center, WI)](educational-attainment-54611.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54611>
+- [Educational Attainment in ZIP Code 54618 (Camp Douglas, WI)](educational-attainment-54618.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54618>
+- [Educational Attainment in ZIP Code 54623 (Coon Valley, WI)](educational-attainment-54623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54623>
+- [Educational Attainment in ZIP Code 54624 (De Soto, WI)](educational-attainment-54624.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54624>
+- [Educational Attainment in ZIP Code 54627 (Ettrick, WI)](educational-attainment-54627.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54627>
+- [Educational Attainment in ZIP Code 54629 (Fountain City, WI)](educational-attainment-54629.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54629>
+- [Educational Attainment in ZIP Code 54632 (Genoa, WI): 25.5% Hold a Bachelor's](educational-attainment-54632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54632>
+- [Educational Attainment in ZIP Code 54635 (Hixton, WI): 16.6% Hold a Bachelor's](educational-attainment-54635.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54635>
+- [Educational Attainment in ZIP Code 54638 (Kendall, WI)](educational-attainment-54638.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54638>
+- [Educational Attainment in ZIP Code 54642 (Melrose, WI)](educational-attainment-54642.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54642>
+- [Educational Attainment in ZIP Code 54646 (Necedah, WI)](educational-attainment-54646.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54646>
+- [Educational Attainment in ZIP Code 54652 (Readstown, WI)](educational-attainment-54652.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54652>
+- [Educational Attainment in ZIP Code 54656 (Sparta, WI): 22.1% Hold a Bachelor's](educational-attainment-54656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54656>
+- [Educational Attainment in ZIP Code 54658 (Stoddard, WI)](educational-attainment-54658.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54658>
+- [Educational Attainment in ZIP Code 54660 (Tomah, WI): 23.4% Hold a Bachelor's](educational-attainment-54660.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54660>
+- [Educational Attainment in ZIP Code 54664 (Viola, WI): 28.4% Hold a Bachelor's](educational-attainment-54664.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54664>
+- [Educational Attainment in ZIP Code 54665 (Viroqua, WI)](educational-attainment-54665.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54665>
+- [Educational Attainment in ZIP Code 54669 (West Salem, WI)](educational-attainment-54669.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54669>
+- [Educational Attainment in ZIP Code 54721 (Arkansaw, WI)](educational-attainment-54721.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54721>
+- [Educational Attainment in ZIP Code 54724 (Bloomer, WI)](educational-attainment-54724.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54724>
+- [Educational Attainment in ZIP Code 54727 (Cadott, WI): 15.8% Hold a Bachelor's](educational-attainment-54727.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54727>
+- [Educational Attainment in ZIP Code 54731 (Conrath, WI)](educational-attainment-54731.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54731>
+- [Educational Attainment in ZIP Code 54741 (Fairchild, WI)](educational-attainment-54741.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54741>
+- [Educational Attainment in ZIP Code 54746 (Humbird, WI): 5.5% Hold a Bachelor's](educational-attainment-54746.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54746>
+- [Educational Attainment in ZIP Code 54748 (Jim Falls, WI)](educational-attainment-54748.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54748>
+- [Educational Attainment in ZIP Code 54750 (Maiden Rock, WI)](educational-attainment-54750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54750>
+- [Educational Attainment in ZIP Code 54756 (Nelson, WI): 24.7% Hold a Bachelor's](educational-attainment-54756.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54756>
+- [Educational Attainment in ZIP Code 54757 (New Auburn, WI)](educational-attainment-54757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54757>
+- [Educational Attainment in ZIP Code 54758 (Osseo, WI): 23.2% Hold a Bachelor's](educational-attainment-54758.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54758>
+- [Educational Attainment in ZIP Code 54762 (Prairie Farm, WI)](educational-attainment-54762.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54762>
+- [Educational Attainment in ZIP Code 54767 (Spring Valley, WI)](educational-attainment-54767.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54767>
+- [Educational Attainment in ZIP Code 54771 (Thorp, WI): 10.9% Hold a Bachelor's](educational-attainment-54771.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54771>
+- [Educational Attainment in ZIP Code 54772 (Wheeler, WI)](educational-attainment-54772.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54772>
+- [Educational Attainment in ZIP Code 54773 (Whitehall, WI)](educational-attainment-54773.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54773>
+- [Educational Attainment in ZIP Code 54801 (Spooner, WI)](educational-attainment-54801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54801>
+- [Educational Attainment in ZIP Code 54812 (Barron, WI): 16.8% Hold a Bachelor's](educational-attainment-54812.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54812>
+- [Educational Attainment in ZIP Code 54813 (Barronett, WI)](educational-attainment-54813.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54813>
+- [Educational Attainment in ZIP Code 54814 (Bayfield, WI)](educational-attainment-54814.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54814>
+- [Educational Attainment in ZIP Code 54820 (Brule, WI): 29.4% Hold a Bachelor's](educational-attainment-54820.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54820>
+- [Educational Attainment in ZIP Code 54821 (Cable, WI): 38.5% Hold a Bachelor's](educational-attainment-54821.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54821>
+- [Educational Attainment in ZIP Code 54829 (Cumberland, WI)](educational-attainment-54829.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54829>
+- [Educational Attainment in ZIP Code 54830 (Danbury, WI)](educational-attainment-54830.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54830>
+- [Educational Attainment in ZIP Code 54835 (Exeland, WI)](educational-attainment-54835.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54835>
+- [Educational Attainment in ZIP Code 54838 (Gordon, WI): 26.7% Hold a Bachelor's](educational-attainment-54838.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54838>
+- [Educational Attainment in ZIP Code 54843 (Hayward, WI)](educational-attainment-54843.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54843>
+- [Educational Attainment in ZIP Code 54847 (Iron River, WI)](educational-attainment-54847.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54847>
+- [Educational Attainment in ZIP Code 54859 (Minong, WI): 23.9% Hold a Bachelor's](educational-attainment-54859.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54859>
+- [Educational Attainment in ZIP Code 54870 (Sarona, WI): 27.6% Hold a Bachelor's](educational-attainment-54870.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54870>
+- [Educational Attainment in ZIP Code 54871 (Shell Lake, WI)](educational-attainment-54871.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54871>
+- [Educational Attainment in ZIP Code 54872 (Siren, WI): 18.3% Hold a Bachelor's](educational-attainment-54872.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54872>
+- [Educational Attainment in ZIP Code 54880 (Superior, WI)](educational-attainment-54880.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54880>
+- [Educational Attainment in ZIP Code 54888 (Trego, WI): 23.4% Hold a Bachelor's](educational-attainment-54888.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54888>
+- [Educational Attainment in ZIP Code 54891 (Washburn, WI)](educational-attainment-54891.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54891>
+- [Educational Attainment in ZIP Code 54895 (Weyerhaeuser, WI)](educational-attainment-54895.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54895>
+- [Educational Attainment in ZIP Code 54896 (Winter, WI): 25.5% Hold a Bachelor's](educational-attainment-54896.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54896>
+- [Educational Attainment in ZIP Code 54902 (Oshkosh, WI)](educational-attainment-54902.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54902>
+- [Educational Attainment in ZIP Code 54923 (Berlin, WI): 19.2% Hold a Bachelor's](educational-attainment-54923.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54923>
+- [Educational Attainment in ZIP Code 54942 (Greenville, WI)](educational-attainment-54942.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54942>
+- [Educational Attainment in ZIP Code 54945 (Iola, WI): 18.9% Hold a Bachelor's](educational-attainment-54945.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54945>
+- [Educational Attainment in ZIP Code 54952 (Menasha, WI)](educational-attainment-54952.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54952>
+- [Educational Attainment in ZIP Code 54961 (New London, WI)](educational-attainment-54961.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54961>
+- [Educational Attainment in ZIP Code 54979 (Van Dyne, WI)](educational-attainment-54979.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54979>
+- [Educational Attainment in ZIP Code 54982 (Wautoma, WI)](educational-attainment-54982.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54982>
+- [Educational Attainment in ZIP Code 55001 (Afton, MN): 57.8% Hold a Bachelor's](educational-attainment-55001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55001>
+- [Educational Attainment in ZIP Code 55030 (Grasston, MN)](educational-attainment-55030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55030>
+- [Educational Attainment in ZIP Code 55037 (Hinckley, MN)](educational-attainment-55037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55037>
+- [Educational Attainment in ZIP Code 55043 (Lakeland, MN)](educational-attainment-55043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55043>
+- [Educational Attainment in ZIP Code 55051 (Mora, MN): 17.5% Hold a Bachelor's](educational-attainment-55051.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55051>
+- [Educational Attainment in ZIP Code 55052 (Morristown, MN)](educational-attainment-55052.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55052>
+- [Educational Attainment in ZIP Code 55063 (Pine City, MN)](educational-attainment-55063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55063>
+- [Educational Attainment in ZIP Code 55073 (Scandia, MN)](educational-attainment-55073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55073>
+- [Educational Attainment in ZIP Code 55075 (South Saint Paul, MN)](educational-attainment-55075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55075>
+- [Educational Attainment in ZIP Code 55089 (Welch, MN): 30.5% Hold a Bachelor's](educational-attainment-55089.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55089>
+- [Educational Attainment in ZIP Code 55103 (Saint Paul, MN)](educational-attainment-55103.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55103>
+- [Educational Attainment in ZIP Code 55108 (Saint Paul, MN)](educational-attainment-55108.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55108>
+- [Educational Attainment in ZIP Code 55120 (Saint Paul, MN)](educational-attainment-55120.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55120>
+- [Educational Attainment in ZIP Code 55127 (Saint Paul, MN)](educational-attainment-55127.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55127>
+- [Educational Attainment in ZIP Code 55307 (Arlington, MN)](educational-attainment-55307.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55307>
+- [Educational Attainment in ZIP Code 55310 (Bird Island, MN)](educational-attainment-55310.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55310>
+- [Educational Attainment in ZIP Code 55317 (Chanhassen, MN)](educational-attainment-55317.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55317>
+- [Educational Attainment in ZIP Code 55320 (Clearwater, MN)](educational-attainment-55320.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55320>
+- [Educational Attainment in ZIP Code 55325 (Dassel, MN): 25.7% Hold a Bachelor's](educational-attainment-55325.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55325>
+- [Educational Attainment in ZIP Code 55331 (Excelsior, MN)](educational-attainment-55331.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55331>
+- [Educational Attainment in ZIP Code 55332 (Fairfax, MN)](educational-attainment-55332.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55332>
+- [Educational Attainment in ZIP Code 55338 (Green Isle, MN)](educational-attainment-55338.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55338>
+- [Educational Attainment in ZIP Code 55342 (Hector, MN): 12.7% Hold a Bachelor's](educational-attainment-55342.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55342>
+- [Educational Attainment in ZIP Code 55344 (Eden Prairie, MN)](educational-attainment-55344.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55344>
+- [Educational Attainment in ZIP Code 55346 (Eden Prairie, MN)](educational-attainment-55346.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55346>
+- [Educational Attainment in ZIP Code 55353 (Kimball, MN)](educational-attainment-55353.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55353>
+- [Educational Attainment in ZIP Code 55354 (Lester Prairie, MN)](educational-attainment-55354.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55354>
+- [Educational Attainment in ZIP Code 55355 (Litchfield, MN)](educational-attainment-55355.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55355>
+- [Educational Attainment in ZIP Code 55362 (Monticello, MN)](educational-attainment-55362.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55362>
+- [Educational Attainment in ZIP Code 55364 (Mound, MN): 52.7% Hold a Bachelor's](educational-attainment-55364.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55364>
+- [Educational Attainment in ZIP Code 55371 (Princeton, MN)](educational-attainment-55371.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55371>
+- [Educational Attainment in ZIP Code 55374 (Rogers, MN): 51.9% Hold a Bachelor's](educational-attainment-55374.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55374>
+- [Educational Attainment in ZIP Code 55375 (Saint Bonifacius, MN)](educational-attainment-55375.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55375>
+- [Educational Attainment in ZIP Code 55376 (Saint Michael, MN)](educational-attainment-55376.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55376>
+- [Educational Attainment in ZIP Code 55385 (Stewart, MN)](educational-attainment-55385.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55385>
+- [Educational Attainment in ZIP Code 55391 (Wayzata, MN)](educational-attainment-55391.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55391>
+- [Educational Attainment in ZIP Code 55395 (Winsted, MN)](educational-attainment-55395.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55395>
+- [Educational Attainment in ZIP Code 55397 (Young America, MN)](educational-attainment-55397.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55397>
+- [Educational Attainment in ZIP Code 55398 (Zimmerman, MN)](educational-attainment-55398.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55398>
+- [Educational Attainment in ZIP Code 55405 (Minneapolis, MN)](educational-attainment-55405.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55405>
+- [Educational Attainment in ZIP Code 55410 (Minneapolis, MN)](educational-attainment-55410.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55410>
+- [Educational Attainment in ZIP Code 55412 (Minneapolis, MN)](educational-attainment-55412.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55412>
+- [Educational Attainment in ZIP Code 55415 (Minneapolis, MN)](educational-attainment-55415.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55415>
+- [Educational Attainment in ZIP Code 55427 (Minneapolis, MN)](educational-attainment-55427.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55427>
+- [Educational Attainment in ZIP Code 55430 (Minneapolis, MN)](educational-attainment-55430.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55430>
+- [Educational Attainment in ZIP Code 55439 (Minneapolis, MN)](educational-attainment-55439.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55439>
+- [Educational Attainment in ZIP Code 55442 (Minneapolis, MN)](educational-attainment-55442.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55442>
+- [Educational Attainment in ZIP Code 55445 (Minneapolis, MN)](educational-attainment-55445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55445>
+- [Educational Attainment in ZIP Code 55604 (Grand Marais, MN)](educational-attainment-55604.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55604>
+- [Educational Attainment in ZIP Code 55704 (Askov, MN): 24.9% Hold a Bachelor's](educational-attainment-55704.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55704>
+- [Educational Attainment in ZIP Code 55707 (Barnum, MN): 24.2% Hold a Bachelor's](educational-attainment-55707.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55707>
+- [Educational Attainment in ZIP Code 55709 (Bovey, MN): 21.6% Hold a Bachelor's](educational-attainment-55709.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55709>
+- [Educational Attainment in ZIP Code 55713 (Buhl, MN): 20.3% Hold a Bachelor's](educational-attainment-55713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55713>
+- [Educational Attainment in ZIP Code 55719 (Chisholm, MN)](educational-attainment-55719.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55719>
+- [Educational Attainment in ZIP Code 55723 (Cook, MN): 25.5% Hold a Bachelor's](educational-attainment-55723.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55723>
+- [Educational Attainment in ZIP Code 55731 (Ely, MN): 40.5% Hold a Bachelor's](educational-attainment-55731.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55731>
+- [Educational Attainment in ZIP Code 55732 (Embarrass, MN)](educational-attainment-55732.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55732>
+- [Educational Attainment in ZIP Code 55733 (Esko, MN): 46.0% Hold a Bachelor's](educational-attainment-55733.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55733>
+- [Educational Attainment in ZIP Code 55736 (Floodwood, MN)](educational-attainment-55736.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55736>
+- [Educational Attainment in ZIP Code 55741 (Gilbert, MN)](educational-attainment-55741.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55741>
+- [Educational Attainment in ZIP Code 55748 (Hill City, MN)](educational-attainment-55748.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55748>
+- [Educational Attainment in ZIP Code 55750 (Hoyt Lakes, MN)](educational-attainment-55750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55750>
+- [Educational Attainment in ZIP Code 55760 (Mcgregor, MN)](educational-attainment-55760.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55760>
+- [Educational Attainment in ZIP Code 55765 (Meadowlands, MN)](educational-attainment-55765.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55765>
+- [Educational Attainment in ZIP Code 55767 (Moose Lake, MN)](educational-attainment-55767.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55767>
+- [Educational Attainment in ZIP Code 55795 (Willow River, MN)](educational-attainment-55795.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55795>
+- [Educational Attainment in ZIP Code 55802 (Duluth, MN): 45.2% Hold a Bachelor's](educational-attainment-55802.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55802>
+- [Educational Attainment in ZIP Code 55803 (Duluth, MN): 51.8% Hold a Bachelor's](educational-attainment-55803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55803>
+- [Educational Attainment in ZIP Code 55805 (Duluth, MN): 40.2% Hold a Bachelor's](educational-attainment-55805.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55805>
+- [Educational Attainment in ZIP Code 55906 (Rochester, MN)](educational-attainment-55906.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55906>
+- [Educational Attainment in ZIP Code 55917 (Blooming Prairie, MN)](educational-attainment-55917.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55917>
+- [Educational Attainment in ZIP Code 55918 (Brownsdale, MN)](educational-attainment-55918.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55918>
+- [Educational Attainment in ZIP Code 55921 (Caledonia, MN)](educational-attainment-55921.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55921>
+- [Educational Attainment in ZIP Code 55924 (Claremont, MN)](educational-attainment-55924.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55924>
+- [Educational Attainment in ZIP Code 55926 (Dexter, MN): 17.2% Hold a Bachelor's](educational-attainment-55926.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55926>
+- [Educational Attainment in ZIP Code 55932 (Elgin, MN): 32.4% Hold a Bachelor's](educational-attainment-55932.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55932>
+- [Educational Attainment in ZIP Code 55943 (Houston, MN)](educational-attainment-55943.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55943>
+- [Educational Attainment in ZIP Code 55952 (Lewiston, MN)](educational-attainment-55952.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55952>
+- [Educational Attainment in ZIP Code 55953 (Lyle, MN): 14.8% Hold a Bachelor's](educational-attainment-55953.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55953>
+- [Educational Attainment in ZIP Code 55954 (Mabel, MN): 18.5% Hold a Bachelor's](educational-attainment-55954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55954>
+- [Educational Attainment in ZIP Code 55956 (Mazeppa, MN)](educational-attainment-55956.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55956>
+- [Educational Attainment in ZIP Code 55960 (Oronoco, MN)](educational-attainment-55960.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55960>
+- [Educational Attainment in ZIP Code 55974 (Spring Grove, MN)](educational-attainment-55974.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55974>
+- [Educational Attainment in ZIP Code 55979 (Utica, MN): 19.4% Hold a Bachelor's](educational-attainment-55979.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55979>
+- [Educational Attainment in ZIP Code 55990 (Wykoff, MN): 20.6% Hold a Bachelor's](educational-attainment-55990.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55990>
+- [Educational Attainment in ZIP Code 55991 (Zumbro Falls, MN)](educational-attainment-55991.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55991>
+- [Educational Attainment in ZIP Code 55992 (Zumbrota, MN)](educational-attainment-55992.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55992>
+- [Educational Attainment in ZIP Code 56007 (Albert Lea, MN)](educational-attainment-56007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56007>
+- [Educational Attainment in ZIP Code 56014 (Bricelyn, MN)](educational-attainment-56014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56014>
+- [Educational Attainment in ZIP Code 56016 (Clarks Grove, MN)](educational-attainment-56016.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56016>
+- [Educational Attainment in ZIP Code 56041 (Hanska, MN): 17.1% Hold a Bachelor's](educational-attainment-56041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56041>
+- [Educational Attainment in ZIP Code 56044 (Henderson, MN)](educational-attainment-56044.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56044>
+- [Educational Attainment in ZIP Code 56045 (Hollandale, MN)](educational-attainment-56045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56045>
+- [Educational Attainment in ZIP Code 56052 (Kilkenny, MN)](educational-attainment-56052.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56052>
+- [Educational Attainment in ZIP Code 56054 (Lafayette, MN)](educational-attainment-56054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56054>
+- [Educational Attainment in ZIP Code 56058 (Le Sueur, MN)](educational-attainment-56058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56058>
+- [Educational Attainment in ZIP Code 56062 (Madelia, MN)](educational-attainment-56062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56062>
+- [Educational Attainment in ZIP Code 56065 (Mapleton, MN)](educational-attainment-56065.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56065>
+- [Educational Attainment in ZIP Code 56071 (New Prague, MN)](educational-attainment-56071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56071>
+- [Educational Attainment in ZIP Code 56072 (New Richland, MN)](educational-attainment-56072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56072>
+- [Educational Attainment in ZIP Code 56073 (New Ulm, MN)](educational-attainment-56073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56073>
+- [Educational Attainment in ZIP Code 56081 (Saint James, MN)](educational-attainment-56081.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56081>
+- [Educational Attainment in ZIP Code 56082 (Saint Peter, MN)](educational-attainment-56082.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56082>
+- [Educational Attainment in ZIP Code 56088 (Truman, MN): 20.8% Hold a Bachelor's](educational-attainment-56088.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56088>
+- [Educational Attainment in ZIP Code 56093 (Waseca, MN): 19.6% Hold a Bachelor's](educational-attainment-56093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56093>
+- [Educational Attainment in ZIP Code 56097 (Wells, MN): 21.2% Hold a Bachelor's](educational-attainment-56097.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56097>
+- [Educational Attainment in ZIP Code 56098 (Winnebago, MN)](educational-attainment-56098.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56098>
+- [Educational Attainment in ZIP Code 56101 (Windom, MN): 26.3% Hold a Bachelor's](educational-attainment-56101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56101>
+- [Educational Attainment in ZIP Code 56110 (Adrian, MN): 24.0% Hold a Bachelor's](educational-attainment-56110.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56110>
+- [Educational Attainment in ZIP Code 56128 (Edgerton, MN)](educational-attainment-56128.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56128>
+- [Educational Attainment in ZIP Code 56131 (Fulda, MN): 22.2% Hold a Bachelor's](educational-attainment-56131.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56131>
+- [Educational Attainment in ZIP Code 56142 (Ivanhoe, MN)](educational-attainment-56142.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56142>
+- [Educational Attainment in ZIP Code 56144 (Jasper, MN): 17.9% Hold a Bachelor's](educational-attainment-56144.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56144>
+- [Educational Attainment in ZIP Code 56168 (Rushmore, MN)](educational-attainment-56168.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56168>
+- [Educational Attainment in ZIP Code 56172 (Slayton, MN)](educational-attainment-56172.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56172>
+- [Educational Attainment in ZIP Code 56175 (Tracy, MN): 18.8% Hold a Bachelor's](educational-attainment-56175.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56175>
+- [Educational Attainment in ZIP Code 56176 (Trimont, MN)](educational-attainment-56176.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56176>
+- [Educational Attainment in ZIP Code 56180 (Walnut Grove, MN)](educational-attainment-56180.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56180>
+- [Educational Attainment in ZIP Code 56183 (Westbrook, MN)](educational-attainment-56183.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56183>
+- [Educational Attainment in ZIP Code 56215 (Benson, MN): 29.3% Hold a Bachelor's](educational-attainment-56215.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56215>
+- [Educational Attainment in ZIP Code 56223 (Clarkfield, MN)](educational-attainment-56223.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56223>
+- [Educational Attainment in ZIP Code 56252 (Kerkhoven, MN)](educational-attainment-56252.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56252>
+- [Educational Attainment in ZIP Code 56262 (Milan, MN): 20.7% Hold a Bachelor's](educational-attainment-56262.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56262>
+- [Educational Attainment in ZIP Code 56265 (Montevideo, MN)](educational-attainment-56265.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56265>
+- [Educational Attainment in ZIP Code 56277 (Olivia, MN): 20.8% Hold a Bachelor's](educational-attainment-56277.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56277>
+- [Educational Attainment in ZIP Code 56278 (Ortonville, MN)](educational-attainment-56278.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56278>
+- [Educational Attainment in ZIP Code 56282 (Raymond, MN)](educational-attainment-56282.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56282>
+- [Educational Attainment in ZIP Code 56285 (Sacred Heart, MN)](educational-attainment-56285.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56285>
+- [Educational Attainment in ZIP Code 56293 (Wabasso, MN)](educational-attainment-56293.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56293>
+- [Educational Attainment in ZIP Code 56304 (Saint Cloud, MN)](educational-attainment-56304.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56304>
+- [Educational Attainment in ZIP Code 56309 (Ashby, MN): 22.9% Hold a Bachelor's](educational-attainment-56309.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56309>
+- [Educational Attainment in ZIP Code 56316 (Brooten, MN)](educational-attainment-56316.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56316>
+- [Educational Attainment in ZIP Code 56327 (Farwell, MN)](educational-attainment-56327.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56327>
+- [Educational Attainment in ZIP Code 56338 (Hillman, MN)](educational-attainment-56338.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56338>
+- [Educational Attainment in ZIP Code 56339 (Hoffman, MN)](educational-attainment-56339.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56339>
+- [Educational Attainment in ZIP Code 56358 (Ogilvie, MN)](educational-attainment-56358.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56358>
+- [Educational Attainment in ZIP Code 56362 (Paynesville, MN)](educational-attainment-56362.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56362>
+- [Educational Attainment in ZIP Code 56367 (Rice, MN): 25.0% Hold a Bachelor's](educational-attainment-56367.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56367>
+- [Educational Attainment in ZIP Code 56381 (Starbuck, MN)](educational-attainment-56381.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56381>
+- [Educational Attainment in ZIP Code 56386 (Wahkon, MN): 14.6% Hold a Bachelor's](educational-attainment-56386.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56386>
+- [Educational Attainment in ZIP Code 56387 (Waite Park, MN)](educational-attainment-56387.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56387>
+- [Educational Attainment in ZIP Code 56425 (Baxter, MN): 38.4% Hold a Bachelor's](educational-attainment-56425.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56425>
+- [Educational Attainment in ZIP Code 56440 (Clarissa, MN)](educational-attainment-56440.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56440>
+- [Educational Attainment in ZIP Code 56441 (Crosby, MN): 18.6% Hold a Bachelor's](educational-attainment-56441.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56441>
+- [Educational Attainment in ZIP Code 56447 (Emily, MN): 24.7% Hold a Bachelor's](educational-attainment-56447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56447>
+- [Educational Attainment in ZIP Code 56450 (Garrison, MN)](educational-attainment-56450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56450>
+- [Educational Attainment in ZIP Code 56453 (Hewitt, MN): 12.5% Hold a Bachelor's](educational-attainment-56453.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56453>
+- [Educational Attainment in ZIP Code 56465 (Merrifield, MN)](educational-attainment-56465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56465>
+- [Educational Attainment in ZIP Code 56466 (Motley, MN): 15.8% Hold a Bachelor's](educational-attainment-56466.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56466>
+- [Educational Attainment in ZIP Code 56469 (Palisade, MN)](educational-attainment-56469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56469>
+- [Educational Attainment in ZIP Code 56472 (Pequot Lakes, MN)](educational-attainment-56472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56472>
+- [Educational Attainment in ZIP Code 56475 (Randall, MN)](educational-attainment-56475.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56475>
+- [Educational Attainment in ZIP Code 56479 (Staples, MN)](educational-attainment-56479.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56479>
+- [Educational Attainment in ZIP Code 56501 (Detroit Lakes, MN)](educational-attainment-56501.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56501>
+- [Educational Attainment in ZIP Code 56510 (Ada, MN): 28.3% Hold a Bachelor's](educational-attainment-56510.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56510>
+- [Educational Attainment in ZIP Code 56524 (Clitherall, MN)](educational-attainment-56524.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56524>
+- [Educational Attainment in ZIP Code 56528 (Dent, MN): 29.6% Hold a Bachelor's](educational-attainment-56528.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56528>
+- [Educational Attainment in ZIP Code 56531 (Elbow Lake, MN)](educational-attainment-56531.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56531>
+- [Educational Attainment in ZIP Code 56534 (Erhard, MN): 19.6% Hold a Bachelor's](educational-attainment-56534.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56534>
+- [Educational Attainment in ZIP Code 56535 (Erskine, MN)](educational-attainment-56535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56535>
+- [Educational Attainment in ZIP Code 56540 (Fertile, MN)](educational-attainment-56540.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56540>
+- [Educational Attainment in ZIP Code 56542 (Fosston, MN)](educational-attainment-56542.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56542>
+- [Educational Attainment in ZIP Code 56549 (Hawley, MN): 38.2% Hold a Bachelor's](educational-attainment-56549.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56549>
+- [Educational Attainment in ZIP Code 56554 (Lake Park, MN)](educational-attainment-56554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56554>
+- [Educational Attainment in ZIP Code 56556 (Mcintosh, MN)](educational-attainment-56556.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56556>
+- [Educational Attainment in ZIP Code 56567 (New York Mills, MN)](educational-attainment-56567.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56567>
+- [Educational Attainment in ZIP Code 56569 (Ogema, MN): 17.1% Hold a Bachelor's](educational-attainment-56569.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56569>
+- [Educational Attainment in ZIP Code 56573 (Perham, MN): 31.3% Hold a Bachelor's](educational-attainment-56573.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56573>
+- [Educational Attainment in ZIP Code 56580 (Sabin, MN): 31.1% Hold a Bachelor's](educational-attainment-56580.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56580>
+- [Educational Attainment in ZIP Code 56584 (Twin Valley, MN)](educational-attainment-56584.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56584>
+- [Educational Attainment in ZIP Code 56586 (Underwood, MN)](educational-attainment-56586.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56586>
+- [Educational Attainment in ZIP Code 56587 (Vergas, MN): 28.6% Hold a Bachelor's](educational-attainment-56587.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56587>
+- [Educational Attainment in ZIP Code 56589 (Waubun, MN): 22.7% Hold a Bachelor's](educational-attainment-56589.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56589>
+- [Educational Attainment in ZIP Code 56623 (Baudette, MN)](educational-attainment-56623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56623>
+- [Educational Attainment in ZIP Code 56628 (Bigfork, MN)](educational-attainment-56628.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56628>
+- [Educational Attainment in ZIP Code 56633 (Cass Lake, MN)](educational-attainment-56633.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56633>
+- [Educational Attainment in ZIP Code 56647 (Hines, MN): 21.1% Hold a Bachelor's](educational-attainment-56647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56647>
+- [Educational Attainment in ZIP Code 56662 (Outing, MN): 27.5% Hold a Bachelor's](educational-attainment-56662.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56662>
+- [Educational Attainment in ZIP Code 56671 (Redlake, MN): 9.4% Hold a Bachelor's](educational-attainment-56671.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56671>
+- [Educational Attainment in ZIP Code 56676 (Shevlin, MN)](educational-attainment-56676.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56676>
+- [Educational Attainment in ZIP Code 56678 (Solway, MN): 17.2% Hold a Bachelor's](educational-attainment-56678.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56678>
+- [Educational Attainment in ZIP Code 56713 (Argyle, MN): 23.1% Hold a Bachelor's](educational-attainment-56713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56713>
+- [Educational Attainment in ZIP Code 56714 (Badger, MN): 14.6% Hold a Bachelor's](educational-attainment-56714.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56714>
+- [Educational Attainment in ZIP Code 56723 (Fisher, MN): 27.9% Hold a Bachelor's](educational-attainment-56723.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56723>
+- [Educational Attainment in ZIP Code 56750 (Red Lake Falls, MN)](educational-attainment-56750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56750>
+- [Educational Attainment in ZIP Code 56751 (Roseau, MN): 24.4% Hold a Bachelor's](educational-attainment-56751.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56751>
+- [Educational Attainment in ZIP Code 56757 (Stephen, MN)](educational-attainment-56757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56757>
+- [Educational Attainment in ZIP Code 56762 (Warren, MN): 18.9% Hold a Bachelor's](educational-attainment-56762.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/56762>
+- [Educational Attainment in ZIP Code 57001 (Alcester, SD)](educational-attainment-57001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57001>
+- [Educational Attainment in ZIP Code 57002 (Aurora, SD): 41.1% Hold a Bachelor's](educational-attainment-57002.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57002>
+- [Educational Attainment in ZIP Code 57012 (Canistota, SD)](educational-attainment-57012.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57012>
+- [Educational Attainment in ZIP Code 57017 (Colman, SD): 33.0% Hold a Bachelor's](educational-attainment-57017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57017>
+- [Educational Attainment in ZIP Code 57031 (Gayville, SD)](educational-attainment-57031.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57031>
+- [Educational Attainment in ZIP Code 57034 (Hudson, SD): 25.1% Hold a Bachelor's](educational-attainment-57034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57034>
+- [Educational Attainment in ZIP Code 57045 (Menno, SD): 24.4% Hold a Bachelor's](educational-attainment-57045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57045>
+- [Educational Attainment in ZIP Code 57055 (Renner, SD): 35.4% Hold a Bachelor's](educational-attainment-57055.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57055>
+- [Educational Attainment in ZIP Code 57108 (Sioux Falls, SD)](educational-attainment-57108.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57108>
+- [Educational Attainment in ZIP Code 57221 (Bryant, SD): 17.2% Hold a Bachelor's](educational-attainment-57221.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57221>
+- [Educational Attainment in ZIP Code 57234 (Estelline, SD)](educational-attainment-57234.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57234>
+- [Educational Attainment in ZIP Code 57237 (Gary, SD): 26.1% Hold a Bachelor's](educational-attainment-57237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57237>
+- [Educational Attainment in ZIP Code 57248 (Lake Norden, SD)](educational-attainment-57248.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57248>
+- [Educational Attainment in ZIP Code 57276 (White, SD): 26.6% Hold a Bachelor's](educational-attainment-57276.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57276>
+- [Educational Attainment in ZIP Code 57328 (Corsica, SD)](educational-attainment-57328.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57328>
+- [Educational Attainment in ZIP Code 57332 (Emery, SD): 22.9% Hold a Bachelor's](educational-attainment-57332.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57332>
+- [Educational Attainment in ZIP Code 57348 (Hitchcock, SD)](educational-attainment-57348.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57348>
+- [Educational Attainment in ZIP Code 57370 (Pukwana, SD)](educational-attainment-57370.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57370>
+- [Educational Attainment in ZIP Code 57384 (Wolsey, SD): 21.5% Hold a Bachelor's](educational-attainment-57384.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57384>
+- [Educational Attainment in ZIP Code 57438 (Faulkton, SD)](educational-attainment-57438.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57438>
+- [Educational Attainment in ZIP Code 57472 (Selby, SD): 19.8% Hold a Bachelor's](educational-attainment-57472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57472>
+- [Educational Attainment in ZIP Code 57523 (Burke, SD): 26.3% Hold a Bachelor's](educational-attainment-57523.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57523>
+- [Educational Attainment in ZIP Code 57528 (Colome, SD): 16.8% Hold a Bachelor's](educational-attainment-57528.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57528>
+- [Educational Attainment in ZIP Code 57533 (Gregory, SD)](educational-attainment-57533.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57533>
+- [Educational Attainment in ZIP Code 57564 (Onida, SD): 26.7% Hold a Bachelor's](educational-attainment-57564.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57564>
+- [Educational Attainment in ZIP Code 57567 (Philip, SD): 15.7% Hold a Bachelor's](educational-attainment-57567.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57567>
+- [Educational Attainment in ZIP Code 57577 (Wanblee, SD): 5.5% Hold a Bachelor's](educational-attainment-57577.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57577>
+- [Educational Attainment in ZIP Code 57626 (Faith, SD): 18.0% Hold a Bachelor's](educational-attainment-57626.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57626>
+- [Educational Attainment in ZIP Code 57632 (Herreid, SD)](educational-attainment-57632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57632>
+- [Educational Attainment in ZIP Code 57751 (Keystone, SD)](educational-attainment-57751.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57751>
+- [Educational Attainment in ZIP Code 57794 (Wounded Knee, SD)](educational-attainment-57794.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57794>
+- [Educational Attainment in ZIP Code 58005 (Argusville, ND)](educational-attainment-58005.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58005>
+- [Educational Attainment in ZIP Code 58102 (Fargo, ND): 45.9% Hold a Bachelor's](educational-attainment-58102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58102>
+- [Educational Attainment in ZIP Code 58225 (Drayton, ND)](educational-attainment-58225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58225>
+- [Educational Attainment in ZIP Code 58275 (Reynolds, ND)](educational-attainment-58275.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58275>
+- [Educational Attainment in ZIP Code 58369 (Saint John, ND)](educational-attainment-58369.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58369>
+- [Educational Attainment in ZIP Code 58413 (Ashley, ND): 20.7% Hold a Bachelor's](educational-attainment-58413.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58413>
+- [Educational Attainment in ZIP Code 58521 (Baldwin, ND)](educational-attainment-58521.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58521>
+- [Educational Attainment in ZIP Code 58579 (Wilton, ND): 23.1% Hold a Bachelor's](educational-attainment-58579.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58579>
+- [Educational Attainment in ZIP Code 58636 (Halliday, ND)](educational-attainment-58636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58636>
+- [Educational Attainment in ZIP Code 58647 (New England, ND)](educational-attainment-58647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58647>
+- [Educational Attainment in ZIP Code 58757 (Mandaree, ND)](educational-attainment-58757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58757>
+- [Educational Attainment in ZIP Code 58788 (Towner, ND): 22.9% Hold a Bachelor's](educational-attainment-58788.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58788>
+- [Educational Attainment in ZIP Code 58831 (Alexander, ND)](educational-attainment-58831.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58831>
+- [Educational Attainment in ZIP Code 59029 (Fromberg, MT)](educational-attainment-59029.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59029>
+- [Educational Attainment in ZIP Code 59030 (Gardiner, MT)](educational-attainment-59030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59030>
+- [Educational Attainment in ZIP Code 59036 (Harlowton, MT)](educational-attainment-59036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59036>
+- [Educational Attainment in ZIP Code 59038 (Hysham, MT): 31.7% Hold a Bachelor's](educational-attainment-59038.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59038>
+- [Educational Attainment in ZIP Code 59050 (Lodge Grass, MT)](educational-attainment-59050.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59050>
+- [Educational Attainment in ZIP Code 59057 (Molt, MT): 37.9% Hold a Bachelor's](educational-attainment-59057.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59057>
+- [Educational Attainment in ZIP Code 59086 (Wilsall, MT)](educational-attainment-59086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59086>
+- [Educational Attainment in ZIP Code 59248 (Nashua, MT): 26.4% Hold a Bachelor's](educational-attainment-59248.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59248>
+- [Educational Attainment in ZIP Code 59313 (Baker, MT): 12.3% Hold a Bachelor's](educational-attainment-59313.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59313>
+- [Educational Attainment in ZIP Code 59323 (Colstrip, MT)](educational-attainment-59323.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59323>
+- [Educational Attainment in ZIP Code 59353 (Wibaux, MT): 22.7% Hold a Bachelor's](educational-attainment-59353.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59353>
+- [Educational Attainment in ZIP Code 59412 (Belt, MT): 37.6% Hold a Bachelor's](educational-attainment-59412.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59412>
+- [Educational Attainment in ZIP Code 59414 (Black Eagle, MT)](educational-attainment-59414.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59414>
+- [Educational Attainment in ZIP Code 59436 (Fairfield, MT)](educational-attainment-59436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59436>
+- [Educational Attainment in ZIP Code 59639 (Lincoln, MT)](educational-attainment-59639.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59639>
+- [Educational Attainment in ZIP Code 59758 (West Yellowstone, MT)](educational-attainment-59758.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59758>
+- [Educational Attainment in ZIP Code 59832 (Drummond, MT)](educational-attainment-59832.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59832>
+- [Educational Attainment in ZIP Code 59844 (Heron, MT): 27.9% Hold a Bachelor's](educational-attainment-59844.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59844>
+- [Educational Attainment in ZIP Code 59845 (Hot Springs, MT)](educational-attainment-59845.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59845>
+- [Educational Attainment in ZIP Code 59866 (Saint Regis, MT)](educational-attainment-59866.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59866>
+- [Educational Attainment in ZIP Code 59868 (Seeley Lake, MT)](educational-attainment-59868.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59868>
+- [Educational Attainment in ZIP Code 59874 (Trout Creek, MT)](educational-attainment-59874.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59874>
+- [Educational Attainment in ZIP Code 60013 (Cary, IL): 44.7% Hold a Bachelor's](educational-attainment-60013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60013>
+- [Educational Attainment in ZIP Code 60015 (Deerfield, IL)](educational-attainment-60015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60015>
+- [Educational Attainment in ZIP Code 60020 (Fox Lake, IL)](educational-attainment-60020.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60020>
+- [Educational Attainment in ZIP Code 60033 (Harvard, IL)](educational-attainment-60033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60033>
+- [Educational Attainment in ZIP Code 60034 (Hebron, IL): 21.5% Hold a Bachelor's](educational-attainment-60034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60034>
+- [Educational Attainment in ZIP Code 60035 (Highland Park, IL)](educational-attainment-60035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60035>
+- [Educational Attainment in ZIP Code 60043 (Kenilworth, IL)](educational-attainment-60043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60043>
+- [Educational Attainment in ZIP Code 60045 (Lake Forest, IL)](educational-attainment-60045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60045>
+- [Educational Attainment in ZIP Code 60046 (Lake Villa, IL)](educational-attainment-60046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60046>
+- [Educational Attainment in ZIP Code 60048 (Libertyville, IL)](educational-attainment-60048.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60048>
+- [Educational Attainment in ZIP Code 60064 (North Chicago, IL)](educational-attainment-60064.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60064>
+- [Educational Attainment in ZIP Code 60067 (Palatine, IL)](educational-attainment-60067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60067>
+- [Educational Attainment in ZIP Code 60068 (Park Ridge, IL)](educational-attainment-60068.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60068>
+- [Educational Attainment in ZIP Code 60081 (Spring Grove, IL)](educational-attainment-60081.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60081>
+- [Educational Attainment in ZIP Code 60083 (Wadsworth, IL)](educational-attainment-60083.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60083>
+- [Educational Attainment in ZIP Code 60084 (Wauconda, IL)](educational-attainment-60084.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60084>
+- [Educational Attainment in ZIP Code 60088 (Great Lakes, IL)](educational-attainment-60088.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60088>
+- [Educational Attainment in ZIP Code 60091 (Wilmette, IL)](educational-attainment-60091.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60091>
+- [Educational Attainment in ZIP Code 60096 (Winthrop Harbor, IL)](educational-attainment-60096.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60096>
+- [Educational Attainment in ZIP Code 60099 (Zion, IL): 15.5% Hold a Bachelor's](educational-attainment-60099.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60099>
+- [Educational Attainment in ZIP Code 60101 (Addison, IL)](educational-attainment-60101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60101>
+- [Educational Attainment in ZIP Code 60106 (Bensenville, IL)](educational-attainment-60106.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60106>
+- [Educational Attainment in ZIP Code 60112 (Cortland, IL)](educational-attainment-60112.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60112>
+- [Educational Attainment in ZIP Code 60118 (Dundee, IL): 46.6% Hold a Bachelor's](educational-attainment-60118.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60118>
+- [Educational Attainment in ZIP Code 60130 (Forest Park, IL)](educational-attainment-60130.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60130>
+- [Educational Attainment in ZIP Code 60131 (Franklin Park, IL)](educational-attainment-60131.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60131>
+- [Educational Attainment in ZIP Code 60145 (Kingston, IL)](educational-attainment-60145.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60145>
+- [Educational Attainment in ZIP Code 60152 (Marengo, IL)](educational-attainment-60152.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60152>
+- [Educational Attainment in ZIP Code 60155 (Broadview, IL)](educational-attainment-60155.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60155>
+- [Educational Attainment in ZIP Code 60156 (Lake In The Hills, IL)](educational-attainment-60156.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60156>
+- [Educational Attainment in ZIP Code 60157 (Medinah, IL)](educational-attainment-60157.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60157>
+- [Educational Attainment in ZIP Code 60171 (River Grove, IL)](educational-attainment-60171.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60171>
+- [Educational Attainment in ZIP Code 60173 (Schaumburg, IL)](educational-attainment-60173.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60173>
+- [Educational Attainment in ZIP Code 60177 (South Elgin, IL)](educational-attainment-60177.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60177>
+- [Educational Attainment in ZIP Code 60178 (Sycamore, IL)](educational-attainment-60178.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60178>
+- [Educational Attainment in ZIP Code 60203 (Evanston, IL)](educational-attainment-60203.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60203>
+- [Educational Attainment in ZIP Code 60301 (Oak Park, IL)](educational-attainment-60301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60301>
+- [Educational Attainment in ZIP Code 60305 (River Forest, IL)](educational-attainment-60305.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60305>
+- [Educational Attainment in ZIP Code 60401 (Beecher, IL)](educational-attainment-60401.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60401>
+- [Educational Attainment in ZIP Code 60403 (Crest Hill, IL)](educational-attainment-60403.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60403>
+- [Educational Attainment in ZIP Code 60407 (Braceville, IL)](educational-attainment-60407.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60407>
+- [Educational Attainment in ZIP Code 60408 (Braidwood, IL)](educational-attainment-60408.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60408>
+- [Educational Attainment in ZIP Code 60417 (Crete, IL): 30.4% Hold a Bachelor's](educational-attainment-60417.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60417>
+- [Educational Attainment in ZIP Code 60418 (Crestwood, IL)](educational-attainment-60418.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60418>
+- [Educational Attainment in ZIP Code 60419 (Dolton, IL): 22.7% Hold a Bachelor's](educational-attainment-60419.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60419>
+- [Educational Attainment in ZIP Code 60420 (Dwight, IL): 20.4% Hold a Bachelor's](educational-attainment-60420.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60420>
+- [Educational Attainment in ZIP Code 60422 (Flossmoor, IL)](educational-attainment-60422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60422>
+- [Educational Attainment in ZIP Code 60426 (Harvey, IL): 10.8% Hold a Bachelor's](educational-attainment-60426.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60426>
+- [Educational Attainment in ZIP Code 60432 (Joliet, IL): 12.9% Hold a Bachelor's](educational-attainment-60432.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60432>
+- [Educational Attainment in ZIP Code 60447 (Minooka, IL)](educational-attainment-60447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60447>
+- [Educational Attainment in ZIP Code 60451 (New Lenox, IL)](educational-attainment-60451.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60451>
+- [Educational Attainment in ZIP Code 60463 (Palos Heights, IL)](educational-attainment-60463.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60463>
+- [Educational Attainment in ZIP Code 60464 (Palos Park, IL)](educational-attainment-60464.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60464>
+- [Educational Attainment in ZIP Code 60465 (Palos Hills, IL)](educational-attainment-60465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60465>
+- [Educational Attainment in ZIP Code 60466 (Park Forest, IL)](educational-attainment-60466.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60466>
+- [Educational Attainment in ZIP Code 60472 (Robbins, IL)](educational-attainment-60472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60472>
+- [Educational Attainment in ZIP Code 60476 (Thornton, IL)](educational-attainment-60476.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60476>
+- [Educational Attainment in ZIP Code 60484 (University Park, IL)](educational-attainment-60484.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60484>
+- [Educational Attainment in ZIP Code 60490 (Bolingbrook, IL)](educational-attainment-60490.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60490>
+- [Educational Attainment in ZIP Code 60491 (Homer Glen, IL)](educational-attainment-60491.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60491>
+- [Educational Attainment in ZIP Code 60503 (Aurora, IL): 60.4% Hold a Bachelor's](educational-attainment-60503.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60503>
+- [Educational Attainment in ZIP Code 60511 (Big Rock, IL)](educational-attainment-60511.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60511>
+- [Educational Attainment in ZIP Code 60513 (Brookfield, IL)](educational-attainment-60513.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60513>
+- [Educational Attainment in ZIP Code 60514 (Clarendon Hills, IL)](educational-attainment-60514.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60514>
+- [Educational Attainment in ZIP Code 60517 (Woodridge, IL)](educational-attainment-60517.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60517>
+- [Educational Attainment in ZIP Code 60520 (Hinckley, IL)](educational-attainment-60520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60520>
+- [Educational Attainment in ZIP Code 60531 (Leland, IL): 26.2% Hold a Bachelor's](educational-attainment-60531.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60531>
+- [Educational Attainment in ZIP Code 60537 (Millington, IL)](educational-attainment-60537.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60537>
+- [Educational Attainment in ZIP Code 60544 (Plainfield, IL)](educational-attainment-60544.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60544>
+- [Educational Attainment in ZIP Code 60545 (Plano, IL): 23.6% Hold a Bachelor's](educational-attainment-60545.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60545>
+- [Educational Attainment in ZIP Code 60549 (Serena, IL): 26.9% Hold a Bachelor's](educational-attainment-60549.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60549>
+- [Educational Attainment in ZIP Code 60550 (Shabbona, IL)](educational-attainment-60550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60550>
+- [Educational Attainment in ZIP Code 60551 (Sheridan, IL)](educational-attainment-60551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60551>
+- [Educational Attainment in ZIP Code 60559 (Westmont, IL)](educational-attainment-60559.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60559>
+- [Educational Attainment in ZIP Code 60604 (Chicago, IL)](educational-attainment-60604.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60604>
+- [Educational Attainment in ZIP Code 60605 (Chicago, IL)](educational-attainment-60605.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60605>
+- [Educational Attainment in ZIP Code 60611 (Chicago, IL)](educational-attainment-60611.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60611>
+- [Educational Attainment in ZIP Code 60612 (Chicago, IL)](educational-attainment-60612.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60612>
+- [Educational Attainment in ZIP Code 60621 (Chicago, IL)](educational-attainment-60621.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60621>
+- [Educational Attainment in ZIP Code 60631 (Chicago, IL)](educational-attainment-60631.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60631>
+- [Educational Attainment in ZIP Code 60636 (Chicago, IL)](educational-attainment-60636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60636>
+- [Educational Attainment in ZIP Code 60642 (Chicago, IL)](educational-attainment-60642.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60642>
+- [Educational Attainment in ZIP Code 60656 (Chicago, IL)](educational-attainment-60656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60656>
+- [Educational Attainment in ZIP Code 60661 (Chicago, IL)](educational-attainment-60661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60661>
+- [Educational Attainment in ZIP Code 60706 (Harwood Heights, IL)](educational-attainment-60706.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60706>
+- [Educational Attainment in ZIP Code 60714 (Niles, IL): 39.3% Hold a Bachelor's](educational-attainment-60714.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60714>
+- [Educational Attainment in ZIP Code 60827 (Riverdale, IL)](educational-attainment-60827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60827>
+- [Educational Attainment in ZIP Code 60927 (Clifton, IL)](educational-attainment-60927.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60927>
+- [Educational Attainment in ZIP Code 60936 (Gibson City, IL)](educational-attainment-60936.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60936>
+- [Educational Attainment in ZIP Code 60938 (Gilman, IL): 20.1% Hold a Bachelor's](educational-attainment-60938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60938>
+- [Educational Attainment in ZIP Code 60941 (Herscher, IL)](educational-attainment-60941.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60941>
+- [Educational Attainment in ZIP Code 60948 (Loda, IL): 20.3% Hold a Bachelor's](educational-attainment-60948.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60948>
+- [Educational Attainment in ZIP Code 60951 (Martinton, IL)](educational-attainment-60951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60951>
+- [Educational Attainment in ZIP Code 60957 (Paxton, IL): 21.7% Hold a Bachelor's](educational-attainment-60957.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60957>
+- [Educational Attainment in ZIP Code 60958 (Pembroke Township, IL)](educational-attainment-60958.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60958>
+- [Educational Attainment in ZIP Code 60961 (Reddick, IL)](educational-attainment-60961.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60961>
+- [Educational Attainment in ZIP Code 60963 (Rossville, IL)](educational-attainment-60963.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60963>
+- [Educational Attainment in ZIP Code 60964 (Saint Anne, IL)](educational-attainment-60964.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60964>
+- [Educational Attainment in ZIP Code 60970 (Watseka, IL)](educational-attainment-60970.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60970>
+- [Educational Attainment in ZIP Code 61011 (Caledonia, IL)](educational-attainment-61011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61011>
+- [Educational Attainment in ZIP Code 61012 (Capron, IL): 21.8% Hold a Bachelor's](educational-attainment-61012.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61012>
+- [Educational Attainment in ZIP Code 61014 (Chadwick, IL)](educational-attainment-61014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61014>
+- [Educational Attainment in ZIP Code 61015 (Chana, IL): 20.6% Hold a Bachelor's](educational-attainment-61015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61015>
+- [Educational Attainment in ZIP Code 61016 (Cherry Valley, IL)](educational-attainment-61016.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61016>
+- [Educational Attainment in ZIP Code 61020 (Davis Junction, IL)](educational-attainment-61020.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61020>
+- [Educational Attainment in ZIP Code 61028 (Elizabeth, IL)](educational-attainment-61028.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61028>
+- [Educational Attainment in ZIP Code 61036 (Galena, IL): 43.8% Hold a Bachelor's](educational-attainment-61036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61036>
+- [Educational Attainment in ZIP Code 61039 (German Valley, IL)](educational-attainment-61039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61039>
+- [Educational Attainment in ZIP Code 61041 (Hanover, IL)](educational-attainment-61041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61041>
+- [Educational Attainment in ZIP Code 61051 (Milledgeville, IL)](educational-attainment-61051.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61051>
+- [Educational Attainment in ZIP Code 61052 (Monroe Center, IL)](educational-attainment-61052.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61052>
+- [Educational Attainment in ZIP Code 61053 (Mount Carroll, IL)](educational-attainment-61053.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61053>
+- [Educational Attainment in ZIP Code 61061 (Oregon, IL): 22.7% Hold a Bachelor's](educational-attainment-61061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61061>
+- [Educational Attainment in ZIP Code 61072 (Rockton, IL)](educational-attainment-61072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61072>
+- [Educational Attainment in ZIP Code 61075 (Scales Mound, IL)](educational-attainment-61075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61075>
+- [Educational Attainment in ZIP Code 61084 (Stillman Valley, IL)](educational-attainment-61084.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61084>
+- [Educational Attainment in ZIP Code 61087 (Warren, IL): 15.6% Hold a Bachelor's](educational-attainment-61087.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61087>
+- [Educational Attainment in ZIP Code 61101 (Rockford, IL)](educational-attainment-61101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61101>
+- [Educational Attainment in ZIP Code 61102 (Rockford, IL)](educational-attainment-61102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61102>
+- [Educational Attainment in ZIP Code 61115 (Machesney Park, IL)](educational-attainment-61115.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61115>
+- [Educational Attainment in ZIP Code 61234 (Annawan, IL)](educational-attainment-61234.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61234>
+- [Educational Attainment in ZIP Code 61242 (Cordova, IL)](educational-attainment-61242.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61242>
+- [Educational Attainment in ZIP Code 61244 (East Moline, IL)](educational-attainment-61244.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61244>
+- [Educational Attainment in ZIP Code 61250 (Erie, IL): 24.4% Hold a Bachelor's](educational-attainment-61250.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61250>
+- [Educational Attainment in ZIP Code 61252 (Fulton, IL): 22.1% Hold a Bachelor's](educational-attainment-61252.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61252>
+- [Educational Attainment in ZIP Code 61259 (Illinois City, IL)](educational-attainment-61259.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61259>
+- [Educational Attainment in ZIP Code 61262 (Lynn Center, IL)](educational-attainment-61262.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61262>
+- [Educational Attainment in ZIP Code 61264 (Milan, IL): 24.1% Hold a Bachelor's](educational-attainment-61264.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61264>
+- [Educational Attainment in ZIP Code 61270 (Morrison, IL)](educational-attainment-61270.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61270>
+- [Educational Attainment in ZIP Code 61272 (New Boston, IL)](educational-attainment-61272.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61272>
+- [Educational Attainment in ZIP Code 61277 (Prophetstown, IL)](educational-attainment-61277.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61277>
+- [Educational Attainment in ZIP Code 61278 (Rapids City, IL)](educational-attainment-61278.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61278>
+- [Educational Attainment in ZIP Code 61281 (Sherrard, IL)](educational-attainment-61281.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61281>
+- [Educational Attainment in ZIP Code 61319 (Cornell, IL)](educational-attainment-61319.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61319>
+- [Educational Attainment in ZIP Code 61325 (Grand Ridge, IL)](educational-attainment-61325.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61325>
+- [Educational Attainment in ZIP Code 61330 (La Moille, IL)](educational-attainment-61330.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61330>
+- [Educational Attainment in ZIP Code 61362 (Spring Valley, IL)](educational-attainment-61362.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61362>
+- [Educational Attainment in ZIP Code 61367 (Sublette, IL)](educational-attainment-61367.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61367>
+- [Educational Attainment in ZIP Code 61369 (Toluca, IL): 10.9% Hold a Bachelor's](educational-attainment-61369.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61369>
+- [Educational Attainment in ZIP Code 61373 (Utica, IL): 22.9% Hold a Bachelor's](educational-attainment-61373.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61373>
+- [Educational Attainment in ZIP Code 61376 (Walnut, IL): 24.2% Hold a Bachelor's](educational-attainment-61376.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61376>
+- [Educational Attainment in ZIP Code 61379 (Wyanet, IL): 11.1% Hold a Bachelor's](educational-attainment-61379.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61379>
+- [Educational Attainment in ZIP Code 61412 (Alexis, IL): 24.7% Hold a Bachelor's](educational-attainment-61412.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61412>
+- [Educational Attainment in ZIP Code 61413 (Alpha, IL): 20.1% Hold a Bachelor's](educational-attainment-61413.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61413>
+- [Educational Attainment in ZIP Code 61414 (Altona, IL): 14.8% Hold a Bachelor's](educational-attainment-61414.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61414>
+- [Educational Attainment in ZIP Code 61415 (Avon, IL): 24.3% Hold a Bachelor's](educational-attainment-61415.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61415>
+- [Educational Attainment in ZIP Code 61422 (Bushnell, IL)](educational-attainment-61422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61422>
+- [Educational Attainment in ZIP Code 61425 (Carman, IL): 18.9% Hold a Bachelor's](educational-attainment-61425.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61425>
+- [Educational Attainment in ZIP Code 61436 (Gilson, IL): 19.5% Hold a Bachelor's](educational-attainment-61436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61436>
+- [Educational Attainment in ZIP Code 61441 (Ipava, IL): 22.6% Hold a Bachelor's](educational-attainment-61441.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61441>
+- [Educational Attainment in ZIP Code 61443 (Kewanee, IL)](educational-attainment-61443.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61443>
+- [Educational Attainment in ZIP Code 61447 (Kirkwood, IL)](educational-attainment-61447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61447>
+- [Educational Attainment in ZIP Code 61448 (Knoxville, IL)](educational-attainment-61448.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61448>
+- [Educational Attainment in ZIP Code 61462 (Monmouth, IL)](educational-attainment-61462.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61462>
+- [Educational Attainment in ZIP Code 61469 (Oquawka, IL)](educational-attainment-61469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61469>
+- [Educational Attainment in ZIP Code 61480 (Stronghurst, IL)](educational-attainment-61480.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61480>
+- [Educational Attainment in ZIP Code 61486 (Viola, IL): 17.8% Hold a Bachelor's](educational-attainment-61486.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61486>
+- [Educational Attainment in ZIP Code 61489 (Williamsfield, IL)](educational-attainment-61489.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61489>
+- [Educational Attainment in ZIP Code 61501 (Astoria, IL)](educational-attainment-61501.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61501>
+- [Educational Attainment in ZIP Code 61520 (Canton, IL): 16.3% Hold a Bachelor's](educational-attainment-61520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61520>
+- [Educational Attainment in ZIP Code 61528 (Edwards, IL)](educational-attainment-61528.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61528>
+- [Educational Attainment in ZIP Code 61529 (Elmwood, IL)](educational-attainment-61529.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61529>
+- [Educational Attainment in ZIP Code 61531 (Farmington, IL)](educational-attainment-61531.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61531>
+- [Educational Attainment in ZIP Code 61535 (Groveland, IL)](educational-attainment-61535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61535>
+- [Educational Attainment in ZIP Code 61537 (Henry, IL): 21.0% Hold a Bachelor's](educational-attainment-61537.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61537>
+- [Educational Attainment in ZIP Code 61540 (Lacon, IL): 17.2% Hold a Bachelor's](educational-attainment-61540.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61540>
+- [Educational Attainment in ZIP Code 61542 (Lewistown, IL)](educational-attainment-61542.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61542>
+- [Educational Attainment in ZIP Code 61546 (Manito, IL): 13.9% Hold a Bachelor's](educational-attainment-61546.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61546>
+- [Educational Attainment in ZIP Code 61547 (Mapleton, IL)](educational-attainment-61547.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61547>
+- [Educational Attainment in ZIP Code 61548 (Metamora, IL)](educational-attainment-61548.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61548>
+- [Educational Attainment in ZIP Code 61568 (Tremont, IL)](educational-attainment-61568.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61568>
+- [Educational Attainment in ZIP Code 61571 (Washington, IL)](educational-attainment-61571.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61571>
+- [Educational Attainment in ZIP Code 61604 (Peoria, IL): 22.5% Hold a Bachelor's](educational-attainment-61604.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61604>
+- [Educational Attainment in ZIP Code 61606 (Peoria, IL): 35.8% Hold a Bachelor's](educational-attainment-61606.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61606>
+- [Educational Attainment in ZIP Code 61701 (Bloomington, IL)](educational-attainment-61701.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61701>
+- [Educational Attainment in ZIP Code 61705 (Bloomington, IL)](educational-attainment-61705.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61705>
+- [Educational Attainment in ZIP Code 61723 (Atlanta, IL)](educational-attainment-61723.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61723>
+- [Educational Attainment in ZIP Code 61726 (Chenoa, IL): 32.6% Hold a Bachelor's](educational-attainment-61726.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61726>
+- [Educational Attainment in ZIP Code 61729 (Congerville, IL)](educational-attainment-61729.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61729>
+- [Educational Attainment in ZIP Code 61740 (Flanagan, IL)](educational-attainment-61740.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61740>
+- [Educational Attainment in ZIP Code 61744 (Gridley, IL)](educational-attainment-61744.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61744>
+- [Educational Attainment in ZIP Code 61745 (Heyworth, IL)](educational-attainment-61745.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61745>
+- [Educational Attainment in ZIP Code 61753 (Lexington, IL)](educational-attainment-61753.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61753>
+- [Educational Attainment in ZIP Code 61754 (Mc Lean, IL)](educational-attainment-61754.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61754>
+- [Educational Attainment in ZIP Code 61755 (Mackinaw, IL)](educational-attainment-61755.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61755>
+- [Educational Attainment in ZIP Code 61760 (Minonk, IL): 21.4% Hold a Bachelor's](educational-attainment-61760.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61760>
+- [Educational Attainment in ZIP Code 61764 (Pontiac, IL)](educational-attainment-61764.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61764>
+- [Educational Attainment in ZIP Code 61771 (Secor, IL): 39.3% Hold a Bachelor's](educational-attainment-61771.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61771>
+- [Educational Attainment in ZIP Code 61802 (Urbana, IL): 39.2% Hold a Bachelor's](educational-attainment-61802.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61802>
+- [Educational Attainment in ZIP Code 61817 (Catlin, IL): 28.6% Hold a Bachelor's](educational-attainment-61817.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61817>
+- [Educational Attainment in ZIP Code 61821 (Champaign, IL)](educational-attainment-61821.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61821>
+- [Educational Attainment in ZIP Code 61832 (Danville, IL)](educational-attainment-61832.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61832>
+- [Educational Attainment in ZIP Code 61834 (Danville, IL)](educational-attainment-61834.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61834>
+- [Educational Attainment in ZIP Code 61847 (Gifford, IL)](educational-attainment-61847.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61847>
+- [Educational Attainment in ZIP Code 61853 (Mahomet, IL)](educational-attainment-61853.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61853>
+- [Educational Attainment in ZIP Code 61856 (Monticello, IL)](educational-attainment-61856.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61856>
+- [Educational Attainment in ZIP Code 61859 (Ogden, IL): 27.4% Hold a Bachelor's](educational-attainment-61859.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61859>
+- [Educational Attainment in ZIP Code 61873 (Saint Joseph, IL)](educational-attainment-61873.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61873>
+- [Educational Attainment in ZIP Code 61874 (Savoy, IL): 62.8% Hold a Bachelor's](educational-attainment-61874.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61874>
+- [Educational Attainment in ZIP Code 61882 (Weldon, IL): 18.9% Hold a Bachelor's](educational-attainment-61882.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61882>
+- [Educational Attainment in ZIP Code 61911 (Arthur, IL): 16.6% Hold a Bachelor's](educational-attainment-61911.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61911>
+- [Educational Attainment in ZIP Code 61914 (Bethany, IL)](educational-attainment-61914.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61914>
+- [Educational Attainment in ZIP Code 61919 (Camargo, IL)](educational-attainment-61919.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61919>
+- [Educational Attainment in ZIP Code 61924 (Chrisman, IL)](educational-attainment-61924.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61924>
+- [Educational Attainment in ZIP Code 61937 (Lovington, IL)](educational-attainment-61937.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61937>
+- [Educational Attainment in ZIP Code 61938 (Mattoon, IL)](educational-attainment-61938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61938>
+- [Educational Attainment in ZIP Code 61943 (Oakland, IL)](educational-attainment-61943.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61943>
+- [Educational Attainment in ZIP Code 61944 (Paris, IL): 21.6% Hold a Bachelor's](educational-attainment-61944.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61944>
+- [Educational Attainment in ZIP Code 61953 (Tuscola, IL)](educational-attainment-61953.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61953>
+- [Educational Attainment in ZIP Code 61956 (Villa Grove, IL)](educational-attainment-61956.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/61956>
+- [Educational Attainment in ZIP Code 62001 (Alhambra, IL)](educational-attainment-62001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62001>
+- [Educational Attainment in ZIP Code 62002 (Alton, IL): 24.1% Hold a Bachelor's](educational-attainment-62002.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62002>
+- [Educational Attainment in ZIP Code 62009 (Benld, IL): 11.2% Hold a Bachelor's](educational-attainment-62009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62009>
+- [Educational Attainment in ZIP Code 62012 (Brighton, IL)](educational-attainment-62012.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62012>
+- [Educational Attainment in ZIP Code 62017 (Coffeen, IL)](educational-attainment-62017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62017>
+- [Educational Attainment in ZIP Code 62018 (Cottage Hills, IL)](educational-attainment-62018.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62018>
+- [Educational Attainment in ZIP Code 62025 (Edwardsville, IL)](educational-attainment-62025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62025>
+- [Educational Attainment in ZIP Code 62033 (Gillespie, IL)](educational-attainment-62033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62033>
+- [Educational Attainment in ZIP Code 62044 (Greenfield, IL)](educational-attainment-62044.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62044>
+- [Educational Attainment in ZIP Code 62051 (Irving, IL): 24.0% Hold a Bachelor's](educational-attainment-62051.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62051>
+- [Educational Attainment in ZIP Code 62052 (Jerseyville, IL)](educational-attainment-62052.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62052>
+- [Educational Attainment in ZIP Code 62058 (Livingston, IL)](educational-attainment-62058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62058>
+- [Educational Attainment in ZIP Code 62062 (Maryville, IL)](educational-attainment-62062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62062>
+- [Educational Attainment in ZIP Code 62063 (Medora, IL): 13.2% Hold a Bachelor's](educational-attainment-62063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62063>
+- [Educational Attainment in ZIP Code 62069 (Mount Olive, IL)](educational-attainment-62069.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62069>
+- [Educational Attainment in ZIP Code 62075 (Nokomis, IL)](educational-attainment-62075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62075>
+- [Educational Attainment in ZIP Code 62092 (White Hall, IL)](educational-attainment-62092.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62092>
+- [Educational Attainment in ZIP Code 62095 (Wood River, IL)](educational-attainment-62095.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62095>
+- [Educational Attainment in ZIP Code 62204 (East Saint Louis, IL)](educational-attainment-62204.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62204>
+- [Educational Attainment in ZIP Code 62205 (East Saint Louis, IL)](educational-attainment-62205.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62205>
+- [Educational Attainment in ZIP Code 62206 (East Saint Louis, IL)](educational-attainment-62206.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62206>
+- [Educational Attainment in ZIP Code 62214 (Addieville, IL)](educational-attainment-62214.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62214>
+- [Educational Attainment in ZIP Code 62215 (Albers, IL): 25.3% Hold a Bachelor's](educational-attainment-62215.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62215>
+- [Educational Attainment in ZIP Code 62220 (Belleville, IL)](educational-attainment-62220.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62220>
+- [Educational Attainment in ZIP Code 62225 (Scott Air Force Base, IL)](educational-attainment-62225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62225>
+- [Educational Attainment in ZIP Code 62232 (Caseyville, IL)](educational-attainment-62232.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62232>
+- [Educational Attainment in ZIP Code 62236 (Columbia, IL)](educational-attainment-62236.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62236>
+- [Educational Attainment in ZIP Code 62237 (Coulterville, IL)](educational-attainment-62237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62237>
+- [Educational Attainment in ZIP Code 62240 (East Carondelet, IL)](educational-attainment-62240.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62240>
+- [Educational Attainment in ZIP Code 62255 (Lenzburg, IL)](educational-attainment-62255.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62255>
+- [Educational Attainment in ZIP Code 62262 (Mulberry Grove, IL)](educational-attainment-62262.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62262>
+- [Educational Attainment in ZIP Code 62263 (Nashville, IL)](educational-attainment-62263.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62263>
+- [Educational Attainment in ZIP Code 62265 (New Baden, IL)](educational-attainment-62265.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62265>
+- [Educational Attainment in ZIP Code 62268 (Oakdale, IL)](educational-attainment-62268.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62268>
+- [Educational Attainment in ZIP Code 62272 (Percy, IL): 9.2% Hold a Bachelor's](educational-attainment-62272.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62272>
+- [Educational Attainment in ZIP Code 62275 (Pocahontas, IL)](educational-attainment-62275.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62275>
+- [Educational Attainment in ZIP Code 62277 (Prairie Du Rocher, IL)](educational-attainment-62277.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62277>
+- [Educational Attainment in ZIP Code 62278 (Red Bud, IL)](educational-attainment-62278.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62278>
+- [Educational Attainment in ZIP Code 62286 (Sparta, IL): 17.9% Hold a Bachelor's](educational-attainment-62286.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62286>
+- [Educational Attainment in ZIP Code 62288 (Steeleville, IL)](educational-attainment-62288.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62288>
+- [Educational Attainment in ZIP Code 62293 (Trenton, IL)](educational-attainment-62293.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62293>
+- [Educational Attainment in ZIP Code 62294 (Troy, IL): 47.1% Hold a Bachelor's](educational-attainment-62294.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62294>
+- [Educational Attainment in ZIP Code 62295 (Valmeyer, IL)](educational-attainment-62295.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62295>
+- [Educational Attainment in ZIP Code 62298 (Waterloo, IL)](educational-attainment-62298.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62298>
+- [Educational Attainment in ZIP Code 62312 (Barry, IL): 15.2% Hold a Bachelor's](educational-attainment-62312.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62312>
+- [Educational Attainment in ZIP Code 62320 (Camp Point, IL)](educational-attainment-62320.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62320>
+- [Educational Attainment in ZIP Code 62321 (Carthage, IL)](educational-attainment-62321.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62321>
+- [Educational Attainment in ZIP Code 62324 (Clayton, IL)](educational-attainment-62324.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62324>
+- [Educational Attainment in ZIP Code 62330 (Dallas City, IL)](educational-attainment-62330.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62330>
+- [Educational Attainment in ZIP Code 62351 (Mendon, IL): 20.4% Hold a Bachelor's](educational-attainment-62351.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62351>
+- [Educational Attainment in ZIP Code 62378 (Versailles, IL)](educational-attainment-62378.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62378>
+- [Educational Attainment in ZIP Code 62418 (Brownstown, IL)](educational-attainment-62418.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62418>
+- [Educational Attainment in ZIP Code 62420 (Casey, IL): 18.6% Hold a Bachelor's](educational-attainment-62420.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62420>
+- [Educational Attainment in ZIP Code 62422 (Cowden, IL): 13.0% Hold a Bachelor's](educational-attainment-62422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62422>
+- [Educational Attainment in ZIP Code 62424 (Dieterich, IL)](educational-attainment-62424.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62424>
+- [Educational Attainment in ZIP Code 62427 (Flat Rock, IL)](educational-attainment-62427.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62427>
+- [Educational Attainment in ZIP Code 62431 (Herrick, IL): 7.0% Hold a Bachelor's](educational-attainment-62431.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62431>
+- [Educational Attainment in ZIP Code 62445 (Montrose, IL)](educational-attainment-62445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62445>
+- [Educational Attainment in ZIP Code 62447 (Neoga, IL): 23.6% Hold a Bachelor's](educational-attainment-62447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62447>
+- [Educational Attainment in ZIP Code 62449 (Oblong, IL): 13.2% Hold a Bachelor's](educational-attainment-62449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62449>
+- [Educational Attainment in ZIP Code 62451 (Palestine, IL)](educational-attainment-62451.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62451>
+- [Educational Attainment in ZIP Code 62454 (Robinson, IL)](educational-attainment-62454.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62454>
+- [Educational Attainment in ZIP Code 62468 (Toledo, IL): 14.8% Hold a Bachelor's](educational-attainment-62468.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62468>
+- [Educational Attainment in ZIP Code 62479 (Wheeler, IL)](educational-attainment-62479.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62479>
+- [Educational Attainment in ZIP Code 62501 (Argenta, IL)](educational-attainment-62501.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62501>
+- [Educational Attainment in ZIP Code 62530 (Divernon, IL)](educational-attainment-62530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62530>
+- [Educational Attainment in ZIP Code 62531 (Edinburg, IL)](educational-attainment-62531.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62531>
+- [Educational Attainment in ZIP Code 62535 (Forsyth, IL)](educational-attainment-62535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62535>
+- [Educational Attainment in ZIP Code 62540 (Kincaid, IL): 9.2% Hold a Bachelor's](educational-attainment-62540.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62540>
+- [Educational Attainment in ZIP Code 62544 (Macon, IL): 23.9% Hold a Bachelor's](educational-attainment-62544.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62544>
+- [Educational Attainment in ZIP Code 62545 (Mechanicsburg, IL)](educational-attainment-62545.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62545>
+- [Educational Attainment in ZIP Code 62548 (Mount Pulaski, IL)](educational-attainment-62548.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62548>
+- [Educational Attainment in ZIP Code 62549 (Mt Zion, IL)](educational-attainment-62549.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62549>
+- [Educational Attainment in ZIP Code 62550 (Moweaqua, IL)](educational-attainment-62550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/62550>

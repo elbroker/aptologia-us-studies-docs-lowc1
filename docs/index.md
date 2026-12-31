@@ -14001,3 +14001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Computers and Smartphones at Home in ZIP Code 81131 (Crestone, CO)](computers-and-smartphones-81131.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81131>
 - [Computers and Smartphones at Home in ZIP Code 81140 (La Jara, CO)](computers-and-smartphones-81140.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81140>
 - [Computers and Smartphones at Home in ZIP Code 81147 (Pagosa Springs, CO)](computers-and-smartphones-81147.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81147>
+- [Computers and Smartphones at Home in ZIP Code 81152 (San Luis, CO)](computers-and-smartphones-81152.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81152>
+- [Computers and Smartphones at Home in ZIP Code 81154 (South Fork, CO)](computers-and-smartphones-81154.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81154>
+- [Computers and Smartphones at Home in ZIP Code 81201 (Salida, CO)](computers-and-smartphones-81201.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81201>
+- [Computers and Smartphones at Home in ZIP Code 81224 (Crested Butte, CO)](computers-and-smartphones-81224.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81224>
+- [Computers and Smartphones at Home in ZIP Code 81230 (Gunnison, CO)](computers-and-smartphones-81230.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81230>
+- [Computers and Smartphones at Home in ZIP Code 81252 (Westcliffe, CO)](computers-and-smartphones-81252.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81252>
+- [Computers and Smartphones at Home in ZIP Code 81301 (Durango, CO)](computers-and-smartphones-81301.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81301>
+- [Computers and Smartphones at Home in ZIP Code 81321 (Cortez, CO)](computers-and-smartphones-81321.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81321>
+- [Computers and Smartphones at Home in ZIP Code 81323 (Dolores, CO)](computers-and-smartphones-81323.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81323>
+- [Computers and Smartphones at Home in ZIP Code 81403 (Montrose, CO)](computers-and-smartphones-81403.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81403>
+- [Computers and Smartphones at Home in ZIP Code 81413 (Cedaredge, CO)](computers-and-smartphones-81413.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81413>
+- [Computers and Smartphones at Home in ZIP Code 81424 (Nucla, CO)](computers-and-smartphones-81424.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81424>
+- [Computers and Smartphones at Home in ZIP Code 81427 (Ouray, CO)](computers-and-smartphones-81427.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81427>
+- [Computers and Smartphones at Home in ZIP Code 81432 (Ridgway, CO)](computers-and-smartphones-81432.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81432>
+- [Computers and Smartphones at Home in ZIP Code 81506 (Grand Junction, CO)](computers-and-smartphones-81506.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81506>
+- [Computers and Smartphones at Home in ZIP Code 81621 (Basalt, CO)](computers-and-smartphones-81621.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81621>
+- [Computers and Smartphones at Home in ZIP Code 81623 (Carbondale, CO)](computers-and-smartphones-81623.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81623>
+- [Computers and Smartphones at Home in ZIP Code 81632 (Edwards, CO)](computers-and-smartphones-81632.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81632>
+- [Computers and Smartphones at Home in ZIP Code 81637 (Gypsum, CO)](computers-and-smartphones-81637.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81637>
+- [Computers and Smartphones at Home in ZIP Code 81639 (Hayden, CO)](computers-and-smartphones-81639.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81639>
+- [Computers and Smartphones at Home in ZIP Code 81648 (Rangely, CO)](computers-and-smartphones-81648.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81648>
+- [Computers and Smartphones at Home in ZIP Code 81650 (Rifle, CO)](computers-and-smartphones-81650.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81650>
+- [Computers and Smartphones at Home in ZIP Code 81654 (Snowmass, CO)](computers-and-smartphones-81654.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81654>
+- [Computers and Smartphones at Home in ZIP Code 81657 (Vail, CO)](computers-and-smartphones-81657.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/81657>
+- [Computers and Smartphones at Home in ZIP Code 83236 (Firth, ID)](computers-and-smartphones-83236.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83236>
+- [Computers and Smartphones at Home in ZIP Code 83237 (Franklin, ID)](computers-and-smartphones-83237.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83237>
+- [Computers and Smartphones at Home in ZIP Code 83241 (Grace, ID)](computers-and-smartphones-83241.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83241>
+- [Computers and Smartphones at Home in ZIP Code 83254 (Montpelier, ID)](computers-and-smartphones-83254.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83254>
+- [Computers and Smartphones at Home in ZIP Code 83313 (Bellevue, ID)](computers-and-smartphones-83313.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83313>
+- [Computers and Smartphones at Home in ZIP Code 83420 (Ashton, ID)](computers-and-smartphones-83420.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83420>
+- [Computers and Smartphones at Home in ZIP Code 83427 (Iona, ID)](computers-and-smartphones-83427.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83427>
+- [Computers and Smartphones at Home in ZIP Code 83448 (Sugar City, ID)](computers-and-smartphones-83448.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83448>
+- [Computers and Smartphones at Home in ZIP Code 83553 (Weippe, ID)](computers-and-smartphones-83553.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83553>
+- [Computers and Smartphones at Home in ZIP Code 83626 (Greenleaf, ID)](computers-and-smartphones-83626.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83626>
+- [Computers and Smartphones at Home in ZIP Code 83629 (Horseshoe Bend, ID)](computers-and-smartphones-83629.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83629>
+- [Computers and Smartphones at Home in ZIP Code 83804 (Blanchard, ID)](computers-and-smartphones-83804.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83804>
+- [Computers and Smartphones at Home in ZIP Code 83873 (Wallace, ID)](computers-and-smartphones-83873.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/83873>
+- [Computers and Smartphones at Home in ZIP Code 84049 (Midway, UT)](computers-and-smartphones-84049.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84049>
+- [Computers and Smartphones at Home in ZIP Code 84056 (Hill Afb, UT)](computers-and-smartphones-84056.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84056>
+- [Computers and Smartphones at Home in ZIP Code 84066 (Roosevelt, UT)](computers-and-smartphones-84066.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84066>
+- [Computers and Smartphones at Home in ZIP Code 84071 (Stockton, UT)](computers-and-smartphones-84071.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84071>
+- [Computers and Smartphones at Home in ZIP Code 84101 (Salt Lake City, UT)](computers-and-smartphones-84101.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84101>
+- [Computers and Smartphones at Home in ZIP Code 84312 (Garland, UT)](computers-and-smartphones-84312.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84312>
+- [Computers and Smartphones at Home in ZIP Code 84318 (Hyde Park, UT)](computers-and-smartphones-84318.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84318>
+- [Computers and Smartphones at Home in ZIP Code 84328 (Paradise, UT)](computers-and-smartphones-84328.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84328>
+- [Computers and Smartphones at Home in ZIP Code 84332 (Providence, UT)](computers-and-smartphones-84332.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84332>
+- [Computers and Smartphones at Home in ZIP Code 84339 (Wellsville, UT)](computers-and-smartphones-84339.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84339>
+- [Computers and Smartphones at Home in ZIP Code 84511 (Blanding, UT)](computers-and-smartphones-84511.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84511>
+- [Computers and Smartphones at Home in ZIP Code 84523 (Ferron, UT)](computers-and-smartphones-84523.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84523>
+- [Computers and Smartphones at Home in ZIP Code 84532 (Moab, UT)](computers-and-smartphones-84532.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84532>
+- [Computers and Smartphones at Home in ZIP Code 84542 (Wellington, UT)](computers-and-smartphones-84542.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84542>
+- [Computers and Smartphones at Home in ZIP Code 84629 (Fairview, UT)](computers-and-smartphones-84629.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84629>
+- [Computers and Smartphones at Home in ZIP Code 84634 (Gunnison, UT)](computers-and-smartphones-84634.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84634>
+- [Computers and Smartphones at Home in ZIP Code 84645 (Mona, UT)](computers-and-smartphones-84645.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84645>
+- [Computers and Smartphones at Home in ZIP Code 84664 (Mapleton, UT)](computers-and-smartphones-84664.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84664>
+- [Computers and Smartphones at Home in ZIP Code 84701 (Richfield, UT)](computers-and-smartphones-84701.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84701>
+- [Computers and Smartphones at Home in ZIP Code 84713 (Beaver, UT)](computers-and-smartphones-84713.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84713>
+- [Computers and Smartphones at Home in ZIP Code 84738 (Ivins, UT)](computers-and-smartphones-84738.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84738>
+- [Computers and Smartphones at Home in ZIP Code 84754 (Monroe, UT)](computers-and-smartphones-84754.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84754>
+- [Computers and Smartphones at Home in ZIP Code 84761 (Parowan, UT)](computers-and-smartphones-84761.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/84761>
+- [Computers and Smartphones at Home in ZIP Code 85004 (Phoenix, AZ)](computers-and-smartphones-85004.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85004>
+- [Computers and Smartphones at Home in ZIP Code 85013 (Phoenix, AZ)](computers-and-smartphones-85013.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85013>
+- [Computers and Smartphones at Home in ZIP Code 85023 (Phoenix, AZ)](computers-and-smartphones-85023.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85023>
+- [Computers and Smartphones at Home in ZIP Code 85034 (Phoenix, AZ)](computers-and-smartphones-85034.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85034>
+- [Computers and Smartphones at Home in ZIP Code 85048 (Phoenix, AZ)](computers-and-smartphones-85048.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85048>
+- [Computers and Smartphones at Home in ZIP Code 85054 (Phoenix, AZ)](computers-and-smartphones-85054.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85054>
+- [Computers and Smartphones at Home in ZIP Code 85083 (Phoenix, AZ)](computers-and-smartphones-85083.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85083>
+- [Computers and Smartphones at Home in ZIP Code 85123 (Arizona City, AZ)](computers-and-smartphones-85123.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85123>
+- [Computers and Smartphones at Home in ZIP Code 85128 (Coolidge, AZ)](computers-and-smartphones-85128.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85128>
+- [Computers and Smartphones at Home in ZIP Code 85139 (Maricopa, AZ)](computers-and-smartphones-85139.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85139>
+- [Computers and Smartphones at Home in ZIP Code 85145 (Red Rock, AZ)](computers-and-smartphones-85145.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85145>
+- [Computers and Smartphones at Home in ZIP Code 85172 (Stanfield, AZ)](computers-and-smartphones-85172.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85172>
+- [Computers and Smartphones at Home in ZIP Code 85192 (Winkelman, AZ)](computers-and-smartphones-85192.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85192>
+- [Computers and Smartphones at Home in ZIP Code 85194 (Casa Grande, AZ)](computers-and-smartphones-85194.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85194>
+- [Computers and Smartphones at Home in ZIP Code 85215 (Mesa, AZ)](computers-and-smartphones-85215.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85215>
+- [Computers and Smartphones at Home in ZIP Code 85248 (Chandler, AZ)](computers-and-smartphones-85248.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85248>
+- [Computers and Smartphones at Home in ZIP Code 85256 (Scottsdale, AZ)](computers-and-smartphones-85256.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85256>
+- [Computers and Smartphones at Home in ZIP Code 85257 (Scottsdale, AZ)](computers-and-smartphones-85257.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85257>
+- [Computers and Smartphones at Home in ZIP Code 85266 (Scottsdale, AZ)](computers-and-smartphones-85266.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85266>
+- [Computers and Smartphones at Home in ZIP Code 85268 (Fountain Hills, AZ)](computers-and-smartphones-85268.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85268>
+- [Computers and Smartphones at Home in ZIP Code 85303 (Glendale, AZ)](computers-and-smartphones-85303.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85303>
+- [Computers and Smartphones at Home in ZIP Code 85305 (Glendale, AZ)](computers-and-smartphones-85305.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85305>
+- [Computers and Smartphones at Home in ZIP Code 85306 (Glendale, AZ)](computers-and-smartphones-85306.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85306>
+- [Computers and Smartphones at Home in ZIP Code 85332 (Congress, AZ)](computers-and-smartphones-85332.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85332>
+- [Computers and Smartphones at Home in ZIP Code 85342 (Morristown, AZ)](computers-and-smartphones-85342.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85342>
+- [Computers and Smartphones at Home in ZIP Code 85344 (Parker, AZ)](computers-and-smartphones-85344.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85344>
+- [Computers and Smartphones at Home in ZIP Code 85351 (Sun City, AZ)](computers-and-smartphones-85351.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85351>
+- [Computers and Smartphones at Home in ZIP Code 85355 (Waddell, AZ)](computers-and-smartphones-85355.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85355>
+- [Computers and Smartphones at Home in ZIP Code 85367 (Yuma, AZ)](computers-and-smartphones-85367.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85367>
+- [Computers and Smartphones at Home in ZIP Code 85373 (Sun City, AZ)](computers-and-smartphones-85373.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85373>
+- [Computers and Smartphones at Home in ZIP Code 85530 (Bylas, AZ)](computers-and-smartphones-85530.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85530>
+- [Computers and Smartphones at Home in ZIP Code 85534 (Duncan, AZ)](computers-and-smartphones-85534.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85534>
+- [Computers and Smartphones at Home in ZIP Code 85539 (Miami, AZ)](computers-and-smartphones-85539.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85539>
+- [Computers and Smartphones at Home in ZIP Code 85540 (Morenci, AZ)](computers-and-smartphones-85540.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85540>
+- [Computers and Smartphones at Home in ZIP Code 85541 (Payson, AZ)](computers-and-smartphones-85541.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85541>
+- [Computers and Smartphones at Home in ZIP Code 85553 (Tonto Basin, AZ)](computers-and-smartphones-85553.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85553>
+- [Computers and Smartphones at Home in ZIP Code 85603 (Bisbee, AZ)](computers-and-smartphones-85603.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85603>
+- [Computers and Smartphones at Home in ZIP Code 85611 (Elgin, AZ)](computers-and-smartphones-85611.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85611>
+- [Computers and Smartphones at Home in ZIP Code 85614 (Green Valley, AZ)](computers-and-smartphones-85614.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85614>
+- [Computers and Smartphones at Home in ZIP Code 85622 (Green Valley, AZ)](computers-and-smartphones-85622.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85622>
+- [Computers and Smartphones at Home in ZIP Code 85624 (Patagonia, AZ)](computers-and-smartphones-85624.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85624>
+- [Computers and Smartphones at Home in ZIP Code 85635 (Sierra Vista, AZ)](computers-and-smartphones-85635.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85635>
+- [Computers and Smartphones at Home in ZIP Code 85653 (Marana, AZ)](computers-and-smartphones-85653.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85653>
+- [Computers and Smartphones at Home in ZIP Code 85701 (Tucson, AZ)](computers-and-smartphones-85701.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85701>
+- [Computers and Smartphones at Home in ZIP Code 85708 (Tucson, AZ)](computers-and-smartphones-85708.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85708>
+- [Computers and Smartphones at Home in ZIP Code 85718 (Tucson, AZ)](computers-and-smartphones-85718.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85718>
+- [Computers and Smartphones at Home in ZIP Code 85739 (Tucson, AZ)](computers-and-smartphones-85739.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85739>
+- [Computers and Smartphones at Home in ZIP Code 85747 (Tucson, AZ)](computers-and-smartphones-85747.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85747>
+- [Computers and Smartphones at Home in ZIP Code 85749 (Tucson, AZ)](computers-and-smartphones-85749.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85749>
+- [Computers and Smartphones at Home in ZIP Code 85757 (Tucson, AZ)](computers-and-smartphones-85757.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85757>
+- [Computers and Smartphones at Home in ZIP Code 85936 (Saint Johns, AZ)](computers-and-smartphones-85936.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85936>
+- [Computers and Smartphones at Home in ZIP Code 85937 (Snowflake, AZ)](computers-and-smartphones-85937.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/85937>
+- [Computers and Smartphones at Home in ZIP Code 86004 (Flagstaff, AZ)](computers-and-smartphones-86004.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86004>
+- [Computers and Smartphones at Home in ZIP Code 86015 (Bellemont, AZ)](computers-and-smartphones-86015.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86015>
+- [Computers and Smartphones at Home in ZIP Code 86021 (Colorado City, AZ)](computers-and-smartphones-86021.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86021>
+- [Computers and Smartphones at Home in ZIP Code 86022 (Fredonia, AZ)](computers-and-smartphones-86022.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86022>
+- [Computers and Smartphones at Home in ZIP Code 86023 (Grand Canyon, AZ)](computers-and-smartphones-86023.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86023>
+- [Computers and Smartphones at Home in ZIP Code 86024 (Happy Jack, AZ)](computers-and-smartphones-86024.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86024>
+- [Computers and Smartphones at Home in ZIP Code 86025 (Holbrook, AZ)](computers-and-smartphones-86025.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86025>
+- [Computers and Smartphones at Home in ZIP Code 86033 (Kayenta, AZ)](computers-and-smartphones-86033.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86033>
+- [Computers and Smartphones at Home in ZIP Code 86039 (Kykotsmovi Village, AZ)](computers-and-smartphones-86039.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86039>
+- [Computers and Smartphones at Home in ZIP Code 86040 (Page, AZ)](computers-and-smartphones-86040.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86040>
+- [Computers and Smartphones at Home in ZIP Code 86044 (Tonalea, AZ)](computers-and-smartphones-86044.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86044>
+- [Computers and Smartphones at Home in ZIP Code 86321 (Bagdad, AZ)](computers-and-smartphones-86321.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86321>
+- [Computers and Smartphones at Home in ZIP Code 86323 (Chino Valley, AZ)](computers-and-smartphones-86323.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86323>
+- [Computers and Smartphones at Home in ZIP Code 86326 (Cottonwood, AZ)](computers-and-smartphones-86326.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86326>
+- [Computers and Smartphones at Home in ZIP Code 86327 (Dewey, AZ)](computers-and-smartphones-86327.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86327>
+- [Computers and Smartphones at Home in ZIP Code 86401 (Kingman, AZ)](computers-and-smartphones-86401.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86401>
+- [Computers and Smartphones at Home in ZIP Code 86413 (Golden Valley, AZ)](computers-and-smartphones-86413.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86413>
+- [Computers and Smartphones at Home in ZIP Code 86426 (Fort Mohave, AZ)](computers-and-smartphones-86426.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86426>
+- [Computers and Smartphones at Home in ZIP Code 86442 (Bullhead City, AZ)](computers-and-smartphones-86442.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86442>
+- [Computers and Smartphones at Home in ZIP Code 86511 (Saint Michaels, AZ)](computers-and-smartphones-86511.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86511>
+- [Computers and Smartphones at Home in ZIP Code 86514 (Teec Nos Pos, AZ)](computers-and-smartphones-86514.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86514>
+- [Computers and Smartphones at Home in ZIP Code 86520 (Blue Gap, AZ)](computers-and-smartphones-86520.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86520>
+- [Computers and Smartphones at Home in ZIP Code 86556 (Tsaile, AZ)](computers-and-smartphones-86556.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/86556>
+- [Computers and Smartphones at Home in ZIP Code 87007 (Casa Blanca, NM)](computers-and-smartphones-87007.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87007>
+- [Computers and Smartphones at Home in ZIP Code 87008 (Cedar Crest, NM)](computers-and-smartphones-87008.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87008>
+- [Computers and Smartphones at Home in ZIP Code 87016 (Estancia, NM)](computers-and-smartphones-87016.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87016>
+- [Computers and Smartphones at Home in ZIP Code 87024 (Jemez Pueblo, NM)](computers-and-smartphones-87024.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87024>
+- [Computers and Smartphones at Home in ZIP Code 87043 (Placitas, NM)](computers-and-smartphones-87043.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87043>
+- [Computers and Smartphones at Home in ZIP Code 87052 (Santo Domingo Pueblo, NM)](computers-and-smartphones-87052.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87052>
+- [Computers and Smartphones at Home in ZIP Code 87116 (Albuquerque, NM)](computers-and-smartphones-87116.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87116>
+- [Computers and Smartphones at Home in ZIP Code 87316 (Fort Wingate, NM)](computers-and-smartphones-87316.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87316>
+- [Computers and Smartphones at Home in ZIP Code 87319 (Mentmore, NM)](computers-and-smartphones-87319.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87319>
+- [Computers and Smartphones at Home in ZIP Code 87513 (Arroyo Hondo, NM)](computers-and-smartphones-87513.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87513>
+- [Computers and Smartphones at Home in ZIP Code 87527 (Dixon, NM)](computers-and-smartphones-87527.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87527>
+- [Computers and Smartphones at Home in ZIP Code 87528 (Dulce, NM)](computers-and-smartphones-87528.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87528>
+- [Computers and Smartphones at Home in ZIP Code 87535 (Glorieta, NM)](computers-and-smartphones-87535.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87535>
+- [Computers and Smartphones at Home in ZIP Code 87540 (Lamy, NM)](computers-and-smartphones-87540.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87540>
+- [Computers and Smartphones at Home in ZIP Code 87552 (Pecos, NM)](computers-and-smartphones-87552.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87552>
+- [Computers and Smartphones at Home in ZIP Code 87560 (Ribera, NM)](computers-and-smartphones-87560.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87560>
+- [Computers and Smartphones at Home in ZIP Code 87579 (Vadito, NM)](computers-and-smartphones-87579.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87579>
+- [Computers and Smartphones at Home in ZIP Code 87745 (Sapello, NM)](computers-and-smartphones-87745.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87745>
+- [Computers and Smartphones at Home in ZIP Code 87937 (Hatch, NM)](computers-and-smartphones-87937.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/87937>
+- [Computers and Smartphones at Home in ZIP Code 88045 (Lordsburg, NM)](computers-and-smartphones-88045.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88045>
+- [Computers and Smartphones at Home in ZIP Code 88135 (Texico, NM)](computers-and-smartphones-88135.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88135>
+- [Computers and Smartphones at Home in ZIP Code 88232 (Hagerman, NM)](computers-and-smartphones-88232.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88232>
+- [Computers and Smartphones at Home in ZIP Code 88252 (Jal, NM)](computers-and-smartphones-88252.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88252>
+- [Computers and Smartphones at Home in ZIP Code 88256 (Loving, NM)](computers-and-smartphones-88256.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88256>
+- [Computers and Smartphones at Home in ZIP Code 88346 (Ruidoso Downs, NM)](computers-and-smartphones-88346.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88346>
+- [Computers and Smartphones at Home in ZIP Code 88352 (Tularosa, NM)](computers-and-smartphones-88352.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88352>
+- [Computers and Smartphones at Home in ZIP Code 88435 (Santa Rosa, NM)](computers-and-smartphones-88435.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/88435>
+- [Computers and Smartphones at Home in ZIP Code 89019 (Jean, NV)](computers-and-smartphones-89019.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89019>
+- [Computers and Smartphones at Home in ZIP Code 89029 (Laughlin, NV)](computers-and-smartphones-89029.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89029>
+- [Computers and Smartphones at Home in ZIP Code 89049 (Tonopah, NV)](computers-and-smartphones-89049.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89049>
+- [Computers and Smartphones at Home in ZIP Code 89085 (North Las Vegas, NV)](computers-and-smartphones-89085.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89085>
+- [Computers and Smartphones at Home in ZIP Code 89086 (North Las Vegas, NV)](computers-and-smartphones-89086.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89086>
+- [Computers and Smartphones at Home in ZIP Code 89109 (Las Vegas, NV)](computers-and-smartphones-89109.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89109>
+- [Computers and Smartphones at Home in ZIP Code 89318 (Mc Gill, NV)](computers-and-smartphones-89318.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89318>
+- [Computers and Smartphones at Home in ZIP Code 89423 (Minden, NV)](computers-and-smartphones-89423.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89423>
+- [Computers and Smartphones at Home in ZIP Code 89439 (Verdi, NV)](computers-and-smartphones-89439.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89439>
+- [Computers and Smartphones at Home in ZIP Code 89510 (Reno, NV)](computers-and-smartphones-89510.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89510>
+- [Computers and Smartphones at Home in ZIP Code 89519 (Reno, NV)](computers-and-smartphones-89519.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89519>
+- [Computers and Smartphones at Home in ZIP Code 89704 (Washoe Valley, NV)](computers-and-smartphones-89704.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/89704>
+- [Computers and Smartphones at Home in ZIP Code 90002 (Los Angeles, CA)](computers-and-smartphones-90002.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90002>
+- [Computers and Smartphones at Home in ZIP Code 90004 (Los Angeles, CA)](computers-and-smartphones-90004.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90004>
+- [Computers and Smartphones at Home in ZIP Code 90005 (Los Angeles, CA)](computers-and-smartphones-90005.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90005>
+- [Computers and Smartphones at Home in ZIP Code 90007 (Los Angeles, CA)](computers-and-smartphones-90007.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90007>
+- [Computers and Smartphones at Home in ZIP Code 90008 (Los Angeles, CA)](computers-and-smartphones-90008.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90008>
+- [Computers and Smartphones at Home in ZIP Code 90012 (Los Angeles, CA)](computers-and-smartphones-90012.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90012>
+- [Computers and Smartphones at Home in ZIP Code 90018 (Los Angeles, CA)](computers-and-smartphones-90018.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90018>
+- [Computers and Smartphones at Home in ZIP Code 90019 (Los Angeles, CA)](computers-and-smartphones-90019.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90019>
+- [Computers and Smartphones at Home in ZIP Code 90025 (Los Angeles, CA)](computers-and-smartphones-90025.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90025>
+- [Computers and Smartphones at Home in ZIP Code 90027 (Los Angeles, CA)](computers-and-smartphones-90027.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90027>
+- [Computers and Smartphones at Home in ZIP Code 90031 (Los Angeles, CA)](computers-and-smartphones-90031.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90031>
+- [Computers and Smartphones at Home in ZIP Code 90037 (Los Angeles, CA)](computers-and-smartphones-90037.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90037>
+- [Computers and Smartphones at Home in ZIP Code 90039 (Los Angeles, CA)](computers-and-smartphones-90039.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90039>
+- [Computers and Smartphones at Home in ZIP Code 90040 (Los Angeles, CA)](computers-and-smartphones-90040.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90040>
+- [Computers and Smartphones at Home in ZIP Code 90046 (Los Angeles, CA)](computers-and-smartphones-90046.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90046>
+- [Computers and Smartphones at Home in ZIP Code 90056 (Los Angeles, CA)](computers-and-smartphones-90056.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90056>
+- [Computers and Smartphones at Home in ZIP Code 90059 (Los Angeles, CA)](computers-and-smartphones-90059.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90059>
+- [Computers and Smartphones at Home in ZIP Code 90064 (Los Angeles, CA)](computers-and-smartphones-90064.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90064>
+- [Computers and Smartphones at Home in ZIP Code 90065 (Los Angeles, CA)](computers-and-smartphones-90065.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90065>
+- [Computers and Smartphones at Home in ZIP Code 90066 (Los Angeles, CA)](computers-and-smartphones-90066.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90066>
+- [Computers and Smartphones at Home in ZIP Code 90094 (Playa Vista, CA)](computers-and-smartphones-90094.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90094>
+- [Computers and Smartphones at Home in ZIP Code 90210 (Beverly Hills, CA)](computers-and-smartphones-90210.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90210>
+- [Computers and Smartphones at Home in ZIP Code 90212 (Beverly Hills, CA)](computers-and-smartphones-90212.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90212>
+- [Computers and Smartphones at Home in ZIP Code 90222 (Compton, CA)](computers-and-smartphones-90222.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90222>
+- [Computers and Smartphones at Home in ZIP Code 90230 (Culver City, CA)](computers-and-smartphones-90230.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90230>
+- [Computers and Smartphones at Home in ZIP Code 90240 (Downey, CA)](computers-and-smartphones-90240.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90240>
+- [Computers and Smartphones at Home in ZIP Code 90242 (Downey, CA)](computers-and-smartphones-90242.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90242>
+- [Computers and Smartphones at Home in ZIP Code 90245 (El Segundo, CA)](computers-and-smartphones-90245.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90245>
+- [Computers and Smartphones at Home in ZIP Code 90248 (Gardena, CA)](computers-and-smartphones-90248.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90248>
+- [Computers and Smartphones at Home in ZIP Code 90260 (Lawndale, CA)](computers-and-smartphones-90260.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90260>
+- [Computers and Smartphones at Home in ZIP Code 90262 (Lynwood, CA)](computers-and-smartphones-90262.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90262>
+- [Computers and Smartphones at Home in ZIP Code 90265 (Malibu, CA)](computers-and-smartphones-90265.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90265>
+- [Computers and Smartphones at Home in ZIP Code 90266 (Manhattan Beach, CA)](computers-and-smartphones-90266.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90266>
+- [Computers and Smartphones at Home in ZIP Code 90270 (Maywood, CA)](computers-and-smartphones-90270.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90270>
+- [Computers and Smartphones at Home in ZIP Code 90272 (Pacific Palisades, CA)](computers-and-smartphones-90272.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90272>
+- [Computers and Smartphones at Home in ZIP Code 90277 (Redondo Beach, CA)](computers-and-smartphones-90277.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90277>
+- [Computers and Smartphones at Home in ZIP Code 90291 (Venice, CA)](computers-and-smartphones-90291.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90291>
+- [Computers and Smartphones at Home in ZIP Code 90301 (Inglewood, CA)](computers-and-smartphones-90301.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90301>
+- [Computers and Smartphones at Home in ZIP Code 90404 (Santa Monica, CA)](computers-and-smartphones-90404.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90404>
+- [Computers and Smartphones at Home in ZIP Code 90504 (Torrance, CA)](computers-and-smartphones-90504.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90504>
+- [Computers and Smartphones at Home in ZIP Code 90601 (Whittier, CA)](computers-and-smartphones-90601.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90601>
+- [Computers and Smartphones at Home in ZIP Code 90602 (Whittier, CA)](computers-and-smartphones-90602.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90602>
+- [Computers and Smartphones at Home in ZIP Code 90605 (Whittier, CA)](computers-and-smartphones-90605.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90605>
+- [Computers and Smartphones at Home in ZIP Code 90621 (Buena Park, CA)](computers-and-smartphones-90621.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90621>
+- [Computers and Smartphones at Home in ZIP Code 90623 (La Palma, CA)](computers-and-smartphones-90623.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90623>
+- [Computers and Smartphones at Home in ZIP Code 90638 (La Mirada, CA)](computers-and-smartphones-90638.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90638>
+- [Computers and Smartphones at Home in ZIP Code 90710 (Harbor City, CA)](computers-and-smartphones-90710.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90710>
+- [Computers and Smartphones at Home in ZIP Code 90713 (Lakewood, CA)](computers-and-smartphones-90713.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90713>
+- [Computers and Smartphones at Home in ZIP Code 90723 (Paramount, CA)](computers-and-smartphones-90723.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90723>
+- [Computers and Smartphones at Home in ZIP Code 90740 (Seal Beach, CA)](computers-and-smartphones-90740.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90740>
+- [Computers and Smartphones at Home in ZIP Code 90745 (Carson, CA)](computers-and-smartphones-90745.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90745>
+- [Computers and Smartphones at Home in ZIP Code 90746 (Carson, CA)](computers-and-smartphones-90746.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90746>
+- [Computers and Smartphones at Home in ZIP Code 90807 (Long Beach, CA)](computers-and-smartphones-90807.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90807>
+- [Computers and Smartphones at Home in ZIP Code 90813 (Long Beach, CA)](computers-and-smartphones-90813.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90813>
+- [Computers and Smartphones at Home in ZIP Code 90814 (Long Beach, CA)](computers-and-smartphones-90814.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/90814>
+- [Computers and Smartphones at Home in ZIP Code 91001 (Altadena, CA)](computers-and-smartphones-91001.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91001>
+- [Computers and Smartphones at Home in ZIP Code 91020 (Montrose, CA)](computers-and-smartphones-91020.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91020>
+- [Computers and Smartphones at Home in ZIP Code 91024 (Sierra Madre, CA)](computers-and-smartphones-91024.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91024>
+- [Computers and Smartphones at Home in ZIP Code 91101 (Pasadena, CA)](computers-and-smartphones-91101.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91101>
+- [Computers and Smartphones at Home in ZIP Code 91105 (Pasadena, CA)](computers-and-smartphones-91105.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91105>
+- [Computers and Smartphones at Home in ZIP Code 91201 (Glendale, CA)](computers-and-smartphones-91201.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91201>
+- [Computers and Smartphones at Home in ZIP Code 91203 (Glendale, CA)](computers-and-smartphones-91203.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91203>
+- [Computers and Smartphones at Home in ZIP Code 91207 (Glendale, CA)](computers-and-smartphones-91207.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91207>
+- [Computers and Smartphones at Home in ZIP Code 91303 (Canoga Park, CA)](computers-and-smartphones-91303.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91303>
+- [Computers and Smartphones at Home in ZIP Code 91316 (Encino, CA)](computers-and-smartphones-91316.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91316>
+- [Computers and Smartphones at Home in ZIP Code 91324 (Northridge, CA)](computers-and-smartphones-91324.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91324>
+- [Computers and Smartphones at Home in ZIP Code 91325 (Northridge, CA)](computers-and-smartphones-91325.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91325>
+- [Computers and Smartphones at Home in ZIP Code 91326 (Porter Ranch, CA)](computers-and-smartphones-91326.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91326>
+- [Computers and Smartphones at Home in ZIP Code 91344 (Granada Hills, CA)](computers-and-smartphones-91344.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91344>
+- [Computers and Smartphones at Home in ZIP Code 91350 (Santa Clarita, CA)](computers-and-smartphones-91350.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91350>
+- [Computers and Smartphones at Home in ZIP Code 91356 (Tarzana, CA)](computers-and-smartphones-91356.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91356>
+- [Computers and Smartphones at Home in ZIP Code 91360 (Thousand Oaks, CA)](computers-and-smartphones-91360.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91360>
+- [Computers and Smartphones at Home in ZIP Code 91367 (Woodland Hills, CA)](computers-and-smartphones-91367.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91367>
+- [Computers and Smartphones at Home in ZIP Code 91381 (Stevenson Ranch, CA)](computers-and-smartphones-91381.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91381>
+- [Computers and Smartphones at Home in ZIP Code 91387 (Canyon Country, CA)](computers-and-smartphones-91387.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91387>
+- [Computers and Smartphones at Home in ZIP Code 91405 (Van Nuys, CA)](computers-and-smartphones-91405.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91405>
+- [Computers and Smartphones at Home in ZIP Code 91406 (Van Nuys, CA)](computers-and-smartphones-91406.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91406>
+- [Computers and Smartphones at Home in ZIP Code 91501 (Burbank, CA)](computers-and-smartphones-91501.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91501>
+- [Computers and Smartphones at Home in ZIP Code 91504 (Burbank, CA)](computers-and-smartphones-91504.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91504>
+- [Computers and Smartphones at Home in ZIP Code 91604 (Studio City, CA)](computers-and-smartphones-91604.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91604>
+- [Computers and Smartphones at Home in ZIP Code 91708 (Chino, CA)](computers-and-smartphones-91708.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91708>
+- [Computers and Smartphones at Home in ZIP Code 91711 (Claremont, CA)](computers-and-smartphones-91711.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91711>
+- [Computers and Smartphones at Home in ZIP Code 91724 (Covina, CA)](computers-and-smartphones-91724.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91724>
+- [Computers and Smartphones at Home in ZIP Code 91737 (Rancho Cucamonga, CA)](computers-and-smartphones-91737.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91737>
+- [Computers and Smartphones at Home in ZIP Code 91739 (Rancho Cucamonga, CA)](computers-and-smartphones-91739.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91739>
+- [Computers and Smartphones at Home in ZIP Code 91740 (Glendora, CA)](computers-and-smartphones-91740.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91740>
+- [Computers and Smartphones at Home in ZIP Code 91754 (Monterey Park, CA)](computers-and-smartphones-91754.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91754>
+- [Computers and Smartphones at Home in ZIP Code 91767 (Pomona, CA)](computers-and-smartphones-91767.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91767>
+- [Computers and Smartphones at Home in ZIP Code 91768 (Pomona, CA)](computers-and-smartphones-91768.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91768>
+- [Computers and Smartphones at Home in ZIP Code 91775 (San Gabriel, CA)](computers-and-smartphones-91775.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91775>
+- [Computers and Smartphones at Home in ZIP Code 91776 (San Gabriel, CA)](computers-and-smartphones-91776.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91776>
+- [Computers and Smartphones at Home in ZIP Code 91789 (Walnut, CA)](computers-and-smartphones-91789.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91789>
+- [Computers and Smartphones at Home in ZIP Code 91790 (West Covina, CA)](computers-and-smartphones-91790.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91790>
+- [Computers and Smartphones at Home in ZIP Code 91792 (West Covina, CA)](computers-and-smartphones-91792.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91792>
+- [Computers and Smartphones at Home in ZIP Code 91803 (Alhambra, CA)](computers-and-smartphones-91803.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91803>
+- [Computers and Smartphones at Home in ZIP Code 91901 (Alpine, CA)](computers-and-smartphones-91901.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91901>
+- [Computers and Smartphones at Home in ZIP Code 91902 (Bonita, CA)](computers-and-smartphones-91902.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91902>
+- [Computers and Smartphones at Home in ZIP Code 91905 (Boulevard, CA)](computers-and-smartphones-91905.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91905>
+- [Computers and Smartphones at Home in ZIP Code 91906 (Campo, CA)](computers-and-smartphones-91906.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91906>
+- [Computers and Smartphones at Home in ZIP Code 91914 (Chula Vista, CA)](computers-and-smartphones-91914.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91914>
+- [Computers and Smartphones at Home in ZIP Code 91916 (Descanso, CA)](computers-and-smartphones-91916.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91916>
+- [Computers and Smartphones at Home in ZIP Code 91941 (La Mesa, CA)](computers-and-smartphones-91941.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91941>
+- [Computers and Smartphones at Home in ZIP Code 91945 (Lemon Grove, CA)](computers-and-smartphones-91945.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91945>
+- [Computers and Smartphones at Home in ZIP Code 91978 (Spring Valley, CA)](computers-and-smartphones-91978.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/91978>
+- [Computers and Smartphones at Home in ZIP Code 92008 (Carlsbad, CA)](computers-and-smartphones-92008.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92008>
+- [Computers and Smartphones at Home in ZIP Code 92011 (Carlsbad, CA)](computers-and-smartphones-92011.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92011>
+- [Computers and Smartphones at Home in ZIP Code 92024 (Encinitas, CA)](computers-and-smartphones-92024.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92024>
+- [Computers and Smartphones at Home in ZIP Code 92026 (Escondido, CA)](computers-and-smartphones-92026.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92026>
+- [Computers and Smartphones at Home in ZIP Code 92036 (Julian, CA)](computers-and-smartphones-92036.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92036>
+- [Computers and Smartphones at Home in ZIP Code 92065 (Ramona, CA)](computers-and-smartphones-92065.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92065>
+- [Computers and Smartphones at Home in ZIP Code 92082 (Valley Center, CA)](computers-and-smartphones-92082.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92082>
+- [Computers and Smartphones at Home in ZIP Code 92083 (Vista, CA)](computers-and-smartphones-92083.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92083>
+- [Computers and Smartphones at Home in ZIP Code 92084 (Vista, CA)](computers-and-smartphones-92084.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92084>
+- [Computers and Smartphones at Home in ZIP Code 92086 (Warner Springs, CA)](computers-and-smartphones-92086.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92086>
+- [Computers and Smartphones at Home in ZIP Code 92091 (Rancho Santa Fe, CA)](computers-and-smartphones-92091.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92091>
+- [Computers and Smartphones at Home in ZIP Code 92107 (San Diego, CA)](computers-and-smartphones-92107.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92107>
+- [Computers and Smartphones at Home in ZIP Code 92108 (San Diego, CA)](computers-and-smartphones-92108.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92108>
+- [Computers and Smartphones at Home in ZIP Code 92109 (San Diego, CA)](computers-and-smartphones-92109.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92109>
+- [Computers and Smartphones at Home in ZIP Code 92114 (San Diego, CA)](computers-and-smartphones-92114.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92114>
+- [Computers and Smartphones at Home in ZIP Code 92116 (San Diego, CA)](computers-and-smartphones-92116.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92116>
+- [Computers and Smartphones at Home in ZIP Code 92117 (San Diego, CA)](computers-and-smartphones-92117.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92117>
+- [Computers and Smartphones at Home in ZIP Code 92118 (Coronado, CA)](computers-and-smartphones-92118.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92118>
+- [Computers and Smartphones at Home in ZIP Code 92120 (San Diego, CA)](computers-and-smartphones-92120.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92120>
+- [Computers and Smartphones at Home in ZIP Code 92131 (San Diego, CA)](computers-and-smartphones-92131.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92131>
+- [Computers and Smartphones at Home in ZIP Code 92211 (Palm Desert, CA)](computers-and-smartphones-92211.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92211>
+- [Computers and Smartphones at Home in ZIP Code 92220 (Banning, CA)](computers-and-smartphones-92220.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92220>
+- [Computers and Smartphones at Home in ZIP Code 92225 (Blythe, CA)](computers-and-smartphones-92225.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92225>
+- [Computers and Smartphones at Home in ZIP Code 92230 (Cabazon, CA)](computers-and-smartphones-92230.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92230>
+- [Computers and Smartphones at Home in ZIP Code 92231 (Calexico, CA)](computers-and-smartphones-92231.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92231>
+- [Computers and Smartphones at Home in ZIP Code 92241 (Desert Hot Springs, CA)](computers-and-smartphones-92241.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92241>
+- [Computers and Smartphones at Home in ZIP Code 92251 (Imperial, CA)](computers-and-smartphones-92251.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92251>
+- [Computers and Smartphones at Home in ZIP Code 92260 (Palm Desert, CA)](computers-and-smartphones-92260.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92260>
+- [Computers and Smartphones at Home in ZIP Code 92262 (Palm Springs, CA)](computers-and-smartphones-92262.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92262>
+- [Computers and Smartphones at Home in ZIP Code 92270 (Rancho Mirage, CA)](computers-and-smartphones-92270.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92270>
+- [Computers and Smartphones at Home in ZIP Code 92281 (Westmorland, CA)](computers-and-smartphones-92281.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92281>
+- [Computers and Smartphones at Home in ZIP Code 92285 (Landers, CA)](computers-and-smartphones-92285.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92285>
+- [Computers and Smartphones at Home in ZIP Code 92301 (Adelanto, CA)](computers-and-smartphones-92301.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92301>
+- [Computers and Smartphones at Home in ZIP Code 92310 (Fort Irwin, CA)](computers-and-smartphones-92310.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92310>
+- [Computers and Smartphones at Home in ZIP Code 92313 (Grand Terrace, CA)](computers-and-smartphones-92313.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92313>
+- [Computers and Smartphones at Home in ZIP Code 92320 (Calimesa, CA)](computers-and-smartphones-92320.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92320>
+- [Computers and Smartphones at Home in ZIP Code 92324 (Colton, CA)](computers-and-smartphones-92324.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92324>
+- [Computers and Smartphones at Home in ZIP Code 92352 (Lake Arrowhead, CA)](computers-and-smartphones-92352.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92352>
+- [Computers and Smartphones at Home in ZIP Code 92373 (Redlands, CA)](computers-and-smartphones-92373.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92373>
+- [Computers and Smartphones at Home in ZIP Code 92391 (Twin Peaks, CA)](computers-and-smartphones-92391.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92391>
+- [Computers and Smartphones at Home in ZIP Code 92392 (Victorville, CA)](computers-and-smartphones-92392.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92392>
+- [Computers and Smartphones at Home in ZIP Code 92399 (Yucaipa, CA)](computers-and-smartphones-92399.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92399>
+- [Computers and Smartphones at Home in ZIP Code 92411 (San Bernardino, CA)](computers-and-smartphones-92411.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92411>
+- [Computers and Smartphones at Home in ZIP Code 92501 (Riverside, CA)](computers-and-smartphones-92501.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92501>
+- [Computers and Smartphones at Home in ZIP Code 92504 (Riverside, CA)](computers-and-smartphones-92504.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92504>
+- [Computers and Smartphones at Home in ZIP Code 92548 (Homeland, CA)](computers-and-smartphones-92548.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92548>
+- [Computers and Smartphones at Home in ZIP Code 92557 (Moreno Valley, CA)](computers-and-smartphones-92557.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92557>
+- [Computers and Smartphones at Home in ZIP Code 92561 (Mountain Center, CA)](computers-and-smartphones-92561.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92561>
+- [Computers and Smartphones at Home in ZIP Code 92567 (Nuevo, CA)](computers-and-smartphones-92567.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92567>
+- [Computers and Smartphones at Home in ZIP Code 92571 (Perris, CA)](computers-and-smartphones-92571.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92571>
+- [Computers and Smartphones at Home in ZIP Code 92582 (San Jacinto, CA)](computers-and-smartphones-92582.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92582>
+- [Computers and Smartphones at Home in ZIP Code 92583 (San Jacinto, CA)](computers-and-smartphones-92583.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92583>
+- [Computers and Smartphones at Home in ZIP Code 92586 (Sun City, CA)](computers-and-smartphones-92586.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92586>
+- [Computers and Smartphones at Home in ZIP Code 92590 (Temecula, CA)](computers-and-smartphones-92590.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92590>
+- [Computers and Smartphones at Home in ZIP Code 92595 (Wildomar, CA)](computers-and-smartphones-92595.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92595>
+- [Computers and Smartphones at Home in ZIP Code 92596 (Winchester, CA)](computers-and-smartphones-92596.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92596>
+- [Computers and Smartphones at Home in ZIP Code 92603 (Irvine, CA)](computers-and-smartphones-92603.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92603>
+- [Computers and Smartphones at Home in ZIP Code 92606 (Irvine, CA)](computers-and-smartphones-92606.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92606>
+- [Computers and Smartphones at Home in ZIP Code 92614 (Irvine, CA)](computers-and-smartphones-92614.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92614>
+- [Computers and Smartphones at Home in ZIP Code 92629 (Dana Point, CA)](computers-and-smartphones-92629.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92629>
+- [Computers and Smartphones at Home in ZIP Code 92646 (Huntington Beach, CA)](computers-and-smartphones-92646.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92646>
+- [Computers and Smartphones at Home in ZIP Code 92647 (Huntington Beach, CA)](computers-and-smartphones-92647.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92647>
+- [Computers and Smartphones at Home in ZIP Code 92655 (Midway City, CA)](computers-and-smartphones-92655.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92655>
+- [Computers and Smartphones at Home in ZIP Code 92657 (Newport Coast, CA)](computers-and-smartphones-92657.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92657>
+- [Computers and Smartphones at Home in ZIP Code 92660 (Newport Beach, CA)](computers-and-smartphones-92660.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92660>
+- [Computers and Smartphones at Home in ZIP Code 92661 (Newport Beach, CA)](computers-and-smartphones-92661.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92661>
+- [Computers and Smartphones at Home in ZIP Code 92679 (Trabuco Canyon, CA)](computers-and-smartphones-92679.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92679>
+- [Computers and Smartphones at Home in ZIP Code 92694 (Ladera Ranch, CA)](computers-and-smartphones-92694.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92694>
+- [Computers and Smartphones at Home in ZIP Code 92701 (Santa Ana, CA)](computers-and-smartphones-92701.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92701>
+- [Computers and Smartphones at Home in ZIP Code 92705 (Santa Ana, CA)](computers-and-smartphones-92705.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92705>
+- [Computers and Smartphones at Home in ZIP Code 92706 (Santa Ana, CA)](computers-and-smartphones-92706.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92706>
+- [Computers and Smartphones at Home in ZIP Code 92707 (Santa Ana, CA)](computers-and-smartphones-92707.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92707>
+- [Computers and Smartphones at Home in ZIP Code 92708 (Fountain Valley, CA)](computers-and-smartphones-92708.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92708>
+- [Computers and Smartphones at Home in ZIP Code 92780 (Tustin, CA)](computers-and-smartphones-92780.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92780>
+- [Computers and Smartphones at Home in ZIP Code 92802 (Anaheim, CA)](computers-and-smartphones-92802.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92802>
+- [Computers and Smartphones at Home in ZIP Code 92806 (Anaheim, CA)](computers-and-smartphones-92806.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92806>
+- [Computers and Smartphones at Home in ZIP Code 92821 (Brea, CA)](computers-and-smartphones-92821.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92821>
+- [Computers and Smartphones at Home in ZIP Code 92840 (Garden Grove, CA)](computers-and-smartphones-92840.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92840>
+- [Computers and Smartphones at Home in ZIP Code 92860 (Norco, CA)](computers-and-smartphones-92860.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92860>
+- [Computers and Smartphones at Home in ZIP Code 92867 (Orange, CA)](computers-and-smartphones-92867.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92867>
+- [Computers and Smartphones at Home in ZIP Code 92887 (Yorba Linda, CA)](computers-and-smartphones-92887.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/92887>
+- [Computers and Smartphones at Home in ZIP Code 93003 (Ventura, CA)](computers-and-smartphones-93003.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93003>
+- [Computers and Smartphones at Home in ZIP Code 93004 (Ventura, CA)](computers-and-smartphones-93004.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93004>
+- [Computers and Smartphones at Home in ZIP Code 93010 (Camarillo, CA)](computers-and-smartphones-93010.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93010>
+- [Computers and Smartphones at Home in ZIP Code 93013 (Carpinteria, CA)](computers-and-smartphones-93013.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93013>
+- [Computers and Smartphones at Home in ZIP Code 93021 (Moorpark, CA)](computers-and-smartphones-93021.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93021>
+- [Computers and Smartphones at Home in ZIP Code 93060 (Santa Paula, CA)](computers-and-smartphones-93060.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93060>
+- [Computers and Smartphones at Home in ZIP Code 93110 (Santa Barbara, CA)](computers-and-smartphones-93110.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93110>
+- [Computers and Smartphones at Home in ZIP Code 93203 (Arvin, CA)](computers-and-smartphones-93203.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93203>
+- [Computers and Smartphones at Home in ZIP Code 93206 (Buttonwillow, CA)](computers-and-smartphones-93206.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93206>
+- [Computers and Smartphones at Home in ZIP Code 93219 (Earlimart, CA)](computers-and-smartphones-93219.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93219>
+- [Computers and Smartphones at Home in ZIP Code 93223 (Farmersville, CA)](computers-and-smartphones-93223.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93223>
+- [Computers and Smartphones at Home in ZIP Code 93225 (Frazier Park, CA)](computers-and-smartphones-93225.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93225>
+- [Computers and Smartphones at Home in ZIP Code 93234 (Huron, CA)](computers-and-smartphones-93234.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93234>
+- [Computers and Smartphones at Home in ZIP Code 93238 (Kernville, CA)](computers-and-smartphones-93238.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93238>
+- [Computers and Smartphones at Home in ZIP Code 93239 (Kettleman City, CA)](computers-and-smartphones-93239.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93239>
+- [Computers and Smartphones at Home in ZIP Code 93240 (Lake Isabella, CA)](computers-and-smartphones-93240.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93240>
+- [Computers and Smartphones at Home in ZIP Code 93245 (Lemoore, CA)](computers-and-smartphones-93245.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93245>
+- [Computers and Smartphones at Home in ZIP Code 93247 (Lindsay, CA)](computers-and-smartphones-93247.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93247>
+- [Computers and Smartphones at Home in ZIP Code 93250 (Mc Farland, CA)](computers-and-smartphones-93250.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93250>
+- [Computers and Smartphones at Home in ZIP Code 93256 (Pixley, CA)](computers-and-smartphones-93256.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93256>
+- [Computers and Smartphones at Home in ZIP Code 93272 (Tipton, CA)](computers-and-smartphones-93272.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93272>
+- [Computers and Smartphones at Home in ZIP Code 93277 (Visalia, CA)](computers-and-smartphones-93277.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93277>
+- [Computers and Smartphones at Home in ZIP Code 93285 (Wofford Heights, CA)](computers-and-smartphones-93285.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93285>
+- [Computers and Smartphones at Home in ZIP Code 93292 (Visalia, CA)](computers-and-smartphones-93292.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93292>
+- [Computers and Smartphones at Home in ZIP Code 93305 (Bakersfield, CA)](computers-and-smartphones-93305.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93305>
+- [Computers and Smartphones at Home in ZIP Code 93314 (Bakersfield, CA)](computers-and-smartphones-93314.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93314>
+- [Computers and Smartphones at Home in ZIP Code 93401 (San Luis Obispo, CA)](computers-and-smartphones-93401.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93401>
+- [Computers and Smartphones at Home in ZIP Code 93420 (Arroyo Grande, CA)](computers-and-smartphones-93420.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93420>
+- [Computers and Smartphones at Home in ZIP Code 93422 (Atascadero, CA)](computers-and-smartphones-93422.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93422>
+- [Computers and Smartphones at Home in ZIP Code 93426 (Bradley, CA)](computers-and-smartphones-93426.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93426>
+- [Computers and Smartphones at Home in ZIP Code 93430 (Cayucos, CA)](computers-and-smartphones-93430.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93430>
+- [Computers and Smartphones at Home in ZIP Code 93434 (Guadalupe, CA)](computers-and-smartphones-93434.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93434>
+- [Computers and Smartphones at Home in ZIP Code 93445 (Oceano, CA)](computers-and-smartphones-93445.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93445>
+- [Computers and Smartphones at Home in ZIP Code 93449 (Pismo Beach, CA)](computers-and-smartphones-93449.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93449>
+- [Computers and Smartphones at Home in ZIP Code 93455 (Santa Maria, CA)](computers-and-smartphones-93455.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93455>
+- [Computers and Smartphones at Home in ZIP Code 93505 (California City, CA)](computers-and-smartphones-93505.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93505>
+- [Computers and Smartphones at Home in ZIP Code 93510 (Acton, CA)](computers-and-smartphones-93510.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93510>
+- [Computers and Smartphones at Home in ZIP Code 93513 (Big Pine, CA)](computers-and-smartphones-93513.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93513>
+- [Computers and Smartphones at Home in ZIP Code 93514 (Bishop, CA)](computers-and-smartphones-93514.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93514>
+- [Computers and Smartphones at Home in ZIP Code 93527 (Inyokern, CA)](computers-and-smartphones-93527.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93527>
+- [Computers and Smartphones at Home in ZIP Code 93532 (Lake Hughes, CA)](computers-and-smartphones-93532.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93532>
+- [Computers and Smartphones at Home in ZIP Code 93546 (Mammoth Lakes, CA)](computers-and-smartphones-93546.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93546>
+- [Computers and Smartphones at Home in ZIP Code 93552 (Palmdale, CA)](computers-and-smartphones-93552.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93552>
+- [Computers and Smartphones at Home in ZIP Code 93560 (Rosamond, CA)](computers-and-smartphones-93560.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93560>
+- [Computers and Smartphones at Home in ZIP Code 93602 (Auberry, CA)](computers-and-smartphones-93602.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93602>
+- [Computers and Smartphones at Home in ZIP Code 93615 (Cutler, CA)](computers-and-smartphones-93615.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93615>
+- [Computers and Smartphones at Home in ZIP Code 93618 (Dinuba, CA)](computers-and-smartphones-93618.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93618>
+- [Computers and Smartphones at Home in ZIP Code 93626 (Friant, CA)](computers-and-smartphones-93626.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93626>
+- [Computers and Smartphones at Home in ZIP Code 93630 (Kerman, CA)](computers-and-smartphones-93630.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93630>
+- [Computers and Smartphones at Home in ZIP Code 93631 (Kingsburg, CA)](computers-and-smartphones-93631.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93631>
+- [Computers and Smartphones at Home in ZIP Code 93635 (Los Banos, CA)](computers-and-smartphones-93635.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93635>
+- [Computers and Smartphones at Home in ZIP Code 93636 (Madera, CA)](computers-and-smartphones-93636.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93636>
+- [Computers and Smartphones at Home in ZIP Code 93644 (Oakhurst, CA)](computers-and-smartphones-93644.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93644>
+- [Computers and Smartphones at Home in ZIP Code 93650 (Fresno, CA)](computers-and-smartphones-93650.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93650>
+- [Computers and Smartphones at Home in ZIP Code 93657 (Sanger, CA)](computers-and-smartphones-93657.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93657>
+- [Computers and Smartphones at Home in ZIP Code 93662 (Selma, CA)](computers-and-smartphones-93662.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93662>
+- [Computers and Smartphones at Home in ZIP Code 93667 (Tollhouse, CA)](computers-and-smartphones-93667.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93667>
+- [Computers and Smartphones at Home in ZIP Code 93706 (Fresno, CA)](computers-and-smartphones-93706.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93706>
+- [Computers and Smartphones at Home in ZIP Code 93710 (Fresno, CA)](computers-and-smartphones-93710.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93710>
+- [Computers and Smartphones at Home in ZIP Code 93720 (Fresno, CA)](computers-and-smartphones-93720.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93720>
+- [Computers and Smartphones at Home in ZIP Code 93721 (Fresno, CA)](computers-and-smartphones-93721.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93721>
+- [Computers and Smartphones at Home in ZIP Code 93723 (Fresno, CA)](computers-and-smartphones-93723.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93723>
+- [Computers and Smartphones at Home in ZIP Code 93907 (Salinas, CA)](computers-and-smartphones-93907.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93907>
+- [Computers and Smartphones at Home in ZIP Code 93921 (Carmel By The Sea, CA)](computers-and-smartphones-93921.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93921>
+- [Computers and Smartphones at Home in ZIP Code 93926 (Gonzales, CA)](computers-and-smartphones-93926.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93926>
+- [Computers and Smartphones at Home in ZIP Code 93927 (Greenfield, CA)](computers-and-smartphones-93927.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93927>
+- [Computers and Smartphones at Home in ZIP Code 93933 (Marina, CA)](computers-and-smartphones-93933.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93933>
+- [Computers and Smartphones at Home in ZIP Code 93940 (Monterey, CA)](computers-and-smartphones-93940.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93940>
+- [Computers and Smartphones at Home in ZIP Code 93955 (Seaside, CA)](computers-and-smartphones-93955.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/93955>
+- [Computers and Smartphones at Home in ZIP Code 94014 (Daly City, CA)](computers-and-smartphones-94014.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94014>
+- [Computers and Smartphones at Home in ZIP Code 94019 (Half Moon Bay, CA)](computers-and-smartphones-94019.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94019>
+- [Computers and Smartphones at Home in ZIP Code 94020 (La Honda, CA)](computers-and-smartphones-94020.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94020>
+- [Computers and Smartphones at Home in ZIP Code 94022 (Los Altos, CA)](computers-and-smartphones-94022.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94022>
+- [Computers and Smartphones at Home in ZIP Code 94030 (Millbrae, CA)](computers-and-smartphones-94030.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94030>
+- [Computers and Smartphones at Home in ZIP Code 94037 (Montara, CA)](computers-and-smartphones-94037.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94037>
+- [Computers and Smartphones at Home in ZIP Code 94038 (Moss Beach, CA)](computers-and-smartphones-94038.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94038>
+- [Computers and Smartphones at Home in ZIP Code 94043 (Mountain View, CA)](computers-and-smartphones-94043.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94043>
+- [Computers and Smartphones at Home in ZIP Code 94063 (Redwood City, CA)](computers-and-smartphones-94063.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94063>
+- [Computers and Smartphones at Home in ZIP Code 94066 (San Bruno, CA)](computers-and-smartphones-94066.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94066>
+- [Computers and Smartphones at Home in ZIP Code 94086 (Sunnyvale, CA)](computers-and-smartphones-94086.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94086>
+- [Computers and Smartphones at Home in ZIP Code 94102 (San Francisco, CA)](computers-and-smartphones-94102.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94102>
+- [Computers and Smartphones at Home in ZIP Code 94103 (San Francisco, CA)](computers-and-smartphones-94103.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94103>
+- [Computers and Smartphones at Home in ZIP Code 94116 (San Francisco, CA)](computers-and-smartphones-94116.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94116>
+- [Computers and Smartphones at Home in ZIP Code 94117 (San Francisco, CA)](computers-and-smartphones-94117.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94117>
+- [Computers and Smartphones at Home in ZIP Code 94129 (San Francisco, CA)](computers-and-smartphones-94129.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94129>
+- [Computers and Smartphones at Home in ZIP Code 94130 (San Francisco, CA)](computers-and-smartphones-94130.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94130>
+- [Computers and Smartphones at Home in ZIP Code 94133 (San Francisco, CA)](computers-and-smartphones-94133.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94133>
+- [Computers and Smartphones at Home in ZIP Code 94158 (San Francisco, CA)](computers-and-smartphones-94158.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94158>
+- [Computers and Smartphones at Home in ZIP Code 94301 (Palo Alto, CA)](computers-and-smartphones-94301.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94301>
+- [Computers and Smartphones at Home in ZIP Code 94303 (Palo Alto, CA)](computers-and-smartphones-94303.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94303>
+- [Computers and Smartphones at Home in ZIP Code 94403 (San Mateo, CA)](computers-and-smartphones-94403.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94403>
+- [Computers and Smartphones at Home in ZIP Code 94505 (Discovery Bay, CA)](computers-and-smartphones-94505.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94505>
+- [Computers and Smartphones at Home in ZIP Code 94507 (Alamo, CA)](computers-and-smartphones-94507.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94507>
+- [Computers and Smartphones at Home in ZIP Code 94508 (Angwin, CA)](computers-and-smartphones-94508.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94508>
+- [Computers and Smartphones at Home in ZIP Code 94511 (Bethel Island, CA)](computers-and-smartphones-94511.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94511>
+- [Computers and Smartphones at Home in ZIP Code 94517 (Clayton, CA)](computers-and-smartphones-94517.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94517>
+- [Computers and Smartphones at Home in ZIP Code 94520 (Concord, CA)](computers-and-smartphones-94520.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94520>
+- [Computers and Smartphones at Home in ZIP Code 94523 (Pleasant Hill, CA)](computers-and-smartphones-94523.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94523>
+- [Computers and Smartphones at Home in ZIP Code 94526 (Danville, CA)](computers-and-smartphones-94526.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94526>
+- [Computers and Smartphones at Home in ZIP Code 94534 (Fairfield, CA)](computers-and-smartphones-94534.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94534>
+- [Computers and Smartphones at Home in ZIP Code 94546 (Castro Valley, CA)](computers-and-smartphones-94546.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94546>
+- [Computers and Smartphones at Home in ZIP Code 94550 (Livermore, CA)](computers-and-smartphones-94550.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94550>
+- [Computers and Smartphones at Home in ZIP Code 94556 (Moraga, CA)](computers-and-smartphones-94556.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94556>
+- [Computers and Smartphones at Home in ZIP Code 94559 (Napa, CA)](computers-and-smartphones-94559.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94559>
+- [Computers and Smartphones at Home in ZIP Code 94574 (Saint Helena, CA)](computers-and-smartphones-94574.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94574>
+- [Computers and Smartphones at Home in ZIP Code 94582 (San Ramon, CA)](computers-and-smartphones-94582.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94582>
+- [Computers and Smartphones at Home in ZIP Code 94588 (Pleasanton, CA)](computers-and-smartphones-94588.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94588>
+- [Computers and Smartphones at Home in ZIP Code 94590 (Vallejo, CA)](computers-and-smartphones-94590.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94590>
+- [Computers and Smartphones at Home in ZIP Code 94595 (Walnut Creek, CA)](computers-and-smartphones-94595.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94595>
+- [Computers and Smartphones at Home in ZIP Code 94602 (Oakland, CA)](computers-and-smartphones-94602.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94602>
+- [Computers and Smartphones at Home in ZIP Code 94607 (Oakland, CA)](computers-and-smartphones-94607.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94607>
+- [Computers and Smartphones at Home in ZIP Code 94608 (Emeryville, CA)](computers-and-smartphones-94608.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94608>
+- [Computers and Smartphones at Home in ZIP Code 94618 (Oakland, CA)](computers-and-smartphones-94618.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94618>
+- [Computers and Smartphones at Home in ZIP Code 94619 (Oakland, CA)](computers-and-smartphones-94619.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94619>
+- [Computers and Smartphones at Home in ZIP Code 94621 (Oakland, CA)](computers-and-smartphones-94621.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94621>
+- [Computers and Smartphones at Home in ZIP Code 94707 (Berkeley, CA)](computers-and-smartphones-94707.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94707>
+- [Computers and Smartphones at Home in ZIP Code 94708 (Berkeley, CA)](computers-and-smartphones-94708.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94708>
+- [Computers and Smartphones at Home in ZIP Code 94710 (Berkeley, CA)](computers-and-smartphones-94710.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94710>
+- [Computers and Smartphones at Home in ZIP Code 94805 (Richmond, CA)](computers-and-smartphones-94805.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94805>
+- [Computers and Smartphones at Home in ZIP Code 94903 (San Rafael, CA)](computers-and-smartphones-94903.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94903>
+- [Computers and Smartphones at Home in ZIP Code 94920 (Belvedere Tiburon, CA)](computers-and-smartphones-94920.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94920>
+- [Computers and Smartphones at Home in ZIP Code 94925 (Corte Madera, CA)](computers-and-smartphones-94925.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94925>
+- [Computers and Smartphones at Home in ZIP Code 94928 (Rohnert Park, CA)](computers-and-smartphones-94928.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94928>
+- [Computers and Smartphones at Home in ZIP Code 94930 (Fairfax, CA)](computers-and-smartphones-94930.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94930>
+- [Computers and Smartphones at Home in ZIP Code 94933 (Forest Knolls, CA)](computers-and-smartphones-94933.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94933>
+- [Computers and Smartphones at Home in ZIP Code 94939 (Larkspur, CA)](computers-and-smartphones-94939.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94939>
+- [Computers and Smartphones at Home in ZIP Code 94945 (Novato, CA)](computers-and-smartphones-94945.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94945>
+- [Computers and Smartphones at Home in ZIP Code 94947 (Novato, CA)](computers-and-smartphones-94947.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94947>
+- [Computers and Smartphones at Home in ZIP Code 94954 (Petaluma, CA)](computers-and-smartphones-94954.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/94954>
+- [Computers and Smartphones at Home in ZIP Code 95002 (Alviso, CA)](computers-and-smartphones-95002.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95002>
+- [Computers and Smartphones at Home in ZIP Code 95006 (Boulder Creek, CA)](computers-and-smartphones-95006.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95006>
+- [Computers and Smartphones at Home in ZIP Code 95008 (Campbell, CA)](computers-and-smartphones-95008.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95008>
+- [Computers and Smartphones at Home in ZIP Code 95010 (Capitola, CA)](computers-and-smartphones-95010.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95010>
+- [Computers and Smartphones at Home in ZIP Code 95012 (Castroville, CA)](computers-and-smartphones-95012.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95012>
+- [Computers and Smartphones at Home in ZIP Code 95018 (Felton, CA)](computers-and-smartphones-95018.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95018>
+- [Computers and Smartphones at Home in ZIP Code 95032 (Los Gatos, CA)](computers-and-smartphones-95032.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95032>
+- [Computers and Smartphones at Home in ZIP Code 95045 (San Juan Bautista, CA)](computers-and-smartphones-95045.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95045>
+- [Computers and Smartphones at Home in ZIP Code 95046 (San Martin, CA)](computers-and-smartphones-95046.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95046>
+- [Computers and Smartphones at Home in ZIP Code 95054 (Santa Clara, CA)](computers-and-smartphones-95054.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95054>
+- [Computers and Smartphones at Home in ZIP Code 95073 (Soquel, CA)](computers-and-smartphones-95073.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95073>
+- [Computers and Smartphones at Home in ZIP Code 95112 (San Jose, CA)](computers-and-smartphones-95112.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95112>
+- [Computers and Smartphones at Home in ZIP Code 95116 (San Jose, CA)](computers-and-smartphones-95116.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95116>
+- [Computers and Smartphones at Home in ZIP Code 95118 (San Jose, CA)](computers-and-smartphones-95118.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95118>
+- [Computers and Smartphones at Home in ZIP Code 95120 (San Jose, CA)](computers-and-smartphones-95120.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95120>
+- [Computers and Smartphones at Home in ZIP Code 95121 (San Jose, CA)](computers-and-smartphones-95121.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95121>
+- [Computers and Smartphones at Home in ZIP Code 95130 (San Jose, CA)](computers-and-smartphones-95130.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95130>
+- [Computers and Smartphones at Home in ZIP Code 95131 (San Jose, CA)](computers-and-smartphones-95131.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95131>
+- [Computers and Smartphones at Home in ZIP Code 95132 (San Jose, CA)](computers-and-smartphones-95132.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95132>
+- [Computers and Smartphones at Home in ZIP Code 95133 (San Jose, CA)](computers-and-smartphones-95133.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95133>
+- [Computers and Smartphones at Home in ZIP Code 95135 (San Jose, CA)](computers-and-smartphones-95135.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95135>
+- [Computers and Smartphones at Home in ZIP Code 95203 (Stockton, CA)](computers-and-smartphones-95203.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95203>
+- [Computers and Smartphones at Home in ZIP Code 95205 (Stockton, CA)](computers-and-smartphones-95205.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95205>
+- [Computers and Smartphones at Home in ZIP Code 95219 (Stockton, CA)](computers-and-smartphones-95219.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95219>
+- [Computers and Smartphones at Home in ZIP Code 95223 (Arnold, CA)](computers-and-smartphones-95223.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95223>
+- [Computers and Smartphones at Home in ZIP Code 95237 (Lockeford, CA)](computers-and-smartphones-95237.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95237>
+- [Computers and Smartphones at Home in ZIP Code 95242 (Lodi, CA)](computers-and-smartphones-95242.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95242>
+- [Computers and Smartphones at Home in ZIP Code 95245 (Mokelumne Hill, CA)](computers-and-smartphones-95245.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95245>
+- [Computers and Smartphones at Home in ZIP Code 95252 (Valley Springs, CA)](computers-and-smartphones-95252.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95252>
+- [Computers and Smartphones at Home in ZIP Code 95255 (West Point, CA)](computers-and-smartphones-95255.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95255>
+- [Computers and Smartphones at Home in ZIP Code 95301 (Atwater, CA)](computers-and-smartphones-95301.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95301>
+- [Computers and Smartphones at Home in ZIP Code 95307 (Ceres, CA)](computers-and-smartphones-95307.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95307>
+- [Computers and Smartphones at Home in ZIP Code 95310 (Columbia, CA)](computers-and-smartphones-95310.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95310>
+- [Computers and Smartphones at Home in ZIP Code 95311 (Coulterville, CA)](computers-and-smartphones-95311.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95311>
+- [Computers and Smartphones at Home in ZIP Code 95321 (Groveland, CA)](computers-and-smartphones-95321.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95321>
+- [Computers and Smartphones at Home in ZIP Code 95322 (Gustine, CA)](computers-and-smartphones-95322.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95322>
+- [Computers and Smartphones at Home in ZIP Code 95326 (Hughson, CA)](computers-and-smartphones-95326.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95326>
+- [Computers and Smartphones at Home in ZIP Code 95328 (Keyes, CA)](computers-and-smartphones-95328.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95328>
+- [Computers and Smartphones at Home in ZIP Code 95330 (Lathrop, CA)](computers-and-smartphones-95330.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95330>
+- [Computers and Smartphones at Home in ZIP Code 95333 (Le Grand, CA)](computers-and-smartphones-95333.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95333>
+- [Computers and Smartphones at Home in ZIP Code 95334 (Livingston, CA)](computers-and-smartphones-95334.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95334>
+- [Computers and Smartphones at Home in ZIP Code 95350 (Modesto, CA)](computers-and-smartphones-95350.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95350>
+- [Computers and Smartphones at Home in ZIP Code 95356 (Modesto, CA)](computers-and-smartphones-95356.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95356>
+- [Computers and Smartphones at Home in ZIP Code 95357 (Modesto, CA)](computers-and-smartphones-95357.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95357>
+- [Computers and Smartphones at Home in ZIP Code 95366 (Ripon, CA)](computers-and-smartphones-95366.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95366>
+- [Computers and Smartphones at Home in ZIP Code 95370 (Sonora, CA)](computers-and-smartphones-95370.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95370>
+- [Computers and Smartphones at Home in ZIP Code 95372 (Soulsbyville, CA)](computers-and-smartphones-95372.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95372>
+- [Computers and Smartphones at Home in ZIP Code 95376 (Tracy, CA)](computers-and-smartphones-95376.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95376>
+- [Computers and Smartphones at Home in ZIP Code 95377 (Tracy, CA)](computers-and-smartphones-95377.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95377>
+- [Computers and Smartphones at Home in ZIP Code 95383 (Twain Harte, CA)](computers-and-smartphones-95383.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95383>
+- [Computers and Smartphones at Home in ZIP Code 95386 (Waterford, CA)](computers-and-smartphones-95386.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95386>
+- [Computers and Smartphones at Home in ZIP Code 95404 (Santa Rosa, CA)](computers-and-smartphones-95404.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95404>
+- [Computers and Smartphones at Home in ZIP Code 95405 (Santa Rosa, CA)](computers-and-smartphones-95405.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95405>
+- [Computers and Smartphones at Home in ZIP Code 95422 (Clearlake, CA)](computers-and-smartphones-95422.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95422>
+- [Computers and Smartphones at Home in ZIP Code 95426 (Cobb, CA)](computers-and-smartphones-95426.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95426>
+- [Computers and Smartphones at Home in ZIP Code 95428 (Covelo, CA)](computers-and-smartphones-95428.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95428>
+- [Computers and Smartphones at Home in ZIP Code 95441 (Geyserville, CA)](computers-and-smartphones-95441.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95441>
+- [Computers and Smartphones at Home in ZIP Code 95442 (Glen Ellen, CA)](computers-and-smartphones-95442.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95442>
+- [Computers and Smartphones at Home in ZIP Code 95448 (Healdsburg, CA)](computers-and-smartphones-95448.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95448>
+- [Computers and Smartphones at Home in ZIP Code 95451 (Kelseyville, CA)](computers-and-smartphones-95451.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95451>
+- [Computers and Smartphones at Home in ZIP Code 95452 (Kenwood, CA)](computers-and-smartphones-95452.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95452>
+- [Computers and Smartphones at Home in ZIP Code 95453 (Lakeport, CA)](computers-and-smartphones-95453.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95453>
+- [Computers and Smartphones at Home in ZIP Code 95454 (Laytonville, CA)](computers-and-smartphones-95454.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95454>
+- [Computers and Smartphones at Home in ZIP Code 95457 (Lower Lake, CA)](computers-and-smartphones-95457.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95457>
+- [Computers and Smartphones at Home in ZIP Code 95461 (Middletown, CA)](computers-and-smartphones-95461.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95461>
+- [Computers and Smartphones at Home in ZIP Code 95462 (Monte Rio, CA)](computers-and-smartphones-95462.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95462>
+- [Computers and Smartphones at Home in ZIP Code 95465 (Occidental, CA)](computers-and-smartphones-95465.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95465>
+- [Computers and Smartphones at Home in ZIP Code 95468 (Point Arena, CA)](computers-and-smartphones-95468.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95468>
+- [Computers and Smartphones at Home in ZIP Code 95476 (Sonoma, CA)](computers-and-smartphones-95476.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95476>
+- [Computers and Smartphones at Home in ZIP Code 95482 (Ukiah, CA)](computers-and-smartphones-95482.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95482>
+- [Computers and Smartphones at Home in ZIP Code 95492 (Windsor, CA)](computers-and-smartphones-95492.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95492>
+- [Computers and Smartphones at Home in ZIP Code 95497 (The Sea Ranch, CA)](computers-and-smartphones-95497.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95497>
+- [Computers and Smartphones at Home in ZIP Code 95525 (Blue Lake, CA)](computers-and-smartphones-95525.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95525>
+- [Computers and Smartphones at Home in ZIP Code 95528 (Carlotta, CA)](computers-and-smartphones-95528.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95528>
+- [Computers and Smartphones at Home in ZIP Code 95531 (Crescent City, CA)](computers-and-smartphones-95531.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95531>
+- [Computers and Smartphones at Home in ZIP Code 95536 (Ferndale, CA)](computers-and-smartphones-95536.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95536>
+- [Computers and Smartphones at Home in ZIP Code 95542 (Garberville, CA)](computers-and-smartphones-95542.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95542>
+- [Computers and Smartphones at Home in ZIP Code 95546 (Hoopa, CA)](computers-and-smartphones-95546.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95546>
+- [Computers and Smartphones at Home in ZIP Code 95551 (Loleta, CA)](computers-and-smartphones-95551.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95551>
+- [Computers and Smartphones at Home in ZIP Code 95562 (Rio Dell, CA)](computers-and-smartphones-95562.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95562>
+- [Computers and Smartphones at Home in ZIP Code 95570 (Trinidad, CA)](computers-and-smartphones-95570.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95570>
+- [Computers and Smartphones at Home in ZIP Code 95602 (Auburn, CA)](computers-and-smartphones-95602.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95602>
+- [Computers and Smartphones at Home in ZIP Code 95603 (Auburn, CA)](computers-and-smartphones-95603.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95603>
+- [Computers and Smartphones at Home in ZIP Code 95608 (Carmichael, CA)](computers-and-smartphones-95608.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95608>
+- [Computers and Smartphones at Home in ZIP Code 95616 (Davis, CA)](computers-and-smartphones-95616.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95616>
+- [Computers and Smartphones at Home in ZIP Code 95618 (Davis, CA)](computers-and-smartphones-95618.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95618>
+- [Computers and Smartphones at Home in ZIP Code 95619 (Diamond Springs, CA)](computers-and-smartphones-95619.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95619>
+- [Computers and Smartphones at Home in ZIP Code 95620 (Dixon, CA)](computers-and-smartphones-95620.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95620>
+- [Computers and Smartphones at Home in ZIP Code 95623 (El Dorado, CA)](computers-and-smartphones-95623.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95623>
+- [Computers and Smartphones at Home in ZIP Code 95660 (North Highlands, CA)](computers-and-smartphones-95660.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95660>
+- [Computers and Smartphones at Home in ZIP Code 95663 (Penryn, CA)](computers-and-smartphones-95663.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95663>
+- [Computers and Smartphones at Home in ZIP Code 95664 (Pilot Hill, CA)](computers-and-smartphones-95664.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95664>
+- [Computers and Smartphones at Home in ZIP Code 95673 (Rio Linda, CA)](computers-and-smartphones-95673.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95673>
+- [Computers and Smartphones at Home in ZIP Code 95677 (Rocklin, CA)](computers-and-smartphones-95677.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95677>
+- [Computers and Smartphones at Home in ZIP Code 95678 (Roseville, CA)](computers-and-smartphones-95678.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95678>
+- [Computers and Smartphones at Home in ZIP Code 95683 (Sloughhouse, CA)](computers-and-smartphones-95683.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95683>
+- [Computers and Smartphones at Home in ZIP Code 95691 (West Sacramento, CA)](computers-and-smartphones-95691.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95691>
+- [Computers and Smartphones at Home in ZIP Code 95695 (Woodland, CA)](computers-and-smartphones-95695.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95695>
+- [Computers and Smartphones at Home in ZIP Code 95703 (Applegate, CA)](computers-and-smartphones-95703.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95703>
+- [Computers and Smartphones at Home in ZIP Code 95709 (Camino, CA)](computers-and-smartphones-95709.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95709>
+- [Computers and Smartphones at Home in ZIP Code 95757 (Elk Grove, CA)](computers-and-smartphones-95757.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95757>
+- [Computers and Smartphones at Home in ZIP Code 95816 (Sacramento, CA)](computers-and-smartphones-95816.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95816>
+- [Computers and Smartphones at Home in ZIP Code 95818 (Sacramento, CA)](computers-and-smartphones-95818.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95818>
+- [Computers and Smartphones at Home in ZIP Code 95819 (Sacramento, CA)](computers-and-smartphones-95819.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95819>
+- [Computers and Smartphones at Home in ZIP Code 95821 (Sacramento, CA)](computers-and-smartphones-95821.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95821>
+- [Computers and Smartphones at Home in ZIP Code 95822 (Sacramento, CA)](computers-and-smartphones-95822.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95822>
+- [Computers and Smartphones at Home in ZIP Code 95827 (Sacramento, CA)](computers-and-smartphones-95827.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95827>
+- [Computers and Smartphones at Home in ZIP Code 95829 (Sacramento, CA)](computers-and-smartphones-95829.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95829>
+- [Computers and Smartphones at Home in ZIP Code 95831 (Sacramento, CA)](computers-and-smartphones-95831.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95831>
+- [Computers and Smartphones at Home in ZIP Code 95838 (Sacramento, CA)](computers-and-smartphones-95838.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95838>
+- [Computers and Smartphones at Home in ZIP Code 95843 (Antelope, CA)](computers-and-smartphones-95843.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95843>
+- [Computers and Smartphones at Home in ZIP Code 95901 (Marysville, CA)](computers-and-smartphones-95901.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95901>
+- [Computers and Smartphones at Home in ZIP Code 95903 (Beale Afb, CA)](computers-and-smartphones-95903.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95903>
+- [Computers and Smartphones at Home in ZIP Code 95912 (Arbuckle, CA)](computers-and-smartphones-95912.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95912>
+- [Computers and Smartphones at Home in ZIP Code 95917 (Biggs, CA)](computers-and-smartphones-95917.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95917>
+- [Computers and Smartphones at Home in ZIP Code 95918 (Browns Valley, CA)](computers-and-smartphones-95918.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95918>
+- [Computers and Smartphones at Home in ZIP Code 95919 (Brownsville, CA)](computers-and-smartphones-95919.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95919>
+- [Computers and Smartphones at Home in ZIP Code 95946 (Penn Valley, CA)](computers-and-smartphones-95946.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95946>
+- [Computers and Smartphones at Home in ZIP Code 95948 (Gridley, CA)](computers-and-smartphones-95948.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95948>
+- [Computers and Smartphones at Home in ZIP Code 95954 (Magalia, CA)](computers-and-smartphones-95954.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95954>
+- [Computers and Smartphones at Home in ZIP Code 95959 (Nevada City, CA)](computers-and-smartphones-95959.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95959>
+- [Computers and Smartphones at Home in ZIP Code 95965 (Oroville, CA)](computers-and-smartphones-95965.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95965>
+- [Computers and Smartphones at Home in ZIP Code 95993 (Yuba City, CA)](computers-and-smartphones-95993.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/95993>
+- [Computers and Smartphones at Home in ZIP Code 96002 (Redding, CA)](computers-and-smartphones-96002.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96002>
+- [Computers and Smartphones at Home in ZIP Code 96003 (Redding, CA)](computers-and-smartphones-96003.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96003>
+- [Computers and Smartphones at Home in ZIP Code 96013 (Burney, CA)](computers-and-smartphones-96013.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96013>
+- [Computers and Smartphones at Home in ZIP Code 96020 (Chester, CA)](computers-and-smartphones-96020.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96020>
+- [Computers and Smartphones at Home in ZIP Code 96022 (Cottonwood, CA)](computers-and-smartphones-96022.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96022>
+- [Computers and Smartphones at Home in ZIP Code 96032 (Fort Jones, CA)](computers-and-smartphones-96032.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96032>
+- [Computers and Smartphones at Home in ZIP Code 96056 (Mcarthur, CA)](computers-and-smartphones-96056.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96056>
+- [Computers and Smartphones at Home in ZIP Code 96057 (Mccloud, CA)](computers-and-smartphones-96057.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96057>
+- [Computers and Smartphones at Home in ZIP Code 96088 (Shingletown, CA)](computers-and-smartphones-96088.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96088>
+- [Computers and Smartphones at Home in ZIP Code 96094 (Weed, CA)](computers-and-smartphones-96094.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96094>
+- [Computers and Smartphones at Home in ZIP Code 96103 (Blairsden Graeagle, CA)](computers-and-smartphones-96103.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96103>
+- [Computers and Smartphones at Home in ZIP Code 96109 (Doyle, CA)](computers-and-smartphones-96109.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96109>
+- [Computers and Smartphones at Home in ZIP Code 96114 (Janesville, CA)](computers-and-smartphones-96114.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96114>
+- [Computers and Smartphones at Home in ZIP Code 96118 (Loyalton, CA)](computers-and-smartphones-96118.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96118>
+- [Computers and Smartphones at Home in ZIP Code 96140 (Carnelian Bay, CA)](computers-and-smartphones-96140.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96140>
+- [Computers and Smartphones at Home in ZIP Code 96161 (Truckee, CA)](computers-and-smartphones-96161.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96161>
+- [Computers and Smartphones at Home in ZIP Code 96776 (Paauilo, HI)](computers-and-smartphones-96776.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/96776>
+- [Computers and Smartphones at Home in ZIP Code 97009 (Boring, OR)](computers-and-smartphones-97009.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97009>
+- [Computers and Smartphones at Home in ZIP Code 97014 (Cascade Locks, OR)](computers-and-smartphones-97014.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97014>
+- [Computers and Smartphones at Home in ZIP Code 97018 (Columbia City, OR)](computers-and-smartphones-97018.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97018>
+- [Computers and Smartphones at Home in ZIP Code 97021 (Dufur, OR)](computers-and-smartphones-97021.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97021>
+- [Computers and Smartphones at Home in ZIP Code 97026 (Gervais, OR)](computers-and-smartphones-97026.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97026>
+- [Computers and Smartphones at Home in ZIP Code 97032 (Hubbard, OR)](computers-and-smartphones-97032.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97032>
+- [Computers and Smartphones at Home in ZIP Code 97034 (Lake Oswego, OR)](computers-and-smartphones-97034.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97034>
+- [Computers and Smartphones at Home in ZIP Code 97048 (Rainier, OR)](computers-and-smartphones-97048.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97048>
+- [Computers and Smartphones at Home in ZIP Code 97054 (Deer Island, OR)](computers-and-smartphones-97054.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97054>
+- [Computers and Smartphones at Home in ZIP Code 97056 (Scappoose, OR)](computers-and-smartphones-97056.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97056>
+- [Computers and Smartphones at Home in ZIP Code 97101 (Amity, OR)](computers-and-smartphones-97101.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97101>
+- [Computers and Smartphones at Home in ZIP Code 97113 (Cornelius, OR)](computers-and-smartphones-97113.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97113>
+- [Computers and Smartphones at Home in ZIP Code 97136 (Rockaway Beach, OR)](computers-and-smartphones-97136.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97136>
+- [Computers and Smartphones at Home in ZIP Code 97138 (Seaside, OR)](computers-and-smartphones-97138.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97138>
+- [Computers and Smartphones at Home in ZIP Code 97210 (Portland, OR)](computers-and-smartphones-97210.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97210>
+- [Computers and Smartphones at Home in ZIP Code 97215 (Portland, OR)](computers-and-smartphones-97215.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97215>
+- [Computers and Smartphones at Home in ZIP Code 97216 (Portland, OR)](computers-and-smartphones-97216.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97216>
+- [Computers and Smartphones at Home in ZIP Code 97327 (Brownsville, OR)](computers-and-smartphones-97327.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97327>
+- [Computers and Smartphones at Home in ZIP Code 97344 (Falls City, OR)](computers-and-smartphones-97344.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97344>
+- [Computers and Smartphones at Home in ZIP Code 97347 (Grand Ronde, OR)](computers-and-smartphones-97347.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97347>
+- [Computers and Smartphones at Home in ZIP Code 97351 (Independence, OR)](computers-and-smartphones-97351.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97351>
+- [Computers and Smartphones at Home in ZIP Code 97358 (Lyons, OR)](computers-and-smartphones-97358.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97358>
+- [Computers and Smartphones at Home in ZIP Code 97361 (Monmouth, OR)](computers-and-smartphones-97361.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97361>
+- [Computers and Smartphones at Home in ZIP Code 97376 (Seal Rock, OR)](computers-and-smartphones-97376.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97376>
+- [Computers and Smartphones at Home in ZIP Code 97380 (Siletz, OR)](computers-and-smartphones-97380.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97380>
+- [Computers and Smartphones at Home in ZIP Code 97383 (Stayton, OR)](computers-and-smartphones-97383.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97383>
+- [Computers and Smartphones at Home in ZIP Code 97389 (Tangent, OR)](computers-and-smartphones-97389.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97389>
+- [Computers and Smartphones at Home in ZIP Code 97391 (Toledo, OR)](computers-and-smartphones-97391.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97391>
+- [Computers and Smartphones at Home in ZIP Code 97396 (Willamina, OR)](computers-and-smartphones-97396.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97396>
+- [Computers and Smartphones at Home in ZIP Code 97415 (Brookings, OR)](computers-and-smartphones-97415.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97415>
+- [Computers and Smartphones at Home in ZIP Code 97424 (Cottage Grove, OR)](computers-and-smartphones-97424.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97424>
+- [Computers and Smartphones at Home in ZIP Code 97435 (Drain, OR)](computers-and-smartphones-97435.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97435>
+- [Computers and Smartphones at Home in ZIP Code 97443 (Glide, OR)](computers-and-smartphones-97443.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97443>
+- [Computers and Smartphones at Home in ZIP Code 97458 (Myrtle Point, OR)](computers-and-smartphones-97458.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97458>
+- [Computers and Smartphones at Home in ZIP Code 97459 (North Bend, OR)](computers-and-smartphones-97459.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97459>
+- [Computers and Smartphones at Home in ZIP Code 97462 (Oakland, OR)](computers-and-smartphones-97462.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97462>
+- [Computers and Smartphones at Home in ZIP Code 97465 (Port Orford, OR)](computers-and-smartphones-97465.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97465>
+- [Computers and Smartphones at Home in ZIP Code 97469 (Riddle, OR)](computers-and-smartphones-97469.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97469>
+- [Computers and Smartphones at Home in ZIP Code 97523 (Cave Junction, OR)](computers-and-smartphones-97523.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97523>
+- [Computers and Smartphones at Home in ZIP Code 97532 (Merlin, OR)](computers-and-smartphones-97532.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97532>
+- [Computers and Smartphones at Home in ZIP Code 97535 (Phoenix, OR)](computers-and-smartphones-97535.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97535>
+- [Computers and Smartphones at Home in ZIP Code 97536 (Prospect, OR)](computers-and-smartphones-97536.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97536>
+- [Computers and Smartphones at Home in ZIP Code 97538 (Selma, OR)](computers-and-smartphones-97538.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97538>
+- [Computers and Smartphones at Home in ZIP Code 97624 (Chiloquin, OR)](computers-and-smartphones-97624.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97624>
+- [Computers and Smartphones at Home in ZIP Code 97630 (Lakeview, OR)](computers-and-smartphones-97630.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97630>
+- [Computers and Smartphones at Home in ZIP Code 97738 (Hines, OR)](computers-and-smartphones-97738.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97738>
+- [Computers and Smartphones at Home in ZIP Code 97753 (Powell Butte, OR)](computers-and-smartphones-97753.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97753>
+- [Computers and Smartphones at Home in ZIP Code 97801 (Pendleton, OR)](computers-and-smartphones-97801.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97801>
+- [Computers and Smartphones at Home in ZIP Code 97814 (Baker City, OR)](computers-and-smartphones-97814.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97814>
+- [Computers and Smartphones at Home in ZIP Code 97850 (La Grande, OR)](computers-and-smartphones-97850.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97850>
+- [Computers and Smartphones at Home in ZIP Code 97862 (Milton Freewater, OR)](computers-and-smartphones-97862.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97862>
+- [Computers and Smartphones at Home in ZIP Code 97868 (Pilot Rock, OR)](computers-and-smartphones-97868.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97868>
+- [Computers and Smartphones at Home in ZIP Code 97875 (Stanfield, OR)](computers-and-smartphones-97875.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97875>
+- [Computers and Smartphones at Home in ZIP Code 97883 (Union, OR)](computers-and-smartphones-97883.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/97883>
+- [Computers and Smartphones at Home in ZIP Code 98010 (Black Diamond, WA)](computers-and-smartphones-98010.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98010>
+- [Computers and Smartphones at Home in ZIP Code 98014 (Carnation, WA)](computers-and-smartphones-98014.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98014>
+- [Computers and Smartphones at Home in ZIP Code 98019 (Duvall, WA)](computers-and-smartphones-98019.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98019>
+- [Computers and Smartphones at Home in ZIP Code 98024 (Fall City, WA)](computers-and-smartphones-98024.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98024>
+- [Computers and Smartphones at Home in ZIP Code 98027 (Issaquah, WA)](computers-and-smartphones-98027.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98027>
+- [Computers and Smartphones at Home in ZIP Code 98037 (Lynnwood, WA)](computers-and-smartphones-98037.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98037>
+- [Computers and Smartphones at Home in ZIP Code 98055 (Renton, WA)](computers-and-smartphones-98055.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98055>
+- [Computers and Smartphones at Home in ZIP Code 98077 (Woodinville, WA)](computers-and-smartphones-98077.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98077>
+- [Computers and Smartphones at Home in ZIP Code 98101 (Seattle, WA)](computers-and-smartphones-98101.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98101>
+- [Computers and Smartphones at Home in ZIP Code 98102 (Seattle, WA)](computers-and-smartphones-98102.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98102>
+- [Computers and Smartphones at Home in ZIP Code 98106 (Seattle, WA)](computers-and-smartphones-98106.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98106>
+- [Computers and Smartphones at Home in ZIP Code 98112 (Seattle, WA)](computers-and-smartphones-98112.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98112>
+- [Computers and Smartphones at Home in ZIP Code 98116 (Seattle, WA)](computers-and-smartphones-98116.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98116>
+- [Computers and Smartphones at Home in ZIP Code 98136 (Seattle, WA)](computers-and-smartphones-98136.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98136>
+- [Computers and Smartphones at Home in ZIP Code 98146 (Seattle, WA)](computers-and-smartphones-98146.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98146>
+- [Computers and Smartphones at Home in ZIP Code 98166 (Seattle, WA)](computers-and-smartphones-98166.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98166>
+- [Computers and Smartphones at Home in ZIP Code 98221 (Anacortes, WA)](computers-and-smartphones-98221.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98221>
+- [Computers and Smartphones at Home in ZIP Code 98229 (Bellingham, WA)](computers-and-smartphones-98229.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98229>
+- [Computers and Smartphones at Home in ZIP Code 98230 (Blaine, WA)](computers-and-smartphones-98230.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98230>
+- [Computers and Smartphones at Home in ZIP Code 98233 (Burlington, WA)](computers-and-smartphones-98233.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98233>
+- [Computers and Smartphones at Home in ZIP Code 98239 (Coupeville, WA)](computers-and-smartphones-98239.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98239>
+- [Computers and Smartphones at Home in ZIP Code 98240 (Custer, WA)](computers-and-smartphones-98240.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98240>
+- [Computers and Smartphones at Home in ZIP Code 98245 (Eastsound, WA)](computers-and-smartphones-98245.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98245>
+- [Computers and Smartphones at Home in ZIP Code 98247 (Everson, WA)](computers-and-smartphones-98247.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98247>
+- [Computers and Smartphones at Home in ZIP Code 98249 (Freeland, WA)](computers-and-smartphones-98249.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98249>
+- [Computers and Smartphones at Home in ZIP Code 98250 (Friday Harbor, WA)](computers-and-smartphones-98250.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98250>
+- [Computers and Smartphones at Home in ZIP Code 98253 (Greenbank, WA)](computers-and-smartphones-98253.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98253>
+- [Computers and Smartphones at Home in ZIP Code 98257 (La Conner, WA)](computers-and-smartphones-98257.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98257>
+- [Computers and Smartphones at Home in ZIP Code 98261 (Lopez Island, WA)](computers-and-smartphones-98261.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98261>
+- [Computers and Smartphones at Home in ZIP Code 98271 (Marysville, WA)](computers-and-smartphones-98271.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98271>
+- [Computers and Smartphones at Home in ZIP Code 98272 (Monroe, WA)](computers-and-smartphones-98272.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98272>
+- [Computers and Smartphones at Home in ZIP Code 98276 (Nooksack, WA)](computers-and-smartphones-98276.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98276>
+- [Computers and Smartphones at Home in ZIP Code 98281 (Point Roberts, WA)](computers-and-smartphones-98281.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98281>
+- [Computers and Smartphones at Home in ZIP Code 98284 (Sedro Woolley, WA)](computers-and-smartphones-98284.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98284>
+- [Computers and Smartphones at Home in ZIP Code 98294 (Sultan, WA)](computers-and-smartphones-98294.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98294>
+- [Computers and Smartphones at Home in ZIP Code 98296 (Snohomish, WA)](computers-and-smartphones-98296.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98296>
+- [Computers and Smartphones at Home in ZIP Code 98310 (Bremerton, WA)](computers-and-smartphones-98310.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98310>
+- [Computers and Smartphones at Home in ZIP Code 98315 (Silverdale, WA)](computers-and-smartphones-98315.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98315>
+- [Computers and Smartphones at Home in ZIP Code 98327 (Dupont, WA)](computers-and-smartphones-98327.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98327>
+- [Computers and Smartphones at Home in ZIP Code 98332 (Gig Harbor, WA)](computers-and-smartphones-98332.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98332>
+- [Computers and Smartphones at Home in ZIP Code 98335 (Gig Harbor, WA)](computers-and-smartphones-98335.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98335>
+- [Computers and Smartphones at Home in ZIP Code 98337 (Bremerton, WA)](computers-and-smartphones-98337.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98337>
+- [Computers and Smartphones at Home in ZIP Code 98349 (Lakebay, WA)](computers-and-smartphones-98349.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98349>
+- [Computers and Smartphones at Home in ZIP Code 98351 (Longbranch, WA)](computers-and-smartphones-98351.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98351>
+- [Computers and Smartphones at Home in ZIP Code 98358 (Nordland, WA)](computers-and-smartphones-98358.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98358>
+- [Computers and Smartphones at Home in ZIP Code 98360 (Orting, WA)](computers-and-smartphones-98360.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98360>
+- [Computers and Smartphones at Home in ZIP Code 98362 (Port Angeles, WA)](computers-and-smartphones-98362.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98362>
+- [Computers and Smartphones at Home in ZIP Code 98372 (Puyallup, WA)](computers-and-smartphones-98372.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98372>
+- [Computers and Smartphones at Home in ZIP Code 98402 (Tacoma, WA)](computers-and-smartphones-98402.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98402>
+- [Computers and Smartphones at Home in ZIP Code 98418 (Tacoma, WA)](computers-and-smartphones-98418.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98418>
+- [Computers and Smartphones at Home in ZIP Code 98439 (Lakewood, WA)](computers-and-smartphones-98439.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98439>
+- [Computers and Smartphones at Home in ZIP Code 98443 (Tacoma, WA)](computers-and-smartphones-98443.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98443>
+- [Computers and Smartphones at Home in ZIP Code 98465 (Tacoma, WA)](computers-and-smartphones-98465.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98465>
+- [Computers and Smartphones at Home in ZIP Code 98467 (University Place, WA)](computers-and-smartphones-98467.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98467>
+- [Computers and Smartphones at Home in ZIP Code 98498 (Lakewood, WA)](computers-and-smartphones-98498.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98498>
+- [Computers and Smartphones at Home in ZIP Code 98499 (Lakewood, WA)](computers-and-smartphones-98499.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98499>
+- [Computers and Smartphones at Home in ZIP Code 98506 (Olympia, WA)](computers-and-smartphones-98506.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98506>
+- [Computers and Smartphones at Home in ZIP Code 98512 (Olympia, WA)](computers-and-smartphones-98512.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98512>
+- [Computers and Smartphones at Home in ZIP Code 98557 (Mccleary, WA)](computers-and-smartphones-98557.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98557>
+- [Computers and Smartphones at Home in ZIP Code 98568 (Oakville, WA)](computers-and-smartphones-98568.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98568>
+- [Computers and Smartphones at Home in ZIP Code 98577 (Raymond, WA)](computers-and-smartphones-98577.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98577>
+- [Computers and Smartphones at Home in ZIP Code 98589 (Tenino, WA)](computers-and-smartphones-98589.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98589>
+- [Computers and Smartphones at Home in ZIP Code 98593 (Vader, WA)](computers-and-smartphones-98593.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98593>
+- [Computers and Smartphones at Home in ZIP Code 98595 (Westport, WA)](computers-and-smartphones-98595.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98595>
+- [Computers and Smartphones at Home in ZIP Code 98601 (Amboy, WA)](computers-and-smartphones-98601.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98601>
+- [Computers and Smartphones at Home in ZIP Code 98610 (Carson, WA)](computers-and-smartphones-98610.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98610>
+- [Computers and Smartphones at Home in ZIP Code 98625 (Kalama, WA)](computers-and-smartphones-98625.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98625>
+- [Computers and Smartphones at Home in ZIP Code 98635 (Lyle, WA)](computers-and-smartphones-98635.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98635>
+- [Computers and Smartphones at Home in ZIP Code 98645 (Silverlake, WA)](computers-and-smartphones-98645.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98645>
+- [Computers and Smartphones at Home in ZIP Code 98648 (Stevenson, WA)](computers-and-smartphones-98648.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98648>
+- [Computers and Smartphones at Home in ZIP Code 98660 (Vancouver, WA)](computers-and-smartphones-98660.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98660>
+- [Computers and Smartphones at Home in ZIP Code 98671 (Washougal, WA)](computers-and-smartphones-98671.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98671>
+- [Computers and Smartphones at Home in ZIP Code 98675 (Yacolt, WA)](computers-and-smartphones-98675.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98675>
+- [Computers and Smartphones at Home in ZIP Code 98802 (East Wenatchee, WA)](computers-and-smartphones-98802.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98802>
+- [Computers and Smartphones at Home in ZIP Code 98823 (Ephrata, WA)](computers-and-smartphones-98823.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98823>
+- [Computers and Smartphones at Home in ZIP Code 98840 (Okanogan, WA)](computers-and-smartphones-98840.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98840>
+- [Computers and Smartphones at Home in ZIP Code 98841 (Omak, WA)](computers-and-smartphones-98841.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98841>
+- [Computers and Smartphones at Home in ZIP Code 98843 (Orondo, WA)](computers-and-smartphones-98843.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98843>
+- [Computers and Smartphones at Home in ZIP Code 98848 (Quincy, WA)](computers-and-smartphones-98848.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98848>
+- [Computers and Smartphones at Home in ZIP Code 98850 (Rock Island, WA)](computers-and-smartphones-98850.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98850>
+- [Computers and Smartphones at Home in ZIP Code 98851 (Soap Lake, WA)](computers-and-smartphones-98851.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98851>
+- [Computers and Smartphones at Home in ZIP Code 98857 (Warden, WA)](computers-and-smartphones-98857.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98857>
+- [Computers and Smartphones at Home in ZIP Code 98901 (Yakima, WA)](computers-and-smartphones-98901.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98901>
+- [Computers and Smartphones at Home in ZIP Code 98903 (Yakima, WA)](computers-and-smartphones-98903.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98903>
+- [Computers and Smartphones at Home in ZIP Code 98922 (Cle Elum, WA)](computers-and-smartphones-98922.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98922>
+- [Computers and Smartphones at Home in ZIP Code 98935 (Mabton, WA)](computers-and-smartphones-98935.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98935>
+- [Computers and Smartphones at Home in ZIP Code 98937 (Naches, WA)](computers-and-smartphones-98937.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98937>
+- [Computers and Smartphones at Home in ZIP Code 98942 (Selah, WA)](computers-and-smartphones-98942.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98942>
+- [Computers and Smartphones at Home in ZIP Code 98951 (Wapato, WA)](computers-and-smartphones-98951.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98951>
+- [Computers and Smartphones at Home in ZIP Code 98953 (Zillah, WA)](computers-and-smartphones-98953.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/98953>
+- [Computers and Smartphones at Home in ZIP Code 99001 (Airway Heights, WA)](computers-and-smartphones-99001.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99001>
+- [Computers and Smartphones at Home in ZIP Code 99009 (Elk, WA)](computers-and-smartphones-99009.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99009>
+- [Computers and Smartphones at Home in ZIP Code 99011 (Fairchild Air Force Base, WA)](computers-and-smartphones-99011.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99011>
+- [Computers and Smartphones at Home in ZIP Code 99013 (Ford, WA)](computers-and-smartphones-99013.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99013>
+- [Computers and Smartphones at Home in ZIP Code 99016 (Greenacres, WA)](computers-and-smartphones-99016.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99016>
+- [Computers and Smartphones at Home in ZIP Code 99022 (Medical Lake, WA)](computers-and-smartphones-99022.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99022>
+- [Computers and Smartphones at Home in ZIP Code 99037 (Veradale, WA)](computers-and-smartphones-99037.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99037>
+- [Computers and Smartphones at Home in ZIP Code 99101 (Addy, WA)](computers-and-smartphones-99101.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99101>
+- [Computers and Smartphones at Home in ZIP Code 99111 (Colfax, WA)](computers-and-smartphones-99111.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99111>
+- [Computers and Smartphones at Home in ZIP Code 99115 (Coulee City, WA)](computers-and-smartphones-99115.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99115>
+- [Computers and Smartphones at Home in ZIP Code 99119 (Cusick, WA)](computers-and-smartphones-99119.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99119>
+- [Computers and Smartphones at Home in ZIP Code 99122 (Davenport, WA)](computers-and-smartphones-99122.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99122>
+- [Computers and Smartphones at Home in ZIP Code 99148 (Loon Lake, WA)](computers-and-smartphones-99148.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99148>
+- [Computers and Smartphones at Home in ZIP Code 99159 (Odessa, WA)](computers-and-smartphones-99159.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99159>
+- [Computers and Smartphones at Home in ZIP Code 99169 (Ritzville, WA)](computers-and-smartphones-99169.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99169>
+- [Computers and Smartphones at Home in ZIP Code 99181 (Valley, WA)](computers-and-smartphones-99181.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99181>
+- [Computers and Smartphones at Home in ZIP Code 99201 (Spokane, WA)](computers-and-smartphones-99201.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99201>
+- [Computers and Smartphones at Home in ZIP Code 99202 (Spokane, WA)](computers-and-smartphones-99202.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99202>
+- [Computers and Smartphones at Home in ZIP Code 99203 (Spokane, WA)](computers-and-smartphones-99203.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99203>
+- [Computers and Smartphones at Home in ZIP Code 99217 (Spokane, WA)](computers-and-smartphones-99217.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99217>
+- [Computers and Smartphones at Home in ZIP Code 99320 (Benton City, WA)](computers-and-smartphones-99320.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99320>
+- [Computers and Smartphones at Home in ZIP Code 99328 (Dayton, WA)](computers-and-smartphones-99328.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99328>
+- [Computers and Smartphones at Home in ZIP Code 99338 (Kennewick, WA)](computers-and-smartphones-99338.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99338>
+- [Computers and Smartphones at Home in ZIP Code 99344 (Othello, WA)](computers-and-smartphones-99344.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99344>
+- [Computers and Smartphones at Home in ZIP Code 99349 (Mattawa, WA)](computers-and-smartphones-99349.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99349>
+- [Computers and Smartphones at Home in ZIP Code 99361 (Waitsburg, WA)](computers-and-smartphones-99361.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99361>
+- [Computers and Smartphones at Home in ZIP Code 99402 (Asotin, WA)](computers-and-smartphones-99402.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/99402>
+- [Computers and Smartphones at Home in Abbeville, SC](computers-and-smartphones-abbeville-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/abbeville-sc>
+- [Computers and Smartphones at Home in Aberdeen, ID](computers-and-smartphones-aberdeen-id.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aberdeen-id>
+- [Computers and Smartphones at Home in Aberdeen, MD: 9.0% Only Have a Smartphone](computers-and-smartphones-aberdeen-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aberdeen-md>
+- [Computers and Smartphones at Home in Aberdeen Proving Ground, MD](computers-and-smartphones-aberdeen-proving-ground-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aberdeen-proving-ground-md>
+- [Computers and Smartphones at Home in Aberdeen, WA](computers-and-smartphones-aberdeen-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aberdeen-wa>
+- [Computers and Smartphones at Home in Abingdon, IL](computers-and-smartphones-abingdon-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/abingdon-il>
+- [Computers and Smartphones at Home in Abington, MA: 6.5% Only Have a Smartphone](computers-and-smartphones-abington-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/abington-ma>
+- [Computers and Smartphones at Home in Abita Springs, LA](computers-and-smartphones-abita-springs-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/abita-springs-la>
+- [Computers and Smartphones at Home in Absecon Highlands, NJ](computers-and-smartphones-absecon-highlands-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/absecon-highlands-nj>
+- [Computers and Smartphones at Home in Absecon, NJ: 6.6% Only Have a Smartphone](computers-and-smartphones-absecon-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/absecon-nj>
+- [Computers and Smartphones at Home in Accokeek, MD: 1.7% Only Have a Smartphone](computers-and-smartphones-accokeek-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/accokeek-md>
+- [Computers and Smartphones at Home in Ackerman, MS](computers-and-smartphones-ackerman-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ackerman-ms>
+- [Computers and Smartphones at Home in Acton, CA: 6.0% Only Have a Smartphone](computers-and-smartphones-acton-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/acton-ca>
+- [Computers and Smartphones at Home in Ada, OH: 15.0% Only Have a Smartphone](computers-and-smartphones-ada-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ada-oh>
+- [Computers and Smartphones at Home in Adairsville, GA](computers-and-smartphones-adairsville-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/adairsville-ga>
+- [Computers and Smartphones at Home in Adams, NY: 6.3% Only Have a Smartphone](computers-and-smartphones-adams-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/adams-ny>
+- [Computers and Smartphones at Home in Adamsville, TN](computers-and-smartphones-adamsville-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/adamsville-tn>
+- [Computers and Smartphones at Home in Advance, MO: 15.1% Only Have a Smartphone](computers-and-smartphones-advance-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/advance-mo>
+- [Computers and Smartphones at Home in Afton, MN: 5.7% Only Have a Smartphone](computers-and-smartphones-afton-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/afton-mn>
+- [Computers and Smartphones at Home in Agoura Hills, CA](computers-and-smartphones-agoura-hills-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/agoura-hills-ca>
+- [Computers and Smartphones at Home in Agua Dulce, CA](computers-and-smartphones-agua-dulce-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/agua-dulce-ca>
+- [Computers and Smartphones at Home in Agua Dulce, TX](computers-and-smartphones-agua-dulce-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/agua-dulce-tx>
+- [Computers and Smartphones at Home in Agua Fria, NM](computers-and-smartphones-agua-fria-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/agua-fria-nm>
+- [Computers and Smartphones at Home in Ahoskie, NC: 15.1% Only Have a Smartphone](computers-and-smartphones-ahoskie-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ahoskie-nc>
+- [Computers and Smartphones at Home in Ahtanum, WA: 5.6% Only Have a Smartphone](computers-and-smartphones-ahtanum-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ahtanum-wa>
+- [Computers and Smartphones at Home in Alachua, FL: 7.8% Only Have a Smartphone](computers-and-smartphones-alachua-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alachua-fl>
+- [Computers and Smartphones at Home in Alameda, CA: 4.3% Only Have a Smartphone](computers-and-smartphones-alameda-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alameda-ca>
+- [Computers and Smartphones at Home in Alamo, TN: 14.9% Only Have a Smartphone](computers-and-smartphones-alamo-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alamo-tn>
+- [Computers and Smartphones at Home in Alamosa East, CO](computers-and-smartphones-alamosa-east-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alamosa-east-co>
+- [Computers and Smartphones at Home in Albany, CA: 0.9% Only Have a Smartphone](computers-and-smartphones-albany-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/albany-ca>
+- [Computers and Smartphones at Home in Albany, TX: 17.6% Only Have a Smartphone](computers-and-smartphones-albany-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/albany-tx>
+- [Computers and Smartphones at Home in Albemarle, NC](computers-and-smartphones-albemarle-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/albemarle-nc>
+- [Computers and Smartphones at Home in Albers, IL: 8.5% Only Have a Smartphone](computers-and-smartphones-albers-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/albers-il>
+- [Computers and Smartphones at Home in Albion, IL: 21.5% Only Have a Smartphone](computers-and-smartphones-albion-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/albion-il>
+- [Computers and Smartphones at Home in Albion, PA: 15.5% Only Have a Smartphone](computers-and-smartphones-albion-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/albion-pa>
+- [Computers and Smartphones at Home in Alderton, WA: 9.0% Only Have a Smartphone](computers-and-smartphones-alderton-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alderton-wa>
+- [Computers and Smartphones at Home in Aledo, IL: 6.7% Only Have a Smartphone](computers-and-smartphones-aledo-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aledo-il>
+- [Computers and Smartphones at Home in Algodones, NM](computers-and-smartphones-algodones-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/algodones-nm>
+- [Computers and Smartphones at Home in Aliceville, AL](computers-and-smartphones-aliceville-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aliceville-al>
+- [Computers and Smartphones at Home in Aliquippa, PA](computers-and-smartphones-aliquippa-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aliquippa-pa>
+- [Computers and Smartphones at Home in Allegany, NY: 7.9% Only Have a Smartphone](computers-and-smartphones-allegany-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/allegany-ny>
+- [Computers and Smartphones at Home in Allendale, NJ](computers-and-smartphones-allendale-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/allendale-nj>
+- [Computers and Smartphones at Home in Allendale, SC](computers-and-smartphones-allendale-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/allendale-sc>
+- [Computers and Smartphones at Home in Allentown, NJ](computers-and-smartphones-allentown-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/allentown-nj>
+- [Computers and Smartphones at Home in Allouez, WI: 3.5% Only Have a Smartphone](computers-and-smartphones-allouez-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/allouez-wi>
+- [Computers and Smartphones at Home in Alloway, NJ: 12.2% Only Have a Smartphone](computers-and-smartphones-alloway-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alloway-nj>
+- [Computers and Smartphones at Home in Alma, AR: 16.8% Only Have a Smartphone](computers-and-smartphones-alma-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alma-ar>
+- [Computers and Smartphones at Home in Alma, MI: 11.9% Only Have a Smartphone](computers-and-smartphones-alma-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alma-mi>
+- [Computers and Smartphones at Home in Almedia, PA: 14.4% Only Have a Smartphone](computers-and-smartphones-almedia-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/almedia-pa>
+- [Computers and Smartphones at Home in Alpine, WY: 8.3% Only Have a Smartphone](computers-and-smartphones-alpine-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alpine-wy>
+- [Computers and Smartphones at Home in Alsip, IL: 9.7% Only Have a Smartphone](computers-and-smartphones-alsip-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alsip-il>
+- [Computers and Smartphones at Home in Alta, IA: 22.3% Only Have a Smartphone](computers-and-smartphones-alta-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alta-ia>
+- [Computers and Smartphones at Home in Altamont, IL](computers-and-smartphones-altamont-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/altamont-il>
+- [Computers and Smartphones at Home in Alton, IA: 5.2% Only Have a Smartphone](computers-and-smartphones-alton-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alton-ia>
+- [Computers and Smartphones at Home in Alton, TX: 16.7% Only Have a Smartphone](computers-and-smartphones-alton-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alton-tx>
+- [Computers and Smartphones at Home in Alturas, CA: 10.8% Only Have a Smartphone](computers-and-smartphones-alturas-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alturas-ca>
+- [Computers and Smartphones at Home in Alturas, FL: 15.8% Only Have a Smartphone](computers-and-smartphones-alturas-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alturas-fl>
+- [Computers and Smartphones at Home in Alum Creek, WV](computers-and-smartphones-alum-creek-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alum-creek-wv>
+- [Computers and Smartphones at Home in Alva, OK: 11.3% Only Have a Smartphone](computers-and-smartphones-alva-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/alva-ok>
+- [Computers and Smartphones at Home in Ama, LA: 9.3% Only Have a Smartphone](computers-and-smartphones-ama-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ama-la>
+- [Computers and Smartphones at Home in Ambler, PA: 9.0% Only Have a Smartphone](computers-and-smartphones-ambler-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ambler-pa>
+- [Computers and Smartphones at Home in Amboy, IL: 11.2% Only Have a Smartphone](computers-and-smartphones-amboy-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/amboy-il>
+- [Computers and Smartphones at Home in Ambridge, PA](computers-and-smartphones-ambridge-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ambridge-pa>
+- [Computers and Smartphones at Home in American Canyon, CA](computers-and-smartphones-american-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/american-canyon-ca>
+- [Computers and Smartphones at Home in Americus, GA](computers-and-smartphones-americus-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/americus-ga>
+- [Computers and Smartphones at Home in Amesbury, MA: 4.9% Only Have a Smartphone](computers-and-smartphones-amesbury-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/amesbury-ma>
+- [Computers and Smartphones at Home in Amherst, OH: 4.8% Only Have a Smartphone](computers-and-smartphones-amherst-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/amherst-oh>
+- [Computers and Smartphones at Home in Amherst, VA: 11.2% Only Have a Smartphone](computers-and-smartphones-amherst-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/amherst-va>
+- [Computers and Smartphones at Home in Amity, OR: 19.1% Only Have a Smartphone](computers-and-smartphones-amity-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/amity-or>
+- [Computers and Smartphones at Home in Anahuac, TX: 16.8% Only Have a Smartphone](computers-and-smartphones-anahuac-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/anahuac-tx>
+- [Computers and Smartphones at Home in Anamosa, IA: 15.4% Only Have a Smartphone](computers-and-smartphones-anamosa-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/anamosa-ia>
+- [Computers and Smartphones at Home in Anchorage, KY](computers-and-smartphones-anchorage-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/anchorage-ky>
+- [Computers and Smartphones at Home in Anderson, CA](computers-and-smartphones-anderson-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/anderson-ca>
+- [Computers and Smartphones at Home in Andover, MA: 2.9% Only Have a Smartphone](computers-and-smartphones-andover-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/andover-ma>
+- [Computers and Smartphones at Home in Andrews AFB, MD](computers-and-smartphones-andrews-afb-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/andrews-afb-md>
+- [Computers and Smartphones at Home in Andrews, NC: 22.2% Only Have a Smartphone](computers-and-smartphones-andrews-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/andrews-nc>
+- [Computers and Smartphones at Home in Andrews, TX: 12.2% Only Have a Smartphone](computers-and-smartphones-andrews-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/andrews-tx>
+- [Computers and Smartphones at Home in Angel Fire, NM](computers-and-smartphones-angel-fire-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/angel-fire-nm>
+- [Computers and Smartphones at Home in Angustura, NM](computers-and-smartphones-angustura-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/angustura-nm>
+- [Computers and Smartphones at Home in Anna, OH: 7.0% Only Have a Smartphone](computers-and-smartphones-anna-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/anna-oh>
+- [Computers and Smartphones at Home in Annapolis Neck, MD](computers-and-smartphones-annapolis-neck-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/annapolis-neck-md>
+- [Computers and Smartphones at Home in Annetta, TX: 2.3% Only Have a Smartphone](computers-and-smartphones-annetta-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/annetta-tx>
+- [Computers and Smartphones at Home in Anson, TX: 16.2% Only Have a Smartphone](computers-and-smartphones-anson-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/anson-tx>
+- [Computers and Smartphones at Home in Anza, CA: 0.0% Only Have a Smartphone](computers-and-smartphones-anza-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/anza-ca>
+- [Computers and Smartphones at Home in Apollo, PA: 5.8% Only Have a Smartphone](computers-and-smartphones-apollo-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/apollo-pa>
+- [Computers and Smartphones at Home in Apopka, FL: 6.6% Only Have a Smartphone](computers-and-smartphones-apopka-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/apopka-fl>
+- [Computers and Smartphones at Home in Appalachia, VA](computers-and-smartphones-appalachia-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/appalachia-va>
+- [Computers and Smartphones at Home in Apple Valley, CA](computers-and-smartphones-apple-valley-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/apple-valley-ca>
+- [Computers and Smartphones at Home in Apple Valley, OH](computers-and-smartphones-apple-valley-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/apple-valley-oh>
+- [Computers and Smartphones at Home in Applewood, CO](computers-and-smartphones-applewood-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/applewood-co>
+- [Computers and Smartphones at Home in Aquebogue, NY](computers-and-smartphones-aquebogue-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aquebogue-ny>
+- [Computers and Smartphones at Home in Arabi, LA: 20.8% Only Have a Smartphone](computers-and-smartphones-arabi-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arabi-la>
+- [Computers and Smartphones at Home in Arcade, NY: 7.8% Only Have a Smartphone](computers-and-smartphones-arcade-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arcade-ny>
+- [Computers and Smartphones at Home in Arcadia, FL: 19.4% Only Have a Smartphone](computers-and-smartphones-arcadia-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arcadia-fl>
+- [Computers and Smartphones at Home in Arcanum, OH: 7.6% Only Have a Smartphone](computers-and-smartphones-arcanum-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arcanum-oh>
+- [Computers and Smartphones at Home in Archbald, PA: 6.3% Only Have a Smartphone](computers-and-smartphones-archbald-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/archbald-pa>
+- [Computers and Smartphones at Home in Archer Lodge, NC](computers-and-smartphones-archer-lodge-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/archer-lodge-nc>
+- [Computers and Smartphones at Home in Arden Hills, MN](computers-and-smartphones-arden-hills-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arden-hills-mn>
+- [Computers and Smartphones at Home in Argo, AL: 5.4% Only Have a Smartphone](computers-and-smartphones-argo-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/argo-al>
+- [Computers and Smartphones at Home in Arkoma, OK: 25.2% Only Have a Smartphone](computers-and-smartphones-arkoma-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arkoma-ok>
+- [Computers and Smartphones at Home in Arlington, MN](computers-and-smartphones-arlington-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arlington-mn>
+- [Computers and Smartphones at Home in Arlington, NY](computers-and-smartphones-arlington-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arlington-ny>
+- [Computers and Smartphones at Home in Arlington, WA](computers-and-smartphones-arlington-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arlington-wa>
+- [Computers and Smartphones at Home in Armona, CA: 13.4% Only Have a Smartphone](computers-and-smartphones-armona-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/armona-ca>
+- [Computers and Smartphones at Home in Arthur, IL: 10.7% Only Have a Smartphone](computers-and-smartphones-arthur-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/arthur-il>
+- [Computers and Smartphones at Home in Ashdown, AR: 14.9% Only Have a Smartphone](computers-and-smartphones-ashdown-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ashdown-ar>
+- [Computers and Smartphones at Home in Ashland, AL: 26.9% Only Have a Smartphone](computers-and-smartphones-ashland-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ashland-al>
+- [Computers and Smartphones at Home in Ashland City, TN](computers-and-smartphones-ashland-city-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ashland-city-tn>
+- [Computers and Smartphones at Home in Ashland, OH: 13.5% Only Have a Smartphone](computers-and-smartphones-ashland-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ashland-oh>
+- [Computers and Smartphones at Home in Ashland, PA: 16.5% Only Have a Smartphone](computers-and-smartphones-ashland-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ashland-pa>
+- [Computers and Smartphones at Home in Ashley, PA: 12.2% Only Have a Smartphone](computers-and-smartphones-ashley-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ashley-pa>
+- [Computers and Smartphones at Home in Ashville, OH](computers-and-smartphones-ashville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ashville-oh>
+- [Computers and Smartphones at Home in Aspen, CO: 1.8% Only Have a Smartphone](computers-and-smartphones-aspen-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aspen-co>
+- [Computers and Smartphones at Home in Athens, IL: 10.9% Only Have a Smartphone](computers-and-smartphones-athens-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/athens-il>
+- [Computers and Smartphones at Home in Athens, OH: 6.5% Only Have a Smartphone](computers-and-smartphones-athens-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/athens-oh>
+- [Computers and Smartphones at Home in Athens, PA: 6.7% Only Have a Smartphone](computers-and-smartphones-athens-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/athens-pa>
+- [Computers and Smartphones at Home in Athens, TX: 17.5% Only Have a Smartphone](computers-and-smartphones-athens-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/athens-tx>
+- [Computers and Smartphones at Home in Atherton, CA: 0.4% Only Have a Smartphone](computers-and-smartphones-atherton-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/atherton-ca>
+- [Computers and Smartphones at Home in Athol, MA: 7.6% Only Have a Smartphone](computers-and-smartphones-athol-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/athol-ma>
+- [Computers and Smartphones at Home in Atkinson, NE: 2.7% Only Have a Smartphone](computers-and-smartphones-atkinson-ne.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/atkinson-ne>
+- [Computers and Smartphones at Home in Atlanta, TX: 21.2% Only Have a Smartphone](computers-and-smartphones-atlanta-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/atlanta-tx>
+- [Computers and Smartphones at Home in Atlantic Beach, NC](computers-and-smartphones-atlantic-beach-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/atlantic-beach-nc>
+- [Computers and Smartphones at Home in Attalla, AL: 14.6% Only Have a Smartphone](computers-and-smartphones-attalla-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/attalla-al>
+- [Computers and Smartphones at Home in Atwater, CA: 13.6% Only Have a Smartphone](computers-and-smartphones-atwater-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/atwater-ca>
+- [Computers and Smartphones at Home in Atwood, IL: 17.2% Only Have a Smartphone](computers-and-smartphones-atwood-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/atwood-il>
+- [Computers and Smartphones at Home in Atwood, KS: 9.5% Only Have a Smartphone](computers-and-smartphones-atwood-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/atwood-ks>
+- [Computers and Smartphones at Home in Au Gres, MI: 7.6% Only Have a Smartphone](computers-and-smartphones-au-gres-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/au-gres-mi>
+- [Computers and Smartphones at Home in Auberry, CA: 7.7% Only Have a Smartphone](computers-and-smartphones-auberry-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/auberry-ca>
+- [Computers and Smartphones at Home in Auburn, GA: 7.7% Only Have a Smartphone](computers-and-smartphones-auburn-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/auburn-ga>
+- [Computers and Smartphones at Home in Auburn, IL: 14.4% Only Have a Smartphone](computers-and-smartphones-auburn-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/auburn-il>
+- [Computers and Smartphones at Home in Auburn, MI: 7.8% Only Have a Smartphone](computers-and-smartphones-auburn-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/auburn-mi>
+- [Computers and Smartphones at Home in Audubon, PA: 5.6% Only Have a Smartphone](computers-and-smartphones-audubon-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/audubon-pa>
+- [Computers and Smartphones at Home in Audubon Park, KY](computers-and-smartphones-audubon-park-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/audubon-park-ky>
+- [Computers and Smartphones at Home in Ault, CO: 18.9% Only Have a Smartphone](computers-and-smartphones-ault-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ault-co>
+- [Computers and Smartphones at Home in Aurora, MN: 10.5% Only Have a Smartphone](computers-and-smartphones-aurora-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aurora-mn>
+- [Computers and Smartphones at Home in Aurora, MO: 14.6% Only Have a Smartphone](computers-and-smartphones-aurora-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aurora-mo>
+- [Computers and Smartphones at Home in Aventura, FL: 4.9% Only Have a Smartphone](computers-and-smartphones-aventura-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aventura-fl>
+- [Computers and Smartphones at Home in Averill Park, NY](computers-and-smartphones-averill-park-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/averill-park-ny>
+- [Computers and Smartphones at Home in Avis, PA: 15.0% Only Have a Smartphone](computers-and-smartphones-avis-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/avis-pa>
+- [Computers and Smartphones at Home in Aviston, IL: 3.2% Only Have a Smartphone](computers-and-smartphones-aviston-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/aviston-il>
+- [Computers and Smartphones at Home in Avocado Heights, CA](computers-and-smartphones-avocado-heights-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/avocado-heights-ca>
+- [Computers and Smartphones at Home in Avon-by-the-Sea, NJ](computers-and-smartphones-avon-by-the-sea-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/avon-by-the-sea-nj>
+- [Computers and Smartphones at Home in Avon, MN: 6.7% Only Have a Smartphone](computers-and-smartphones-avon-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/avon-mn>
+- [Computers and Smartphones at Home in Avra Valley, AZ](computers-and-smartphones-avra-valley-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/avra-valley-az>
+- [Computers and Smartphones at Home in Awendaw, SC: 12.1% Only Have a Smartphone](computers-and-smartphones-awendaw-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/awendaw-sc>
+- [Computers and Smartphones at Home in Babbitt, MN: 10.4% Only Have a Smartphone](computers-and-smartphones-babbitt-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/babbitt-mn>
+- [Computers and Smartphones at Home in Babylon, NY: 2.2% Only Have a Smartphone](computers-and-smartphones-babylon-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/babylon-ny>
+- [Computers and Smartphones at Home in Baden, MD: 0.7% Only Have a Smartphone](computers-and-smartphones-baden-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baden-md>
+- [Computers and Smartphones at Home in Bagdad, FL: 11.8% Only Have a Smartphone](computers-and-smartphones-bagdad-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bagdad-fl>
+- [Computers and Smartphones at Home in Baird, TX: 19.8% Only Have a Smartphone](computers-and-smartphones-baird-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baird-tx>
+- [Computers and Smartphones at Home in Baiting Hollow, NY](computers-and-smartphones-baiting-hollow-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baiting-hollow-ny>
+- [Computers and Smartphones at Home in Baker City, OR](computers-and-smartphones-baker-city-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baker-city-or>
+- [Computers and Smartphones at Home in Bakersfield Country Club, CA](computers-and-smartphones-bakersfield-country-club-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bakersfield-country-club-ca>
+- [Computers and Smartphones at Home in Bakerstown, PA](computers-and-smartphones-bakerstown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bakerstown-pa>
+- [Computers and Smartphones at Home in Bal Harbour, FL](computers-and-smartphones-bal-harbour-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bal-harbour-fl>
+- [Computers and Smartphones at Home in Bala Cynwyd, PA](computers-and-smartphones-bala-cynwyd-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bala-cynwyd-pa>
+- [Computers and Smartphones at Home in Baldwin City, KS](computers-and-smartphones-baldwin-city-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baldwin-city-ks>
+- [Computers and Smartphones at Home in Baldwin, FL: 11.7% Only Have a Smartphone](computers-and-smartphones-baldwin-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baldwin-fl>
+- [Computers and Smartphones at Home in Baldwin Park, CA](computers-and-smartphones-baldwin-park-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baldwin-park-ca>
+- [Computers and Smartphones at Home in Baldwin, WI: 6.2% Only Have a Smartphone](computers-and-smartphones-baldwin-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baldwin-wi>
+- [Computers and Smartphones at Home in Baldwinsville, NY](computers-and-smartphones-baldwinsville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baldwinsville-ny>
+- [Computers and Smartphones at Home in Ball Pond, CT](computers-and-smartphones-ball-pond-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ball-pond-ct>
+- [Computers and Smartphones at Home in Ballard, UT: 11.9% Only Have a Smartphone](computers-and-smartphones-ballard-ut.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ballard-ut>
+- [Computers and Smartphones at Home in Ballwin, MO: 2.7% Only Have a Smartphone](computers-and-smartphones-ballwin-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ballwin-mo>
+- [Computers and Smartphones at Home in Baltic, CT: 19.0% Only Have a Smartphone](computers-and-smartphones-baltic-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baltic-ct>
+- [Computers and Smartphones at Home in Baltimore, OH](computers-and-smartphones-baltimore-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baltimore-oh>
+- [Computers and Smartphones at Home in Bamberg County, SC](computers-and-smartphones-bamberg-county-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bamberg-county-sc>
+- [Computers and Smartphones at Home in Banks, OR: 3.1% Only Have a Smartphone](computers-and-smartphones-banks-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/banks-or>
+- [Computers and Smartphones at Home in Baraboo, WI: 8.3% Only Have a Smartphone](computers-and-smartphones-baraboo-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baraboo-wi>
+- [Computers and Smartphones at Home in Baraga, MI: 9.9% Only Have a Smartphone](computers-and-smartphones-baraga-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baraga-mi>
+- [Computers and Smartphones at Home in Barclay, NJ: 4.5% Only Have a Smartphone](computers-and-smartphones-barclay-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/barclay-nj>
+- [Computers and Smartphones at Home in Bardonia, NY: 2.2% Only Have a Smartphone](computers-and-smartphones-bardonia-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bardonia-ny>
+- [Computers and Smartphones at Home in Bargersville, IN](computers-and-smartphones-bargersville-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bargersville-in>
+- [Computers and Smartphones at Home in Barnesville, MN](computers-and-smartphones-barnesville-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/barnesville-mn>
+- [Computers and Smartphones at Home in Barnesville, OH](computers-and-smartphones-barnesville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/barnesville-oh>
+- [Computers and Smartphones at Home in Barnwell, SC: 8.2% Only Have a Smartphone](computers-and-smartphones-barnwell-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/barnwell-sc>
+- [Computers and Smartphones at Home in Barrett, TX: 8.7% Only Have a Smartphone](computers-and-smartphones-barrett-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/barrett-tx>
+- [Computers and Smartphones at Home in Barrington, NJ](computers-and-smartphones-barrington-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/barrington-nj>
+- [Computers and Smartphones at Home in Barstow, CA: 11.4% Only Have a Smartphone](computers-and-smartphones-barstow-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/barstow-ca>
+- [Computers and Smartphones at Home in Bartonville, IL](computers-and-smartphones-bartonville-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bartonville-il>
+- [Computers and Smartphones at Home in Bartow, FL: 14.4% Only Have a Smartphone](computers-and-smartphones-bartow-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bartow-fl>
+- [Computers and Smartphones at Home in Basin, WY: 17.8% Only Have a Smartphone](computers-and-smartphones-basin-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/basin-wy>
+- [Computers and Smartphones at Home in Batavia, IL: 2.2% Only Have a Smartphone](computers-and-smartphones-batavia-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/batavia-il>
+- [Computers and Smartphones at Home in Batavia, NY: 11.6% Only Have a Smartphone](computers-and-smartphones-batavia-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/batavia-ny>
+- [Computers and Smartphones at Home in Batesville, IN](computers-and-smartphones-batesville-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/batesville-in>
+- [Computers and Smartphones at Home in Bath (Berkeley Springs), WV](computers-and-smartphones-bath-berkeley-springs-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bath-berkeley-springs-wv>
+- [Computers and Smartphones at Home in Bath, MI: 15.6% Only Have a Smartphone](computers-and-smartphones-bath-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bath-mi>
+- [Computers and Smartphones at Home in Battle Ground, IN](computers-and-smartphones-battle-ground-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/battle-ground-in>
+- [Computers and Smartphones at Home in Battle Ground, WA](computers-and-smartphones-battle-ground-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/battle-ground-wa>
+- [Computers and Smartphones at Home in Battlefield, MO](computers-and-smartphones-battlefield-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/battlefield-mo>
+- [Computers and Smartphones at Home in Baudette, MN](computers-and-smartphones-baudette-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baudette-mn>
+- [Computers and Smartphones at Home in Baxley, GA: 22.1% Only Have a Smartphone](computers-and-smartphones-baxley-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baxley-ga>
+- [Computers and Smartphones at Home in Baxter, MN: 7.2% Only Have a Smartphone](computers-and-smartphones-baxter-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/baxter-mn>
+- [Computers and Smartphones at Home in Bay, AR: 21.0% Only Have a Smartphone](computers-and-smartphones-bay-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bay-ar>
+- [Computers and Smartphones at Home in Bay City, TX](computers-and-smartphones-bay-city-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bay-city-tx>
+- [Computers and Smartphones at Home in Bay Point, CA](computers-and-smartphones-bay-point-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bay-point-ca>
+- [Computers and Smartphones at Home in Bay Springs, MS](computers-and-smartphones-bay-springs-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bay-springs-ms>
+- [Computers and Smartphones at Home in Bay Village, OH](computers-and-smartphones-bay-village-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bay-village-oh>
+- [Computers and Smartphones at Home in Bayard, NM: 8.4% Only Have a Smartphone](computers-and-smartphones-bayard-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bayard-nm>
+- [Computers and Smartphones at Home in Bayou Gauche, LA](computers-and-smartphones-bayou-gauche-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bayou-gauche-la>
+- [Computers and Smartphones at Home in Bayou Vista, LA](computers-and-smartphones-bayou-vista-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/bayou-vista-la>

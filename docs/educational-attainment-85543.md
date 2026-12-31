@@ -1,0 +1,100 @@
+---
+title: "Educational Attainment in ZIP Code 85543 (Pima, AZ): 12.8% Hold a Bachelor's"
+description: "In ZIP Code 85543 (Pima, AZ), 12.8% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on"
+---
+
+# Educational Attainment in ZIP Code 85543 (Pima, AZ): 12.8% Hold a Bachelor's
+
+In ZIP Code 85543 (Pima, AZ), 12.8% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on…
+
+## Educational Attainment in ZIP Code 85543 (Pima, AZ)
+
+In ZIP Code 85543 (Pima, AZ), 12.8% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “Associate's”: 16.2%, against 8.8% nationwide.
+
+ZIP 85543 has the 69th lowest share of 346 Arizona ZIP codes.
+
+## How it compares
+
+ZIP 85543 12.8% Graham County 14.6% Arizona 33.3% United States 35.7%
+
+## The full picture in ZIP 85543
+
+The dark line marks the U.S. share.
+
+No high school diploma 11.9% High school or GED 29.9% Some college, no degree 29.2% Associate's 16.2% Bachelor's 10.4% Master's 2.3% Professional or doctorate 0.0% Group Adults Share Arizona U.S.
+
+No high school diploma 366 11.9% 10.6% 10.4%
+
+High school or GED 917 29.9% 23.5% 26.0%
+
+Some college, no degree 895 29.2% 23.3% 19.1%
+
+Associate's 497 16.2% 9.3% 8.8%
+
+Bachelor's 320 10.4% 20.3% 21.6%
+
+Master's 71 2.3% 9.4% 10.1%
+
+Professional or doctorate 0 0.0% 3.6% 4.0%
+
+## Where ZIP 85543 falls among Arizona ZIP codes
+
+Each bar counts Arizona ZIP codes. The purple bar is where ZIP 85543 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 333 Arizona ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.83). ZIP 85543's share of workers in management, science and arts is 23.0%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 12.1%. It is 12.8%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (2.9% to 69.5%) Share of workers in management, science and arts (12.9% to 65.6%) → Each dot is one of the Arizona ZIP codes; 167 of 333 are drawn. The purple dot is ZIP 85543. Two things moving together does not mean one causes the other.
+
+## ZIP 85543's statistical twins
+
+We compared ZIP 85543 with 335 other Arizona ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 86322.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 85543 4,868 12.8%
+
+ZIP 86322 13,020 20.3%
+
+ZIP 86047 13,899 9.5%
+
+ZIP 86025 5,226 16.0%
+
+ZIP 85643 8,476 18.8%
+
+ZIP 85925 4,401 29.3%
+
+## What else is unusual about ZIP 85543
+
+Measure ZIP 85543 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 5.9% lower than about 99%
+
+Share of workers who work from home 2.2% lower than about 96%
+
+## Highest and lowest in Graham County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 85552 21.6%
+
+ZIP 85643 18.8%
+
+ZIP 85546 13.1%
+
+ZIP 85543 12.8%
+
+ZIP 85542 5.9%
+
+ZIP 85530 2.9%
+
+6 ZIP codes in Graham County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/85543](https://www.aptologia.com/us/studies/educational-attainment/85543)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

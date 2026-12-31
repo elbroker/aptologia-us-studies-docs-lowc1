@@ -1,0 +1,112 @@
+---
+title: "Educational Attainment in ZIP Code 92543 (Hemet, CA): 12.6% Hold a Bachelor's"
+description: "In ZIP Code 92543 (Hemet, CA), 12.6% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out o"
+---
+
+# Educational Attainment in ZIP Code 92543 (Hemet, CA): 12.6% Hold a Bachelor's
+
+In ZIP Code 92543 (Hemet, CA), 12.6% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “No
+
+## Educational Attainment in ZIP Code 92543 (Hemet, CA)
+
+In ZIP Code 92543 (Hemet, CA), 12.6% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 22.4%, against 10.4% nationwide.
+
+ZIP 92543 has the 173rd lowest share of 1,471 California ZIP codes.
+
+## How it compares
+
+ZIP 92543 12.6% Riverside County 25.6% California 37.1% United States 35.7%
+
+## The full picture in ZIP 92543
+
+The dark line marks the U.S. share.
+
+No high school diploma 22.4% High school or GED 32.8% Some college, no degree 24.2% Associate's 8.0% Bachelor's 8.6% Master's 3.0% Professional or doctorate 1.0% Group Adults Share California U.S.
+
+No high school diploma 6,029 22.4% 15.3% 10.4%
+
+High school or GED 8,855 32.8% 20.5% 26.0%
+
+Some college, no degree 6,532 24.2% 19.3% 19.1%
+
+Associate's 2,151 8.0% 7.9% 8.8%
+
+Bachelor's 2,328 8.6% 22.7% 21.6%
+
+Master's 808 3.0% 9.9% 10.1%
+
+Professional or doctorate 272 1.0% 4.6% 4.0%
+
+## Where ZIP 92543 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 92543 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,408 California ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.93). ZIP 92543's share of workers in management, science and arts is 21.9%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 13.3%. It is 12.6%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (3.9% to 82.9%) Share of workers in management, science and arts (8.3% to 80.3%) → Each dot is one of the California ZIP codes; 235 of 1,408 are drawn. The purple dot is ZIP 92543. Two things moving together does not mean one causes the other.
+
+## ZIP 92543's statistical twins
+
+We compared ZIP 92543 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 92220.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 92543 39,937 12.6%
+
+ZIP 92220 33,755 16.1%
+
+ZIP 92395 47,375 13.7%
+
+ZIP 92545 45,982 17.9%
+
+ZIP 92544 51,751 15.4%
+
+ZIP 92284 25,415 22.0%
+
+## What else is unusual about ZIP 92543
+
+Measure ZIP 92543 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 38.0% higher than about 97%
+
+Share of homes with nine or more rooms 2.3% lower than about 96%
+
+Share of workers in management, science and arts 21.9% lower than about 94%
+
+Share of commuters traveling an hour or more 20.2% higher than about 94%
+
+## Highest and lowest in Riverside County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 92210 63.1%
+
+ZIP 92264 48.9%
+
+ZIP 92270 48.6%
+
+ZIP 92549 45.6%
+
+ZIP 92211 44.7%
+
+ZIP 92548 8.5%
+
+ZIP 92230 8.4%
+
+ZIP 92236 7.6%
+
+ZIP 92274 5.9%
+
+ZIP 92254 3.6%
+
+68 ZIP codes in Riverside County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/92543](https://www.aptologia.com/us/studies/educational-attainment/92543)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

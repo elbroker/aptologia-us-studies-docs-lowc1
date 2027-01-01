@@ -1,0 +1,98 @@
+---
+title: "Employment and Unemployment in Knik-Fairview, AK: 4.3% Unemployed"
+description: "In Knik-Fairview, AK, 4.3% of the civilian labor force is unemployed. That is 0.9 percentage points below the U.S. share (5.2%). Knik-Fairview has the"
+---
+
+# Employment and Unemployment in Knik-Fairview, AK: 4.3% Unemployed
+
+In Knik-Fairview, AK, 4.3% of the civilian labor force is unemployed. That is 0.9 percentage points below the U.S. share (5.2%). Knik-Fairview has the 28th
+
+## Employment and Unemployment in Knik-Fairview, AK
+
+In Knik-Fairview, AK, 4.3% of the civilian labor force is unemployed. That is 0.9 percentage points below the U.S. share (5.2%).
+
+Knik-Fairview has the 28th lowest share of 99 Alaska cities and towns.
+
+## How it compares
+
+Knik-Fairview 4.3% Matanuska-Susitna Borough 5.8% Alaska 5.9% United States 5.2%
+
+## The full picture in Knik-Fairview
+
+The dark line marks the U.S. share.
+
+Employed 59.2% Unemployed 2.7% Armed forces 2.0% Not in the labor force 36.2% Group Residents Share Alaska U.S.
+
+Employed 8,609 59.2% 58.6% 59.7%
+
+Unemployed 391 2.7% 3.6% 3.3%
+
+Armed forces 288 2.0% 4.1% 0.5%
+
+Not in the labor force 5,261 36.2% 33.7% 36.5%
+
+## Where Knik-Fairview falls among Alaska cities and towns
+
+Each bar counts Alaska cities and towns. The purple bar is where Knik-Fairview falls. The ends group the lowest and highest 1%.
+
+## Knik-Fairview's statistical twins
+
+We compared Knik-Fairview with 70 other Alaska cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Tanaina.
+
+City or town Residents Unemployment rate
+
+Knik-Fairview 19,972 4.3%
+
+Tanaina 9,646 4.9%
+
+North Lakes 10,223 7.1%
+
+Meadow Lakes 8,689 6.8%
+
+Butte 4,085 3.6%
+
+Fishhook 5,819 4.5%
+
+## What else is unusual about Knik-Fairview
+
+Measure Knik-Fairview Against U.S. cities and towns
+
+Share of commuters traveling an hour or more 25.8% higher than about 98%
+
+Share of homes built since 2010 27.6% higher than about 95%
+
+Share of homes heated with electricity 6.2% lower than about 95%
+
+Share of adults who are veterans 13.7% higher than about 95%
+
+## Highest and lowest in Matanuska-Susitna Borough
+
+City or town Unemployment rate
+
+Point MacKenzie 12.8%
+
+Houston 12.0%
+
+Susitna North 11.3%
+
+Sutton-Alpine 9.0%
+
+Buffalo Soapstone 9.0%
+
+Gateway 3.8%
+
+Butte 3.6%
+
+Big Lake 3.1%
+
+Talkeetna 1.8%
+
+Knik River 0.8%
+
+21 cities and towns in Matanuska-Susitna Borough have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/knik-fairview-ak](https://www.aptologia.com/us/studies/employment-status/knik-fairview-ak)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

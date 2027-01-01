@@ -1,0 +1,104 @@
+---
+title: "Home Value Distribution in ZIP Code 67039 (Douglass, KS)"
+description: "In ZIP Code 67039 (Douglass, KS), 2.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also sta"
+---
+
+# Home Value Distribution in ZIP Code 67039 (Douglass, KS)
+
+In ZIP Code 67039 (Douglass, KS), 2.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands o
+
+In ZIP Code 67039 (Douglass, KS), 2.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out…
+
+In ZIP Code 67039 (Douglass, KS), 2.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$100,000–$199,999”: 30.3%, against 15.8% nationwide.
+
+ZIP 67039 has the 41st highest share of 268 Kansas ZIP codes.
+
+## How it compares
+
+ZIP 67039 2.2% Butler County 1.2% Kansas 1.5% United States 7.1%
+
+## The full picture in ZIP 67039
+
+The dark line marks the U.S. share.
+
+Under $100,000 19.1% $100,000–$199,999 30.3% $200,000–$299,999 23.0% $300,000–$399,999 11.1% $400,000–$499,999 7.0% $500,000–$749,999 6.2% $750,000–$999,999 1.2% $1 million or more 2.2% Group Owner-occupied homes Share Kansas U.S.
+
+Under $100,000 186 19.1% 20.9% 11.4%
+
+$100,000–$199,999 295 30.3% 25.0% 15.8%
+
+$200,000–$299,999 224 23.0% 21.0% 17.8%
+
+$300,000–$399,999 108 11.1% 14.2% 15.2%
+
+$400,000–$499,999 68 7.0% 8.2% 11.7%
+
+$500,000–$749,999 60 6.2% 7.2% 14.2%
+
+$750,000–$999,999 12 1.2% 2.1% 6.8%
+
+$1 million or more 21 2.2% 1.5% 7.1%
+
+## Where ZIP 67039 falls among Kansas ZIP codes
+
+Each bar counts Kansas ZIP codes. The purple bar is where ZIP 67039 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 326 Kansas ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.53). ZIP 67039's share of households earning $200,000 or more is 9.2%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 1.4%. It is 2.2%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 16.0%) Share of households earning $200,000 or more (0.5% to 44.6%) → Each dot is one of the Kansas ZIP codes; 163 of 326 are drawn. The purple dot is ZIP 67039. Two things moving together does not mean one causes the other.
+
+## ZIP 67039's statistical twins
+
+We compared ZIP 67039 with 330 other Kansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 67056.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 67039 2,996 2.2%
+
+ZIP 67056 3,040 0.0%
+
+ZIP 67410 10,000 0.0%
+
+ZIP 67010 13,947 1.7%
+
+ZIP 67401 50,217 0.1%
+
+ZIP 66617 8,903 0.6%
+
+## What else is unusual about ZIP 67039
+
+Measure ZIP 67039 Against U.S. ZIP codes
+
+Share of workers who work from home 2.6% lower than about 95%
+
+## Highest and lowest in Butler County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 67017 3.0%
+
+ZIP 67133 2.3%
+
+ZIP 67039 2.2%
+
+ZIP 67010 1.7%
+
+ZIP 67002 1.3%
+
+ZIP 67042 0.0%
+
+ZIP 67074 0.0%
+
+ZIP 67144 0.0%
+
+8 ZIP codes in Butler County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/67039](https://www.aptologia.com/us/studies/home-value-distribution/67039)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

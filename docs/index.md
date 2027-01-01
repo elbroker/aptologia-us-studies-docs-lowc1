@@ -59001,3 +59001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Value Distribution in ZIP Code 50236 (Roland, IA)](home-value-distribution-50236.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50236>
 - [Home Value Distribution in ZIP Code 50261 (Van Meter, IA)](home-value-distribution-50261.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50261>
 - [Home Value Distribution in ZIP Code 50310 (Des Moines, IA)](home-value-distribution-50310.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50310>
+- [Home Value Distribution in ZIP Code 50312 (Des Moines, IA)](home-value-distribution-50312.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50312>
+- [Home Value Distribution in ZIP Code 50423 (Britt, IA)](home-value-distribution-50423.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50423>
+- [Home Value Distribution in ZIP Code 50428 (Clear Lake, IA)](home-value-distribution-50428.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50428>
+- [Home Value Distribution in ZIP Code 50459 (Northwood, IA)](home-value-distribution-50459.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50459>
+- [Home Value Distribution in ZIP Code 50468 (Rockford, IA)](home-value-distribution-50468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50468>
+- [Home Value Distribution in ZIP Code 50525 (Clarion, IA)](home-value-distribution-50525.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50525>
+- [Home Value Distribution in ZIP Code 50533 (Eagle Grove, IA)](home-value-distribution-50533.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50533>
+- [Home Value Distribution in ZIP Code 50536 (Emmetsburg, IA)](home-value-distribution-50536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50536>
+- [Home Value Distribution in ZIP Code 50548 (Humboldt, IA)](home-value-distribution-50548.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50548>
+- [Home Value Distribution in ZIP Code 50574 (Pocahontas, IA)](home-value-distribution-50574.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50574>
+- [Home Value Distribution in ZIP Code 50579 (Rockwell City, IA)](home-value-distribution-50579.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50579>
+- [Home Value Distribution in ZIP Code 50588 (Storm Lake, IA)](home-value-distribution-50588.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50588>
+- [Home Value Distribution in ZIP Code 50595 (Webster City, IA)](home-value-distribution-50595.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50595>
+- [Home Value Distribution in ZIP Code 50616 (Charles City, IA)](home-value-distribution-50616.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50616>
+- [Home Value Distribution in ZIP Code 50626 (Dunkerton, IA)](home-value-distribution-50626.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50626>
+- [Home Value Distribution in ZIP Code 50636 (Greene, IA)](home-value-distribution-50636.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50636>
+- [Home Value Distribution in ZIP Code 50641 (Hazleton, IA)](home-value-distribution-50641.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50641>
+- [Home Value Distribution in ZIP Code 50648 (Jesup, IA)](home-value-distribution-50648.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50648>
+- [Home Value Distribution in ZIP Code 50658 (Nashua, IA)](home-value-distribution-50658.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50658>
+- [Home Value Distribution in ZIP Code 50662 (Oelwein, IA)](home-value-distribution-50662.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50662>
+- [Home Value Distribution in ZIP Code 50669 (Reinbeck, IA)](home-value-distribution-50669.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50669>
+- [Home Value Distribution in ZIP Code 50670 (Shell Rock, IA)](home-value-distribution-50670.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50670>
+- [Home Value Distribution in ZIP Code 50674 (Sumner, IA)](home-value-distribution-50674.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50674>
+- [Home Value Distribution in ZIP Code 50675 (Traer, IA)](home-value-distribution-50675.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50675>
+- [Home Value Distribution in ZIP Code 50676 (Tripoli, IA)](home-value-distribution-50676.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50676>
+- [Home Value Distribution in ZIP Code 50682 (Winthrop, IA)](home-value-distribution-50682.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50682>
+- [Home Value Distribution in ZIP Code 50701 (Waterloo, IA)](home-value-distribution-50701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50701>
+- [Home Value Distribution in ZIP Code 50830 (Afton, IA)](home-value-distribution-50830.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50830>
+- [Home Value Distribution in ZIP Code 50841 (Corning, IA)](home-value-distribution-50841.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50841>
+- [Home Value Distribution in ZIP Code 50854 (Mount Ayr, IA)](home-value-distribution-50854.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/50854>
+- [Home Value Distribution in ZIP Code 51002 (Alta, IA)](home-value-distribution-51002.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51002>
+- [Home Value Distribution in ZIP Code 51012 (Cherokee, IA)](home-value-distribution-51012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51012>
+- [Home Value Distribution in ZIP Code 51024 (Hinton, IA)](home-value-distribution-51024.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51024>
+- [Home Value Distribution in ZIP Code 51034 (Mapleton, IA)](home-value-distribution-51034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51034>
+- [Home Value Distribution in ZIP Code 51035 (Marcus, IA)](home-value-distribution-51035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51035>
+- [Home Value Distribution in ZIP Code 51039 (Moville, IA)](home-value-distribution-51039.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51039>
+- [Home Value Distribution in ZIP Code 51050 (Remsen, IA)](home-value-distribution-51050.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51050>
+- [Home Value Distribution in ZIP Code 51054 (Sergeant Bluff, IA)](home-value-distribution-51054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51054>
+- [Home Value Distribution in ZIP Code 51201 (Sheldon, IA)](home-value-distribution-51201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51201>
+- [Home Value Distribution in ZIP Code 51240 (Inwood, IA)](home-value-distribution-51240.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51240>
+- [Home Value Distribution in ZIP Code 51250 (Sioux Center, IA)](home-value-distribution-51250.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51250>
+- [Home Value Distribution in ZIP Code 51334 (Estherville, IA)](home-value-distribution-51334.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51334>
+- [Home Value Distribution in ZIP Code 51442 (Denison, IA)](home-value-distribution-51442.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51442>
+- [Home Value Distribution in ZIP Code 51449 (Lake City, IA)](home-value-distribution-51449.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51449>
+- [Home Value Distribution in ZIP Code 51521 (Avoca, IA)](home-value-distribution-51521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51521>
+- [Home Value Distribution in ZIP Code 51526 (Crescent, IA)](home-value-distribution-51526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51526>
+- [Home Value Distribution in ZIP Code 51537 (Harlan, IA)](home-value-distribution-51537.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51537>
+- [Home Value Distribution in ZIP Code 51546 (Logan, IA)](home-value-distribution-51546.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51546>
+- [Home Value Distribution in ZIP Code 51555 (Missouri Valley, IA)](home-value-distribution-51555.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51555>
+- [Home Value Distribution in ZIP Code 51601 (Shenandoah, IA)](home-value-distribution-51601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51601>
+- [Home Value Distribution in ZIP Code 51632 (Clarinda, IA)](home-value-distribution-51632.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/51632>
+- [Home Value Distribution in ZIP Code 52003 (Dubuque, IA)](home-value-distribution-52003.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52003>
+- [Home Value Distribution in ZIP Code 52032 (Bernard, IA)](home-value-distribution-52032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52032>
+- [Home Value Distribution in ZIP Code 52033 (Cascade, IA)](home-value-distribution-52033.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52033>
+- [Home Value Distribution in ZIP Code 52040 (Dyersville, IA)](home-value-distribution-52040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52040>
+- [Home Value Distribution in ZIP Code 52042 (Edgewood, IA)](home-value-distribution-52042.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52042>
+- [Home Value Distribution in ZIP Code 52046 (Farley, IA)](home-value-distribution-52046.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52046>
+- [Home Value Distribution in ZIP Code 52052 (Guttenberg, IA)](home-value-distribution-52052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52052>
+- [Home Value Distribution in ZIP Code 52057 (Manchester, IA)](home-value-distribution-52057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52057>
+- [Home Value Distribution in ZIP Code 52076 (Strawberry Point, IA)](home-value-distribution-52076.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52076>
+- [Home Value Distribution in ZIP Code 52101 (Decorah, IA)](home-value-distribution-52101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52101>
+- [Home Value Distribution in ZIP Code 52159 (Monona, IA)](home-value-distribution-52159.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52159>
+- [Home Value Distribution in ZIP Code 52175 (West Union, IA)](home-value-distribution-52175.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52175>
+- [Home Value Distribution in ZIP Code 52205 (Anamosa, IA)](home-value-distribution-52205.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52205>
+- [Home Value Distribution in ZIP Code 52206 (Atkins, IA)](home-value-distribution-52206.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52206>
+- [Home Value Distribution in ZIP Code 52211 (Brooklyn, IA)](home-value-distribution-52211.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52211>
+- [Home Value Distribution in ZIP Code 52218 (Coggon, IA)](home-value-distribution-52218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52218>
+- [Home Value Distribution in ZIP Code 52240 (Iowa City, IA)](home-value-distribution-52240.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52240>
+- [Home Value Distribution in ZIP Code 52245 (Iowa City, IA)](home-value-distribution-52245.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52245>
+- [Home Value Distribution in ZIP Code 52248 (Keota, IA)](home-value-distribution-52248.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52248>
+- [Home Value Distribution in ZIP Code 52306 (Mechanicsville, IA)](home-value-distribution-52306.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52306>
+- [Home Value Distribution in ZIP Code 52310 (Monticello, IA)](home-value-distribution-52310.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52310>
+- [Home Value Distribution in ZIP Code 52314 (Mount Vernon, IA)](home-value-distribution-52314.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52314>
+- [Home Value Distribution in ZIP Code 52322 (Oxford, IA)](home-value-distribution-52322.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52322>
+- [Home Value Distribution in ZIP Code 52328 (Robins, IA)](home-value-distribution-52328.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52328>
+- [Home Value Distribution in ZIP Code 52333 (Solon, IA)](home-value-distribution-52333.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52333>
+- [Home Value Distribution in ZIP Code 52349 (Vinton, IA)](home-value-distribution-52349.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52349>
+- [Home Value Distribution in ZIP Code 52353 (Washington, IA)](home-value-distribution-52353.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52353>
+- [Home Value Distribution in ZIP Code 52358 (West Branch, IA)](home-value-distribution-52358.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52358>
+- [Home Value Distribution in ZIP Code 52361 (Williamsburg, IA)](home-value-distribution-52361.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52361>
+- [Home Value Distribution in ZIP Code 52402 (Cedar Rapids, IA)](home-value-distribution-52402.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52402>
+- [Home Value Distribution in ZIP Code 52411 (Cedar Rapids, IA)](home-value-distribution-52411.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52411>
+- [Home Value Distribution in ZIP Code 52531 (Albia, IA)](home-value-distribution-52531.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52531>
+- [Home Value Distribution in ZIP Code 52544 (Centerville, IA)](home-value-distribution-52544.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52544>
+- [Home Value Distribution in ZIP Code 52571 (Moravia, IA)](home-value-distribution-52571.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52571>
+- [Home Value Distribution in ZIP Code 52577 (Oskaloosa, IA)](home-value-distribution-52577.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52577>
+- [Home Value Distribution in ZIP Code 52591 (Sigourney, IA)](home-value-distribution-52591.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52591>
+- [Home Value Distribution in ZIP Code 52632 (Keokuk, IA)](home-value-distribution-52632.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52632>
+- [Home Value Distribution in ZIP Code 52645 (New London, IA)](home-value-distribution-52645.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52645>
+- [Home Value Distribution in ZIP Code 52653 (Wapello, IA)](home-value-distribution-52653.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52653>
+- [Home Value Distribution in ZIP Code 52730 (Camanche, IA)](home-value-distribution-52730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52730>
+- [Home Value Distribution in ZIP Code 52755 (Lone Tree, IA)](home-value-distribution-52755.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52755>
+- [Home Value Distribution in ZIP Code 52772 (Tipton, IA)](home-value-distribution-52772.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52772>
+- [Home Value Distribution in ZIP Code 52776 (West Liberty, IA)](home-value-distribution-52776.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52776>
+- [Home Value Distribution in ZIP Code 52802 (Davenport, IA)](home-value-distribution-52802.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/52802>
+- [Home Value Distribution in ZIP Code 53002 (Allenton, WI)](home-value-distribution-53002.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53002>
+- [Home Value Distribution in ZIP Code 53004 (Belgium, WI)](home-value-distribution-53004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53004>
+- [Home Value Distribution in ZIP Code 53005 (Brookfield, WI)](home-value-distribution-53005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53005>
+- [Home Value Distribution in ZIP Code 53006 (Brownsville, WI)](home-value-distribution-53006.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53006>
+- [Home Value Distribution in ZIP Code 53017 (Colgate, WI)](home-value-distribution-53017.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53017>
+- [Home Value Distribution in ZIP Code 53018 (Delafield, WI)](home-value-distribution-53018.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53018>
+- [Home Value Distribution in ZIP Code 53022 (Germantown, WI)](home-value-distribution-53022.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53022>
+- [Home Value Distribution in ZIP Code 53023 (Glenbeulah, WI)](home-value-distribution-53023.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53023>
+- [Home Value Distribution in ZIP Code 53024 (Grafton, WI)](home-value-distribution-53024.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53024>
+- [Home Value Distribution in ZIP Code 53027 (Hartford, WI)](home-value-distribution-53027.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53027>
+- [Home Value Distribution in ZIP Code 53032 (Horicon, WI)](home-value-distribution-53032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53032>
+- [Home Value Distribution in ZIP Code 53033 (Hubertus, WI)](home-value-distribution-53033.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53033>
+- [Home Value Distribution in ZIP Code 53037 (Jackson, WI)](home-value-distribution-53037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53037>
+- [Home Value Distribution in ZIP Code 53038 (Johnson Creek, WI)](home-value-distribution-53038.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53038>
+- [Home Value Distribution in ZIP Code 53045 (Brookfield, WI)](home-value-distribution-53045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53045>
+- [Home Value Distribution in ZIP Code 53048 (Lomira, WI)](home-value-distribution-53048.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53048>
+- [Home Value Distribution in ZIP Code 53057 (Mount Calvary, WI)](home-value-distribution-53057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53057>
+- [Home Value Distribution in ZIP Code 53061 (New Holstein, WI)](home-value-distribution-53061.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53061>
+- [Home Value Distribution in ZIP Code 53065 (Oakfield, WI)](home-value-distribution-53065.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53065>
+- [Home Value Distribution in ZIP Code 53072 (Pewaukee, WI)](home-value-distribution-53072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53072>
+- [Home Value Distribution in ZIP Code 53078 (Rubicon, WI)](home-value-distribution-53078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53078>
+- [Home Value Distribution in ZIP Code 53081 (Sheboygan, WI)](home-value-distribution-53081.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53081>
+- [Home Value Distribution in ZIP Code 53092 (Mequon, WI)](home-value-distribution-53092.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53092>
+- [Home Value Distribution in ZIP Code 53094 (Watertown, WI)](home-value-distribution-53094.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53094>
+- [Home Value Distribution in ZIP Code 53098 (Watertown, WI)](home-value-distribution-53098.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53098>
+- [Home Value Distribution in ZIP Code 53103 (Big Bend, WI)](home-value-distribution-53103.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53103>
+- [Home Value Distribution in ZIP Code 53104 (Bristol, WI)](home-value-distribution-53104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53104>
+- [Home Value Distribution in ZIP Code 53115 (Delavan, WI)](home-value-distribution-53115.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53115>
+- [Home Value Distribution in ZIP Code 53120 (East Troy, WI)](home-value-distribution-53120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53120>
+- [Home Value Distribution in ZIP Code 53125 (Fontana, WI)](home-value-distribution-53125.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53125>
+- [Home Value Distribution in ZIP Code 53128 (Genoa City, WI)](home-value-distribution-53128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53128>
+- [Home Value Distribution in ZIP Code 53130 (Hales Corners, WI)](home-value-distribution-53130.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53130>
+- [Home Value Distribution in ZIP Code 53143 (Kenosha, WI)](home-value-distribution-53143.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53143>
+- [Home Value Distribution in ZIP Code 53154 (Oak Creek, WI)](home-value-distribution-53154.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53154>
+- [Home Value Distribution in ZIP Code 53158 (Pleasant Prairie, WI)](home-value-distribution-53158.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53158>
+- [Home Value Distribution in ZIP Code 53178 (Sullivan, WI)](home-value-distribution-53178.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53178>
+- [Home Value Distribution in ZIP Code 53179 (Trevor, WI)](home-value-distribution-53179.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53179>
+- [Home Value Distribution in ZIP Code 53181 (Twin Lakes, WI)](home-value-distribution-53181.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53181>
+- [Home Value Distribution in ZIP Code 53185 (Waterford, WI)](home-value-distribution-53185.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53185>
+- [Home Value Distribution in ZIP Code 53186 (Waukesha, WI)](home-value-distribution-53186.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53186>
+- [Home Value Distribution in ZIP Code 53188 (Waukesha, WI)](home-value-distribution-53188.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53188>
+- [Home Value Distribution in ZIP Code 53190 (Whitewater, WI)](home-value-distribution-53190.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53190>
+- [Home Value Distribution in ZIP Code 53206 (Milwaukee, WI)](home-value-distribution-53206.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53206>
+- [Home Value Distribution in ZIP Code 53207 (Milwaukee, WI)](home-value-distribution-53207.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53207>
+- [Home Value Distribution in ZIP Code 53213 (Milwaukee, WI)](home-value-distribution-53213.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53213>
+- [Home Value Distribution in ZIP Code 53214 (Milwaukee, WI)](home-value-distribution-53214.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53214>
+- [Home Value Distribution in ZIP Code 53218 (Milwaukee, WI)](home-value-distribution-53218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53218>
+- [Home Value Distribution in ZIP Code 53224 (Milwaukee, WI)](home-value-distribution-53224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53224>
+- [Home Value Distribution in ZIP Code 53402 (Racine, WI)](home-value-distribution-53402.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53402>
+- [Home Value Distribution in ZIP Code 53503 (Arena, WI)](home-value-distribution-53503.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53503>
+- [Home Value Distribution in ZIP Code 53511 (Beloit, WI)](home-value-distribution-53511.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53511>
+- [Home Value Distribution in ZIP Code 53516 (Blanchardville, WI)](home-value-distribution-53516.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53516>
+- [Home Value Distribution in ZIP Code 53517 (Blue Mounds, WI)](home-value-distribution-53517.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53517>
+- [Home Value Distribution in ZIP Code 53518 (Blue River, WI)](home-value-distribution-53518.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53518>
+- [Home Value Distribution in ZIP Code 53527 (Cottage Grove, WI)](home-value-distribution-53527.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53527>
+- [Home Value Distribution in ZIP Code 53532 (Deforest, WI)](home-value-distribution-53532.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53532>
+- [Home Value Distribution in ZIP Code 53533 (Dodgeville, WI)](home-value-distribution-53533.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53533>
+- [Home Value Distribution in ZIP Code 53536 (Evansville, WI)](home-value-distribution-53536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53536>
+- [Home Value Distribution in ZIP Code 53538 (Fort Atkinson, WI)](home-value-distribution-53538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53538>
+- [Home Value Distribution in ZIP Code 53548 (Janesville, WI)](home-value-distribution-53548.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53548>
+- [Home Value Distribution in ZIP Code 53555 (Lodi, WI)](home-value-distribution-53555.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53555>
+- [Home Value Distribution in ZIP Code 53559 (Marshall, WI)](home-value-distribution-53559.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53559>
+- [Home Value Distribution in ZIP Code 53561 (Merrimac, WI)](home-value-distribution-53561.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53561>
+- [Home Value Distribution in ZIP Code 53562 (Middleton, WI)](home-value-distribution-53562.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53562>
+- [Home Value Distribution in ZIP Code 53565 (Mineral Point, WI)](home-value-distribution-53565.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53565>
+- [Home Value Distribution in ZIP Code 53566 (Monroe, WI)](home-value-distribution-53566.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53566>
+- [Home Value Distribution in ZIP Code 53572 (Mount Horeb, WI)](home-value-distribution-53572.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53572>
+- [Home Value Distribution in ZIP Code 53573 (Muscoda, WI)](home-value-distribution-53573.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53573>
+- [Home Value Distribution in ZIP Code 53576 (Orfordville, WI)](home-value-distribution-53576.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53576>
+- [Home Value Distribution in ZIP Code 53579 (Reeseville, WI)](home-value-distribution-53579.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53579>
+- [Home Value Distribution in ZIP Code 53581 (Richland Center, WI)](home-value-distribution-53581.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53581>
+- [Home Value Distribution in ZIP Code 53585 (Sharon, WI)](home-value-distribution-53585.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53585>
+- [Home Value Distribution in ZIP Code 53586 (Shullsburg, WI)](home-value-distribution-53586.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53586>
+- [Home Value Distribution in ZIP Code 53590 (Sun Prairie, WI)](home-value-distribution-53590.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53590>
+- [Home Value Distribution in ZIP Code 53594 (Waterloo, WI)](home-value-distribution-53594.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53594>
+- [Home Value Distribution in ZIP Code 53598 (Windsor, WI)](home-value-distribution-53598.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53598>
+- [Home Value Distribution in ZIP Code 53715 (Madison, WI)](home-value-distribution-53715.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53715>
+- [Home Value Distribution in ZIP Code 53716 (Madison, WI)](home-value-distribution-53716.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53716>
+- [Home Value Distribution in ZIP Code 53809 (Fennimore, WI)](home-value-distribution-53809.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53809>
+- [Home Value Distribution in ZIP Code 53811 (Hazel Green, WI)](home-value-distribution-53811.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53811>
+- [Home Value Distribution in ZIP Code 53813 (Lancaster, WI)](home-value-distribution-53813.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53813>
+- [Home Value Distribution in ZIP Code 53818 (Platteville, WI)](home-value-distribution-53818.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53818>
+- [Home Value Distribution in ZIP Code 53820 (Potosi, WI)](home-value-distribution-53820.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53820>
+- [Home Value Distribution in ZIP Code 53923 (Cambria, WI)](home-value-distribution-53923.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53923>
+- [Home Value Distribution in ZIP Code 53932 (Fall River, WI)](home-value-distribution-53932.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53932>
+- [Home Value Distribution in ZIP Code 53933 (Fox Lake, WI)](home-value-distribution-53933.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53933>
+- [Home Value Distribution in ZIP Code 53934 (Friendship, WI)](home-value-distribution-53934.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53934>
+- [Home Value Distribution in ZIP Code 53941 (La Valle, WI)](home-value-distribution-53941.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53941>
+- [Home Value Distribution in ZIP Code 53951 (North Freedom, WI)](home-value-distribution-53951.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53951>
+- [Home Value Distribution in ZIP Code 53954 (Pardeeville, WI)](home-value-distribution-53954.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53954>
+- [Home Value Distribution in ZIP Code 53959 (Reedsburg, WI)](home-value-distribution-53959.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53959>
+- [Home Value Distribution in ZIP Code 53965 (Wisconsin Dells, WI)](home-value-distribution-53965.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/53965>
+- [Home Value Distribution in ZIP Code 54005 (Clear Lake, WI)](home-value-distribution-54005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54005>
+- [Home Value Distribution in ZIP Code 54011 (Ellsworth, WI)](home-value-distribution-54011.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54011>
+- [Home Value Distribution in ZIP Code 54013 (Glenwood City, WI)](home-value-distribution-54013.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54013>
+- [Home Value Distribution in ZIP Code 54016 (Hudson, WI)](home-value-distribution-54016.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54016>
+- [Home Value Distribution in ZIP Code 54028 (Woodville, WI)](home-value-distribution-54028.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54028>
+- [Home Value Distribution in ZIP Code 54106 (Black Creek, WI)](home-value-distribution-54106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54106>
+- [Home Value Distribution in ZIP Code 54107 (Bonduel, WI)](home-value-distribution-54107.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54107>
+- [Home Value Distribution in ZIP Code 54112 (Coleman, WI)](home-value-distribution-54112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54112>
+- [Home Value Distribution in ZIP Code 54113 (Combined Locks, WI)](home-value-distribution-54113.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54113>
+- [Home Value Distribution in ZIP Code 54114 (Crivitz, WI)](home-value-distribution-54114.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54114>
+- [Home Value Distribution in ZIP Code 54115 (De Pere, WI)](home-value-distribution-54115.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54115>
+- [Home Value Distribution in ZIP Code 54121 (Florence, WI)](home-value-distribution-54121.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54121>
+- [Home Value Distribution in ZIP Code 54149 (Mountain, WI)](home-value-distribution-54149.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54149>
+- [Home Value Distribution in ZIP Code 54153 (Oconto, WI)](home-value-distribution-54153.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54153>
+- [Home Value Distribution in ZIP Code 54154 (Oconto Falls, WI)](home-value-distribution-54154.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54154>
+- [Home Value Distribution in ZIP Code 54157 (Peshtigo, WI)](home-value-distribution-54157.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54157>
+- [Home Value Distribution in ZIP Code 54162 (Pulaski, WI)](home-value-distribution-54162.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54162>
+- [Home Value Distribution in ZIP Code 54165 (Seymour, WI)](home-value-distribution-54165.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54165>
+- [Home Value Distribution in ZIP Code 54177 (Wausaukee, WI)](home-value-distribution-54177.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54177>
+- [Home Value Distribution in ZIP Code 54201 (Algoma, WI)](home-value-distribution-54201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54201>
+- [Home Value Distribution in ZIP Code 54208 (Denmark, WI)](home-value-distribution-54208.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54208>
+- [Home Value Distribution in ZIP Code 54209 (Egg Harbor, WI)](home-value-distribution-54209.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54209>
+- [Home Value Distribution in ZIP Code 54229 (New Franken, WI)](home-value-distribution-54229.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54229>
+- [Home Value Distribution in ZIP Code 54235 (Sturgeon Bay, WI)](home-value-distribution-54235.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54235>
+- [Home Value Distribution in ZIP Code 54245 (Valders, WI)](home-value-distribution-54245.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54245>
+- [Home Value Distribution in ZIP Code 54247 (Whitelaw, WI)](home-value-distribution-54247.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54247>
+- [Home Value Distribution in ZIP Code 54301 (Green Bay, WI)](home-value-distribution-54301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54301>
+- [Home Value Distribution in ZIP Code 54302 (Green Bay, WI)](home-value-distribution-54302.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54302>
+- [Home Value Distribution in ZIP Code 54412 (Auburndale, WI)](home-value-distribution-54412.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54412>
+- [Home Value Distribution in ZIP Code 54414 (Birnamwood, WI)](home-value-distribution-54414.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54414>
+- [Home Value Distribution in ZIP Code 54416 (Bowler, WI)](home-value-distribution-54416.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54416>
+- [Home Value Distribution in ZIP Code 54423 (Custer, WI)](home-value-distribution-54423.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54423>
+- [Home Value Distribution in ZIP Code 54426 (Edgar, WI)](home-value-distribution-54426.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54426>
+- [Home Value Distribution in ZIP Code 54433 (Gilman, WI)](home-value-distribution-54433.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54433>
+- [Home Value Distribution in ZIP Code 54467 (Plover, WI)](home-value-distribution-54467.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54467>
+- [Home Value Distribution in ZIP Code 54469 (Port Edwards, WI)](home-value-distribution-54469.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54469>
+- [Home Value Distribution in ZIP Code 54479 (Spencer, WI)](home-value-distribution-54479.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54479>
+- [Home Value Distribution in ZIP Code 54484 (Stratford, WI)](home-value-distribution-54484.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54484>
+- [Home Value Distribution in ZIP Code 54486 (Tigerton, WI)](home-value-distribution-54486.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54486>
+- [Home Value Distribution in ZIP Code 54491 (White Lake, WI)](home-value-distribution-54491.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54491>
+- [Home Value Distribution in ZIP Code 54501 (Rhinelander, WI)](home-value-distribution-54501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54501>
+- [Home Value Distribution in ZIP Code 54512 (Boulder Junction, WI)](home-value-distribution-54512.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54512>
+- [Home Value Distribution in ZIP Code 54520 (Crandon, WI)](home-value-distribution-54520.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54520>
+- [Home Value Distribution in ZIP Code 54521 (Eagle River, WI)](home-value-distribution-54521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54521>
+- [Home Value Distribution in ZIP Code 54538 (Lac Du Flambeau, WI)](home-value-distribution-54538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54538>
+- [Home Value Distribution in ZIP Code 54558 (Saint Germain, WI)](home-value-distribution-54558.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54558>
+- [Home Value Distribution in ZIP Code 54562 (Three Lakes, WI)](home-value-distribution-54562.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54562>
+- [Home Value Distribution in ZIP Code 54613 (Arkdale, WI)](home-value-distribution-54613.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54613>
+- [Home Value Distribution in ZIP Code 54619 (Cashton, WI)](home-value-distribution-54619.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54619>
+- [Home Value Distribution in ZIP Code 54623 (Coon Valley, WI)](home-value-distribution-54623.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54623>
+- [Home Value Distribution in ZIP Code 54635 (Hixton, WI)](home-value-distribution-54635.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54635>
+- [Home Value Distribution in ZIP Code 54650 (Onalaska, WI)](home-value-distribution-54650.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54650>
+- [Home Value Distribution in ZIP Code 54656 (Sparta, WI)](home-value-distribution-54656.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54656>
+- [Home Value Distribution in ZIP Code 54660 (Tomah, WI)](home-value-distribution-54660.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54660>
+- [Home Value Distribution in ZIP Code 54665 (Viroqua, WI)](home-value-distribution-54665.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54665>
+- [Home Value Distribution in ZIP Code 54666 (Warrens, WI)](home-value-distribution-54666.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54666>
+- [Home Value Distribution in ZIP Code 54667 (Westby, WI)](home-value-distribution-54667.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54667>
+- [Home Value Distribution in ZIP Code 54669 (West Salem, WI)](home-value-distribution-54669.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54669>
+- [Home Value Distribution in ZIP Code 54720 (Altoona, WI)](home-value-distribution-54720.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54720>
+- [Home Value Distribution in ZIP Code 54725 (Boyceville, WI)](home-value-distribution-54725.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54725>
+- [Home Value Distribution in ZIP Code 54730 (Colfax, WI)](home-value-distribution-54730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54730>
+- [Home Value Distribution in ZIP Code 54741 (Fairchild, WI)](home-value-distribution-54741.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54741>
+- [Home Value Distribution in ZIP Code 54745 (Holcombe, WI)](home-value-distribution-54745.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54745>
+- [Home Value Distribution in ZIP Code 54755 (Mondovi, WI)](home-value-distribution-54755.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54755>
+- [Home Value Distribution in ZIP Code 54757 (New Auburn, WI)](home-value-distribution-54757.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54757>
+- [Home Value Distribution in ZIP Code 54771 (Thorp, WI)](home-value-distribution-54771.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54771>
+- [Home Value Distribution in ZIP Code 54773 (Whitehall, WI)](home-value-distribution-54773.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54773>
+- [Home Value Distribution in ZIP Code 54801 (Spooner, WI)](home-value-distribution-54801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54801>
+- [Home Value Distribution in ZIP Code 54805 (Almena, WI)](home-value-distribution-54805.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54805>
+- [Home Value Distribution in ZIP Code 54817 (Birchwood, WI)](home-value-distribution-54817.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54817>
+- [Home Value Distribution in ZIP Code 54821 (Cable, WI)](home-value-distribution-54821.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54821>
+- [Home Value Distribution in ZIP Code 54822 (Cameron, WI)](home-value-distribution-54822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54822>
+- [Home Value Distribution in ZIP Code 54840 (Grantsburg, WI)](home-value-distribution-54840.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54840>
+- [Home Value Distribution in ZIP Code 54848 (Ladysmith, WI)](home-value-distribution-54848.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54848>
+- [Home Value Distribution in ZIP Code 54849 (Lake Nebagamon, WI)](home-value-distribution-54849.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54849>
+- [Home Value Distribution in ZIP Code 54856 (Mason, WI)](home-value-distribution-54856.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54856>
+- [Home Value Distribution in ZIP Code 54873 (Solon Springs, WI)](home-value-distribution-54873.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54873>
+- [Home Value Distribution in ZIP Code 54880 (Superior, WI)](home-value-distribution-54880.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54880>
+- [Home Value Distribution in ZIP Code 54902 (Oshkosh, WI)](home-value-distribution-54902.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54902>
+- [Home Value Distribution in ZIP Code 54911 (Appleton, WI)](home-value-distribution-54911.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54911>
+- [Home Value Distribution in ZIP Code 54913 (Appleton, WI)](home-value-distribution-54913.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54913>
+- [Home Value Distribution in ZIP Code 54914 (Appleton, WI)](home-value-distribution-54914.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54914>
+- [Home Value Distribution in ZIP Code 54921 (Bancroft, WI)](home-value-distribution-54921.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54921>
+- [Home Value Distribution in ZIP Code 54940 (Fremont, WI)](home-value-distribution-54940.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54940>
+- [Home Value Distribution in ZIP Code 54944 (Hortonville, WI)](home-value-distribution-54944.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54944>
+- [Home Value Distribution in ZIP Code 54950 (Marion, WI)](home-value-distribution-54950.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54950>
+- [Home Value Distribution in ZIP Code 54960 (Neshkoro, WI)](home-value-distribution-54960.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54960>
+- [Home Value Distribution in ZIP Code 54961 (New London, WI)](home-value-distribution-54961.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54961>
+- [Home Value Distribution in ZIP Code 54968 (Princeton, WI)](home-value-distribution-54968.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54968>
+- [Home Value Distribution in ZIP Code 54979 (Van Dyne, WI)](home-value-distribution-54979.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54979>
+- [Home Value Distribution in ZIP Code 54981 (Waupaca, WI)](home-value-distribution-54981.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54981>
+- [Home Value Distribution in ZIP Code 54982 (Wautoma, WI)](home-value-distribution-54982.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54982>
+- [Home Value Distribution in ZIP Code 54984 (Wild Rose, WI)](home-value-distribution-54984.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/54984>
+- [Home Value Distribution in ZIP Code 55001 (Afton, MN)](home-value-distribution-55001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55001>
+- [Home Value Distribution in ZIP Code 55005 (Bethel, MN)](home-value-distribution-55005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55005>
+- [Home Value Distribution in ZIP Code 55006 (Braham, MN)](home-value-distribution-55006.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55006>
+- [Home Value Distribution in ZIP Code 55012 (Center City, MN)](home-value-distribution-55012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55012>
+- [Home Value Distribution in ZIP Code 55013 (Chisago City, MN)](home-value-distribution-55013.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55013>
+- [Home Value Distribution in ZIP Code 55020 (Elko New Market, MN)](home-value-distribution-55020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55020>
+- [Home Value Distribution in ZIP Code 55021 (Faribault, MN)](home-value-distribution-55021.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55021>
+- [Home Value Distribution in ZIP Code 55025 (Forest Lake, MN)](home-value-distribution-55025.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55025>
+- [Home Value Distribution in ZIP Code 55041 (Lake City, MN)](home-value-distribution-55041.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55041>
+- [Home Value Distribution in ZIP Code 55045 (Lindstrom, MN)](home-value-distribution-55045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55045>
+- [Home Value Distribution in ZIP Code 55047 (Marine On Saint Croix, MN)](home-value-distribution-55047.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55047>
+- [Home Value Distribution in ZIP Code 55055 (Newport, MN)](home-value-distribution-55055.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55055>
+- [Home Value Distribution in ZIP Code 55057 (Northfield, MN)](home-value-distribution-55057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55057>
+- [Home Value Distribution in ZIP Code 55063 (Pine City, MN)](home-value-distribution-55063.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55063>
+- [Home Value Distribution in ZIP Code 55066 (Red Wing, MN)](home-value-distribution-55066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55066>
+- [Home Value Distribution in ZIP Code 55069 (Rush City, MN)](home-value-distribution-55069.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55069>
+- [Home Value Distribution in ZIP Code 55070 (Saint Francis, MN)](home-value-distribution-55070.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55070>
+- [Home Value Distribution in ZIP Code 55071 (Saint Paul Park, MN)](home-value-distribution-55071.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55071>
+- [Home Value Distribution in ZIP Code 55072 (Sandstone, MN)](home-value-distribution-55072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55072>
+- [Home Value Distribution in ZIP Code 55073 (Scandia, MN)](home-value-distribution-55073.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55073>
+- [Home Value Distribution in ZIP Code 55075 (South Saint Paul, MN)](home-value-distribution-55075.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55075>
+- [Home Value Distribution in ZIP Code 55077 (Inver Grove Heights, MN)](home-value-distribution-55077.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55077>
+- [Home Value Distribution in ZIP Code 55080 (Stanchfield, MN)](home-value-distribution-55080.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55080>
+- [Home Value Distribution in ZIP Code 55082 (Stillwater, MN)](home-value-distribution-55082.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55082>
+- [Home Value Distribution in ZIP Code 55084 (Taylors Falls, MN)](home-value-distribution-55084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55084>
+- [Home Value Distribution in ZIP Code 55088 (Webster, MN)](home-value-distribution-55088.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55088>
+- [Home Value Distribution in ZIP Code 55092 (Wyoming, MN)](home-value-distribution-55092.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55092>
+- [Home Value Distribution in ZIP Code 55101 (Saint Paul, MN)](home-value-distribution-55101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55101>
+- [Home Value Distribution in ZIP Code 55108 (Saint Paul, MN)](home-value-distribution-55108.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55108>
+- [Home Value Distribution in ZIP Code 55110 (Saint Paul, MN)](home-value-distribution-55110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55110>
+- [Home Value Distribution in ZIP Code 55113 (Saint Paul, MN)](home-value-distribution-55113.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55113>
+- [Home Value Distribution in ZIP Code 55117 (Saint Paul, MN)](home-value-distribution-55117.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55117>
+- [Home Value Distribution in ZIP Code 55121 (Saint Paul, MN)](home-value-distribution-55121.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55121>
+- [Home Value Distribution in ZIP Code 55122 (Saint Paul, MN)](home-value-distribution-55122.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55122>
+- [Home Value Distribution in ZIP Code 55129 (Saint Paul, MN)](home-value-distribution-55129.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55129>
+- [Home Value Distribution in ZIP Code 55302 (Annandale, MN)](home-value-distribution-55302.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55302>
+- [Home Value Distribution in ZIP Code 55303 (Anoka, MN)](home-value-distribution-55303.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55303>
+- [Home Value Distribution in ZIP Code 55306 (Burnsville, MN)](home-value-distribution-55306.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55306>
+- [Home Value Distribution in ZIP Code 55307 (Arlington, MN)](home-value-distribution-55307.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55307>
+- [Home Value Distribution in ZIP Code 55315 (Carver, MN)](home-value-distribution-55315.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55315>
+- [Home Value Distribution in ZIP Code 55316 (Champlin, MN)](home-value-distribution-55316.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55316>
+- [Home Value Distribution in ZIP Code 55317 (Chanhassen, MN)](home-value-distribution-55317.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55317>
+- [Home Value Distribution in ZIP Code 55319 (Clear Lake, MN)](home-value-distribution-55319.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55319>
+- [Home Value Distribution in ZIP Code 55327 (Dayton, MN)](home-value-distribution-55327.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55327>
+- [Home Value Distribution in ZIP Code 55332 (Fairfax, MN)](home-value-distribution-55332.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55332>
+- [Home Value Distribution in ZIP Code 55334 (Gaylord, MN)](home-value-distribution-55334.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55334>
+- [Home Value Distribution in ZIP Code 55344 (Eden Prairie, MN)](home-value-distribution-55344.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55344>
+- [Home Value Distribution in ZIP Code 55345 (Minnetonka, MN)](home-value-distribution-55345.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55345>
+- [Home Value Distribution in ZIP Code 55346 (Eden Prairie, MN)](home-value-distribution-55346.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55346>
+- [Home Value Distribution in ZIP Code 55347 (Eden Prairie, MN)](home-value-distribution-55347.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55347>
+- [Home Value Distribution in ZIP Code 55350 (Hutchinson, MN)](home-value-distribution-55350.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55350>
+- [Home Value Distribution in ZIP Code 55354 (Lester Prairie, MN)](home-value-distribution-55354.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55354>
+- [Home Value Distribution in ZIP Code 55356 (Long Lake, MN)](home-value-distribution-55356.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55356>
+- [Home Value Distribution in ZIP Code 55357 (Loretto, MN)](home-value-distribution-55357.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55357>
+- [Home Value Distribution in ZIP Code 55358 (Maple Lake, MN)](home-value-distribution-55358.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55358>
+- [Home Value Distribution in ZIP Code 55359 (Maple Plain, MN)](home-value-distribution-55359.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55359>
+- [Home Value Distribution in ZIP Code 55364 (Mound, MN)](home-value-distribution-55364.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55364>
+- [Home Value Distribution in ZIP Code 55368 (Norwood Young America, MN)](home-value-distribution-55368.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55368>
+- [Home Value Distribution in ZIP Code 55372 (Prior Lake, MN)](home-value-distribution-55372.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55372>
+- [Home Value Distribution in ZIP Code 55386 (Victoria, MN)](home-value-distribution-55386.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55386>
+- [Home Value Distribution in ZIP Code 55403 (Minneapolis, MN)](home-value-distribution-55403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55403>
+- [Home Value Distribution in ZIP Code 55409 (Minneapolis, MN)](home-value-distribution-55409.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55409>
+- [Home Value Distribution in ZIP Code 55410 (Minneapolis, MN)](home-value-distribution-55410.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55410>
+- [Home Value Distribution in ZIP Code 55412 (Minneapolis, MN)](home-value-distribution-55412.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55412>
+- [Home Value Distribution in ZIP Code 55415 (Minneapolis, MN)](home-value-distribution-55415.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55415>
+- [Home Value Distribution in ZIP Code 55421 (Minneapolis, MN)](home-value-distribution-55421.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55421>
+- [Home Value Distribution in ZIP Code 55422 (Minneapolis, MN)](home-value-distribution-55422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55422>
+- [Home Value Distribution in ZIP Code 55426 (Minneapolis, MN)](home-value-distribution-55426.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55426>
+- [Home Value Distribution in ZIP Code 55429 (Minneapolis, MN)](home-value-distribution-55429.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55429>
+- [Home Value Distribution in ZIP Code 55432 (Minneapolis, MN)](home-value-distribution-55432.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55432>
+- [Home Value Distribution in ZIP Code 55442 (Minneapolis, MN)](home-value-distribution-55442.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55442>
+- [Home Value Distribution in ZIP Code 55443 (Minneapolis, MN)](home-value-distribution-55443.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55443>
+- [Home Value Distribution in ZIP Code 55448 (Minneapolis, MN)](home-value-distribution-55448.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55448>
+- [Home Value Distribution in ZIP Code 55614 (Silver Bay, MN)](home-value-distribution-55614.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55614>
+- [Home Value Distribution in ZIP Code 55709 (Bovey, MN)](home-value-distribution-55709.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55709>
+- [Home Value Distribution in ZIP Code 55721 (Cohasset, MN)](home-value-distribution-55721.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55721>
+- [Home Value Distribution in ZIP Code 55723 (Cook, MN)](home-value-distribution-55723.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55723>
+- [Home Value Distribution in ZIP Code 55731 (Ely, MN)](home-value-distribution-55731.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55731>
+- [Home Value Distribution in ZIP Code 55735 (Finlayson, MN)](home-value-distribution-55735.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55735>
+- [Home Value Distribution in ZIP Code 55741 (Gilbert, MN)](home-value-distribution-55741.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55741>
+- [Home Value Distribution in ZIP Code 55744 (Grand Rapids, MN)](home-value-distribution-55744.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55744>
+- [Home Value Distribution in ZIP Code 55746 (Hibbing, MN)](home-value-distribution-55746.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55746>
+- [Home Value Distribution in ZIP Code 55748 (Hill City, MN)](home-value-distribution-55748.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55748>
+- [Home Value Distribution in ZIP Code 55751 (Iron, MN)](home-value-distribution-55751.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55751>
+- [Home Value Distribution in ZIP Code 55760 (Mcgregor, MN)](home-value-distribution-55760.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55760>
+- [Home Value Distribution in ZIP Code 55771 (Orr, MN)](home-value-distribution-55771.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55771>
+- [Home Value Distribution in ZIP Code 55779 (Saginaw, MN)](home-value-distribution-55779.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55779>
+- [Home Value Distribution in ZIP Code 55790 (Tower, MN)](home-value-distribution-55790.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55790>
+- [Home Value Distribution in ZIP Code 55792 (Virginia, MN)](home-value-distribution-55792.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55792>
+- [Home Value Distribution in ZIP Code 55795 (Willow River, MN)](home-value-distribution-55795.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55795>
+- [Home Value Distribution in ZIP Code 55803 (Duluth, MN)](home-value-distribution-55803.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55803>
+- [Home Value Distribution in ZIP Code 55805 (Duluth, MN)](home-value-distribution-55805.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55805>
+- [Home Value Distribution in ZIP Code 55807 (Duluth, MN)](home-value-distribution-55807.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55807>
+- [Home Value Distribution in ZIP Code 55808 (Duluth, MN)](home-value-distribution-55808.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55808>
+- [Home Value Distribution in ZIP Code 55811 (Duluth, MN)](home-value-distribution-55811.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55811>
+- [Home Value Distribution in ZIP Code 55906 (Rochester, MN)](home-value-distribution-55906.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55906>
+- [Home Value Distribution in ZIP Code 55909 (Adams, MN)](home-value-distribution-55909.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55909>
+- [Home Value Distribution in ZIP Code 55920 (Byron, MN)](home-value-distribution-55920.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55920>
+- [Home Value Distribution in ZIP Code 55946 (Kenyon, MN)](home-value-distribution-55946.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55946>
+- [Home Value Distribution in ZIP Code 55949 (Lanesboro, MN)](home-value-distribution-55949.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55949>
+- [Home Value Distribution in ZIP Code 55960 (Oronoco, MN)](home-value-distribution-55960.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55960>
+- [Home Value Distribution in ZIP Code 55964 (Plainview, MN)](home-value-distribution-55964.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55964>
+- [Home Value Distribution in ZIP Code 55965 (Preston, MN)](home-value-distribution-55965.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55965>
+- [Home Value Distribution in ZIP Code 55972 (Saint Charles, MN)](home-value-distribution-55972.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55972>
+- [Home Value Distribution in ZIP Code 55974 (Spring Grove, MN)](home-value-distribution-55974.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55974>
+- [Home Value Distribution in ZIP Code 55985 (West Concord, MN)](home-value-distribution-55985.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/55985>
+- [Home Value Distribution in ZIP Code 56003 (Mankato, MN)](home-value-distribution-56003.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56003>
+- [Home Value Distribution in ZIP Code 56007 (Albert Lea, MN)](home-value-distribution-56007.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56007>
+- [Home Value Distribution in ZIP Code 56024 (Eagle Lake, MN)](home-value-distribution-56024.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56024>
+- [Home Value Distribution in ZIP Code 56036 (Glenville, MN)](home-value-distribution-56036.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56036>
+- [Home Value Distribution in ZIP Code 56048 (Janesville, MN)](home-value-distribution-56048.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56048>
+- [Home Value Distribution in ZIP Code 56065 (Mapleton, MN)](home-value-distribution-56065.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56065>
+- [Home Value Distribution in ZIP Code 56081 (Saint James, MN)](home-value-distribution-56081.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56081>
+- [Home Value Distribution in ZIP Code 56087 (Springfield, MN)](home-value-distribution-56087.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56087>
+- [Home Value Distribution in ZIP Code 56093 (Waseca, MN)](home-value-distribution-56093.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56093>
+- [Home Value Distribution in ZIP Code 56101 (Windom, MN)](home-value-distribution-56101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56101>
+- [Home Value Distribution in ZIP Code 56110 (Adrian, MN)](home-value-distribution-56110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56110>
+- [Home Value Distribution in ZIP Code 56150 (Lakefield, MN)](home-value-distribution-56150.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56150>
+- [Home Value Distribution in ZIP Code 56172 (Slayton, MN)](home-value-distribution-56172.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56172>
+- [Home Value Distribution in ZIP Code 56178 (Tyler, MN)](home-value-distribution-56178.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56178>
+- [Home Value Distribution in ZIP Code 56187 (Worthington, MN)](home-value-distribution-56187.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56187>
+- [Home Value Distribution in ZIP Code 56222 (Clara City, MN)](home-value-distribution-56222.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56222>
+- [Home Value Distribution in ZIP Code 56229 (Cottonwood, MN)](home-value-distribution-56229.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56229>
+- [Home Value Distribution in ZIP Code 56265 (Montevideo, MN)](home-value-distribution-56265.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56265>
+- [Home Value Distribution in ZIP Code 56273 (New London, MN)](home-value-distribution-56273.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56273>
+- [Home Value Distribution in ZIP Code 56278 (Ortonville, MN)](home-value-distribution-56278.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56278>
+- [Home Value Distribution in ZIP Code 56284 (Renville, MN)](home-value-distribution-56284.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56284>
+- [Home Value Distribution in ZIP Code 56288 (Spicer, MN)](home-value-distribution-56288.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56288>
+- [Home Value Distribution in ZIP Code 56307 (Albany, MN)](home-value-distribution-56307.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56307>
+- [Home Value Distribution in ZIP Code 56330 (Foreston, MN)](home-value-distribution-56330.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56330>
+- [Home Value Distribution in ZIP Code 56332 (Garfield, MN)](home-value-distribution-56332.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56332>
+- [Home Value Distribution in ZIP Code 56334 (Glenwood, MN)](home-value-distribution-56334.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56334>
+- [Home Value Distribution in ZIP Code 56336 (Grey Eagle, MN)](home-value-distribution-56336.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56336>
+- [Home Value Distribution in ZIP Code 56338 (Hillman, MN)](home-value-distribution-56338.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56338>
+- [Home Value Distribution in ZIP Code 56342 (Isle, MN)](home-value-distribution-56342.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56342>
+- [Home Value Distribution in ZIP Code 56362 (Paynesville, MN)](home-value-distribution-56362.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56362>
+- [Home Value Distribution in ZIP Code 56367 (Rice, MN)](home-value-distribution-56367.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56367>
+- [Home Value Distribution in ZIP Code 56377 (Sartell, MN)](home-value-distribution-56377.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56377>
+- [Home Value Distribution in ZIP Code 56381 (Starbuck, MN)](home-value-distribution-56381.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56381>
+- [Home Value Distribution in ZIP Code 56425 (Baxter, MN)](home-value-distribution-56425.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56425>
+- [Home Value Distribution in ZIP Code 56431 (Aitkin, MN)](home-value-distribution-56431.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56431>
+- [Home Value Distribution in ZIP Code 56438 (Browerville, MN)](home-value-distribution-56438.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56438>
+- [Home Value Distribution in ZIP Code 56446 (Eagle Bend, MN)](home-value-distribution-56446.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56446>
+- [Home Value Distribution in ZIP Code 56464 (Menahga, MN)](home-value-distribution-56464.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56464>
+- [Home Value Distribution in ZIP Code 56470 (Park Rapids, MN)](home-value-distribution-56470.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56470>
+- [Home Value Distribution in ZIP Code 56474 (Pine River, MN)](home-value-distribution-56474.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56474>
+- [Home Value Distribution in ZIP Code 56482 (Wadena, MN)](home-value-distribution-56482.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56482>
+- [Home Value Distribution in ZIP Code 56511 (Audubon, MN)](home-value-distribution-56511.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56511>
+- [Home Value Distribution in ZIP Code 56514 (Barnesville, MN)](home-value-distribution-56514.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56514>
+- [Home Value Distribution in ZIP Code 56540 (Fertile, MN)](home-value-distribution-56540.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56540>
+- [Home Value Distribution in ZIP Code 56542 (Fosston, MN)](home-value-distribution-56542.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56542>
+- [Home Value Distribution in ZIP Code 56544 (Frazee, MN)](home-value-distribution-56544.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56544>
+- [Home Value Distribution in ZIP Code 56549 (Hawley, MN)](home-value-distribution-56549.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56549>
+- [Home Value Distribution in ZIP Code 56554 (Lake Park, MN)](home-value-distribution-56554.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56554>
+- [Home Value Distribution in ZIP Code 56572 (Pelican Rapids, MN)](home-value-distribution-56572.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56572>
+- [Home Value Distribution in ZIP Code 56589 (Waubun, MN)](home-value-distribution-56589.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56589>
+- [Home Value Distribution in ZIP Code 56628 (Bigfork, MN)](home-value-distribution-56628.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56628>
+- [Home Value Distribution in ZIP Code 56672 (Remer, MN)](home-value-distribution-56672.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56672>
+- [Home Value Distribution in ZIP Code 56676 (Shevlin, MN)](home-value-distribution-56676.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56676>
+- [Home Value Distribution in ZIP Code 56678 (Solway, MN)](home-value-distribution-56678.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56678>
+- [Home Value Distribution in ZIP Code 56701 (Thief River Falls, MN)](home-value-distribution-56701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56701>
+- [Home Value Distribution in ZIP Code 56721 (East Grand Forks, MN)](home-value-distribution-56721.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56721>
+- [Home Value Distribution in ZIP Code 56750 (Red Lake Falls, MN)](home-value-distribution-56750.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56750>
+- [Home Value Distribution in ZIP Code 56762 (Warren, MN)](home-value-distribution-56762.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/56762>
+- [Home Value Distribution in ZIP Code 57025 (Elk Point, SD)](home-value-distribution-57025.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57025>
+- [Home Value Distribution in ZIP Code 57028 (Flandreau, SD)](home-value-distribution-57028.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57028>
+- [Home Value Distribution in ZIP Code 57032 (Harrisburg, SD)](home-value-distribution-57032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57032>
+- [Home Value Distribution in ZIP Code 57033 (Hartford, SD)](home-value-distribution-57033.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57033>
+- [Home Value Distribution in ZIP Code 57035 (Humboldt, SD)](home-value-distribution-57035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57035>
+- [Home Value Distribution in ZIP Code 57043 (Marion, SD)](home-value-distribution-57043.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57043>
+- [Home Value Distribution in ZIP Code 57064 (Tea, SD)](home-value-distribution-57064.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57064>
+- [Home Value Distribution in ZIP Code 57078 (Yankton, SD)](home-value-distribution-57078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57078>
+- [Home Value Distribution in ZIP Code 57106 (Sioux Falls, SD)](home-value-distribution-57106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57106>
+- [Home Value Distribution in ZIP Code 57225 (Clark, SD)](home-value-distribution-57225.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57225>
+- [Home Value Distribution in ZIP Code 57252 (Milbank, SD)](home-value-distribution-57252.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57252>
+- [Home Value Distribution in ZIP Code 57325 (Chamberlain, SD)](home-value-distribution-57325.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57325>
+- [Home Value Distribution in ZIP Code 57349 (Howard, SD)](home-value-distribution-57349.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57349>
+- [Home Value Distribution in ZIP Code 57366 (Parkston, SD)](home-value-distribution-57366.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57366>
+- [Home Value Distribution in ZIP Code 57369 (Platte, SD)](home-value-distribution-57369.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57369>
+- [Home Value Distribution in ZIP Code 57380 (Wagner, SD)](home-value-distribution-57380.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57380>
+- [Home Value Distribution in ZIP Code 57442 (Gettysburg, SD)](home-value-distribution-57442.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57442>
+- [Home Value Distribution in ZIP Code 57469 (Redfield, SD)](home-value-distribution-57469.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57469>
+- [Home Value Distribution in ZIP Code 57501 (Pierre, SD)](home-value-distribution-57501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57501>
+- [Home Value Distribution in ZIP Code 57601 (Mobridge, SD)](home-value-distribution-57601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57601>
+- [Home Value Distribution in ZIP Code 57719 (Box Elder, SD)](home-value-distribution-57719.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57719>
+- [Home Value Distribution in ZIP Code 57769 (Piedmont, SD)](home-value-distribution-57769.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57769>
+- [Home Value Distribution in ZIP Code 57793 (Whitewood, SD)](home-value-distribution-57793.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/57793>
+- [Home Value Distribution in ZIP Code 58027 (Enderlin, ND)](home-value-distribution-58027.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58027>
+- [Home Value Distribution in ZIP Code 58042 (Harwood, ND)](home-value-distribution-58042.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58042>
+- [Home Value Distribution in ZIP Code 58051 (Kindred, ND)](home-value-distribution-58051.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58051>
+- [Home Value Distribution in ZIP Code 58078 (West Fargo, ND)](home-value-distribution-58078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58078>
+- [Home Value Distribution in ZIP Code 58316 (Belcourt, ND)](home-value-distribution-58316.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58316>
+- [Home Value Distribution in ZIP Code 58318 (Bottineau, ND)](home-value-distribution-58318.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58318>
+- [Home Value Distribution in ZIP Code 58523 (Beulah, ND)](home-value-distribution-58523.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58523>
+- [Home Value Distribution in ZIP Code 58545 (Hazen, ND)](home-value-distribution-58545.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58545>
+- [Home Value Distribution in ZIP Code 58554 (Mandan, ND)](home-value-distribution-58554.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58554>
+- [Home Value Distribution in ZIP Code 58701 (Minot, ND)](home-value-distribution-58701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58701>
+- [Home Value Distribution in ZIP Code 58785 (Surrey, ND)](home-value-distribution-58785.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/58785>
+- [Home Value Distribution in ZIP Code 59001 (Absarokee, MT)](home-value-distribution-59001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59001>
+- [Home Value Distribution in ZIP Code 59011 (Big Timber, MT)](home-value-distribution-59011.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59011>
+- [Home Value Distribution in ZIP Code 59019 (Columbus, MT)](home-value-distribution-59019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59019>
+- [Home Value Distribution in ZIP Code 59044 (Laurel, MT)](home-value-distribution-59044.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59044>
+- [Home Value Distribution in ZIP Code 59068 (Red Lodge, MT)](home-value-distribution-59068.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59068>
+- [Home Value Distribution in ZIP Code 59101 (Billings, MT)](home-value-distribution-59101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59101>
+- [Home Value Distribution in ZIP Code 59221 (Fairview, MT)](home-value-distribution-59221.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59221>
+- [Home Value Distribution in ZIP Code 59254 (Plentywood, MT)](home-value-distribution-59254.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59254>
+- [Home Value Distribution in ZIP Code 59436 (Fairfield, MT)](home-value-distribution-59436.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59436>
+- [Home Value Distribution in ZIP Code 59442 (Fort Benton, MT)](home-value-distribution-59442.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59442>
+- [Home Value Distribution in ZIP Code 59474 (Shelby, MT)](home-value-distribution-59474.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59474>
+- [Home Value Distribution in ZIP Code 59487 (Vaughn, MT)](home-value-distribution-59487.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59487>
+- [Home Value Distribution in ZIP Code 59501 (Havre, MT)](home-value-distribution-59501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59501>
+- [Home Value Distribution in ZIP Code 59523 (Chinook, MT)](home-value-distribution-59523.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59523>
+- [Home Value Distribution in ZIP Code 59538 (Malta, MT)](home-value-distribution-59538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59538>
+- [Home Value Distribution in ZIP Code 59644 (Townsend, MT)](home-value-distribution-59644.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59644>
+- [Home Value Distribution in ZIP Code 59645 (White Sulphur Springs, MT)](home-value-distribution-59645.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59645>
+- [Home Value Distribution in ZIP Code 59714 (Belgrade, MT)](home-value-distribution-59714.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59714>
+- [Home Value Distribution in ZIP Code 59722 (Deer Lodge, MT)](home-value-distribution-59722.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59722>
+- [Home Value Distribution in ZIP Code 59730 (Gallatin Gateway, MT)](home-value-distribution-59730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59730>
+- [Home Value Distribution in ZIP Code 59820 (Alberton, MT)](home-value-distribution-59820.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59820>
+- [Home Value Distribution in ZIP Code 59821 (Arlee, MT)](home-value-distribution-59821.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59821>
+- [Home Value Distribution in ZIP Code 59823 (Bonner, MT)](home-value-distribution-59823.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59823>
+- [Home Value Distribution in ZIP Code 59829 (Darby, MT)](home-value-distribution-59829.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59829>
+- [Home Value Distribution in ZIP Code 59834 (Frenchtown, MT)](home-value-distribution-59834.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59834>
+- [Home Value Distribution in ZIP Code 59865 (Saint Ignatius, MT)](home-value-distribution-59865.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59865>
+- [Home Value Distribution in ZIP Code 59901 (Kalispell, MT)](home-value-distribution-59901.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59901>
+- [Home Value Distribution in ZIP Code 59911 (Bigfork, MT)](home-value-distribution-59911.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59911>
+- [Home Value Distribution in ZIP Code 59922 (Lakeside, MT)](home-value-distribution-59922.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59922>
+- [Home Value Distribution in ZIP Code 59925 (Marion, MT)](home-value-distribution-59925.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/59925>
+- [Home Value Distribution in ZIP Code 60008 (Rolling Meadows, IL)](home-value-distribution-60008.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60008>
+- [Home Value Distribution in ZIP Code 60012 (Crystal Lake, IL)](home-value-distribution-60012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60012>
+- [Home Value Distribution in ZIP Code 60013 (Cary, IL)](home-value-distribution-60013.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60013>
+- [Home Value Distribution in ZIP Code 60014 (Crystal Lake, IL)](home-value-distribution-60014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60014>
+- [Home Value Distribution in ZIP Code 60018 (Des Plaines, IL)](home-value-distribution-60018.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60018>
+- [Home Value Distribution in ZIP Code 60025 (Glenview, IL)](home-value-distribution-60025.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60025>
+- [Home Value Distribution in ZIP Code 60030 (Grayslake, IL)](home-value-distribution-60030.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60030>
+- [Home Value Distribution in ZIP Code 60031 (Gurnee, IL)](home-value-distribution-60031.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60031>
+- [Home Value Distribution in ZIP Code 60040 (Highwood, IL)](home-value-distribution-60040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60040>
+- [Home Value Distribution in ZIP Code 60048 (Libertyville, IL)](home-value-distribution-60048.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60048>
+- [Home Value Distribution in ZIP Code 60051 (Mchenry, IL)](home-value-distribution-60051.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60051>
+- [Home Value Distribution in ZIP Code 60064 (North Chicago, IL)](home-value-distribution-60064.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60064>
+- [Home Value Distribution in ZIP Code 60084 (Wauconda, IL)](home-value-distribution-60084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60084>
+- [Home Value Distribution in ZIP Code 60087 (Waukegan, IL)](home-value-distribution-60087.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60087>
+- [Home Value Distribution in ZIP Code 60097 (Wonder Lake, IL)](home-value-distribution-60097.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60097>
+- [Home Value Distribution in ZIP Code 60098 (Woodstock, IL)](home-value-distribution-60098.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60098>
+- [Home Value Distribution in ZIP Code 60119 (Elburn, IL)](home-value-distribution-60119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60119>
+- [Home Value Distribution in ZIP Code 60124 (Elgin, IL)](home-value-distribution-60124.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60124>
+- [Home Value Distribution in ZIP Code 60130 (Forest Park, IL)](home-value-distribution-60130.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60130>
+- [Home Value Distribution in ZIP Code 60133 (Hanover Park, IL)](home-value-distribution-60133.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60133>
+- [Home Value Distribution in ZIP Code 60134 (Geneva, IL)](home-value-distribution-60134.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60134>
+- [Home Value Distribution in ZIP Code 60135 (Genoa, IL)](home-value-distribution-60135.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60135>
+- [Home Value Distribution in ZIP Code 60137 (Glen Ellyn, IL)](home-value-distribution-60137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60137>
+- [Home Value Distribution in ZIP Code 60139 (Glendale Heights, IL)](home-value-distribution-60139.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60139>
+- [Home Value Distribution in ZIP Code 60140 (Hampshire, IL)](home-value-distribution-60140.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60140>
+- [Home Value Distribution in ZIP Code 60143 (Itasca, IL)](home-value-distribution-60143.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60143>
+- [Home Value Distribution in ZIP Code 60146 (Kirkland, IL)](home-value-distribution-60146.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60146>
+- [Home Value Distribution in ZIP Code 60152 (Marengo, IL)](home-value-distribution-60152.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60152>
+- [Home Value Distribution in ZIP Code 60156 (Lake In The Hills, IL)](home-value-distribution-60156.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60156>
+- [Home Value Distribution in ZIP Code 60160 (Melrose Park, IL)](home-value-distribution-60160.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60160>
+- [Home Value Distribution in ZIP Code 60173 (Schaumburg, IL)](home-value-distribution-60173.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60173>
+- [Home Value Distribution in ZIP Code 60176 (Schiller Park, IL)](home-value-distribution-60176.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60176>
+- [Home Value Distribution in ZIP Code 60180 (Union, IL)](home-value-distribution-60180.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60180>
+- [Home Value Distribution in ZIP Code 60187 (Wheaton, IL)](home-value-distribution-60187.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60187>
+- [Home Value Distribution in ZIP Code 60189 (Wheaton, IL)](home-value-distribution-60189.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60189>
+- [Home Value Distribution in ZIP Code 60192 (Hoffman Estates, IL)](home-value-distribution-60192.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60192>
+- [Home Value Distribution in ZIP Code 60201 (Evanston, IL)](home-value-distribution-60201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60201>
+- [Home Value Distribution in ZIP Code 60202 (Evanston, IL)](home-value-distribution-60202.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60202>
+- [Home Value Distribution in ZIP Code 60402 (Berwyn, IL)](home-value-distribution-60402.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60402>
+- [Home Value Distribution in ZIP Code 60403 (Crest Hill, IL)](home-value-distribution-60403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60403>
+- [Home Value Distribution in ZIP Code 60404 (Shorewood, IL)](home-value-distribution-60404.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60404>
+- [Home Value Distribution in ZIP Code 60407 (Braceville, IL)](home-value-distribution-60407.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60407>
+- [Home Value Distribution in ZIP Code 60408 (Braidwood, IL)](home-value-distribution-60408.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60408>
+- [Home Value Distribution in ZIP Code 60410 (Channahon, IL)](home-value-distribution-60410.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60410>
+- [Home Value Distribution in ZIP Code 60415 (Chicago Ridge, IL)](home-value-distribution-60415.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60415>
+- [Home Value Distribution in ZIP Code 60422 (Flossmoor, IL)](home-value-distribution-60422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60422>
+- [Home Value Distribution in ZIP Code 60428 (Markham, IL)](home-value-distribution-60428.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60428>
+- [Home Value Distribution in ZIP Code 60429 (Hazel Crest, IL)](home-value-distribution-60429.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60429>
+- [Home Value Distribution in ZIP Code 60430 (Homewood, IL)](home-value-distribution-60430.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60430>
+- [Home Value Distribution in ZIP Code 60432 (Joliet, IL)](home-value-distribution-60432.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60432>
+- [Home Value Distribution in ZIP Code 60435 (Joliet, IL)](home-value-distribution-60435.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60435>
+- [Home Value Distribution in ZIP Code 60436 (Joliet, IL)](home-value-distribution-60436.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60436>
+- [Home Value Distribution in ZIP Code 60441 (Lockport, IL)](home-value-distribution-60441.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60441>
+- [Home Value Distribution in ZIP Code 60443 (Matteson, IL)](home-value-distribution-60443.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60443>
+- [Home Value Distribution in ZIP Code 60444 (Mazon, IL)](home-value-distribution-60444.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60444>
+- [Home Value Distribution in ZIP Code 60459 (Burbank, IL)](home-value-distribution-60459.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60459>
+- [Home Value Distribution in ZIP Code 60468 (Peotone, IL)](home-value-distribution-60468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60468>
+- [Home Value Distribution in ZIP Code 60472 (Robbins, IL)](home-value-distribution-60472.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60472>
+- [Home Value Distribution in ZIP Code 60476 (Thornton, IL)](home-value-distribution-60476.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60476>
+- [Home Value Distribution in ZIP Code 60477 (Tinley Park, IL)](home-value-distribution-60477.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60477>
+- [Home Value Distribution in ZIP Code 60481 (Wilmington, IL)](home-value-distribution-60481.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60481>
+- [Home Value Distribution in ZIP Code 60484 (University Park, IL)](home-value-distribution-60484.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60484>
+- [Home Value Distribution in ZIP Code 60491 (Homer Glen, IL)](home-value-distribution-60491.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60491>
+- [Home Value Distribution in ZIP Code 60502 (Aurora, IL)](home-value-distribution-60502.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60502>
+- [Home Value Distribution in ZIP Code 60503 (Aurora, IL)](home-value-distribution-60503.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60503>
+- [Home Value Distribution in ZIP Code 60510 (Batavia, IL)](home-value-distribution-60510.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60510>
+- [Home Value Distribution in ZIP Code 60511 (Big Rock, IL)](home-value-distribution-60511.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60511>
+- [Home Value Distribution in ZIP Code 60513 (Brookfield, IL)](home-value-distribution-60513.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60513>
+- [Home Value Distribution in ZIP Code 60523 (Oak Brook, IL)](home-value-distribution-60523.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60523>
+- [Home Value Distribution in ZIP Code 60525 (La Grange, IL)](home-value-distribution-60525.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60525>
+- [Home Value Distribution in ZIP Code 60526 (La Grange Park, IL)](home-value-distribution-60526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60526>
+- [Home Value Distribution in ZIP Code 60532 (Lisle, IL)](home-value-distribution-60532.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60532>
+- [Home Value Distribution in ZIP Code 60542 (North Aurora, IL)](home-value-distribution-60542.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60542>
+- [Home Value Distribution in ZIP Code 60555 (Warrenville, IL)](home-value-distribution-60555.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60555>
+- [Home Value Distribution in ZIP Code 60556 (Waterman, IL)](home-value-distribution-60556.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60556>
+- [Home Value Distribution in ZIP Code 60561 (Darien, IL)](home-value-distribution-60561.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60561>
+- [Home Value Distribution in ZIP Code 60563 (Naperville, IL)](home-value-distribution-60563.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60563>
+- [Home Value Distribution in ZIP Code 60565 (Naperville, IL)](home-value-distribution-60565.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60565>
+- [Home Value Distribution in ZIP Code 60586 (Plainfield, IL)](home-value-distribution-60586.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60586>
+- [Home Value Distribution in ZIP Code 60601 (Chicago, IL)](home-value-distribution-60601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60601>
+- [Home Value Distribution in ZIP Code 60605 (Chicago, IL)](home-value-distribution-60605.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60605>
+- [Home Value Distribution in ZIP Code 60606 (Chicago, IL)](home-value-distribution-60606.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60606>
+- [Home Value Distribution in ZIP Code 60613 (Chicago, IL)](home-value-distribution-60613.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60613>
+- [Home Value Distribution in ZIP Code 60620 (Chicago, IL)](home-value-distribution-60620.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60620>
+- [Home Value Distribution in ZIP Code 60633 (Chicago, IL)](home-value-distribution-60633.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60633>
+- [Home Value Distribution in ZIP Code 60636 (Chicago, IL)](home-value-distribution-60636.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60636>
+- [Home Value Distribution in ZIP Code 60640 (Chicago, IL)](home-value-distribution-60640.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60640>
+- [Home Value Distribution in ZIP Code 60641 (Chicago, IL)](home-value-distribution-60641.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60641>
+- [Home Value Distribution in ZIP Code 60645 (Chicago, IL)](home-value-distribution-60645.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60645>
+- [Home Value Distribution in ZIP Code 60652 (Chicago, IL)](home-value-distribution-60652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60652>
+- [Home Value Distribution in ZIP Code 60654 (Chicago, IL)](home-value-distribution-60654.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60654>
+- [Home Value Distribution in ZIP Code 60661 (Chicago, IL)](home-value-distribution-60661.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60661>
+- [Home Value Distribution in ZIP Code 60706 (Harwood Heights, IL)](home-value-distribution-60706.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60706>
+- [Home Value Distribution in ZIP Code 60707 (Elmwood Park, IL)](home-value-distribution-60707.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60707>
+- [Home Value Distribution in ZIP Code 60805 (Evergreen Park, IL)](home-value-distribution-60805.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60805>
+- [Home Value Distribution in ZIP Code 60922 (Chebanse, IL)](home-value-distribution-60922.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60922>
+- [Home Value Distribution in ZIP Code 60936 (Gibson City, IL)](home-value-distribution-60936.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60936>
+- [Home Value Distribution in ZIP Code 60938 (Gilman, IL)](home-value-distribution-60938.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60938>
+- [Home Value Distribution in ZIP Code 61012 (Capron, IL)](home-value-distribution-61012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61012>
+- [Home Value Distribution in ZIP Code 61024 (Durand, IL)](home-value-distribution-61024.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61024>
+- [Home Value Distribution in ZIP Code 61028 (Elizabeth, IL)](home-value-distribution-61028.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61028>
+- [Home Value Distribution in ZIP Code 61071 (Rock Falls, IL)](home-value-distribution-61071.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61071>
+- [Home Value Distribution in ZIP Code 61085 (Stockton, IL)](home-value-distribution-61085.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61085>
+- [Home Value Distribution in ZIP Code 61087 (Warren, IL)](home-value-distribution-61087.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61087>
+- [Home Value Distribution in ZIP Code 61107 (Rockford, IL)](home-value-distribution-61107.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61107>
+- [Home Value Distribution in ZIP Code 61111 (Loves Park, IL)](home-value-distribution-61111.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61111>
+- [Home Value Distribution in ZIP Code 61115 (Machesney Park, IL)](home-value-distribution-61115.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61115>
+- [Home Value Distribution in ZIP Code 61235 (Atkinson, IL)](home-value-distribution-61235.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61235>
+- [Home Value Distribution in ZIP Code 61238 (Cambridge, IL)](home-value-distribution-61238.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61238>
+- [Home Value Distribution in ZIP Code 61240 (Coal Valley, IL)](home-value-distribution-61240.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61240>
+- [Home Value Distribution in ZIP Code 61244 (East Moline, IL)](home-value-distribution-61244.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61244>
+- [Home Value Distribution in ZIP Code 61250 (Erie, IL)](home-value-distribution-61250.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61250>
+- [Home Value Distribution in ZIP Code 61265 (Moline, IL)](home-value-distribution-61265.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61265>
+- [Home Value Distribution in ZIP Code 61281 (Sherrard, IL)](home-value-distribution-61281.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61281>
+- [Home Value Distribution in ZIP Code 61284 (Taylor Ridge, IL)](home-value-distribution-61284.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61284>
+- [Home Value Distribution in ZIP Code 61342 (Mendota, IL)](home-value-distribution-61342.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61342>
+- [Home Value Distribution in ZIP Code 61348 (Oglesby, IL)](home-value-distribution-61348.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61348>
+- [Home Value Distribution in ZIP Code 61350 (Ottawa, IL)](home-value-distribution-61350.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61350>
+- [Home Value Distribution in ZIP Code 61354 (Peru, IL)](home-value-distribution-61354.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61354>
+- [Home Value Distribution in ZIP Code 61356 (Princeton, IL)](home-value-distribution-61356.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61356>
+- [Home Value Distribution in ZIP Code 61364 (Streator, IL)](home-value-distribution-61364.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61364>
+- [Home Value Distribution in ZIP Code 61376 (Walnut, IL)](home-value-distribution-61376.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61376>
+- [Home Value Distribution in ZIP Code 61422 (Bushnell, IL)](home-value-distribution-61422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61422>
+- [Home Value Distribution in ZIP Code 61434 (Galva, IL)](home-value-distribution-61434.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61434>
+- [Home Value Distribution in ZIP Code 61448 (Knoxville, IL)](home-value-distribution-61448.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61448>
+- [Home Value Distribution in ZIP Code 61450 (La Harpe, IL)](home-value-distribution-61450.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61450>
+- [Home Value Distribution in ZIP Code 61455 (Macomb, IL)](home-value-distribution-61455.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61455>
+- [Home Value Distribution in ZIP Code 61462 (Monmouth, IL)](home-value-distribution-61462.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61462>
+- [Home Value Distribution in ZIP Code 61486 (Viola, IL)](home-value-distribution-61486.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61486>
+- [Home Value Distribution in ZIP Code 61501 (Astoria, IL)](home-value-distribution-61501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61501>
+- [Home Value Distribution in ZIP Code 61523 (Chillicothe, IL)](home-value-distribution-61523.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61523>
+- [Home Value Distribution in ZIP Code 61529 (Elmwood, IL)](home-value-distribution-61529.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61529>
+- [Home Value Distribution in ZIP Code 61530 (Eureka, IL)](home-value-distribution-61530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61530>
+- [Home Value Distribution in ZIP Code 61534 (Green Valley, IL)](home-value-distribution-61534.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61534>
+- [Home Value Distribution in ZIP Code 61535 (Groveland, IL)](home-value-distribution-61535.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61535>
+- [Home Value Distribution in ZIP Code 61536 (Hanna City, IL)](home-value-distribution-61536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61536>
+- [Home Value Distribution in ZIP Code 61540 (Lacon, IL)](home-value-distribution-61540.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61540>
+- [Home Value Distribution in ZIP Code 61568 (Tremont, IL)](home-value-distribution-61568.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61568>
+- [Home Value Distribution in ZIP Code 61603 (Peoria, IL)](home-value-distribution-61603.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61603>
+- [Home Value Distribution in ZIP Code 61604 (Peoria, IL)](home-value-distribution-61604.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61604>
+- [Home Value Distribution in ZIP Code 61606 (Peoria, IL)](home-value-distribution-61606.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61606>
+- [Home Value Distribution in ZIP Code 61615 (Peoria, IL)](home-value-distribution-61615.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61615>
+- [Home Value Distribution in ZIP Code 61704 (Bloomington, IL)](home-value-distribution-61704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61704>
+- [Home Value Distribution in ZIP Code 61723 (Atlanta, IL)](home-value-distribution-61723.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61723>
+- [Home Value Distribution in ZIP Code 61734 (Delavan, IL)](home-value-distribution-61734.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61734>
+- [Home Value Distribution in ZIP Code 61739 (Fairbury, IL)](home-value-distribution-61739.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61739>
+- [Home Value Distribution in ZIP Code 61742 (Goodfield, IL)](home-value-distribution-61742.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61742>
+- [Home Value Distribution in ZIP Code 61764 (Pontiac, IL)](home-value-distribution-61764.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61764>
+- [Home Value Distribution in ZIP Code 61802 (Urbana, IL)](home-value-distribution-61802.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61802>
+- [Home Value Distribution in ZIP Code 61818 (Cerro Gordo, IL)](home-value-distribution-61818.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61818>
+- [Home Value Distribution in ZIP Code 61821 (Champaign, IL)](home-value-distribution-61821.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61821>
+- [Home Value Distribution in ZIP Code 61822 (Champaign, IL)](home-value-distribution-61822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61822>
+- [Home Value Distribution in ZIP Code 61834 (Danville, IL)](home-value-distribution-61834.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61834>
+- [Home Value Distribution in ZIP Code 61843 (Fisher, IL)](home-value-distribution-61843.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61843>
+- [Home Value Distribution in ZIP Code 61849 (Homer, IL)](home-value-distribution-61849.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61849>
+- [Home Value Distribution in ZIP Code 61853 (Mahomet, IL)](home-value-distribution-61853.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61853>
+- [Home Value Distribution in ZIP Code 61883 (Westville, IL)](home-value-distribution-61883.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61883>
+- [Home Value Distribution in ZIP Code 61920 (Charleston, IL)](home-value-distribution-61920.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61920>
+- [Home Value Distribution in ZIP Code 61937 (Lovington, IL)](home-value-distribution-61937.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61937>
+- [Home Value Distribution in ZIP Code 61944 (Paris, IL)](home-value-distribution-61944.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/61944>
+- [Home Value Distribution in ZIP Code 62002 (Alton, IL)](home-value-distribution-62002.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62002>
+- [Home Value Distribution in ZIP Code 62009 (Benld, IL)](home-value-distribution-62009.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62009>
+- [Home Value Distribution in ZIP Code 62016 (Carrollton, IL)](home-value-distribution-62016.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62016>
+- [Home Value Distribution in ZIP Code 62033 (Gillespie, IL)](home-value-distribution-62033.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62033>
+- [Home Value Distribution in ZIP Code 62034 (Glen Carbon, IL)](home-value-distribution-62034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62034>
+- [Home Value Distribution in ZIP Code 62035 (Godfrey, IL)](home-value-distribution-62035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62035>
+- [Home Value Distribution in ZIP Code 62037 (Grafton, IL)](home-value-distribution-62037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62037>
+- [Home Value Distribution in ZIP Code 62049 (Hillsboro, IL)](home-value-distribution-62049.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62049>
+- [Home Value Distribution in ZIP Code 62080 (Ramsey, IL)](home-value-distribution-62080.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62080>
+- [Home Value Distribution in ZIP Code 62082 (Roodhouse, IL)](home-value-distribution-62082.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62082>
+- [Home Value Distribution in ZIP Code 62095 (Wood River, IL)](home-value-distribution-62095.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62095>
+- [Home Value Distribution in ZIP Code 62204 (East Saint Louis, IL)](home-value-distribution-62204.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62204>
+- [Home Value Distribution in ZIP Code 62205 (East Saint Louis, IL)](home-value-distribution-62205.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62205>
+- [Home Value Distribution in ZIP Code 62216 (Aviston, IL)](home-value-distribution-62216.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62216>
+- [Home Value Distribution in ZIP Code 62218 (Bartelso, IL)](home-value-distribution-62218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62218>
+- [Home Value Distribution in ZIP Code 62226 (Belleville, IL)](home-value-distribution-62226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62226>
+- [Home Value Distribution in ZIP Code 62234 (Collinsville, IL)](home-value-distribution-62234.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62234>
+- [Home Value Distribution in ZIP Code 62246 (Greenville, IL)](home-value-distribution-62246.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62246>
+- [Home Value Distribution in ZIP Code 62254 (Lebanon, IL)](home-value-distribution-62254.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62254>
+- [Home Value Distribution in ZIP Code 62260 (Millstadt, IL)](home-value-distribution-62260.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62260>
+- [Home Value Distribution in ZIP Code 62269 (O Fallon, IL)](home-value-distribution-62269.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62269>
+- [Home Value Distribution in ZIP Code 62275 (Pocahontas, IL)](home-value-distribution-62275.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62275>
+- [Home Value Distribution in ZIP Code 62293 (Trenton, IL)](home-value-distribution-62293.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62293>
+- [Home Value Distribution in ZIP Code 62312 (Barry, IL)](home-value-distribution-62312.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62312>
+- [Home Value Distribution in ZIP Code 62326 (Colchester, IL)](home-value-distribution-62326.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62326>
+- [Home Value Distribution in ZIP Code 62330 (Dallas City, IL)](home-value-distribution-62330.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62330>
+- [Home Value Distribution in ZIP Code 62341 (Hamilton, IL)](home-value-distribution-62341.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62341>
+- [Home Value Distribution in ZIP Code 62351 (Mendon, IL)](home-value-distribution-62351.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62351>
+- [Home Value Distribution in ZIP Code 62353 (Mount Sterling, IL)](home-value-distribution-62353.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62353>
+- [Home Value Distribution in ZIP Code 62360 (Payson, IL)](home-value-distribution-62360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62360>
+- [Home Value Distribution in ZIP Code 62401 (Effingham, IL)](home-value-distribution-62401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62401>
+- [Home Value Distribution in ZIP Code 62417 (Bridgeport, IL)](home-value-distribution-62417.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62417>
+- [Home Value Distribution in ZIP Code 62420 (Casey, IL)](home-value-distribution-62420.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62420>
+- [Home Value Distribution in ZIP Code 62424 (Dieterich, IL)](home-value-distribution-62424.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62424>
+- [Home Value Distribution in ZIP Code 62448 (Newton, IL)](home-value-distribution-62448.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62448>
+- [Home Value Distribution in ZIP Code 62449 (Oblong, IL)](home-value-distribution-62449.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62449>
+- [Home Value Distribution in ZIP Code 62451 (Palestine, IL)](home-value-distribution-62451.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62451>
+- [Home Value Distribution in ZIP Code 62471 (Vandalia, IL)](home-value-distribution-62471.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62471>
+- [Home Value Distribution in ZIP Code 62501 (Argenta, IL)](home-value-distribution-62501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62501>
+- [Home Value Distribution in ZIP Code 62521 (Decatur, IL)](home-value-distribution-62521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62521>
+- [Home Value Distribution in ZIP Code 62531 (Edinburg, IL)](home-value-distribution-62531.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62531>
+- [Home Value Distribution in ZIP Code 62535 (Forsyth, IL)](home-value-distribution-62535.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62535>
+- [Home Value Distribution in ZIP Code 62544 (Macon, IL)](home-value-distribution-62544.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62544>
+- [Home Value Distribution in ZIP Code 62548 (Mount Pulaski, IL)](home-value-distribution-62548.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62548>
+- [Home Value Distribution in ZIP Code 62550 (Moweaqua, IL)](home-value-distribution-62550.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62550>
+- [Home Value Distribution in ZIP Code 62563 (Rochester, IL)](home-value-distribution-62563.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62563>
+- [Home Value Distribution in ZIP Code 62615 (Auburn, IL)](home-value-distribution-62615.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62615>
+- [Home Value Distribution in ZIP Code 62618 (Beardstown, IL)](home-value-distribution-62618.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62618>
+- [Home Value Distribution in ZIP Code 62629 (Chatham, IL)](home-value-distribution-62629.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62629>
+- [Home Value Distribution in ZIP Code 62642 (Greenview, IL)](home-value-distribution-62642.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62642>
+- [Home Value Distribution in ZIP Code 62670 (New Berlin, IL)](home-value-distribution-62670.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62670>
+- [Home Value Distribution in ZIP Code 62684 (Sherman, IL)](home-value-distribution-62684.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62684>
+- [Home Value Distribution in ZIP Code 62691 (Virginia, IL)](home-value-distribution-62691.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62691>
+- [Home Value Distribution in ZIP Code 62711 (Springfield, IL)](home-value-distribution-62711.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62711>
+- [Home Value Distribution in ZIP Code 62801 (Centralia, IL)](home-value-distribution-62801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62801>
+- [Home Value Distribution in ZIP Code 62806 (Albion, IL)](home-value-distribution-62806.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62806>
+- [Home Value Distribution in ZIP Code 62821 (Carmi, IL)](home-value-distribution-62821.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62821>
+- [Home Value Distribution in ZIP Code 62822 (Christopher, IL)](home-value-distribution-62822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62822>
+- [Home Value Distribution in ZIP Code 62844 (Grayville, IL)](home-value-distribution-62844.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62844>
+- [Home Value Distribution in ZIP Code 62864 (Mount Vernon, IL)](home-value-distribution-62864.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62864>
+- [Home Value Distribution in ZIP Code 62865 (Mulkeytown, IL)](home-value-distribution-62865.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62865>
+- [Home Value Distribution in ZIP Code 62868 (Noble, IL)](home-value-distribution-62868.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62868>
+- [Home Value Distribution in ZIP Code 62870 (Odin, IL)](home-value-distribution-62870.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62870>
+- [Home Value Distribution in ZIP Code 62890 (Thompsonville, IL)](home-value-distribution-62890.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62890>
+- [Home Value Distribution in ZIP Code 62906 (Anna, IL)](home-value-distribution-62906.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62906>
+- [Home Value Distribution in ZIP Code 62910 (Brookport, IL)](home-value-distribution-62910.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62910>
+- [Home Value Distribution in ZIP Code 62924 (De Soto, IL)](home-value-distribution-62924.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62924>
+- [Home Value Distribution in ZIP Code 62938 (Golconda, IL)](home-value-distribution-62938.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62938>
+- [Home Value Distribution in ZIP Code 62951 (Johnston City, IL)](home-value-distribution-62951.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62951>
+- [Home Value Distribution in ZIP Code 62952 (Jonesboro, IL)](home-value-distribution-62952.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62952>
+- [Home Value Distribution in ZIP Code 62983 (Royalton, IL)](home-value-distribution-62983.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62983>
+- [Home Value Distribution in ZIP Code 62987 (Stonefort, IL)](home-value-distribution-62987.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/62987>
+- [Home Value Distribution in ZIP Code 63005 (Chesterfield, MO)](home-value-distribution-63005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63005>
+- [Home Value Distribution in ZIP Code 63011 (Ballwin, MO)](home-value-distribution-63011.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63011>
+- [Home Value Distribution in ZIP Code 63012 (Barnhart, MO)](home-value-distribution-63012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63012>
+- [Home Value Distribution in ZIP Code 63016 (Cedar Hill, MO)](home-value-distribution-63016.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63016>
+- [Home Value Distribution in ZIP Code 63019 (Crystal City, MO)](home-value-distribution-63019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63019>
+- [Home Value Distribution in ZIP Code 63020 (De Soto, MO)](home-value-distribution-63020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63020>
+- [Home Value Distribution in ZIP Code 63026 (Fenton, MO)](home-value-distribution-63026.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63026>
+- [Home Value Distribution in ZIP Code 63042 (Hazelwood, MO)](home-value-distribution-63042.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63042>
+- [Home Value Distribution in ZIP Code 63050 (Hillsboro, MO)](home-value-distribution-63050.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63050>
+- [Home Value Distribution in ZIP Code 63051 (House Springs, MO)](home-value-distribution-63051.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63051>
+- [Home Value Distribution in ZIP Code 63052 (Imperial, MO)](home-value-distribution-63052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63052>
+- [Home Value Distribution in ZIP Code 63056 (Leslie, MO)](home-value-distribution-63056.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63056>
+- [Home Value Distribution in ZIP Code 63069 (Pacific, MO)](home-value-distribution-63069.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63069>
+- [Home Value Distribution in ZIP Code 63072 (Robertsville, MO)](home-value-distribution-63072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63072>
+- [Home Value Distribution in ZIP Code 63077 (Saint Clair, MO)](home-value-distribution-63077.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63077>
+- [Home Value Distribution in ZIP Code 63107 (Saint Louis, MO)](home-value-distribution-63107.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63107>
+- [Home Value Distribution in ZIP Code 63110 (Saint Louis, MO)](home-value-distribution-63110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63110>
+- [Home Value Distribution in ZIP Code 63112 (Saint Louis, MO)](home-value-distribution-63112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63112>
+- [Home Value Distribution in ZIP Code 63117 (Saint Louis, MO)](home-value-distribution-63117.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63117>
+- [Home Value Distribution in ZIP Code 63120 (Saint Louis, MO)](home-value-distribution-63120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63120>
+- [Home Value Distribution in ZIP Code 63121 (Saint Louis, MO)](home-value-distribution-63121.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63121>
+- [Home Value Distribution in ZIP Code 63123 (Saint Louis, MO)](home-value-distribution-63123.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63123>
+- [Home Value Distribution in ZIP Code 63126 (Saint Louis, MO)](home-value-distribution-63126.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63126>
+- [Home Value Distribution in ZIP Code 63127 (Saint Louis, MO)](home-value-distribution-63127.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63127>
+- [Home Value Distribution in ZIP Code 63129 (Saint Louis, MO)](home-value-distribution-63129.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63129>
+- [Home Value Distribution in ZIP Code 63131 (Saint Louis, MO)](home-value-distribution-63131.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63131>
+- [Home Value Distribution in ZIP Code 63133 (Saint Louis, MO)](home-value-distribution-63133.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63133>
+- [Home Value Distribution in ZIP Code 63134 (Saint Louis, MO)](home-value-distribution-63134.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63134>
+- [Home Value Distribution in ZIP Code 63135 (Saint Louis, MO)](home-value-distribution-63135.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63135>
+- [Home Value Distribution in ZIP Code 63138 (Saint Louis, MO)](home-value-distribution-63138.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63138>
+- [Home Value Distribution in ZIP Code 63139 (Saint Louis, MO)](home-value-distribution-63139.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63139>
+- [Home Value Distribution in ZIP Code 63141 (Saint Louis, MO)](home-value-distribution-63141.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63141>
+- [Home Value Distribution in ZIP Code 63143 (Saint Louis, MO)](home-value-distribution-63143.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63143>
+- [Home Value Distribution in ZIP Code 63147 (Saint Louis, MO)](home-value-distribution-63147.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63147>
+- [Home Value Distribution in ZIP Code 63304 (Saint Charles, MO)](home-value-distribution-63304.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63304>
+- [Home Value Distribution in ZIP Code 63347 (Foley, MO)](home-value-distribution-63347.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63347>
+- [Home Value Distribution in ZIP Code 63359 (Middletown, MO)](home-value-distribution-63359.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63359>
+- [Home Value Distribution in ZIP Code 63368 (O Fallon, MO)](home-value-distribution-63368.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63368>
+- [Home Value Distribution in ZIP Code 63377 (Silex, MO)](home-value-distribution-63377.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63377>
+- [Home Value Distribution in ZIP Code 63382 (Vandalia, MO)](home-value-distribution-63382.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63382>
+- [Home Value Distribution in ZIP Code 63383 (Warrenton, MO)](home-value-distribution-63383.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63383>
+- [Home Value Distribution in ZIP Code 63384 (Wellsville, MO)](home-value-distribution-63384.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63384>
+- [Home Value Distribution in ZIP Code 63389 (Winfield, MO)](home-value-distribution-63389.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63389>
+- [Home Value Distribution in ZIP Code 63390 (Wright City, MO)](home-value-distribution-63390.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63390>
+- [Home Value Distribution in ZIP Code 63401 (Hannibal, MO)](home-value-distribution-63401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63401>
+- [Home Value Distribution in ZIP Code 63461 (Palmyra, MO)](home-value-distribution-63461.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63461>
+- [Home Value Distribution in ZIP Code 63468 (Shelbina, MO)](home-value-distribution-63468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63468>
+- [Home Value Distribution in ZIP Code 63501 (Kirksville, MO)](home-value-distribution-63501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63501>
+- [Home Value Distribution in ZIP Code 63537 (Edina, MO)](home-value-distribution-63537.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63537>
+- [Home Value Distribution in ZIP Code 63549 (La Plata, MO)](home-value-distribution-63549.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63549>
+- [Home Value Distribution in ZIP Code 63556 (Milan, MO)](home-value-distribution-63556.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63556>
+- [Home Value Distribution in ZIP Code 63630 (Cadet, MO)](home-value-distribution-63630.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63630>
+- [Home Value Distribution in ZIP Code 63703 (Cape Girardeau, MO)](home-value-distribution-63703.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63703>
+- [Home Value Distribution in ZIP Code 63730 (Advance, MO)](home-value-distribution-63730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63730>
+- [Home Value Distribution in ZIP Code 63736 (Benton, MO)](home-value-distribution-63736.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63736>
+- [Home Value Distribution in ZIP Code 63764 (Marble Hill, MO)](home-value-distribution-63764.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63764>
+- [Home Value Distribution in ZIP Code 63775 (Perryville, MO)](home-value-distribution-63775.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63775>
+- [Home Value Distribution in ZIP Code 63801 (Sikeston, MO)](home-value-distribution-63801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63801>
+- [Home Value Distribution in ZIP Code 63822 (Bernie, MO)](home-value-distribution-63822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63822>
+- [Home Value Distribution in ZIP Code 63841 (Dexter, MO)](home-value-distribution-63841.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63841>
+- [Home Value Distribution in ZIP Code 63863 (Malden, MO)](home-value-distribution-63863.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63863>
+- [Home Value Distribution in ZIP Code 63933 (Campbell, MO)](home-value-distribution-63933.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63933>
+- [Home Value Distribution in ZIP Code 63957 (Piedmont, MO)](home-value-distribution-63957.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63957>
+- [Home Value Distribution in ZIP Code 63966 (Wappapello, MO)](home-value-distribution-63966.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63966>
+- [Home Value Distribution in ZIP Code 64014 (Blue Springs, MO)](home-value-distribution-64014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64014>
+- [Home Value Distribution in ZIP Code 64015 (Blue Springs, MO)](home-value-distribution-64015.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64015>
+- [Home Value Distribution in ZIP Code 64019 (Centerview, MO)](home-value-distribution-64019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64019>
+- [Home Value Distribution in ZIP Code 64020 (Concordia, MO)](home-value-distribution-64020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64020>
+- [Home Value Distribution in ZIP Code 64030 (Grandview, MO)](home-value-distribution-64030.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64030>
+- [Home Value Distribution in ZIP Code 64034 (Greenwood, MO)](home-value-distribution-64034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64034>
+- [Home Value Distribution in ZIP Code 64040 (Holden, MO)](home-value-distribution-64040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64040>
+- [Home Value Distribution in ZIP Code 64055 (Independence, MO)](home-value-distribution-64055.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64055>
+- [Home Value Distribution in ZIP Code 64056 (Independence, MO)](home-value-distribution-64056.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64056>
+- [Home Value Distribution in ZIP Code 64057 (Independence, MO)](home-value-distribution-64057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64057>
+- [Home Value Distribution in ZIP Code 64058 (Independence, MO)](home-value-distribution-64058.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64058>
+- [Home Value Distribution in ZIP Code 64062 (Lawson, MO)](home-value-distribution-64062.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64062>
+- [Home Value Distribution in ZIP Code 64075 (Oak Grove, MO)](home-value-distribution-64075.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64075>
+- [Home Value Distribution in ZIP Code 64078 (Peculiar, MO)](home-value-distribution-64078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64078>
+- [Home Value Distribution in ZIP Code 64079 (Platte City, MO)](home-value-distribution-64079.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64079>
+- [Home Value Distribution in ZIP Code 64089 (Smithville, MO)](home-value-distribution-64089.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64089>
+- [Home Value Distribution in ZIP Code 64105 (Kansas City, MO)](home-value-distribution-64105.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64105>
+- [Home Value Distribution in ZIP Code 64112 (Kansas City, MO)](home-value-distribution-64112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64112>
+- [Home Value Distribution in ZIP Code 64114 (Kansas City, MO)](home-value-distribution-64114.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64114>
+- [Home Value Distribution in ZIP Code 64116 (Kansas City, MO)](home-value-distribution-64116.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64116>
+- [Home Value Distribution in ZIP Code 64118 (Kansas City, MO)](home-value-distribution-64118.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64118>
+- [Home Value Distribution in ZIP Code 64137 (Kansas City, MO)](home-value-distribution-64137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64137>
+- [Home Value Distribution in ZIP Code 64153 (Kansas City, MO)](home-value-distribution-64153.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64153>
+- [Home Value Distribution in ZIP Code 64154 (Kansas City, MO)](home-value-distribution-64154.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64154>
+- [Home Value Distribution in ZIP Code 64155 (Kansas City, MO)](home-value-distribution-64155.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64155>
+- [Home Value Distribution in ZIP Code 64157 (Kansas City, MO)](home-value-distribution-64157.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64157>
+- [Home Value Distribution in ZIP Code 64158 (Kansas City, MO)](home-value-distribution-64158.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64158>
+- [Home Value Distribution in ZIP Code 64401 (Agency, MO)](home-value-distribution-64401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64401>
+- [Home Value Distribution in ZIP Code 64402 (Albany, MO)](home-value-distribution-64402.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64402>
+- [Home Value Distribution in ZIP Code 64429 (Cameron, MO)](home-value-distribution-64429.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64429>
+- [Home Value Distribution in ZIP Code 64439 (Dearborn, MO)](home-value-distribution-64439.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64439>
+- [Home Value Distribution in ZIP Code 64468 (Maryville, MO)](home-value-distribution-64468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64468>
+- [Home Value Distribution in ZIP Code 64477 (Plattsburg, MO)](home-value-distribution-64477.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64477>
+- [Home Value Distribution in ZIP Code 64492 (Trimble, MO)](home-value-distribution-64492.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64492>
+- [Home Value Distribution in ZIP Code 64501 (Saint Joseph, MO)](home-value-distribution-64501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64501>
+- [Home Value Distribution in ZIP Code 64505 (Saint Joseph, MO)](home-value-distribution-64505.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64505>
+- [Home Value Distribution in ZIP Code 64507 (Saint Joseph, MO)](home-value-distribution-64507.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64507>
+- [Home Value Distribution in ZIP Code 64601 (Chillicothe, MO)](home-value-distribution-64601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64601>
+- [Home Value Distribution in ZIP Code 64648 (Jamesport, MO)](home-value-distribution-64648.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64648>
+- [Home Value Distribution in ZIP Code 64658 (Marceline, MO)](home-value-distribution-64658.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64658>
+- [Home Value Distribution in ZIP Code 64701 (Harrisonville, MO)](home-value-distribution-64701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64701>
+- [Home Value Distribution in ZIP Code 64724 (Appleton City, MO)](home-value-distribution-64724.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64724>
+- [Home Value Distribution in ZIP Code 64734 (Cleveland, MO)](home-value-distribution-64734.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64734>
+- [Home Value Distribution in ZIP Code 64735 (Clinton, MO)](home-value-distribution-64735.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64735>
+- [Home Value Distribution in ZIP Code 64740 (Deepwater, MO)](home-value-distribution-64740.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64740>
+- [Home Value Distribution in ZIP Code 64746 (Freeman, MO)](home-value-distribution-64746.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64746>
+- [Home Value Distribution in ZIP Code 64755 (Jasper, MO)](home-value-distribution-64755.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64755>
+- [Home Value Distribution in ZIP Code 64844 (Granby, MO)](home-value-distribution-64844.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64844>
+- [Home Value Distribution in ZIP Code 64854 (Noel, MO)](home-value-distribution-64854.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64854>
+- [Home Value Distribution in ZIP Code 64856 (Pineville, MO)](home-value-distribution-64856.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64856>
+- [Home Value Distribution in ZIP Code 64865 (Seneca, MO)](home-value-distribution-64865.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64865>
+- [Home Value Distribution in ZIP Code 65011 (Barnett, MO)](home-value-distribution-65011.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65011>
+- [Home Value Distribution in ZIP Code 65014 (Bland, MO)](home-value-distribution-65014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65014>
+- [Home Value Distribution in ZIP Code 65037 (Gravois Mills, MO)](home-value-distribution-65037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65037>
+- [Home Value Distribution in ZIP Code 65041 (Hermann, MO)](home-value-distribution-65041.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65041>
+- [Home Value Distribution in ZIP Code 65051 (Linn, MO)](home-value-distribution-65051.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65051>
+- [Home Value Distribution in ZIP Code 65052 (Linn Creek, MO)](home-value-distribution-65052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65052>
+- [Home Value Distribution in ZIP Code 65053 (Lohman, MO)](home-value-distribution-65053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65053>
+- [Home Value Distribution in ZIP Code 65058 (Meta, MO)](home-value-distribution-65058.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65058>
+- [Home Value Distribution in ZIP Code 65066 (Owensville, MO)](home-value-distribution-65066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65066>
+- [Home Value Distribution in ZIP Code 65072 (Rocky Mount, MO)](home-value-distribution-65072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65072>
+- [Home Value Distribution in ZIP Code 65078 (Stover, MO)](home-value-distribution-65078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65078>
+- [Home Value Distribution in ZIP Code 65079 (Sunrise Beach, MO)](home-value-distribution-65079.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65079>
+- [Home Value Distribution in ZIP Code 65101 (Jefferson City, MO)](home-value-distribution-65101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65101>
+- [Home Value Distribution in ZIP Code 65109 (Jefferson City, MO)](home-value-distribution-65109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65109>
+- [Home Value Distribution in ZIP Code 65239 (Cairo, MO)](home-value-distribution-65239.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65239>
+- [Home Value Distribution in ZIP Code 65243 (Clark, MO)](home-value-distribution-65243.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65243>
+- [Home Value Distribution in ZIP Code 65254 (Glasgow, MO)](home-value-distribution-65254.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65254>
+- [Home Value Distribution in ZIP Code 65256 (Harrisburg, MO)](home-value-distribution-65256.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65256>
+- [Home Value Distribution in ZIP Code 65259 (Huntsville, MO)](home-value-distribution-65259.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65259>
+- [Home Value Distribution in ZIP Code 65276 (Pilot Grove, MO)](home-value-distribution-65276.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65276>
+- [Home Value Distribution in ZIP Code 65281 (Salisbury, MO)](home-value-distribution-65281.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65281>
+- [Home Value Distribution in ZIP Code 65301 (Sedalia, MO)](home-value-distribution-65301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65301>
+- [Home Value Distribution in ZIP Code 65337 (La Monte, MO)](home-value-distribution-65337.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65337>
+- [Home Value Distribution in ZIP Code 65338 (Lincoln, MO)](home-value-distribution-65338.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65338>
+- [Home Value Distribution in ZIP Code 65360 (Windsor, MO)](home-value-distribution-65360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65360>
+- [Home Value Distribution in ZIP Code 65452 (Crocker, MO)](home-value-distribution-65452.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65452>
+- [Home Value Distribution in ZIP Code 65548 (Mountain View, MO)](home-value-distribution-65548.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65548>
+- [Home Value Distribution in ZIP Code 65556 (Richland, MO)](home-value-distribution-65556.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65556>
+- [Home Value Distribution in ZIP Code 65559 (Saint James, MO)](home-value-distribution-65559.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65559>
+- [Home Value Distribution in ZIP Code 65584 (Saint Robert, MO)](home-value-distribution-65584.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65584>
+- [Home Value Distribution in ZIP Code 65590 (Long Lane, MO)](home-value-distribution-65590.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65590>
+- [Home Value Distribution in ZIP Code 65604 (Ash Grove, MO)](home-value-distribution-65604.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65604>
+- [Home Value Distribution in ZIP Code 65608 (Ava, MO)](home-value-distribution-65608.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65608>
+- [Home Value Distribution in ZIP Code 65610 (Billings, MO)](home-value-distribution-65610.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65610>
+- [Home Value Distribution in ZIP Code 65619 (Brookline, MO)](home-value-distribution-65619.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65619>
+- [Home Value Distribution in ZIP Code 65624 (Cape Fair, MO)](home-value-distribution-65624.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65624>
+- [Home Value Distribution in ZIP Code 65625 (Cassville, MO)](home-value-distribution-65625.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65625>
+- [Home Value Distribution in ZIP Code 65646 (Everton, MO)](home-value-distribution-65646.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65646>
+- [Home Value Distribution in ZIP Code 65652 (Fordland, MO)](home-value-distribution-65652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65652>
+- [Home Value Distribution in ZIP Code 65655 (Gainesville, MO)](home-value-distribution-65655.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65655>
+- [Home Value Distribution in ZIP Code 65658 (Golden, MO)](home-value-distribution-65658.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65658>
+- [Home Value Distribution in ZIP Code 65663 (Half Way, MO)](home-value-distribution-65663.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65663>
+- [Home Value Distribution in ZIP Code 65674 (Humansville, MO)](home-value-distribution-65674.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65674>
+- [Home Value Distribution in ZIP Code 65679 (Kirbyville, MO)](home-value-distribution-65679.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65679>
+- [Home Value Distribution in ZIP Code 65704 (Mansfield, MO)](home-value-distribution-65704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65704>
+- [Home Value Distribution in ZIP Code 65705 (Marionville, MO)](home-value-distribution-65705.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65705>
+- [Home Value Distribution in ZIP Code 65738 (Republic, MO)](home-value-distribution-65738.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65738>
+- [Home Value Distribution in ZIP Code 65740 (Rockaway Beach, MO)](home-value-distribution-65740.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65740>
+- [Home Value Distribution in ZIP Code 65745 (Seligman, MO)](home-value-distribution-65745.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65745>
+- [Home Value Distribution in ZIP Code 65757 (Strafford, MO)](home-value-distribution-65757.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65757>
+- [Home Value Distribution in ZIP Code 65761 (Theodosia, MO)](home-value-distribution-65761.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65761>
+- [Home Value Distribution in ZIP Code 65769 (Verona, MO)](home-value-distribution-65769.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65769>
+- [Home Value Distribution in ZIP Code 65770 (Walnut Grove, MO)](home-value-distribution-65770.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65770>
+- [Home Value Distribution in ZIP Code 65772 (Washburn, MO)](home-value-distribution-65772.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65772>
+- [Home Value Distribution in ZIP Code 65791 (Thayer, MO)](home-value-distribution-65791.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65791>
+- [Home Value Distribution in ZIP Code 65809 (Springfield, MO)](home-value-distribution-65809.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65809>
+- [Home Value Distribution in ZIP Code 66006 (Baldwin City, KS)](home-value-distribution-66006.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66006>
+- [Home Value Distribution in ZIP Code 66012 (Bonner Springs, KS)](home-value-distribution-66012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66012>
+- [Home Value Distribution in ZIP Code 66013 (Bucyrus, KS)](home-value-distribution-66013.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66013>
+- [Home Value Distribution in ZIP Code 66018 (De Soto, KS)](home-value-distribution-66018.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66018>
+- [Home Value Distribution in ZIP Code 66030 (Gardner, KS)](home-value-distribution-66030.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66030>
+- [Home Value Distribution in ZIP Code 66043 (Lansing, KS)](home-value-distribution-66043.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66043>
+- [Home Value Distribution in ZIP Code 66048 (Leavenworth, KS)](home-value-distribution-66048.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66048>
+- [Home Value Distribution in ZIP Code 66054 (Mc Louth, KS)](home-value-distribution-66054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66054>
+- [Home Value Distribution in ZIP Code 66090 (Wathena, KS)](home-value-distribution-66090.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66090>
+- [Home Value Distribution in ZIP Code 66101 (Kansas City, KS)](home-value-distribution-66101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66101>
+- [Home Value Distribution in ZIP Code 66102 (Kansas City, KS)](home-value-distribution-66102.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66102>
+- [Home Value Distribution in ZIP Code 66106 (Kansas City, KS)](home-value-distribution-66106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66106>
+- [Home Value Distribution in ZIP Code 66109 (Kansas City, KS)](home-value-distribution-66109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66109>
+- [Home Value Distribution in ZIP Code 66111 (Kansas City, KS)](home-value-distribution-66111.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66111>
+- [Home Value Distribution in ZIP Code 66112 (Kansas City, KS)](home-value-distribution-66112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66112>
+- [Home Value Distribution in ZIP Code 66202 (Mission, KS)](home-value-distribution-66202.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66202>
+- [Home Value Distribution in ZIP Code 66203 (Shawnee, KS)](home-value-distribution-66203.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66203>
+- [Home Value Distribution in ZIP Code 66209 (Leawood, KS)](home-value-distribution-66209.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66209>
+- [Home Value Distribution in ZIP Code 66215 (Lenexa, KS)](home-value-distribution-66215.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66215>
+- [Home Value Distribution in ZIP Code 66218 (Shawnee, KS)](home-value-distribution-66218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66218>
+- [Home Value Distribution in ZIP Code 66219 (Lenexa, KS)](home-value-distribution-66219.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66219>
+- [Home Value Distribution in ZIP Code 66409 (Berryton, KS)](home-value-distribution-66409.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66409>
+- [Home Value Distribution in ZIP Code 66434 (Hiawatha, KS)](home-value-distribution-66434.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66434>
+- [Home Value Distribution in ZIP Code 66439 (Horton, KS)](home-value-distribution-66439.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66439>
+- [Home Value Distribution in ZIP Code 66441 (Junction City, KS)](home-value-distribution-66441.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66441>
+- [Home Value Distribution in ZIP Code 66451 (Lyndon, KS)](home-value-distribution-66451.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66451>
+- [Home Value Distribution in ZIP Code 66502 (Manhattan, KS)](home-value-distribution-66502.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66502>
+- [Home Value Distribution in ZIP Code 66509 (Mayetta, KS)](home-value-distribution-66509.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66509>
+- [Home Value Distribution in ZIP Code 66534 (Sabetha, KS)](home-value-distribution-66534.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66534>
+- [Home Value Distribution in ZIP Code 66537 (Scranton, KS)](home-value-distribution-66537.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66537>
+- [Home Value Distribution in ZIP Code 66609 (Topeka, KS)](home-value-distribution-66609.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66609>
+- [Home Value Distribution in ZIP Code 66610 (Topeka, KS)](home-value-distribution-66610.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66610>
+- [Home Value Distribution in ZIP Code 66616 (Topeka, KS)](home-value-distribution-66616.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66616>
+- [Home Value Distribution in ZIP Code 66617 (Topeka, KS)](home-value-distribution-66617.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66617>
+- [Home Value Distribution in ZIP Code 66720 (Chanute, KS)](home-value-distribution-66720.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66720>
+- [Home Value Distribution in ZIP Code 66725 (Columbus, KS)](home-value-distribution-66725.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66725>
+- [Home Value Distribution in ZIP Code 66736 (Fredonia, KS)](home-value-distribution-66736.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66736>
+- [Home Value Distribution in ZIP Code 66748 (Humboldt, KS)](home-value-distribution-66748.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66748>
+- [Home Value Distribution in ZIP Code 66749 (Iola, KS)](home-value-distribution-66749.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66749>
+- [Home Value Distribution in ZIP Code 66763 (Frontenac, KS)](home-value-distribution-66763.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66763>
+- [Home Value Distribution in ZIP Code 66901 (Concordia, KS)](home-value-distribution-66901.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66901>
+- [Home Value Distribution in ZIP Code 66935 (Belleville, KS)](home-value-distribution-66935.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66935>
+- [Home Value Distribution in ZIP Code 66967 (Smith Center, KS)](home-value-distribution-66967.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66967>
+- [Home Value Distribution in ZIP Code 67002 (Andover, KS)](home-value-distribution-67002.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67002>
+- [Home Value Distribution in ZIP Code 67013 (Belle Plaine, KS)](home-value-distribution-67013.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67013>
+- [Home Value Distribution in ZIP Code 67030 (Colwich, KS)](home-value-distribution-67030.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67030>
+- [Home Value Distribution in ZIP Code 67039 (Douglass, KS)](home-value-distribution-67039.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67039>
+- [Home Value Distribution in ZIP Code 67042 (El Dorado, KS)](home-value-distribution-67042.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67042>
+- [Home Value Distribution in ZIP Code 67045 (Eureka, KS)](home-value-distribution-67045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67045>
+- [Home Value Distribution in ZIP Code 67050 (Garden Plain, KS)](home-value-distribution-67050.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67050>
+- [Home Value Distribution in ZIP Code 67060 (Haysville, KS)](home-value-distribution-67060.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67060>
+- [Home Value Distribution in ZIP Code 67062 (Hesston, KS)](home-value-distribution-67062.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67062>
+- [Home Value Distribution in ZIP Code 67068 (Kingman, KS)](home-value-distribution-67068.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67068>
+- [Home Value Distribution in ZIP Code 67074 (Leon, KS)](home-value-distribution-67074.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67074>
+- [Home Value Distribution in ZIP Code 67101 (Maize, KS)](home-value-distribution-67101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67101>
+- [Home Value Distribution in ZIP Code 67110 (Mulvane, KS)](home-value-distribution-67110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67110>
+- [Home Value Distribution in ZIP Code 67117 (North Newton, KS)](home-value-distribution-67117.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67117>
+- [Home Value Distribution in ZIP Code 67133 (Rose Hill, KS)](home-value-distribution-67133.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67133>
+- [Home Value Distribution in ZIP Code 67135 (Sedgwick, KS)](home-value-distribution-67135.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67135>
+- [Home Value Distribution in ZIP Code 67204 (Wichita, KS)](home-value-distribution-67204.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67204>
+- [Home Value Distribution in ZIP Code 67205 (Wichita, KS)](home-value-distribution-67205.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67205>
+- [Home Value Distribution in ZIP Code 67218 (Wichita, KS)](home-value-distribution-67218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67218>
+- [Home Value Distribution in ZIP Code 67220 (Wichita, KS)](home-value-distribution-67220.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67220>
+- [Home Value Distribution in ZIP Code 67226 (Wichita, KS)](home-value-distribution-67226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67226>
+- [Home Value Distribution in ZIP Code 67330 (Altamont, KS)](home-value-distribution-67330.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67330>
+- [Home Value Distribution in ZIP Code 67357 (Parsons, KS)](home-value-distribution-67357.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67357>
+- [Home Value Distribution in ZIP Code 67410 (Abilene, KS)](home-value-distribution-67410.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67410>
+- [Home Value Distribution in ZIP Code 67431 (Chapman, KS)](home-value-distribution-67431.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67431>
+- [Home Value Distribution in ZIP Code 67439 (Ellsworth, KS)](home-value-distribution-67439.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67439>
+- [Home Value Distribution in ZIP Code 67443 (Galva, KS)](home-value-distribution-67443.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67443>
+- [Home Value Distribution in ZIP Code 67460 (Mcpherson, KS)](home-value-distribution-67460.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67460>
+- [Home Value Distribution in ZIP Code 67467 (Minneapolis, KS)](home-value-distribution-67467.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67467>
+- [Home Value Distribution in ZIP Code 67501 (Hutchinson, KS)](home-value-distribution-67501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67501>
+- [Home Value Distribution in ZIP Code 67505 (South Hutchinson, KS)](home-value-distribution-67505.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67505>
+- [Home Value Distribution in ZIP Code 67546 (Inman, KS)](home-value-distribution-67546.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67546>
+- [Home Value Distribution in ZIP Code 67547 (Kinsley, KS)](home-value-distribution-67547.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67547>
+- [Home Value Distribution in ZIP Code 67550 (Larned, KS)](home-value-distribution-67550.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67550>
+- [Home Value Distribution in ZIP Code 67554 (Lyons, KS)](home-value-distribution-67554.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67554>
+- [Home Value Distribution in ZIP Code 67570 (Pretty Prairie, KS)](home-value-distribution-67570.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67570>
+- [Home Value Distribution in ZIP Code 67576 (St John, KS)](home-value-distribution-67576.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67576>
+- [Home Value Distribution in ZIP Code 67579 (Sterling, KS)](home-value-distribution-67579.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67579>
+- [Home Value Distribution in ZIP Code 67601 (Hays, KS)](home-value-distribution-67601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67601>
+- [Home Value Distribution in ZIP Code 67661 (Phillipsburg, KS)](home-value-distribution-67661.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67661>
+- [Home Value Distribution in ZIP Code 67663 (Plainville, KS)](home-value-distribution-67663.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67663>
+- [Home Value Distribution in ZIP Code 67730 (Atwood, KS)](home-value-distribution-67730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67730>
+- [Home Value Distribution in ZIP Code 67748 (Oakley, KS)](home-value-distribution-67748.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67748>
+- [Home Value Distribution in ZIP Code 67756 (Saint Francis, KS)](home-value-distribution-67756.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67756>
+- [Home Value Distribution in ZIP Code 67835 (Cimarron, KS)](home-value-distribution-67835.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67835>
+- [Home Value Distribution in ZIP Code 67855 (Johnson, KS)](home-value-distribution-67855.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67855>

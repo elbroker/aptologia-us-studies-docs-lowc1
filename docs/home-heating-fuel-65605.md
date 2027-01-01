@@ -1,0 +1,102 @@
+---
+title: "Home Heating Fuel in ZIP Code 65605 (Aurora, MO): 35.9% Heat With Electricity"
+description: "In ZIP Code 65605 (Aurora, MO), 35.9% of homes heat with electricity. That is 5.4 percentage points below the U.S. share (41.3%). It also stands out o"
+---
+
+# Home Heating Fuel in ZIP Code 65605 (Aurora, MO): 35.9% Heat With Electricity
+
+In ZIP Code 65605 (Aurora, MO), 35.9% of homes heat with electricity. That is 5.4 percentage points below the U.S. share (41.3%). It also stands out on…
+
+## Home Heating Fuel in ZIP Code 65605 (Aurora, MO)
+
+In ZIP Code 65605 (Aurora, MO), 35.9% of homes heat with electricity. That is 5.4 percentage points below the U.S. share (41.3%).
+
+It also stands out on “Propane or bottled gas”: 20.0%, against 4.9% nationwide.
+
+ZIP 65605 has the 206th lowest share of 552 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 65605 35.9% Barry County 40.6% Missouri 38.8% United States 41.3%
+
+## The full picture in ZIP 65605
+
+The dark line marks the U.S. share.
+
+Utility gas 37.1% Propane or bottled gas 20.0% Electricity 35.9% Fuel oil or kerosene 0.0% Coal 0.0% Wood 6.0% Solar 0.2% Other fuel 0.6% No fuel used 0.2% Group Occupied homes Share Missouri U.S.
+
+Utility gas 1,706 37.1% 49.3% 46.5%
+
+Propane or bottled gas 918 20.0% 8.4% 4.9%
+
+Electricity 1,647 35.9% 38.8% 41.3%
+
+Fuel oil or kerosene 0 0.0% 0.2% 3.9%
+
+Coal 0 0.0% under 0.1% 0.1%
+
+Wood 274 6.0% 2.4% 1.4%
+
+Solar 8 0.2% 0.1% 0.3%
+
+Other fuel 29 0.6% 0.4% 0.5%
+
+No fuel used 11 0.2% 0.4% 1.2%
+
+## Where ZIP 65605 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 65605 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 489 Missouri ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of homes heated with electricity (correlation 0.45). ZIP 65605's share of vacant homes kept for seasonal use is 9.9%. Going by that alone, you would expect its share of homes heated with electricity to be about 40.0%. It is 35.9%, close to what you would expect.
+
+↑ Share of homes heated with electricity (13.1% to 86.0%) Share of vacant homes kept for seasonal use (0.0% to 97.0%) → Each dot is one of the Missouri ZIP codes; 245 of 489 are drawn. The purple dot is ZIP 65605. Two things moving together does not mean one causes the other.
+
+## ZIP 65605's statistical twins
+
+We compared ZIP 65605 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 65705.
+
+ZIP code Residents Share of homes heated with electricity
+
+ZIP 65605 11,514 35.9%
+
+ZIP 65705 4,949 42.9%
+
+ZIP 64504 10,068 33.7%
+
+ZIP 64831 6,206 48.2%
+
+ZIP 65351 2,122 38.4%
+
+ZIP 64850 25,126 54.3%
+
+## Highest and lowest in Barry County
+
+ZIP code Share of homes heated with electricity
+
+ZIP 65745 63.2%
+
+ZIP 65769 45.6%
+
+ZIP 65658 43.1%
+
+ZIP 65734 42.2%
+
+ZIP 65772 41.3%
+
+ZIP 65708 41.0%
+
+ZIP 65625 40.7%
+
+ZIP 65605 35.9%
+
+ZIP 65647 26.0%
+
+9 ZIP codes in Barry County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-heating-fuel/65605](https://www.aptologia.com/us/studies/home-heating-fuel/65605)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

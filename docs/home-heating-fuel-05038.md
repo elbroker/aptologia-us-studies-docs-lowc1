@@ -1,0 +1,110 @@
+---
+title: "Home Heating Fuel in ZIP Code 05038 (Chelsea, VT): 4.7% Heat With Electricity"
+description: "In ZIP Code 05038 (Chelsea, VT), 4.7% of homes heat with electricity. That is less than half the U.S. share (41.3%). It also stands out on “Wood”: 34."
+---
+
+# Home Heating Fuel in ZIP Code 05038 (Chelsea, VT): 4.7% Heat With Electricity
+
+In ZIP Code 05038 (Chelsea, VT), 4.7% of homes heat with electricity. That is less than half the U.S. share (41.3%). It also stands out on “Wood”: 34.7%…
+
+## Home Heating Fuel in ZIP Code 05038 (Chelsea, VT)
+
+In ZIP Code 05038 (Chelsea, VT), 4.7% of homes heat with electricity. That is less than half the U.S. share (41.3%).
+
+It also stands out on “Wood”: 34.7%, against 1.4% nationwide.
+
+It is lower than in about 96% of U.S. ZIP codes.
+
+ZIP 05038 has the 49th lowest share of 119 Vermont ZIP codes.
+
+## How it compares
+
+ZIP 05038 4.7% Orange County 4.6% Vermont 9.2% United States 41.3%
+
+## The full picture in ZIP 05038
+
+The dark line marks the U.S. share.
+
+Utility gas 1.8% Propane or bottled gas 24.7% Electricity 4.7% Fuel oil or kerosene 32.2% Coal 0.0% Wood 34.7% Solar 0.0% Other fuel 1.2% No fuel used 0.8% Group Occupied homes Share Vermont U.S.
+
+Utility gas 11 1.8% 18.0% 46.5%
+
+Propane or bottled gas 148 24.7% 19.0% 4.9%
+
+Electricity 28 4.7% 9.2% 41.3%
+
+Fuel oil or kerosene 193 32.2% 38.5% 3.9%
+
+Coal 0 0.0% 0.1% 0.1%
+
+Wood 208 34.7% 12.5% 1.4%
+
+Solar 0 0.0% 0.5% 0.3%
+
+Other fuel 7 1.2% 1.8% 0.5%
+
+No fuel used 5 0.8% 0.3% 1.2%
+
+## Where ZIP 05038 falls among Vermont ZIP codes
+
+Each bar counts Vermont ZIP codes. The purple bar is where ZIP 05038 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 134 Vermont ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of homes heated with electricity (correlation 0.67). ZIP 05038's share of homes in buildings with 10 or more units is 2.7%. Going by that alone, you would expect its share of homes heated with electricity to be about 6.2%. It is 4.7%, close to what you would expect.
+
+↑ Share of homes heated with electricity (0.0% to 24.0%) Share of homes in buildings with 10 or more units (0.0% to 26.3%) → Each dot is one of the Vermont ZIP codes. The purple dot is ZIP 05038. Two things moving together does not mean one causes the other.
+
+## ZIP 05038's statistical twins
+
+We compared ZIP 05038 with 135 other Vermont ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 05045.
+
+ZIP code Residents Share of homes heated with electricity
+
+ZIP 05038 1,371 4.7%
+
+ZIP 05045 1,779 2.1%
+
+ZIP 05491 5,767 5.9%
+
+ZIP 05824 1,155 0.0%
+
+ZIP 05851 6,024 4.5%
+
+ZIP 05829 1,688 2.6%
+
+## What else is unusual about ZIP 05038
+
+Measure ZIP 05038 Against U.S. ZIP codes
+
+Share of households with only a smartphone 1.8% lower than about 96%
+
+Median age 55.1 years higher than about 94%
+
+## Highest and lowest in Orange County
+
+ZIP code Share of homes heated with electricity
+
+ZIP 05036 16.2%
+
+ZIP 05061 8.1%
+
+ZIP 05075 7.4%
+
+ZIP 05060 6.2%
+
+ZIP 05038 4.7%
+
+ZIP 05679 2.4%
+
+ZIP 05033 2.4%
+
+ZIP 05045 2.1%
+
+8 ZIP codes in Orange County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-heating-fuel/05038](https://www.aptologia.com/us/studies/home-heating-fuel/05038)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

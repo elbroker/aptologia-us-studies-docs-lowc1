@@ -1,0 +1,108 @@
+---
+title: "Home Heating Fuel in ZIP Code 16625 (Claysburg, PA)"
+description: "In ZIP Code 16625 (Claysburg, PA), 22.5% of homes heat with electricity. That is 18.7 percentage points below the U.S. share (41.3%). It also stands o"
+---
+
+# Home Heating Fuel in ZIP Code 16625 (Claysburg, PA)
+
+In ZIP Code 16625 (Claysburg, PA), 22.5% of homes heat with electricity. That is 18.7 percentage points below the U.S. share (41.3%). It also stands out on
+
+In ZIP Code 16625 (Claysburg, PA), 22.5% of homes heat with electricity. That is 18.7 percentage points below the U.S. share (41.3%).
+
+It also stands out on “Fuel oil or kerosene”: 49.6%, against 3.9% nationwide.
+
+ZIP 16625 has the 541st lowest share of 1,090 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 16625 22.5% Blair County 16.5% Pennsylvania 25.3% United States 41.3%
+
+## The full picture in ZIP 16625
+
+The dark line marks the U.S. share.
+
+Utility gas 15.9% Propane or bottled gas 2.9% Electricity 22.5% Fuel oil or kerosene 49.6% Coal 2.0% Wood 5.7% Solar 0.0% Other fuel 1.4% No fuel used 0.0% Group Occupied homes Share Pennsylvania U.S.
+
+Utility gas 211 15.9% 51.3% 46.5%
+
+Propane or bottled gas 38 2.9% 5.1% 4.9%
+
+Electricity 299 22.5% 25.3% 41.3%
+
+Fuel oil or kerosene 658 49.6% 14.0% 3.9%
+
+Coal 27 2.0% 0.8% 0.1%
+
+Wood 76 5.7% 2.1% 1.4%
+
+Solar 0 0.0% 0.1% 0.3%
+
+Other fuel 18 1.4% 0.8% 0.5%
+
+No fuel used 0 0.0% 0.5% 1.2%
+
+## Where ZIP 16625 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 16625 falls. The ends group the lowest and highest 1%.
+
+## ZIP 16625's statistical twins
+
+We compared ZIP 16625 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 15537.
+
+ZIP code Residents Share of homes heated with electricity
+
+ZIP 16625 3,147 22.5%
+
+ZIP 15537 8,083 24.9%
+
+ZIP 15531 3,603 20.9%
+
+ZIP 16025 4,793 12.5%
+
+ZIP 17959 1,445 12.5%
+
+ZIP 15656 9,506 10.7%
+
+## What else is unusual about ZIP 16625
+
+Measure ZIP 16625 Against U.S. ZIP codes
+
+Share of adults who are veterans 14.9% higher than about 97%
+
+Share of workers in education and health care 13.4% lower than about 96%
+
+Share of workers who work from home 2.4% lower than about 96%
+
+Unemployment rate 0.6% lower than about 94%
+
+## Highest and lowest in Blair County
+
+ZIP code Share of homes heated with electricity
+
+ZIP 16693 24.0%
+
+ZIP 16662 22.9%
+
+ZIP 16625 22.5%
+
+ZIP 16673 22.1%
+
+ZIP 16635 21.4%
+
+ZIP 16601 16.0%
+
+ZIP 16686 15.8%
+
+ZIP 16637 14.9%
+
+ZIP 16602 12.6%
+
+ZIP 16617 10.9%
+
+11 ZIP codes in Blair County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-heating-fuel/16625](https://www.aptologia.com/us/studies/home-heating-fuel/16625)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

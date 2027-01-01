@@ -1,0 +1,78 @@
+---
+title: "Median Home Value in ZIP Code 45231 (Cincinnati, OH): $176,000"
+description: "The median home value in ZIP Code 45231 (Cincinnati, OH) is $176,000. That is 47% below the U.S. figure ($332,700). ZIP 45231 has the 350th lowest med"
+---
+
+# Median Home Value in ZIP Code 45231 (Cincinnati, OH): $176,000
+
+The median home value in ZIP Code 45231 (Cincinnati, OH) is $176,000. That is 47% below the U.S. figure ($332,700). ZIP 45231 has the 350th lowest median…
+
+## Median Home Value in ZIP Code 45231 (Cincinnati, OH)
+
+The median home value in ZIP Code 45231 (Cincinnati, OH) is $176,000. That is 47% below the U.S. figure ($332,700).
+
+ZIP 45231 has the 350th lowest median home value of 830 Ohio ZIP codes.
+
+## How it compares
+
+ZIP 45231 $176,000 Hamilton County $241,900 Ohio $214,800 United States $332,700
+
+## Where ZIP 45231 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 45231 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 917 Ohio ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher median home value (correlation 0.83). ZIP 45231's share of households earning $200,000 or more is 4.9%. Going by that alone, you would expect its median home value to be about $177,872. It is $176,000, close to what you would expect.
+
+↑ Median home value ($61,400 to $495,000) Share of households earning $200,000 or more (0.0% to 36.7%) → Each dot is one of the Ohio ZIP codes; 230 of 917 are drawn. The purple dot is ZIP 45231. Two things moving together does not mean one causes the other.
+
+## ZIP 45231's statistical twins
+
+We compared ZIP 45231 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 43130.
+
+ZIP code Residents Median home value
+
+ZIP 45231 40,463 $176,000
+
+ZIP 43130 62,933 $230,000
+
+ZIP 43113 24,480 $237,100
+
+ZIP 45013 53,998 $232,200
+
+ZIP 44017 18,279 $198,400
+
+ZIP 45807 11,774 $203,900
+
+## Highest and lowest in Hamilton County
+
+ZIP code Median home value
+
+ZIP 45243 $627,000
+
+ZIP 45174 $603,800
+
+ZIP 45208 $547,200
+
+ZIP 45249 $495,000
+
+ZIP 45242 $447,100
+
+ZIP 45232 $130,500
+
+ZIP 45205 $127,900
+
+ZIP 45225 $103,100
+
+ZIP 45214 $100,500
+
+ZIP 45204 $95,400
+
+47 ZIP codes in Hamilton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-home-value/45231](https://www.aptologia.com/us/studies/median-home-value/45231)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

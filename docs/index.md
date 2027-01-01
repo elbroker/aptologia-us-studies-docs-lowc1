@@ -42001,3 +42001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in Milledgeville, GA: 6.9% Unemployed](employment-status-milledgeville-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/milledgeville-ga>
 - [Employment and Unemployment in Miller, SD: 0.0% Unemployed](employment-status-miller-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/miller-sd>
 - [Employment and Unemployment in Millers Creek, NC: 11.1% Unemployed](employment-status-millers-creek-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/millers-creek-nc>
+- [Employment and Unemployment in Millersburg, IN: 3.8% Unemployed](employment-status-millersburg-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/millersburg-in>
+- [Employment and Unemployment in Millersburg, OH: 6.4% Unemployed](employment-status-millersburg-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/millersburg-oh>
+- [Employment and Unemployment in Millersburg, OR: 1.5% Unemployed](employment-status-millersburg-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/millersburg-or>
+- [Employment and Unemployment in Millersburg, PA: 2.9% Unemployed](employment-status-millersburg-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/millersburg-pa>
+- [Employment and Unemployment in Millheim, PA: 6.1% Unemployed](employment-status-millheim-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/millheim-pa>
+- [Employment and Unemployment in Milliken, CO: 0.5% Unemployed](employment-status-milliken-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/milliken-co>
+- [Employment and Unemployment in Millington, TN: 4.7% Unemployed](employment-status-millington-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/millington-tn>
+- [Employment and Unemployment in Millinocket, ME: 6.8% Unemployed](employment-status-millinocket-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/millinocket-me>
+- [Employment and Unemployment in Millport, AL: 3.9% Unemployed](employment-status-millport-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/millport-al>
+- [Employment and Unemployment in Milltown, IN: 9.0% Unemployed](employment-status-milltown-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/milltown-in>
+- [Employment and Unemployment in Milmay, NJ: 19.5% Unemployed](employment-status-milmay-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/milmay-nj>
+- [Employment and Unemployment in Milnor, ND: 0.5% Unemployed](employment-status-milnor-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/milnor-nd>
+- [Employment and Unemployment in Milo, IA: 0.0% Unemployed](employment-status-milo-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/milo-ia>
+- [Employment and Unemployment in Milo, ME: 1.3% Unemployed](employment-status-milo-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/milo-me>
+- [Employment and Unemployment in Milstead, GA: 14.6% Unemployed](employment-status-milstead-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/milstead-ga>
+- [Employment and Unemployment in Milton, FL: 5.4% Unemployed](employment-status-milton-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/milton-fl>
+- [Employment and Unemployment in Milton, LA: 4.6% Unemployed](employment-status-milton-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/milton-la>
+- [Employment and Unemployment in Milton, VT: 14.2% Unemployed](employment-status-milton-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/milton-vt>
+- [Employment and Unemployment in Milton, WV: 0.8% Unemployed](employment-status-milton-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/milton-wv>
+- [Employment and Unemployment in Milwaukee County, WI: 4.8% Unemployed](employment-status-milwaukee-county-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/milwaukee-county-wi>
+- [Employment and Unemployment in Milwaukie, OR: 5.8% Unemployed](employment-status-milwaukie-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/milwaukie-or>
+- [Employment and Unemployment in Minco, OK: 4.8% Unemployed](employment-status-minco-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/minco-ok>
+- [Employment and Unemployment in Miner, MO: 1.6% Unemployed](employment-status-miner-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/miner-mo>
+- [Employment and Unemployment in Mineral County, MT: 3.1% Unemployed](employment-status-mineral-county-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/mineral-county-mt>
+- [Employment and Unemployment in Mineral Ridge, OH: 3.7% Unemployed](employment-status-mineral-ridge-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/mineral-ridge-oh>
+- [Employment and Unemployment in Mineral Springs, IN: 7.9% Unemployed](employment-status-mineral-springs-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/mineral-springs-in>
+- [Employment and Unemployment in Mineral Springs, NC: 2.1% Unemployed](employment-status-mineral-springs-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/mineral-springs-nc>
+- [Employment and Unemployment in Mineral Wells, TX: 6.5% Unemployed](employment-status-mineral-wells-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/mineral-wells-tx>
+- [Employment and Unemployment in Minersville, PA: 3.9% Unemployed](employment-status-minersville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/minersville-pa>
+- [Employment and Unemployment in Minersville, UT: 9.0% Unemployed](employment-status-minersville-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/minersville-ut>
+- [Employment and Unemployment in Minneapolis, MN: 5.9% Unemployed](employment-status-minneapolis-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/minneapolis-mn>
+- [Employment and Unemployment in Minnesota Lake, MN: 2.7% Unemployed](employment-status-minnesota-lake-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/minnesota-lake-mn>
+- [Employment and Unemployment in Minnetrista, MN: 2.3% Unemployed](employment-status-minnetrista-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/minnetrista-mn>
+- [Employment and Unemployment in Minong, WI: 7.5% Unemployed](employment-status-minong-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/minong-wi>
+- [Employment and Unemployment in Minonk, IL: 6.9% Unemployed](employment-status-minonk-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/minonk-il>
+- [Employment and Unemployment in Minot AFB, ND: 6.1% Unemployed](employment-status-minot-afb-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/minot-afb-nd>
+- [Employment and Unemployment in Mira Monte, CA: 6.0% Unemployed](employment-status-mira-monte-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/mira-monte-ca>
+- [Employment and Unemployment in Mirrormont, WA: 2.1% Unemployed](employment-status-mirrormont-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mirrormont-wa>
+- [Employment and Unemployment in Mishicot, WI: 1.3% Unemployed](employment-status-mishicot-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/mishicot-wi>
+- [Employment and Unemployment in Mission Canyon, CA: 3.1% Unemployed](employment-status-mission-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/mission-canyon-ca>
+- [Employment and Unemployment in Mission, KS: 3.2% Unemployed](employment-status-mission-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/mission-ks>
+- [Employment and Unemployment in Mississippi County, MO: 2.7% Unemployed](employment-status-mississippi-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/mississippi-county-mo>
+- [Employment and Unemployment in Mississippi State, MS: 12.6% Unemployed](employment-status-mississippi-state-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/mississippi-state-ms>
+- [Employment and Unemployment in Missoula County, MT: 3.7% Unemployed](employment-status-missoula-county-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/missoula-county-mt>
+- [Employment and Unemployment in Missouri Valley, IA: 3.3% Unemployed](employment-status-missouri-valley-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/missouri-valley-ia>
+- [Employment and Unemployment in Mitchell County, GA: 5.9% Unemployed](employment-status-mitchell-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/mitchell-county-ga>
+- [Employment and Unemployment in Mitchell County, IA: 1.2% Unemployed](employment-status-mitchell-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/mitchell-county-ia>
+- [Employment and Unemployment in Mitchell, IL: 1.9% Unemployed](employment-status-mitchell-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/mitchell-il>
+- [Employment and Unemployment in Mitchellville, MD: 5.5% Unemployed](employment-status-mitchellville-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/mitchellville-md>
+- [Employment and Unemployment in Moapa Town, NV: 3.2% Unemployed](employment-status-moapa-town-nv.md) — source: <https://www.aptologia.com/us/studies/employment-status/moapa-town-nv>
+- [Employment and Unemployment in Mobile County, AL: 5.3% Unemployed](employment-status-mobile-county-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/mobile-county-al>
+- [Employment and Unemployment in Modesto, CA: 7.2% Unemployed](employment-status-modesto-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/modesto-ca>
+- [Employment and Unemployment in Modjeska, CA: 0.0% Unemployed](employment-status-modjeska-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/modjeska-ca>
+- [Employment and Unemployment in Mohave Valley, AZ: 9.3% Unemployed](employment-status-mohave-valley-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/mohave-valley-az>
+- [Employment and Unemployment in Mokuleia, HI: 2.5% Unemployed](employment-status-mokuleia-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/mokuleia-hi>
+- [Employment and Unemployment in Moline, IL: 6.8% Unemployed](employment-status-moline-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/moline-il>
+- [Employment and Unemployment in Momence, IL: 6.1% Unemployed](employment-status-momence-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/momence-il>
+- [Employment and Unemployment in Moncure, NC: 0.0% Unemployed](employment-status-moncure-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/moncure-nc>
+- [Employment and Unemployment in Monette, AR: 9.9% Unemployed](employment-status-monette-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/monette-ar>
+- [Employment and Unemployment in Monmouth County, NJ: 5.4% Unemployed](employment-status-monmouth-county-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/monmouth-county-nj>
+- [Employment and Unemployment in Mono County, CA: 3.1% Unemployed](employment-status-mono-county-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/mono-county-ca>
+- [Employment and Unemployment in Monon, IN: 4.8% Unemployed](employment-status-monon-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/monon-in>
+- [Employment and Unemployment in Monona, WI: 2.5% Unemployed](employment-status-monona-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/monona-wi>
+- [Employment and Unemployment in Monroe City, MO: 0.8% Unemployed](employment-status-monroe-city-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-city-mo>
+- [Employment and Unemployment in Monroe County, FL: 2.9% Unemployed](employment-status-monroe-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-county-fl>
+- [Employment and Unemployment in Monroe County, GA: 2.7% Unemployed](employment-status-monroe-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-county-ga>
+- [Employment and Unemployment in Monroe County, KY: 4.0% Unemployed](employment-status-monroe-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-county-ky>
+- [Employment and Unemployment in Monroe County, MI: 5.1% Unemployed](employment-status-monroe-county-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-county-mi>
+- [Employment and Unemployment in Monroe County, MO: 1.8% Unemployed](employment-status-monroe-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-county-mo>
+- [Employment and Unemployment in Monroe County, OH: 5.4% Unemployed](employment-status-monroe-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-county-oh>
+- [Employment and Unemployment in Monroe County, WI: 3.2% Unemployed](employment-status-monroe-county-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-county-wi>
+- [Employment and Unemployment in Monroe, GA: 11.6% Unemployed](employment-status-monroe-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-ga>
+- [Employment and Unemployment in Monroe, NC: 4.6% Unemployed](employment-status-monroe-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-nc>
+- [Employment and Unemployment in Monroe, NY: 3.0% Unemployed](employment-status-monroe-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-ny>
+- [Employment and Unemployment in Monroe, OH: 3.2% Unemployed](employment-status-monroe-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-oh>
+- [Employment and Unemployment in Monroe, PA: 5.7% Unemployed](employment-status-monroe-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-pa>
+- [Employment and Unemployment in Monroe, WI: 4.3% Unemployed](employment-status-monroe-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/monroe-wi>
+- [Employment and Unemployment in Monrovia, CA: 5.1% Unemployed](employment-status-monrovia-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/monrovia-ca>
+- [Employment and Unemployment in Monsey, NY: 7.4% Unemployed](employment-status-monsey-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/monsey-ny>
+- [Employment and Unemployment in Mont Clare, PA: 12.0% Unemployed](employment-status-mont-clare-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mont-clare-pa>
+- [Employment and Unemployment in Montague, CA: 9.0% Unemployed](employment-status-montague-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/montague-ca>
+- [Employment and Unemployment in Montague County, TX: 7.1% Unemployed](employment-status-montague-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/montague-county-tx>
+- [Employment and Unemployment in Montalvin Manor, CA: 5.6% Unemployed](employment-status-montalvin-manor-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/montalvin-manor-ca>
+- [Employment and Unemployment in Montclair, CA: 6.8% Unemployed](employment-status-montclair-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/montclair-ca>
+- [Employment and Unemployment in Monte Rio, CA: 9.5% Unemployed](employment-status-monte-rio-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/monte-rio-ca>
+- [Employment and Unemployment in Monterey, CA: 6.0% Unemployed](employment-status-monterey-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/monterey-ca>
+- [Employment and Unemployment in Monterey Park, CA: 6.1% Unemployed](employment-status-monterey-park-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/monterey-park-ca>
+- [Employment and Unemployment in Monterey Park, NM: 12.0% Unemployed](employment-status-monterey-park-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/monterey-park-nm>
+- [Employment and Unemployment in Montesano, WA: 4.4% Unemployed](employment-status-montesano-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/montesano-wa>
+- [Employment and Unemployment in Montevideo, MN: 2.3% Unemployed](employment-status-montevideo-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/montevideo-mn>
+- [Employment and Unemployment in Montezuma County, CO: 3.9% Unemployed](employment-status-montezuma-county-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/montezuma-county-co>
+- [Employment and Unemployment in Montezuma, IA: 3.8% Unemployed](employment-status-montezuma-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/montezuma-ia>
+- [Employment and Unemployment in Montgomery, AL: 6.4% Unemployed](employment-status-montgomery-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/montgomery-al>
+- [Employment and Unemployment in Montgomery City, MO: 3.9% Unemployed](employment-status-montgomery-city-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/montgomery-city-mo>
+- [Employment and Unemployment in Montgomery County, TX: 4.6% Unemployed](employment-status-montgomery-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/montgomery-county-tx>
+- [Employment and Unemployment in Montgomery, IN: 0.6% Unemployed](employment-status-montgomery-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/montgomery-in>
+- [Employment and Unemployment in Montgomery, LA: 8.9% Unemployed](employment-status-montgomery-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/montgomery-la>
+- [Employment and Unemployment in Montgomery Village, MD: 6.3% Unemployed](employment-status-montgomery-village-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/montgomery-village-md>
+- [Employment and Unemployment in Monticello, MS: 9.8% Unemployed](employment-status-monticello-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/monticello-ms>
+- [Employment and Unemployment in Monticello, WI: 1.9% Unemployed](employment-status-monticello-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/monticello-wi>
+- [Employment and Unemployment in Montpelier, ID: 3.4% Unemployed](employment-status-montpelier-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/montpelier-id>
+- [Employment and Unemployment in Montreat, NC: 9.6% Unemployed](employment-status-montreat-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/montreat-nc>
+- [Employment and Unemployment in Montrose, IA: 1.0% Unemployed](employment-status-montrose-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/montrose-ia>
+- [Employment and Unemployment in Montrose, MI: 2.9% Unemployed](employment-status-montrose-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/montrose-mi>
+- [Employment and Unemployment in Montrose, MN: 5.0% Unemployed](employment-status-montrose-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/montrose-mn>
+- [Employment and Unemployment in Montverde, FL: 1.1% Unemployed](employment-status-montverde-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/montverde-fl>
+- [Employment and Unemployment in Monument, CO: 4.3% Unemployed](employment-status-monument-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/monument-co>
+- [Employment and Unemployment in Monument Hills, CA: 1.7% Unemployed](employment-status-monument-hills-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/monument-hills-ca>
+- [Employment and Unemployment in Moodys, OK: 0.9% Unemployed](employment-status-moodys-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/moodys-ok>
+- [Employment and Unemployment in Moore County, TX: 3.3% Unemployed](employment-status-moore-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/moore-county-tx>
+- [Employment and Unemployment in Mooreland, OK: 0.0% Unemployed](employment-status-mooreland-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/mooreland-ok>
+- [Employment and Unemployment in Moores Mill, AL: 3.6% Unemployed](employment-status-moores-mill-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/moores-mill-al>
+- [Employment and Unemployment in Mooresville, IN: 3.4% Unemployed](employment-status-mooresville-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/mooresville-in>
+- [Employment and Unemployment in Mooreville, MS: 24.3% Unemployed](employment-status-mooreville-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/mooreville-ms>
+- [Employment and Unemployment in Moorpark, CA: 5.1% Unemployed](employment-status-moorpark-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/moorpark-ca>
+- [Employment and Unemployment in Mora County, NM: 3.8% Unemployed](employment-status-mora-county-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/mora-county-nm>
+- [Employment and Unemployment in Mora, MN: 2.6% Unemployed](employment-status-mora-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/mora-mn>
+- [Employment and Unemployment in Moraine, OH: 5.0% Unemployed](employment-status-moraine-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/moraine-oh>
+- [Employment and Unemployment in Moravian Falls, NC: 0.0% Unemployed](employment-status-moravian-falls-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/moravian-falls-nc>
+- [Employment and Unemployment in Morehouse Parish, LA: 9.4% Unemployed](employment-status-morehouse-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/morehouse-parish-la>
+- [Employment and Unemployment in Moreland, ID: 0.0% Unemployed](employment-status-moreland-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/moreland-id>
+- [Employment and Unemployment in Morgan City, LA: 7.7% Unemployed](employment-status-morgan-city-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/morgan-city-la>
+- [Employment and Unemployment in Morgan County, CO: 5.3% Unemployed](employment-status-morgan-county-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/morgan-county-co>
+- [Employment and Unemployment in Morgan County, OH: 3.5% Unemployed](employment-status-morgan-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/morgan-county-oh>
+- [Employment and Unemployment in Morgan, MN: 0.0% Unemployed](employment-status-morgan-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/morgan-mn>
+- [Employment and Unemployment in Morgantown, MS: 5.6% Unemployed](employment-status-morgantown-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/morgantown-ms>
+- [Employment and Unemployment in Moriarty, NM: 11.6% Unemployed](employment-status-moriarty-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/moriarty-nm>
+- [Employment and Unemployment in Moriches, NY: 4.5% Unemployed](employment-status-moriches-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/moriches-ny>
+- [Employment and Unemployment in Morning Sun, IA: 0.0% Unemployed](employment-status-morning-sun-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/morning-sun-ia>
+- [Employment and Unemployment in Morningside, MD: 4.7% Unemployed](employment-status-morningside-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/morningside-md>
+- [Employment and Unemployment in Morrice, MI: 8.2% Unemployed](employment-status-morrice-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/morrice-mi>
+- [Employment and Unemployment in Morrilton, AR: 10.3% Unemployed](employment-status-morrilton-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/morrilton-ar>
+- [Employment and Unemployment in Morris County, TX: 7.1% Unemployed](employment-status-morris-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/morris-county-tx>
+- [Employment and Unemployment in Morris, OK: 4.3% Unemployed](employment-status-morris-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/morris-ok>
+- [Employment and Unemployment in Morris Plains, NJ: 5.0% Unemployed](employment-status-morris-plains-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/morris-plains-nj>
+- [Employment and Unemployment in Morristown, IN: 0.6% Unemployed](employment-status-morristown-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/morristown-in>
+- [Employment and Unemployment in Morristown, NJ: 5.3% Unemployed](employment-status-morristown-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/morristown-nj>
+- [Employment and Unemployment in Morrisville, NY: 7.2% Unemployed](employment-status-morrisville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/morrisville-ny>
+- [Employment and Unemployment in Morrisville, PA: 3.3% Unemployed](employment-status-morrisville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/morrisville-pa>
+- [Employment and Unemployment in Morrisville, VT: 2.8% Unemployed](employment-status-morrisville-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/morrisville-vt>
+- [Employment and Unemployment in Morton Grove, IL: 4.4% Unemployed](employment-status-morton-grove-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/morton-grove-il>
+- [Employment and Unemployment in Morton, TX: 5.3% Unemployed](employment-status-morton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/morton-tx>
+- [Employment and Unemployment in Moses Lake North, WA: 13.5% Unemployed](employment-status-moses-lake-north-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/moses-lake-north-wa>
+- [Employment and Unemployment in Moss Beach, CA: 0.2% Unemployed](employment-status-moss-beach-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/moss-beach-ca>
+- [Employment and Unemployment in Mossyrock, WA: 7.2% Unemployed](employment-status-mossyrock-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mossyrock-wa>
+- [Employment and Unemployment in Motley County, TX: 0.9% Unemployed](employment-status-motley-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/motley-county-tx>
+- [Employment and Unemployment in Motley, MN: 7.1% Unemployed](employment-status-motley-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/motley-mn>
+- [Employment and Unemployment in Motley, VA: 2.3% Unemployed](employment-status-motley-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/motley-va>
+- [Employment and Unemployment in Mott, ND: 4.1% Unemployed](employment-status-mott-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/mott-nd>
+- [Employment and Unemployment in Moulton, AL: 4.6% Unemployed](employment-status-moulton-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/moulton-al>
+- [Employment and Unemployment in Moulton, TX: 1.0% Unemployed](employment-status-moulton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/moulton-tx>
+- [Employment and Unemployment in Mound City, KS: 1.1% Unemployed](employment-status-mound-city-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/mound-city-ks>
+- [Employment and Unemployment in Mounds, IL: 3.9% Unemployed](employment-status-mounds-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/mounds-il>
+- [Employment and Unemployment in Moundville, AL: 2.2% Unemployed](employment-status-moundville-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/moundville-al>
+- [Employment and Unemployment in Mount Airy, GA: 1.5% Unemployed](employment-status-mount-airy-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-airy-ga>
+- [Employment and Unemployment in Mount Airy, MD: 2.2% Unemployed](employment-status-mount-airy-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-airy-md>
+- [Employment and Unemployment in Mount Carmel, TN: 7.4% Unemployed](employment-status-mount-carmel-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-carmel-tn>
+- [Employment and Unemployment in Mount Carroll, IL: 3.2% Unemployed](employment-status-mount-carroll-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-carroll-il>
+- [Employment and Unemployment in Mount Cobb, PA: 10.9% Unemployed](employment-status-mount-cobb-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-cobb-pa>
+- [Employment and Unemployment in Mount Crested Butte, CO: 0.0% Unemployed](employment-status-mount-crested-butte-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-crested-butte-co>
+- [Employment and Unemployment in Mount Ephraim, NJ: 5.6% Unemployed](employment-status-mount-ephraim-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-ephraim-nj>
+- [Employment and Unemployment in Mount Gay-Shamrock, WV: 3.5% Unemployed](employment-status-mount-gay-shamrock-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-gay-shamrock-wv>
+- [Employment and Unemployment in Mount Gilead, NC: 7.3% Unemployed](employment-status-mount-gilead-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-gilead-nc>
+- [Employment and Unemployment in Mount Hermon, CA: 0.0% Unemployed](employment-status-mount-hermon-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-hermon-ca>
+- [Employment and Unemployment in Mount Hermon, VA: 4.4% Unemployed](employment-status-mount-hermon-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-hermon-va>
+- [Employment and Unemployment in Mount Holly, NC: 5.5% Unemployed](employment-status-mount-holly-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-holly-nc>
+- [Employment and Unemployment in Mount Holly Springs, PA: 5.8% Unemployed](employment-status-mount-holly-springs-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-holly-springs-pa>
+- [Employment and Unemployment in Mount Hood Villages, OR: 2.8% Unemployed](employment-status-mount-hood-villages-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-hood-villages-or>
+- [Employment and Unemployment in Mount Hope, KS: 2.9% Unemployed](employment-status-mount-hope-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-hope-ks>
+- [Employment and Unemployment in Mount Hope, NJ: 4.4% Unemployed](employment-status-mount-hope-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-hope-nj>
+- [Employment and Unemployment in Mount Ida, AR: 6.7% Unemployed](employment-status-mount-ida-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-ida-ar>
+- [Employment and Unemployment in Mount Jackson, VA: 8.2% Unemployed](employment-status-mount-jackson-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-jackson-va>
+- [Employment and Unemployment in Mount Morris, NY: 7.7% Unemployed](employment-status-mount-morris-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-morris-ny>
+- [Employment and Unemployment in Mount Olive CDP (Jefferson County), AL](employment-status-mount-olive-cdp-jefferson-county-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-olive-cdp-jefferson-county-al>
+- [Employment and Unemployment in Mount Olive, NC: 9.8% Unemployed](employment-status-mount-olive-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-olive-nc>
+- [Employment and Unemployment in Mount Orab, OH: 6.8% Unemployed](employment-status-mount-orab-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-orab-oh>
+- [Employment and Unemployment in Mount Pleasant, IA: 1.7% Unemployed](employment-status-mount-pleasant-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-pleasant-ia>
+- [Employment and Unemployment in Mount Pleasant, NC: 3.2% Unemployed](employment-status-mount-pleasant-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-pleasant-nc>
+- [Employment and Unemployment in Mount Pleasant, TX: 2.5% Unemployed](employment-status-mount-pleasant-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-pleasant-tx>
+- [Employment and Unemployment in Mount Royal, NJ: 14.6% Unemployed](employment-status-mount-royal-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-royal-nj>
+- [Employment and Unemployment in Mount Sterling, KY: 3.7% Unemployed](employment-status-mount-sterling-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-sterling-ky>
+- [Employment and Unemployment in Mount Union, PA: 9.7% Unemployed](employment-status-mount-union-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-union-pa>
+- [Employment and Unemployment in Mount Vernon, IA: 4.2% Unemployed](employment-status-mount-vernon-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-vernon-ia>
+- [Employment and Unemployment in Mount Vernon, MD: 0.0% Unemployed](employment-status-mount-vernon-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-vernon-md>
+- [Employment and Unemployment in Mount Vista, WA: 4.3% Unemployed](employment-status-mount-vista-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mount-vista-wa>
+- [Employment and Unemployment in Mountain Brook, AL: 1.2% Unemployed](employment-status-mountain-brook-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-brook-al>
+- [Employment and Unemployment in Mountain Home, ID: 6.1% Unemployed](employment-status-mountain-home-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-home-id>
+- [Employment and Unemployment in Mountain Home, NC: 0.7% Unemployed](employment-status-mountain-home-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-home-nc>
+- [Employment and Unemployment in Mountain House, CA: 3.5% Unemployed](employment-status-mountain-house-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-house-ca>
+- [Employment and Unemployment in Mountain Park, GA: 1.8% Unemployed](employment-status-mountain-park-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-park-ga>
+- [Employment and Unemployment in Mountain Park, GA: 2.3% Unemployed](employment-status-mountain-park-ga-1353186.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-park-ga-1353186>
+- [Employment and Unemployment in Mountain Top, PA: 3.7% Unemployed](employment-status-mountain-top-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-top-pa>
+- [Employment and Unemployment in Mountain View, CA: 3.9% Unemployed](employment-status-mountain-view-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-view-ca>
+- [Employment and Unemployment in Mountain View, MO: 6.2% Unemployed](employment-status-mountain-view-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-view-mo>
+- [Employment and Unemployment in Mountain Village, AK: 14.4% Unemployed](employment-status-mountain-village-ak.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-village-ak>
+- [Employment and Unemployment in Mountain Village, CO: 4.3% Unemployed](employment-status-mountain-village-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountain-village-co>
+- [Employment and Unemployment in Mountainair, NM: 10.4% Unemployed](employment-status-mountainair-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountainair-nm>
+- [Employment and Unemployment in Mountainaire, AZ: 5.7% Unemployed](employment-status-mountainaire-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountainaire-az>
+- [Employment and Unemployment in Mountainside, NJ: 3.5% Unemployed](employment-status-mountainside-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountainside-nj>
+- [Employment and Unemployment in Mountrail County, ND: 1.1% Unemployed](employment-status-mountrail-county-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountrail-county-nd>
+- [Employment and Unemployment in Mountville, PA: 3.3% Unemployed](employment-status-mountville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mountville-pa>
+- [Employment and Unemployment in Mower County, MN: 3.9% Unemployed](employment-status-mower-county-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/mower-county-mn>
+- [Employment and Unemployment in Moyock, NC: 2.8% Unemployed](employment-status-moyock-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/moyock-nc>
+- [Employment and Unemployment in Muenster, TX: 0.4% Unemployed](employment-status-muenster-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/muenster-tx>
+- [Employment and Unemployment in Mulberry, FL: 1.4% Unemployed](employment-status-mulberry-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/mulberry-fl>
+- [Employment and Unemployment in Muldraugh, KY: 5.7% Unemployed](employment-status-muldraugh-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/muldraugh-ky>
+- [Employment and Unemployment in Muldrow, OK: 6.2% Unemployed](employment-status-muldrow-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/muldrow-ok>
+- [Employment and Unemployment in Mulino, OR: 9.2% Unemployed](employment-status-mulino-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/mulino-or>
+- [Employment and Unemployment in Mullens, WV: 0.9% Unemployed](employment-status-mullens-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/mullens-wv>
+- [Employment and Unemployment in Mullins, SC: 10.1% Unemployed](employment-status-mullins-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/mullins-sc>
+- [Employment and Unemployment in Multnomah County, OR: 5.7% Unemployed](employment-status-multnomah-county-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/multnomah-county-or>
+- [Employment and Unemployment in Muncie, IN: 7.8% Unemployed](employment-status-muncie-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/muncie-in>
+- [Employment and Unemployment in Munday, TX: 1.8% Unemployed](employment-status-munday-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/munday-tx>
+- [Employment and Unemployment in Mundys Corner, PA: 2.2% Unemployed](employment-status-mundys-corner-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/mundys-corner-pa>
+- [Employment and Unemployment in Munhall, PA: 7.9% Unemployed](employment-status-munhall-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/munhall-pa>
+- [Employment and Unemployment in Munsons Corners, NY: 5.6% Unemployed](employment-status-munsons-corners-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/munsons-corners-ny>
+- [Employment and Unemployment in Murfreesboro, NC: 6.6% Unemployed](employment-status-murfreesboro-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/murfreesboro-nc>
+- [Employment and Unemployment in Murillo, TX: 11.3% Unemployed](employment-status-murillo-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/murillo-tx>
+- [Employment and Unemployment in Murphy, NC: 5.6% Unemployed](employment-status-murphy-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/murphy-nc>
+- [Employment and Unemployment in Murphy, TX: 4.2% Unemployed](employment-status-murphy-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/murphy-tx>
+- [Employment and Unemployment in Murphysboro, IL: 5.9% Unemployed](employment-status-murphysboro-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/murphysboro-il>
+- [Employment and Unemployment in Murray County, GA: 4.5% Unemployed](employment-status-murray-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/murray-county-ga>
+- [Employment and Unemployment in Murray, KY: 5.8% Unemployed](employment-status-murray-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/murray-ky>
+- [Employment and Unemployment in Murray, UT: 3.8% Unemployed](employment-status-murray-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/murray-ut>
+- [Employment and Unemployment in Murraysville, NC: 5.8% Unemployed](employment-status-murraysville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/murraysville-nc>
+- [Employment and Unemployment in Muscatine, IA: 4.3% Unemployed](employment-status-muscatine-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/muscatine-ia>
+- [Employment and Unemployment in Mustang Ridge, TX: 3.5% Unemployed](employment-status-mustang-ridge-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/mustang-ridge-tx>
+- [Employment and Unemployment in Muttontown, NY: 7.1% Unemployed](employment-status-muttontown-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/muttontown-ny>
+- [Employment and Unemployment in Myers Corner, NY: 2.9% Unemployed](employment-status-myers-corner-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/myers-corner-ny>
+- [Employment and Unemployment in Myrtle Grove, FL: 8.2% Unemployed](employment-status-myrtle-grove-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/myrtle-grove-fl>
+- [Employment and Unemployment in Myrtle Grove, NC: 3.1% Unemployed](employment-status-myrtle-grove-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/myrtle-grove-nc>
+- [Employment and Unemployment in Myton, UT: 13.3% Unemployed](employment-status-myton-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/myton-ut>
+- [Employment and Unemployment in Naalehu, HI: 2.3% Unemployed](employment-status-naalehu-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/naalehu-hi>
+- [Employment and Unemployment in Naco, AZ: 8.1% Unemployed](employment-status-naco-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/naco-az>
+- [Employment and Unemployment in Nahunta, GA: 4.2% Unemployed](employment-status-nahunta-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/nahunta-ga>
+- [Employment and Unemployment in Nambe, NM: 9.3% Unemployed](employment-status-nambe-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/nambe-nm>
+- [Employment and Unemployment in Nantucket, MA: 6.1% Unemployed](employment-status-nantucket-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/nantucket-ma>
+- [Employment and Unemployment in Napa County, CA: 5.2% Unemployed](employment-status-napa-county-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/napa-county-ca>
+- [Employment and Unemployment in Napi Headquarters, NM: 2.0% Unemployed](employment-status-napi-headquarters-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/napi-headquarters-nm>
+- [Employment and Unemployment in Naples Park, FL: 1.9% Unemployed](employment-status-naples-park-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/naples-park-fl>
+- [Employment and Unemployment in Napoleon, MI: 4.9% Unemployed](employment-status-napoleon-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/napoleon-mi>
+- [Employment and Unemployment in Napoleon, ND: 0.8% Unemployed](employment-status-napoleon-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/napoleon-nd>
+- [Employment and Unemployment in Napoleon, OH: 2.1% Unemployed](employment-status-napoleon-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/napoleon-oh>
+- [Employment and Unemployment in Nappanee, IN: 6.0% Unemployed](employment-status-nappanee-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/nappanee-in>
+- [Employment and Unemployment in Naranja, FL: 8.9% Unemployed](employment-status-naranja-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/naranja-fl>
+- [Employment and Unemployment in Narberth, PA: 3.2% Unemployed](employment-status-narberth-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/narberth-pa>
+- [Employment and Unemployment in Nashua, NH: 4.2% Unemployed](employment-status-nashua-nh.md) — source: <https://www.aptologia.com/us/studies/employment-status/nashua-nh>
+- [Employment and Unemployment in Nashville, GA: 6.0% Unemployed](employment-status-nashville-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/nashville-ga>
+- [Employment and Unemployment in Nashville, IN: 1.7% Unemployed](employment-status-nashville-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/nashville-in>
+- [Employment and Unemployment in Nashville, NC: 7.0% Unemployed](employment-status-nashville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/nashville-nc>
+- [Employment and Unemployment in Nassau Bay, TX: 1.9% Unemployed](employment-status-nassau-bay-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/nassau-bay-tx>
+- [Employment and Unemployment in Nassau County, NY: 4.8% Unemployed](employment-status-nassau-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/nassau-county-ny>
+- [Employment and Unemployment in National City, CA: 6.6% Unemployed](employment-status-national-city-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/national-city-ca>
+- [Employment and Unemployment in Natrona Heights, PA: 2.9% Unemployed](employment-status-natrona-heights-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/natrona-heights-pa>
+- [Employment and Unemployment in Nauvoo, IL: 6.4% Unemployed](employment-status-nauvoo-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/nauvoo-il>
+- [Employment and Unemployment in Navajo, NM: 21.1% Unemployed](employment-status-navajo-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/navajo-nm>
+- [Employment and Unemployment in Navarre, OH: 5.0% Unemployed](employment-status-navarre-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/navarre-oh>
+- [Employment and Unemployment in Navasota, TX: 7.2% Unemployed](employment-status-navasota-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/navasota-tx>
+- [Employment and Unemployment in Navassa, NC: 2.1% Unemployed](employment-status-navassa-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/navassa-nc>
+- [Employment and Unemployment in Nederland, CO: 3.4% Unemployed](employment-status-nederland-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/nederland-co>
+- [Employment and Unemployment in Nederland, TX: 4.7% Unemployed](employment-status-nederland-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/nederland-tx>
+- [Employment and Unemployment in Needville, TX: 0.8% Unemployed](employment-status-needville-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/needville-tx>
+- [Employment and Unemployment in Nellysford, VA: 3.1% Unemployed](employment-status-nellysford-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/nellysford-va>
+- [Employment and Unemployment in Nelson County, ND: 1.1% Unemployed](employment-status-nelson-county-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/nelson-county-nd>
+- [Employment and Unemployment in Neosho County, KS: 3.2% Unemployed](employment-status-neosho-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/neosho-county-ks>
+- [Employment and Unemployment in Neshanic, NJ: 4.3% Unemployed](employment-status-neshanic-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/neshanic-nj>
+- [Employment and Unemployment in Neshanic Station, NJ: 7.2% Unemployed](employment-status-neshanic-station-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/neshanic-station-nj>
+- [Employment and Unemployment in Nesquehoning, PA: 13.9% Unemployed](employment-status-nesquehoning-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/nesquehoning-pa>
+- [Employment and Unemployment in Ness County, KS: 0.8% Unemployed](employment-status-ness-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/ness-county-ks>
+- [Employment and Unemployment in Netcong, NJ: 3.5% Unemployed](employment-status-netcong-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/netcong-nj>
+- [Employment and Unemployment in New Athens, IL: 2.6% Unemployed](employment-status-new-athens-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-athens-il>
+- [Employment and Unemployment in New Beaver, PA: 3.5% Unemployed](employment-status-new-beaver-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-beaver-pa>
+- [Employment and Unemployment in New Bedford, PA: 5.5% Unemployed](employment-status-new-bedford-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-bedford-pa>
+- [Employment and Unemployment in New Berlin, NY: 9.7% Unemployed](employment-status-new-berlin-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-berlin-ny>
+- [Employment and Unemployment in New Berlin, PA: 3.4% Unemployed](employment-status-new-berlin-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-berlin-pa>
+- [Employment and Unemployment in New Berlin, TX: 2.3% Unemployed](employment-status-new-berlin-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-berlin-tx>
+- [Employment and Unemployment in New Boston, TX: 10.6% Unemployed](employment-status-new-boston-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-boston-tx>
+- [Employment and Unemployment in New Braunfels, TX: 4.2% Unemployed](employment-status-new-braunfels-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-braunfels-tx>
+- [Employment and Unemployment in New Bremen, OH: 0.0% Unemployed](employment-status-new-bremen-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-bremen-oh>
+- [Employment and Unemployment in New Brighton, PA: 3.7% Unemployed](employment-status-new-brighton-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-brighton-pa>
+- [Employment and Unemployment in New Brunswick, NJ: 8.1% Unemployed](employment-status-new-brunswick-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-brunswick-nj>
+- [Employment and Unemployment in New Carlisle, OH: 13.3% Unemployed](employment-status-new-carlisle-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-carlisle-oh>
+- [Employment and Unemployment in New Castle, CO: 0.8% Unemployed](employment-status-new-castle-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-castle-co>
+- [Employment and Unemployment in New Castle, KY: 8.5% Unemployed](employment-status-new-castle-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-castle-ky>
+- [Employment and Unemployment in New Chicago, IN: 4.8% Unemployed](employment-status-new-chicago-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-chicago-in>
+- [Employment and Unemployment in New Concord, OH: 6.0% Unemployed](employment-status-new-concord-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-concord-oh>
+- [Employment and Unemployment in New Cordell, OK: 4.4% Unemployed](employment-status-new-cordell-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-cordell-ok>
+- [Employment and Unemployment in New Cumberland, PA: 4.0% Unemployed](employment-status-new-cumberland-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-cumberland-pa>
+- [Employment and Unemployment in New Fairview, TX: 1.1% Unemployed](employment-status-new-fairview-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-fairview-tx>
+- [Employment and Unemployment in New Florence, PA: 10.7% Unemployed](employment-status-new-florence-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-florence-pa>
+- [Employment and Unemployment in New Franklin, OH: 4.0% Unemployed](employment-status-new-franklin-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-franklin-oh>
+- [Employment and Unemployment in New Freedom, PA: 1.9% Unemployed](employment-status-new-freedom-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-freedom-pa>
+- [Employment and Unemployment in New Glarus, WI: 6.3% Unemployed](employment-status-new-glarus-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-glarus-wi>
+- [Employment and Unemployment in New Hartford Center, CT: 4.8% Unemployed](employment-status-new-hartford-center-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-hartford-center-ct>
+- [Employment and Unemployment in New Hartford, IA: 3.0% Unemployed](employment-status-new-hartford-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-hartford-ia>
+- [Employment and Unemployment in New Haven, MI: 3.3% Unemployed](employment-status-new-haven-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-haven-mi>
+- [Employment and Unemployment in New Haven, WV: 0.3% Unemployed](employment-status-new-haven-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-haven-wv>
+- [Employment and Unemployment in New Hope, OR: 0.0% Unemployed](employment-status-new-hope-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-hope-or>
+- [Employment and Unemployment in New Hope, VA: 0.0% Unemployed](employment-status-new-hope-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-hope-va>
+- [Employment and Unemployment in New Hyde Park, NY: 4.9% Unemployed](employment-status-new-hyde-park-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-hyde-park-ny>
+- [Employment and Unemployment in New Kent County, VA: 2.3% Unemployed](employment-status-new-kent-county-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-kent-county-va>
+- [Employment and Unemployment in New Kent, VA: 0.0% Unemployed](employment-status-new-kent-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-kent-va>
+- [Employment and Unemployment in New Kingman-Butler, AZ: 4.1% Unemployed](employment-status-new-kingman-butler-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-kingman-butler-az>
+- [Employment and Unemployment in New Kingstown, PA: 0.0% Unemployed](employment-status-new-kingstown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-kingstown-pa>
+- [Employment and Unemployment in New Knoxville, OH: 6.0% Unemployed](employment-status-new-knoxville-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-knoxville-oh>
+- [Employment and Unemployment in New Lebanon, OH: 1.0% Unemployed](employment-status-new-lebanon-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-lebanon-oh>
+- [Employment and Unemployment in New London, IA: 2.6% Unemployed](employment-status-new-london-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-london-ia>
+- [Employment and Unemployment in New Madison, OH: 3.1% Unemployed](employment-status-new-madison-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-madison-oh>
+- [Employment and Unemployment in New Market, TN: 3.4% Unemployed](employment-status-new-market-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-market-tn>
+- [Employment and Unemployment in New Market, VA: 6.5% Unemployed](employment-status-new-market-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-market-va>
+- [Employment and Unemployment in New Milford, IL: 5.3% Unemployed](employment-status-new-milford-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-milford-il>
+- [Employment and Unemployment in New Milford, NJ: 6.4% Unemployed](employment-status-new-milford-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-milford-nj>
+- [Employment and Unemployment in New Orleans Station, LA: 5.9% Unemployed](employment-status-new-orleans-station-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-orleans-station-la>
+- [Employment and Unemployment in New Palestine, IN: 4.1% Unemployed](employment-status-new-palestine-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-palestine-in>
+- [Employment and Unemployment in New Paltz, NY: 10.7% Unemployed](employment-status-new-paltz-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-paltz-ny>
+- [Employment and Unemployment in New Pekin, IN: 1.7% Unemployed](employment-status-new-pekin-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-pekin-in>
+- [Employment and Unemployment in New Port Richey, FL: 3.0% Unemployed](employment-status-new-port-richey-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-port-richey-fl>
+- [Employment and Unemployment in New Prague, MN: 2.8% Unemployed](employment-status-new-prague-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-prague-mn>
+- [Employment and Unemployment in New River, AZ: 3.0% Unemployed](employment-status-new-river-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-river-az>
+- [Employment and Unemployment in New Salem, ND: 2.1% Unemployed](employment-status-new-salem-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-salem-nd>
+- [Employment and Unemployment in New Smyrna Beach, FL: 5.2% Unemployed](employment-status-new-smyrna-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-smyrna-beach-fl>
+- [Employment and Unemployment in New Springfield, OH: 14.6% Unemployed](employment-status-new-springfield-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-springfield-oh>
+- [Employment and Unemployment in New Union, TN: 2.1% Unemployed](employment-status-new-union-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-union-tn>
+- [Employment and Unemployment in New Washington, OH: 1.9% Unemployed](employment-status-new-washington-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-washington-oh>
+- [Employment and Unemployment in New Wilmington, PA: 1.1% Unemployed](employment-status-new-wilmington-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-wilmington-pa>
+- [Employment and Unemployment in New Windsor, MD: 3.4% Unemployed](employment-status-new-windsor-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-windsor-md>
+- [Employment and Unemployment in New York County, NY: 7.6% Unemployed](employment-status-new-york-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-york-county-ny>
+- [Employment and Unemployment in New York Mills, NY: 1.2% Unemployed](employment-status-new-york-mills-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/new-york-mills-ny>
+- [Employment and Unemployment in Newark, AR: 3.6% Unemployed](employment-status-newark-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/newark-ar>
+- [Employment and Unemployment in Newark, NJ: 11.6% Unemployed](employment-status-newark-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/newark-nj>
+- [Employment and Unemployment in Newark, NY: 3.0% Unemployed](employment-status-newark-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/newark-ny>
+- [Employment and Unemployment in Newberry, FL: 2.8% Unemployed](employment-status-newberry-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/newberry-fl>
+- [Employment and Unemployment in Newberry, MI: 10.8% Unemployed](employment-status-newberry-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/newberry-mi>
+- [Employment and Unemployment in Newborn, GA: 19.0% Unemployed](employment-status-newborn-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/newborn-ga>
+- [Employment and Unemployment in Newburg, WI: 1.3% Unemployed](employment-status-newburg-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/newburg-wi>
+- [Employment and Unemployment in Newburgh Heights, OH: 2.0% Unemployed](employment-status-newburgh-heights-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/newburgh-heights-oh>
+- [Employment and Unemployment in Newburyport, MA: 5.1% Unemployed](employment-status-newburyport-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/newburyport-ma>
+- [Employment and Unemployment in Newcastle, ME: 0.0% Unemployed](employment-status-newcastle-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/newcastle-me>
+- [Employment and Unemployment in Newcastle, TX: 3.5% Unemployed](employment-status-newcastle-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/newcastle-tx>
+- [Employment and Unemployment in Newcomerstown, OH: 21.0% Unemployed](employment-status-newcomerstown-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/newcomerstown-oh>
+- [Employment and Unemployment in Newell, IA: 4.8% Unemployed](employment-status-newell-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/newell-ia>
+- [Employment and Unemployment in Newfane, NY: 12.5% Unemployed](employment-status-newfane-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/newfane-ny>
+- [Employment and Unemployment in Newman Grove, NE: 14.4% Unemployed](employment-status-newman-grove-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/newman-grove-ne>
+- [Employment and Unemployment in Newman, IL: 3.6% Unemployed](employment-status-newman-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/newman-il>
+- [Employment and Unemployment in Newport CDP (Washington County), OH](employment-status-newport-cdp-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/newport-cdp-washington-county-oh>
+- [Employment and Unemployment in Newport, KY: 7.2% Unemployed](employment-status-newport-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/newport-ky>
+- [Employment and Unemployment in Newport, NH: 2.7% Unemployed](employment-status-newport-nh.md) — source: <https://www.aptologia.com/us/studies/employment-status/newport-nh>
+- [Employment and Unemployment in Newport, OR: 7.3% Unemployed](employment-status-newport-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/newport-or>
+- [Employment and Unemployment in Newport, PA: 4.7% Unemployed](employment-status-newport-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/newport-pa>
+- [Employment and Unemployment in Newport, WA: 6.5% Unemployed](employment-status-newport-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/newport-wa>
+- [Employment and Unemployment in Newton County, MO: 5.9% Unemployed](employment-status-newton-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/newton-county-mo>
+- [Employment and Unemployment in Newton Falls, OH: 6.8% Unemployed](employment-status-newton-falls-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/newton-falls-oh>
+- [Employment and Unemployment in Newton, MA: 3.8% Unemployed](employment-status-newton-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/newton-ma>
+- [Employment and Unemployment in Newtonville, NJ: 5.8% Unemployed](employment-status-newtonville-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/newtonville-nj>
+- [Employment and Unemployment in Newtown, OH: 2.1% Unemployed](employment-status-newtown-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/newtown-oh>
+- [Employment and Unemployment in Newtown, PA: 2.3% Unemployed](employment-status-newtown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/newtown-pa>
+- [Employment and Unemployment in Newtown, SC: 27.9% Unemployed](employment-status-newtown-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/newtown-sc>
+- [Employment and Unemployment in Nez Perce County, ID: 2.6% Unemployed](employment-status-nez-perce-county-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/nez-perce-county-id>
+- [Employment and Unemployment in Niceville, FL: 1.1% Unemployed](employment-status-niceville-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/niceville-fl>
+- [Employment and Unemployment in Nicholls, GA: 4.8% Unemployed](employment-status-nicholls-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/nicholls-ga>
+- [Employment and Unemployment in Nicollet, MN: 2.0% Unemployed](employment-status-nicollet-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/nicollet-mn>
+- [Employment and Unemployment in Niland, CA: 0.0% Unemployed](employment-status-niland-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/niland-ca>
+- [Employment and Unemployment in Ninety Six, SC: 7.2% Unemployed](employment-status-ninety-six-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/ninety-six-sc>
+- [Employment and Unemployment in Niota, TN: 5.4% Unemployed](employment-status-niota-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/niota-tn>
+- [Employment and Unemployment in Niskayuna, NY: 3.1% Unemployed](employment-status-niskayuna-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/niskayuna-ny>
+- [Employment and Unemployment in Nittany, PA: 0.0% Unemployed](employment-status-nittany-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/nittany-pa>
+- [Employment and Unemployment in Niverville, NY: 6.9% Unemployed](employment-status-niverville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/niverville-ny>
+- [Employment and Unemployment in Noatak, AK: 33.2% Unemployed](employment-status-noatak-ak.md) — source: <https://www.aptologia.com/us/studies/employment-status/noatak-ak>
+- [Employment and Unemployment in Noble County, OH: 1.4% Unemployed](employment-status-noble-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/noble-county-oh>
+- [Employment and Unemployment in Noble County, OK: 2.6% Unemployed](employment-status-noble-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/noble-county-ok>
+- [Employment and Unemployment in Noblesville, IN: 2.9% Unemployed](employment-status-noblesville-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/noblesville-in>
+- [Employment and Unemployment in Nocatee, FL: 4.7% Unemployed](employment-status-nocatee-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/nocatee-fl>
+- [Employment and Unemployment in Nocona, TX: 24.2% Unemployed](employment-status-nocona-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/nocona-tx>
+- [Employment and Unemployment in Nodaway County, MO: 2.4% Unemployed](employment-status-nodaway-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/nodaway-county-mo>
+- [Employment and Unemployment in Nolensville, TN: 2.4% Unemployed](employment-status-nolensville-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/nolensville-tn>
+- [Employment and Unemployment in Norco, LA: 3.9% Unemployed](employment-status-norco-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/norco-la>
+- [Employment and Unemployment in Norfolk, NE: 3.2% Unemployed](employment-status-norfolk-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/norfolk-ne>
+- [Employment and Unemployment in Norfolk, NY: 3.3% Unemployed](employment-status-norfolk-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/norfolk-ny>
+- [Employment and Unemployment in Norlina, NC: 7.9% Unemployed](employment-status-norlina-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/norlina-nc>
+- [Employment and Unemployment in Norman County, MN: 5.3% Unemployed](employment-status-norman-county-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/norman-county-mn>
+- [Employment and Unemployment in Normandy Park, WA: 2.3% Unemployed](employment-status-normandy-park-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/normandy-park-wa>
+- [Employment and Unemployment in Normangee, TX: 10.9% Unemployed](employment-status-normangee-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/normangee-tx>
+- [Employment and Unemployment in Noroton, CT: 7.5% Unemployed](employment-status-noroton-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/noroton-ct>
+- [Employment and Unemployment in Norris City, IL: 10.3% Unemployed](employment-status-norris-city-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/norris-city-il>
+- [Employment and Unemployment in Norris, TN: 0.2% Unemployed](employment-status-norris-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/norris-tn>
+- [Employment and Unemployment in North Adams, MA: 5.0% Unemployed](employment-status-north-adams-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-adams-ma>
+- [Employment and Unemployment in North Amityville, NY: 4.8% Unemployed](employment-status-north-amityville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-amityville-ny>
+- [Employment and Unemployment in North Arlington, NJ: 6.3% Unemployed](employment-status-north-arlington-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-arlington-nj>
+- [Employment and Unemployment in North Augusta, SC: 3.8% Unemployed](employment-status-north-augusta-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-augusta-sc>
+- [Employment and Unemployment in North Ballston Spa, NY: 0.9% Unemployed](employment-status-north-ballston-spa-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-ballston-spa-ny>
+- [Employment and Unemployment in North Beach, MD: 17.1% Unemployed](employment-status-north-beach-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-beach-md>
+- [Employment and Unemployment in North Bend, OR: 6.5% Unemployed](employment-status-north-bend-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-bend-or>
+- [Employment and Unemployment in North Bend, WA: 2.3% Unemployed](employment-status-north-bend-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-bend-wa>
+- [Employment and Unemployment in North Braddock, PA: 16.3% Unemployed](employment-status-north-braddock-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-braddock-pa>
+- [Employment and Unemployment in North Brooksville, FL: 2.3% Unemployed](employment-status-north-brooksville-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-brooksville-fl>
+- [Employment and Unemployment in North Caldwell, NJ: 6.0% Unemployed](employment-status-north-caldwell-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-caldwell-nj>
+- [Employment and Unemployment in North Charleroi, PA: 7.7% Unemployed](employment-status-north-charleroi-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-charleroi-pa>
+- [Employment and Unemployment in North Chicago, IL: 9.9% Unemployed](employment-status-north-chicago-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-chicago-il>
+- [Employment and Unemployment in North College Hill, OH: 4.6% Unemployed](employment-status-north-college-hill-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-college-hill-oh>
+- [Employment and Unemployment in North Corbin, KY: 1.3% Unemployed](employment-status-north-corbin-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-corbin-ky>
+- [Employment and Unemployment in North Druid Hills, GA: 1.5% Unemployed](employment-status-north-druid-hills-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-druid-hills-ga>
+- [Employment and Unemployment in North East, MD: 5.7% Unemployed](employment-status-north-east-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-east-md>
+- [Employment and Unemployment in North East, PA: 9.2% Unemployed](employment-status-north-east-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-east-pa>
+- [Employment and Unemployment in North El Monte, CA: 3.7% Unemployed](employment-status-north-el-monte-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-el-monte-ca>
+- [Employment and Unemployment in North English, IA: 3.7% Unemployed](employment-status-north-english-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-english-ia>
+- [Employment and Unemployment in North Enid, OK: 6.1% Unemployed](employment-status-north-enid-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-enid-ok>
+- [Employment and Unemployment in North Falmouth, MA: 6.4% Unemployed](employment-status-north-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-falmouth-ma>
+- [Employment and Unemployment in North Fork, AZ: 5.8% Unemployed](employment-status-north-fork-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-fork-az>
+- [Employment and Unemployment in North Fork, CA: 11.6% Unemployed](employment-status-north-fork-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-fork-ca>
+- [Employment and Unemployment in North Freedom, WI: 0.5% Unemployed](employment-status-north-freedom-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-freedom-wi>
+- [Employment and Unemployment in North Haledon, NJ: 4.6% Unemployed](employment-status-north-haledon-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-haledon-nj>
+- [Employment and Unemployment in North Haven, NY: 2.3% Unemployed](employment-status-north-haven-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-haven-ny>
+- [Employment and Unemployment in North High Shoals, GA: 2.5% Unemployed](employment-status-north-high-shoals-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-high-shoals-ga>
+- [Employment and Unemployment in North Highlands, CA: 6.3% Unemployed](employment-status-north-highlands-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-highlands-ca>
+- [Employment and Unemployment in North Hills, WV: 6.6% Unemployed](employment-status-north-hills-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-hills-wv>
+- [Employment and Unemployment in North Hobbs, NM: 6.1% Unemployed](employment-status-north-hobbs-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-hobbs-nm>
+- [Employment and Unemployment in North Hornell, NY: 15.6% Unemployed](employment-status-north-hornell-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-hornell-ny>
+- [Employment and Unemployment in North Industry, OH: 0.0% Unemployed](employment-status-north-industry-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-industry-oh>
+- [Employment and Unemployment in North Judson, IN: 4.7% Unemployed](employment-status-north-judson-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-judson-in>
+- [Employment and Unemployment in North Kansas City, MO: 9.5% Unemployed](employment-status-north-kansas-city-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-kansas-city-mo>
+- [Employment and Unemployment in North Kensington, MD: 3.1% Unemployed](employment-status-north-kensington-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-kensington-md>
+- [Employment and Unemployment in North Lauderdale, FL: 6.1% Unemployed](employment-status-north-lauderdale-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-lauderdale-fl>
+- [Employment and Unemployment in North Lindenhurst, NY: 3.4% Unemployed](employment-status-north-lindenhurst-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-lindenhurst-ny>
+- [Employment and Unemployment in North Logan, UT: 1.4% Unemployed](employment-status-north-logan-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-logan-ut>
+- [Employment and Unemployment in North Merrick, NY: 3.6% Unemployed](employment-status-north-merrick-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-merrick-ny>
+- [Employment and Unemployment in North Middletown, KY: 3.8% Unemployed](employment-status-north-middletown-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-middletown-ky>
+- [Employment and Unemployment in North Muskegon, MI: 2.2% Unemployed](employment-status-north-muskegon-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-muskegon-mi>
+- [Employment and Unemployment in North Oaks, MN: 4.0% Unemployed](employment-status-north-oaks-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-oaks-mn>
+- [Employment and Unemployment in North Olmsted, OH: 3.0% Unemployed](employment-status-north-olmsted-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-olmsted-oh>
+- [Employment and Unemployment in North Pembroke, MA: 1.3% Unemployed](employment-status-north-pembroke-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-pembroke-ma>
+- [Employment and Unemployment in North Philipsburg, PA: 23.8% Unemployed](employment-status-north-philipsburg-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-philipsburg-pa>
+- [Employment and Unemployment in North Plainfield, NJ: 8.8% Unemployed](employment-status-north-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-plainfield-nj>
+- [Employment and Unemployment in North Potomac, MD: 4.2% Unemployed](employment-status-north-potomac-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-potomac-md>
+- [Employment and Unemployment in North Puyallup, WA: 0.0% Unemployed](employment-status-north-puyallup-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-puyallup-wa>
+- [Employment and Unemployment in North River Shores, FL: 4.6% Unemployed](employment-status-north-river-shores-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-river-shores-fl>
+- [Employment and Unemployment in North Royalton, OH: 4.6% Unemployed](employment-status-north-royalton-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-royalton-oh>
+- [Employment and Unemployment in North Salem, IN: 2.1% Unemployed](employment-status-north-salem-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-salem-in>
+- [Employment and Unemployment in North Salt Lake, UT: 3.9% Unemployed](employment-status-north-salt-lake-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-salt-lake-ut>
+- [Employment and Unemployment in North San Pedro, TX: 32.5% Unemployed](employment-status-north-san-pedro-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-san-pedro-tx>
+- [Employment and Unemployment in North Scituate, MA: 4.5% Unemployed](employment-status-north-scituate-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-scituate-ma>
+- [Employment and Unemployment in North Spearfish, SD: 0.0% Unemployed](employment-status-north-spearfish-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-spearfish-sd>
+- [Employment and Unemployment in North Towanda, PA: 10.3% Unemployed](employment-status-north-towanda-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-towanda-pa>
+- [Employment and Unemployment in North Tustin, CA: 4.7% Unemployed](employment-status-north-tustin-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-tustin-ca>
+- [Employment and Unemployment in North Valley Stream, NY: 5.6% Unemployed](employment-status-north-valley-stream-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-valley-stream-ny>
+- [Employment and Unemployment in North Windham, ME: 1.6% Unemployed](employment-status-north-windham-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-windham-me>
+- [Employment and Unemployment in North York, PA: 13.6% Unemployed](employment-status-north-york-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/north-york-pa>
+- [Employment and Unemployment in Northampton County, NC: 8.1% Unemployed](employment-status-northampton-county-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/northampton-county-nc>
+- [Employment and Unemployment in Northbrook, IL: 3.2% Unemployed](employment-status-northbrook-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/northbrook-il>
+- [Employment and Unemployment in Northeast Ithaca, NY: 9.8% Unemployed](employment-status-northeast-ithaca-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/northeast-ithaca-ny>
+- [Employment and Unemployment in Northern Cambria, PA: 3.2% Unemployed](employment-status-northern-cambria-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/northern-cambria-pa>
+- [Employment and Unemployment in Northfield, OH: 4.5% Unemployed](employment-status-northfield-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/northfield-oh>
+- [Employment and Unemployment in Northlake, IL: 5.6% Unemployed](employment-status-northlake-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/northlake-il>
+- [Employment and Unemployment in Northlake, TX: 4.2% Unemployed](employment-status-northlake-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/northlake-tx>
+- [Employment and Unemployment in Northport, AL: 5.7% Unemployed](employment-status-northport-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/northport-al>
+- [Employment and Unemployment in Northport, NY: 0.8% Unemployed](employment-status-northport-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/northport-ny>
+- [Employment and Unemployment in Northumberland County, PA: 3.7% Unemployed](employment-status-northumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/northumberland-county-pa>
+- [Employment and Unemployment in Northview, MI: 4.5% Unemployed](employment-status-northview-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/northview-mi>
+- [Employment and Unemployment in Northville, MI: 2.1% Unemployed](employment-status-northville-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/northville-mi>
+- [Employment and Unemployment in Northville, NY: 2.8% Unemployed](employment-status-northville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/northville-ny>
+- [Employment and Unemployment in Northwest Harwich, MA: 7.4% Unemployed](employment-status-northwest-harwich-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/northwest-harwich-ma>
+- [Employment and Unemployment in Northwest Harwinton, CT: 4.1% Unemployed](employment-status-northwest-harwinton-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/northwest-harwinton-ct>
+- [Employment and Unemployment in Northwest Hills Planning Region, CT](employment-status-northwest-hills-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/northwest-hills-planning-region-ct>
+- [Employment and Unemployment in Northwood, ND: 0.7% Unemployed](employment-status-northwood-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/northwood-nd>
+- [Employment and Unemployment in Norton Center, MA: 2.3% Unemployed](employment-status-norton-center-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/norton-center-ma>
+- [Employment and Unemployment in Nortonville, KS: 0.0% Unemployed](employment-status-nortonville-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/nortonville-ks>
+- [Employment and Unemployment in Norwalk, OH: 5.4% Unemployed](employment-status-norwalk-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/norwalk-oh>
+- [Employment and Unemployment in Norwich, NY: 11.8% Unemployed](employment-status-norwich-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/norwich-ny>
+- [Employment and Unemployment in Norwood, MA: 3.6% Unemployed](employment-status-norwood-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/norwood-ma>
+- [Employment and Unemployment in Norwood, OK: 0.0% Unemployed](employment-status-norwood-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/norwood-ok>
+- [Employment and Unemployment in Notre Dame, IN: 2.6% Unemployed](employment-status-notre-dame-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/notre-dame-in>
+- [Employment and Unemployment in Novi, MI: 4.3% Unemployed](employment-status-novi-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/novi-mi>
+- [Employment and Unemployment in Nuevo, CA: 7.0% Unemployed](employment-status-nuevo-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/nuevo-ca>
+- [Employment and Unemployment in Nunda, NY: 3.6% Unemployed](employment-status-nunda-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/nunda-ny>
+- [Employment and Unemployment in Nyssa, OR: 7.4% Unemployed](employment-status-nyssa-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/nyssa-or>
+- [Employment and Unemployment in Oak Forest, IL: 5.4% Unemployed](employment-status-oak-forest-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-forest-il>
+- [Employment and Unemployment in Oak Grove, AL: 4.4% Unemployed](employment-status-oak-grove-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-grove-al>
+- [Employment and Unemployment in Oak Grove Heights, AR: 0.9% Unemployed](employment-status-oak-grove-heights-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-grove-heights-ar>
+- [Employment and Unemployment in Oak Grove, MO: 6.5% Unemployed](employment-status-oak-grove-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-grove-mo>
+- [Employment and Unemployment in Oak Grove, MS: 8.0% Unemployed](employment-status-oak-grove-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-grove-ms>
+- [Employment and Unemployment in Oak Harbor, WA: 5.4% Unemployed](employment-status-oak-harbor-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-harbor-wa>
+- [Employment and Unemployment in Oak Hill, FL: 8.2% Unemployed](employment-status-oak-hill-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-hill-fl>
+- [Employment and Unemployment in Oak Hill, ME: 1.6% Unemployed](employment-status-oak-hill-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-hill-me>
+- [Employment and Unemployment in Oak Hill, OH: 5.9% Unemployed](employment-status-oak-hill-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-hill-oh>
+- [Employment and Unemployment in Oak Hills Place, LA: 1.4% Unemployed](employment-status-oak-hills-place-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-hills-place-la>
+- [Employment and Unemployment in Oak Park, CA: 7.0% Unemployed](employment-status-oak-park-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-park-ca>
+- [Employment and Unemployment in Oak Point, TX: 1.7% Unemployed](employment-status-oak-point-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-point-tx>
+- [Employment and Unemployment in Oak Ridge, FL: 7.9% Unemployed](employment-status-oak-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-ridge-fl>
+- [Employment and Unemployment in Oak Ridge, NJ: 5.3% Unemployed](employment-status-oak-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-ridge-nj>
+- [Employment and Unemployment in Oak Ridge, TN: 3.8% Unemployed](employment-status-oak-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-ridge-tn>
+- [Employment and Unemployment in Oak Run, IL: 0.0% Unemployed](employment-status-oak-run-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/oak-run-il>
+- [Employment and Unemployment in Oakboro, NC: 4.0% Unemployed](employment-status-oakboro-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakboro-nc>
+- [Employment and Unemployment in Oakbrook Terrace, IL: 3.7% Unemployed](employment-status-oakbrook-terrace-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakbrook-terrace-il>
+- [Employment and Unemployment in Oakdale, CA: 10.2% Unemployed](employment-status-oakdale-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakdale-ca>
+- [Employment and Unemployment in Oakdale, LA: 14.4% Unemployed](employment-status-oakdale-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakdale-la>
+- [Employment and Unemployment in Oakdale, NY: 3.8% Unemployed](employment-status-oakdale-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakdale-ny>
+- [Employment and Unemployment in Oakfield, NY: 5.6% Unemployed](employment-status-oakfield-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakfield-ny>
+- [Employment and Unemployment in Oakhurst, OK: 5.8% Unemployed](employment-status-oakhurst-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakhurst-ok>
+- [Employment and Unemployment in Oakland CDP (Cambria County), PA](employment-status-oakland-cdp-cambria-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakland-cdp-cambria-county-pa>
+- [Employment and Unemployment in Oakland, IA: 0.0% Unemployed](employment-status-oakland-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakland-ia>
+- [Employment and Unemployment in Oakland, ME: 0.8% Unemployed](employment-status-oakland-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakland-me>
+- [Employment and Unemployment in Oakleaf Plantation, FL: 1.8% Unemployed](employment-status-oakleaf-plantation-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakleaf-plantation-fl>
+- [Employment and Unemployment in Oakley, CA: 6.3% Unemployed](employment-status-oakley-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakley-ca>
+- [Employment and Unemployment in Oakley, UT: 2.4% Unemployed](employment-status-oakley-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakley-ut>
+- [Employment and Unemployment in Oakton, VA: 1.9% Unemployed](employment-status-oakton-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakton-va>
+- [Employment and Unemployment in Oakwood, IL: 2.3% Unemployed](employment-status-oakwood-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakwood-il>
+- [Employment and Unemployment in Oakwood, PA: 2.7% Unemployed](employment-status-oakwood-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/oakwood-pa>
+- [Employment and Unemployment in Oberlin, LA: 3.1% Unemployed](employment-status-oberlin-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/oberlin-la>
+- [Employment and Unemployment in Obetz, OH: 8.3% Unemployed](employment-status-obetz-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/obetz-oh>
+- [Employment and Unemployment in Obion County, TN: 4.2% Unemployed](employment-status-obion-county-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/obion-county-tn>
+- [Employment and Unemployment in Oblong, IL: 3.3% Unemployed](employment-status-oblong-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/oblong-il>
+- [Employment and Unemployment in O'Brien County, IA: 1.0% Unemployed](employment-status-obrien-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/obrien-county-ia>
+- [Employment and Unemployment in Ocala Estates, FL: 15.1% Unemployed](employment-status-ocala-estates-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocala-estates-fl>
+- [Employment and Unemployment in Ocala, FL: 5.9% Unemployed](employment-status-ocala-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocala-fl>
+- [Employment and Unemployment in Ocean County, NJ: 5.4% Unemployed](employment-status-ocean-county-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocean-county-nj>
+- [Employment and Unemployment in Ocean Grove, MA: 7.0% Unemployed](employment-status-ocean-grove-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocean-grove-ma>
+- [Employment and Unemployment in Ocean Isle Beach, NC: 0.0% Unemployed](employment-status-ocean-isle-beach-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocean-isle-beach-nc>
+- [Employment and Unemployment in Ocean Pines, MD: 6.0% Unemployed](employment-status-ocean-pines-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocean-pines-md>
+- [Employment and Unemployment in Ocean View, DE: 2.6% Unemployed](employment-status-ocean-view-de.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocean-view-de>
+- [Employment and Unemployment in Oceana County, MI: 6.5% Unemployed](employment-status-oceana-county-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/oceana-county-mi>
+- [Employment and Unemployment in Oceana, WV: 5.1% Unemployed](employment-status-oceana-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/oceana-wv>
+- [Employment and Unemployment in Oceano, CA: 4.1% Unemployed](employment-status-oceano-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/oceano-ca>
+- [Employment and Unemployment in Oceanport, NJ: 7.3% Unemployed](employment-status-oceanport-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/oceanport-nj>
+- [Employment and Unemployment in Ochiltree County, TX: 0.3% Unemployed](employment-status-ochiltree-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/ochiltree-county-tx>
+- [Employment and Unemployment in Oconee County, SC: 5.9% Unemployed](employment-status-oconee-county-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/oconee-county-sc>
+- [Employment and Unemployment in Oconomowoc Lake, WI: 1.0% Unemployed](employment-status-oconomowoc-lake-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/oconomowoc-lake-wi>
+- [Employment and Unemployment in Oconomowoc, WI: 2.2% Unemployed](employment-status-oconomowoc-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/oconomowoc-wi>
+- [Employment and Unemployment in Oconto Falls, WI: 2.9% Unemployed](employment-status-oconto-falls-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/oconto-falls-wi>
+- [Employment and Unemployment in Oconto, WI: 0.5% Unemployed](employment-status-oconto-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/oconto-wi>
+- [Employment and Unemployment in Ocracoke, NC: 0.9% Unemployed](employment-status-ocracoke-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/ocracoke-nc>
+- [Employment and Unemployment in Odebolt, IA: 4.0% Unemployed](employment-status-odebolt-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/odebolt-ia>
+- [Employment and Unemployment in Odenton, MD: 2.8% Unemployed](employment-status-odenton-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/odenton-md>
+- [Employment and Unemployment in Odin, IL: 2.6% Unemployed](employment-status-odin-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/odin-il>
+- [Employment and Unemployment in Ogden Dunes, IN: 2.6% Unemployed](employment-status-ogden-dunes-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/ogden-dunes-in>
+- [Employment and Unemployment in Ogden, NC: 1.4% Unemployed](employment-status-ogden-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/ogden-nc>
+- [Employment and Unemployment in Ogdensburg, NY: 8.4% Unemployed](employment-status-ogdensburg-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/ogdensburg-ny>
+- [Employment and Unemployment in Ogemaw County, MI: 6.2% Unemployed](employment-status-ogemaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/ogemaw-county-mi>
+- [Employment and Unemployment in Oglala Lakota County, SD: 16.4% Unemployed](employment-status-oglala-lakota-county-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/oglala-lakota-county-sd>
+- [Employment and Unemployment in Oglala, SD: 26.5% Unemployed](employment-status-oglala-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/oglala-sd>
+- [Employment and Unemployment in Oglethorpe County, GA: 3.1% Unemployed](employment-status-oglethorpe-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/oglethorpe-county-ga>
+- [Employment and Unemployment in Oglethorpe, GA: 23.9% Unemployed](employment-status-oglethorpe-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/oglethorpe-ga>
+- [Employment and Unemployment in Ohio City, OH: 0.6% Unemployed](employment-status-ohio-city-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ohio-city-oh>
+- [Employment and Unemployment in Ohio County, KY: 5.0% Unemployed](employment-status-ohio-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/ohio-county-ky>
+- [Employment and Unemployment in Ohioville, PA: 2.8% Unemployed](employment-status-ohioville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/ohioville-pa>
+- [Employment and Unemployment in Oil City, PA: 5.1% Unemployed](employment-status-oil-city-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/oil-city-pa>
+- [Employment and Unemployment in Oilton, OK: 4.9% Unemployed](employment-status-oilton-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/oilton-ok>
+- [Employment and Unemployment in Okanogan, WA: 6.5% Unemployed](employment-status-okanogan-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/okanogan-wa>
+- [Employment and Unemployment in Okarche, OK: 0.8% Unemployed](employment-status-okarche-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/okarche-ok>
+- [Employment and Unemployment in Okfuskee County, OK: 3.5% Unemployed](employment-status-okfuskee-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/okfuskee-county-ok>
+- [Employment and Unemployment in Oklahoma City, OK: 4.7% Unemployed](employment-status-oklahoma-city-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/oklahoma-city-ok>
+- [Employment and Unemployment in Oklahoma County, OK: 4.8% Unemployed](employment-status-oklahoma-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/oklahoma-county-ok>
+- [Employment and Unemployment in Old Brookville, NY: 1.2% Unemployed](employment-status-old-brookville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/old-brookville-ny>
+- [Employment and Unemployment in Old Field, NY: 4.8% Unemployed](employment-status-old-field-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/old-field-ny>
+- [Employment and Unemployment in Old Miakka, FL: 0.0% Unemployed](employment-status-old-miakka-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/old-miakka-fl>
+- [Employment and Unemployment in Old Orchard, PA: 2.5% Unemployed](employment-status-old-orchard-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/old-orchard-pa>
+- [Employment and Unemployment in Old Westbury, NY: 5.2% Unemployed](employment-status-old-westbury-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/old-westbury-ny>
+- [Employment and Unemployment in Oldenburg, IN: 0.9% Unemployed](employment-status-oldenburg-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/oldenburg-in>
+- [Employment and Unemployment in Oldsmar, FL: 4.5% Unemployed](employment-status-oldsmar-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/oldsmar-fl>
+- [Employment and Unemployment in Olga, FL: 3.3% Unemployed](employment-status-olga-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/olga-fl>
+- [Employment and Unemployment in Olivehurst, CA: 7.8% Unemployed](employment-status-olivehurst-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/olivehurst-ca>
+- [Employment and Unemployment in Oliver, PA: 4.1% Unemployed](employment-status-oliver-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/oliver-pa>
+- [Employment and Unemployment in Olivet, MI: 12.8% Unemployed](employment-status-olivet-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/olivet-mi>
+- [Employment and Unemployment in Olivet, NJ: 5.4% Unemployed](employment-status-olivet-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/olivet-nj>
+- [Employment and Unemployment in Oljato-Monument Valley, UT: 27.2% Unemployed](employment-status-oljato-monument-valley-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/oljato-monument-valley-ut>
+- [Employment and Unemployment in Olmito, TX: 0.0% Unemployed](employment-status-olmito-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/olmito-tx>
+- [Employment and Unemployment in Olmsted Falls, OH: 2.9% Unemployed](employment-status-olmsted-falls-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/olmsted-falls-oh>
+- [Employment and Unemployment in Olney, IL: 4.7% Unemployed](employment-status-olney-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/olney-il>
+- [Employment and Unemployment in Olney, TX: 2.4% Unemployed](employment-status-olney-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/olney-tx>
+- [Employment and Unemployment in Olton, TX: 0.0% Unemployed](employment-status-olton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/olton-tx>
+- [Employment and Unemployment in Olympia, WA: 7.3% Unemployed](employment-status-olympia-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/olympia-wa>
+- [Employment and Unemployment in Olyphant, PA: 4.7% Unemployed](employment-status-olyphant-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/olyphant-pa>
+- [Employment and Unemployment in Omak, WA: 4.4% Unemployed](employment-status-omak-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/omak-wa>
+- [Employment and Unemployment in Omao, HI: 7.6% Unemployed](employment-status-omao-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/omao-hi>
+- [Employment and Unemployment in Onalaska, WI: 3.4% Unemployed](employment-status-onalaska-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/onalaska-wi>
+- [Employment and Unemployment in Onarga, IL: 3.8% Unemployed](employment-status-onarga-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/onarga-il>
+- [Employment and Unemployment in Oneida County, ID: 1.4% Unemployed](employment-status-oneida-county-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/oneida-county-id>
+- [Employment and Unemployment in Onsted, MI: 8.5% Unemployed](employment-status-onsted-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/onsted-mi>
+- [Employment and Unemployment in Ontario, CA: 6.3% Unemployed](employment-status-ontario-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/ontario-ca>
+- [Employment and Unemployment in Ontario, OH: 6.3% Unemployed](employment-status-ontario-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ontario-oh>
+- [Employment and Unemployment in Ontario, OR: 5.5% Unemployed](employment-status-ontario-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/ontario-or>
+- [Employment and Unemployment in Ontonagon County, MI: 5.3% Unemployed](employment-status-ontonagon-county-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/ontonagon-county-mi>
+- [Employment and Unemployment in Opelika, AL: 5.6% Unemployed](employment-status-opelika-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/opelika-al>
+- [Employment and Unemployment in Opp, AL: 5.2% Unemployed](employment-status-opp-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/opp-al>
+- [Employment and Unemployment in Oran, MO: 7.5% Unemployed](employment-status-oran-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/oran-mo>
+- [Employment and Unemployment in Orange City, FL: 3.6% Unemployed](employment-status-orange-city-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/orange-city-fl>
+- [Employment and Unemployment in Orange City, IA: 2.7% Unemployed](employment-status-orange-city-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/orange-city-ia>
+- [Employment and Unemployment in Orange County, CA: 5.4% Unemployed](employment-status-orange-county-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/orange-county-ca>
+- [Employment and Unemployment in Orange County, NY: 5.5% Unemployed](employment-status-orange-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/orange-county-ny>
+- [Employment and Unemployment in Orange Lake, NY: 3.8% Unemployed](employment-status-orange-lake-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/orange-lake-ny>
+- [Employment and Unemployment in Orange, OH: 4.1% Unemployed](employment-status-orange-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/orange-oh>
+- [Employment and Unemployment in Orangeville, IL: 9.5% Unemployed](employment-status-orangeville-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/orangeville-il>
+- [Employment and Unemployment in Orchard Grass Hills, KY: 3.1% Unemployed](employment-status-orchard-grass-hills-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/orchard-grass-hills-ky>
+- [Employment and Unemployment in Orchard Homes, MT: 4.7% Unemployed](employment-status-orchard-homes-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/orchard-homes-mt>
+- [Employment and Unemployment in Orchard Mesa, CO: 5.0% Unemployed](employment-status-orchard-mesa-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/orchard-mesa-co>
+- [Employment and Unemployment in Orchard Park, NY: 6.0% Unemployed](employment-status-orchard-park-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/orchard-park-ny>
+- [Employment and Unemployment in Orchards, WA: 5.6% Unemployed](employment-status-orchards-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/orchards-wa>
+- [Employment and Unemployment in Orderville, UT: 0.0% Unemployed](employment-status-orderville-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/orderville-ut>
+- [Employment and Unemployment in Ordway, CO: 3.5% Unemployed](employment-status-ordway-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/ordway-co>
+- [Employment and Unemployment in Ore City, TX: 4.9% Unemployed](employment-status-ore-city-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/ore-city-tx>
+- [Employment and Unemployment in Orebank, TN: 6.0% Unemployed](employment-status-orebank-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/orebank-tn>
+- [Employment and Unemployment in Orem, UT: 3.9% Unemployed](employment-status-orem-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/orem-ut>
+- [Employment and Unemployment in Orient, NY: 7.6% Unemployed](employment-status-orient-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/orient-ny>
+- [Employment and Unemployment in Oriental, NC: 1.0% Unemployed](employment-status-oriental-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/oriental-nc>
+- [Employment and Unemployment in Oriskany Falls, NY: 4.4% Unemployed](employment-status-oriskany-falls-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/oriskany-falls-ny>
+- [Employment and Unemployment in Orland, CA: 5.0% Unemployed](employment-status-orland-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/orland-ca>
+- [Employment and Unemployment in Orleans County, NY: 5.1% Unemployed](employment-status-orleans-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/orleans-county-ny>
+- [Employment and Unemployment in Ormond Beach, FL: 3.5% Unemployed](employment-status-ormond-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/ormond-beach-fl>
+- [Employment and Unemployment in Oronoco, MN: 2.4% Unemployed](employment-status-oronoco-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/oronoco-mn>
+- [Employment and Unemployment in Oronogo, MO: 1.0% Unemployed](employment-status-oronogo-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/oronogo-mo>
+- [Employment and Unemployment in Oroville, CA: 7.7% Unemployed](employment-status-oroville-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/oroville-ca>
+- [Employment and Unemployment in Oroville, WA: 5.5% Unemployed](employment-status-oroville-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/oroville-wa>
+- [Employment and Unemployment in Osage City, KS: 1.3% Unemployed](employment-status-osage-city-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/osage-city-ks>
+- [Employment and Unemployment in Osage County, MO: 1.7% Unemployed](employment-status-osage-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/osage-county-mo>
+- [Employment and Unemployment in Osakis, MN: 0.5% Unemployed](employment-status-osakis-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/osakis-mn>
+- [Employment and Unemployment in Osborne, KS: 1.1% Unemployed](employment-status-osborne-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/osborne-ks>
+- [Employment and Unemployment in Osceola County, IA: 3.4% Unemployed](employment-status-osceola-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/osceola-county-ia>
+- [Employment and Unemployment in Osceola, IA: 6.0% Unemployed](employment-status-osceola-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/osceola-ia>
+- [Employment and Unemployment in Osceola, IN: 3.0% Unemployed](employment-status-osceola-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/osceola-in>
+- [Employment and Unemployment in Osceola, MO: 1.5% Unemployed](employment-status-osceola-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/osceola-mo>
+- [Employment and Unemployment in Osgood, IN: 5.1% Unemployed](employment-status-osgood-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/osgood-in>
+- [Employment and Unemployment in Oshkosh, NE: 10.7% Unemployed](employment-status-oshkosh-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/oshkosh-ne>
+- [Employment and Unemployment in Oskaloosa, IA: 4.8% Unemployed](employment-status-oskaloosa-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/oskaloosa-ia>
+- [Employment and Unemployment in Ostrander, OH: 2.5% Unemployed](employment-status-ostrander-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ostrander-oh>
+- [Employment and Unemployment in Oswego County, NY: 7.0% Unemployed](employment-status-oswego-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/oswego-county-ny>
+- [Employment and Unemployment in Oswego, KS: 9.9% Unemployed](employment-status-oswego-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/oswego-ks>
+- [Employment and Unemployment in Oswego, NY: 8.1% Unemployed](employment-status-oswego-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/oswego-ny>
+- [Employment and Unemployment in Othello, WA: 5.5% Unemployed](employment-status-othello-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/othello-wa>
+- [Employment and Unemployment in Otisville, MI: 1.2% Unemployed](employment-status-otisville-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/otisville-mi>
+- [Employment and Unemployment in Otsego County, NY: 6.4% Unemployed](employment-status-otsego-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/otsego-county-ny>
+- [Employment and Unemployment in Otsego, MI: 2.3% Unemployed](employment-status-otsego-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/otsego-mi>
+- [Employment and Unemployment in Ottawa County, OH: 3.1% Unemployed](employment-status-ottawa-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ottawa-county-oh>
+- [Employment and Unemployment in Ottawa Hills, OH: 5.7% Unemployed](employment-status-ottawa-hills-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/ottawa-hills-oh>
+- [Employment and Unemployment in Ottawa, IL: 6.9% Unemployed](employment-status-ottawa-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/ottawa-il>
+- [Employment and Unemployment in Ottawa, KS: 2.9% Unemployed](employment-status-ottawa-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/ottawa-ks>
+- [Employment and Unemployment in Otter Tail County, MN: 4.8% Unemployed](employment-status-otter-tail-county-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/otter-tail-county-mn>
+- [Employment and Unemployment in Ouray County, CO: 3.5% Unemployed](employment-status-ouray-county-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/ouray-county-co>
+- [Employment and Unemployment in Owego, NY: 2.9% Unemployed](employment-status-owego-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/owego-ny>
+- [Employment and Unemployment in Owen County, IN: 3.0% Unemployed](employment-status-owen-county-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/owen-county-in>
+- [Employment and Unemployment in Owensville, IN: 5.2% Unemployed](employment-status-owensville-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/owensville-in>
+- [Employment and Unemployment in Oxford, IN: 6.5% Unemployed](employment-status-oxford-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/oxford-in>
+- [Employment and Unemployment in Oxford, MA: 4.8% Unemployed](employment-status-oxford-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/oxford-ma>
+- [Employment and Unemployment in Oxford, NC: 7.0% Unemployed](employment-status-oxford-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/oxford-nc>
+- [Employment and Unemployment in Oxford, PA: 5.0% Unemployed](employment-status-oxford-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/oxford-pa>
+- [Employment and Unemployment in Oxon Hill, MD: 5.9% Unemployed](employment-status-oxon-hill-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/oxon-hill-md>
+- [Employment and Unemployment in Ozark, AL: 9.1% Unemployed](employment-status-ozark-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/ozark-al>
+- [Employment and Unemployment in Paa-Ko, NM: 2.6% Unemployed](employment-status-paa-ko-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/paa-ko-nm>
+- [Employment and Unemployment in Pace, FL: 5.5% Unemployed](employment-status-pace-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pace-fl>
+- [Employment and Unemployment in Pacific Grove, CA: 5.5% Unemployed](employment-status-pacific-grove-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/pacific-grove-ca>
+- [Employment and Unemployment in Pacifica, CA: 3.9% Unemployed](employment-status-pacifica-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/pacifica-ca>
+- [Employment and Unemployment in Pacolet, SC: 3.7% Unemployed](employment-status-pacolet-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pacolet-sc>
+- [Employment and Unemployment in Page County, VA: 5.5% Unemployed](employment-status-page-county-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/page-county-va>
+- [Employment and Unemployment in Page Park, FL: 21.8% Unemployed](employment-status-page-park-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/page-park-fl>
+- [Employment and Unemployment in Pageland, SC: 6.3% Unemployed](employment-status-pageland-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pageland-sc>
+- [Employment and Unemployment in Pagosa Springs, CO: 0.0% Unemployed](employment-status-pagosa-springs-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/pagosa-springs-co>
+- [Employment and Unemployment in Pahala, HI: 12.7% Unemployed](employment-status-pahala-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pahala-hi>
+- [Employment and Unemployment in Pahoa, HI: 7.5% Unemployed](employment-status-pahoa-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pahoa-hi>
+- [Employment and Unemployment in Paisley, FL: 0.0% Unemployed](employment-status-paisley-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/paisley-fl>
+- [Employment and Unemployment in Pajaro, CA: 12.1% Unemployed](employment-status-pajaro-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/pajaro-ca>
+- [Employment and Unemployment in Pala, CA: 8.3% Unemployed](employment-status-pala-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/pala-ca>
+- [Employment and Unemployment in Palatka, FL: 9.3% Unemployed](employment-status-palatka-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/palatka-fl>
+- [Employment and Unemployment in Palestine, IL: 3.2% Unemployed](employment-status-palestine-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/palestine-il>
+- [Employment and Unemployment in Palestine, TX: 7.0% Unemployed](employment-status-palestine-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/palestine-tx>
+- [Employment and Unemployment in Palm Beach County, FL: 5.5% Unemployed](employment-status-palm-beach-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/palm-beach-county-fl>
+- [Employment and Unemployment in Palm Desert, CA: 6.4% Unemployed](employment-status-palm-desert-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/palm-desert-ca>
+- [Employment and Unemployment in Palm Springs, CA: 7.7% Unemployed](employment-status-palm-springs-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/palm-springs-ca>
+- [Employment and Unemployment in Palmer, AK: 6.9% Unemployed](employment-status-palmer-ak.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmer-ak>
+- [Employment and Unemployment in Palmerton, PA: 1.8% Unemployed](employment-status-palmerton-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmerton-pa>
+- [Employment and Unemployment in Palmetto Bay, FL: 2.7% Unemployed](employment-status-palmetto-bay-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmetto-bay-fl>
+- [Employment and Unemployment in Palmetto Estates, FL: 4.6% Unemployed](employment-status-palmetto-estates-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmetto-estates-fl>
+- [Employment and Unemployment in Palmyra, IN: 0.7% Unemployed](employment-status-palmyra-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmyra-in>
+- [Employment and Unemployment in Palmyra, MO: 3.2% Unemployed](employment-status-palmyra-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmyra-mo>
+- [Employment and Unemployment in Palmyra, NJ: 6.5% Unemployed](employment-status-palmyra-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmyra-nj>
+- [Employment and Unemployment in Palmyra, NY: 0.7% Unemployed](employment-status-palmyra-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmyra-ny>
+- [Employment and Unemployment in Palmyra, WI: 3.2% Unemployed](employment-status-palmyra-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/palmyra-wi>
+- [Employment and Unemployment in Palo Alto, CA: 3.9% Unemployed](employment-status-palo-alto-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/palo-alto-ca>
+- [Employment and Unemployment in Palo Alto, PA: 4.3% Unemployed](employment-status-palo-alto-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/palo-alto-pa>
+- [Employment and Unemployment in Palo Cedro, CA: 5.8% Unemployed](employment-status-palo-cedro-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/palo-cedro-ca>
+- [Employment and Unemployment in Palo Pinto County, TX: 6.1% Unemployed](employment-status-palo-pinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/palo-pinto-county-tx>
+- [Employment and Unemployment in Paloma Creek South, TX: 5.9% Unemployed](employment-status-paloma-creek-south-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/paloma-creek-south-tx>
+- [Employment and Unemployment in Paloma Creek, TX: 3.3% Unemployed](employment-status-paloma-creek-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/paloma-creek-tx>
+- [Employment and Unemployment in Palouse, WA: 0.5% Unemployed](employment-status-palouse-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/palouse-wa>
+- [Employment and Unemployment in Pamelia Center, NY: 11.0% Unemployed](employment-status-pamelia-center-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/pamelia-center-ny>
+- [Employment and Unemployment in Pampa, TX: 6.1% Unemployed](employment-status-pampa-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pampa-tx>
+- [Employment and Unemployment in Panacea, FL: 18.5% Unemployed](employment-status-panacea-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/panacea-fl>
+- [Employment and Unemployment in Panama City Beach, FL: 5.0% Unemployed](employment-status-panama-city-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/panama-city-beach-fl>
+- [Employment and Unemployment in Panola County, MS: 6.6% Unemployed](employment-status-panola-county-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/panola-county-ms>
+- [Employment and Unemployment in Panola County, TX: 2.5% Unemployed](employment-status-panola-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/panola-county-tx>
+- [Employment and Unemployment in Panorama Village, TX: 2.8% Unemployed](employment-status-panorama-village-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/panorama-village-tx>
+- [Employment and Unemployment in Paoli, PA: 4.2% Unemployed](employment-status-paoli-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/paoli-pa>
+- [Employment and Unemployment in Parachute, CO: 18.7% Unemployed](employment-status-parachute-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/parachute-co>
+- [Employment and Unemployment in Paradise, PA: 1.6% Unemployed](employment-status-paradise-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/paradise-pa>
+- [Employment and Unemployment in Paragon Estates, CO: 0.0% Unemployed](employment-status-paragon-estates-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/paragon-estates-co>
+- [Employment and Unemployment in Paragonah, UT: 4.0% Unemployed](employment-status-paragonah-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/paragonah-ut>
+- [Employment and Unemployment in Paragould, AR: 7.2% Unemployed](employment-status-paragould-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/paragould-ar>
+- [Employment and Unemployment in Paraje, NM: 0.0% Unemployed](employment-status-paraje-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/paraje-nm>
+- [Employment and Unemployment in Paramount, CA: 5.7% Unemployed](employment-status-paramount-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/paramount-ca>
+- [Employment and Unemployment in Paramount-Long Meadow, MD: 2.6% Unemployed](employment-status-paramount-long-meadow-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/paramount-long-meadow-md>
+- [Employment and Unemployment in Paris, PA: 0.0% Unemployed](employment-status-paris-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/paris-pa>
+- [Employment and Unemployment in Paris, TN: 2.2% Unemployed](employment-status-paris-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/paris-tn>
+- [Employment and Unemployment in Park City, IL: 7.1% Unemployed](employment-status-park-city-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/park-city-il>
+- [Employment and Unemployment in Park City, KS: 2.5% Unemployed](employment-status-park-city-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/park-city-ks>
+- [Employment and Unemployment in Park City, MT: 2.8% Unemployed](employment-status-park-city-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/park-city-mt>
+- [Employment and Unemployment in Park City, TN: 2.6% Unemployed](employment-status-park-city-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/park-city-tn>
+- [Employment and Unemployment in Park Falls, WI: 1.1% Unemployed](employment-status-park-falls-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/park-falls-wi>
+- [Employment and Unemployment in Park Forest, IL: 8.7% Unemployed](employment-status-park-forest-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/park-forest-il>
+- [Employment and Unemployment in Park Ridge, NJ: 3.2% Unemployed](employment-status-park-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/park-ridge-nj>
+- [Employment and Unemployment in Parker County, TX: 4.0% Unemployed](employment-status-parker-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/parker-county-tx>
+- [Employment and Unemployment in Parker, TX: 2.5% Unemployed](employment-status-parker-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/parker-tx>
+- [Employment and Unemployment in Parker's Crossroads, TN: 1.2% Unemployed](employment-status-parkers-crossroads-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/parkers-crossroads-tn>
+- [Employment and Unemployment in Parkers Settlement, IN: 0.0% Unemployed](employment-status-parkers-settlement-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/parkers-settlement-in>
+- [Employment and Unemployment in Parkersburg, IA: 4.9% Unemployed](employment-status-parkersburg-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/parkersburg-ia>
+- [Employment and Unemployment in Parkin, AR: 20.8% Unemployed](employment-status-parkin-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/parkin-ar>
+- [Employment and Unemployment in Parklawn, CA: 6.5% Unemployed](employment-status-parklawn-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/parklawn-ca>
+- [Employment and Unemployment in Parks, LA: 5.8% Unemployed](employment-status-parks-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/parks-la>
+- [Employment and Unemployment in Parksdale, CA: 18.1% Unemployed](employment-status-parksdale-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/parksdale-ca>
+- [Employment and Unemployment in Parkville, MO: 2.4% Unemployed](employment-status-parkville-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/parkville-mo>
+- [Employment and Unemployment in Parkwood, CA: 15.8% Unemployed](employment-status-parkwood-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/parkwood-ca>
+- [Employment and Unemployment in Parlier, CA: 10.0% Unemployed](employment-status-parlier-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/parlier-ca>
+- [Employment and Unemployment in Parma Heights, OH: 4.1% Unemployed](employment-status-parma-heights-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/parma-heights-oh>
+- [Employment and Unemployment in Parma, ID: 3.6% Unemployed](employment-status-parma-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/parma-id>
+- [Employment and Unemployment in Parsippany, NJ: 6.2% Unemployed](employment-status-parsippany-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/parsippany-nj>
+- [Employment and Unemployment in Parsons, KS: 2.2% Unemployed](employment-status-parsons-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/parsons-ks>
+- [Employment and Unemployment in Parsons, WV: 15.2% Unemployed](employment-status-parsons-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/parsons-wv>
+- [Employment and Unemployment in Pasadena Hills, MO: 10.8% Unemployed](employment-status-pasadena-hills-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/pasadena-hills-mo>
+- [Employment and Unemployment in Pascagoula, MS: 7.6% Unemployed](employment-status-pascagoula-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/pascagoula-ms>
+- [Employment and Unemployment in Pasco County, FL: 4.9% Unemployed](employment-status-pasco-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pasco-county-fl>
+- [Employment and Unemployment in Pass Christian, MS: 5.6% Unemployed](employment-status-pass-christian-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/pass-christian-ms>
+- [Employment and Unemployment in Passaic County, NJ: 8.0% Unemployed](employment-status-passaic-county-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/passaic-county-nj>
+- [Employment and Unemployment in Passapatanzy, VA: 6.0% Unemployed](employment-status-passapatanzy-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/passapatanzy-va>
+- [Employment and Unemployment in Pataskala, OH: 3.2% Unemployed](employment-status-pataskala-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/pataskala-oh>
+- [Employment and Unemployment in Paterson, NJ: 10.7% Unemployed](employment-status-paterson-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/paterson-nj>
+- [Employment and Unemployment in Patoka, IN: 2.1% Unemployed](employment-status-patoka-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/patoka-in>
+- [Employment and Unemployment in Patrick AFB, FL: 3.2% Unemployed](employment-status-patrick-afb-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/patrick-afb-fl>
+- [Employment and Unemployment in Patterson, GA: 2.3% Unemployed](employment-status-patterson-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/patterson-ga>
+- [Employment and Unemployment in Patterson Heights, PA: 10.4% Unemployed](employment-status-patterson-heights-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/patterson-heights-pa>
+- [Employment and Unemployment in Patterson Tract, CA: 7.6% Unemployed](employment-status-patterson-tract-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/patterson-tract-ca>
+- [Employment and Unemployment in Pattison, TX: 1.6% Unemployed](employment-status-pattison-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pattison-tx>
+- [Employment and Unemployment in Patton, PA: 4.8% Unemployed](employment-status-patton-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/patton-pa>
+- [Employment and Unemployment in Patton Village, TX: 7.4% Unemployed](employment-status-patton-village-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/patton-village-tx>
+- [Employment and Unemployment in Paulden, AZ: 1.5% Unemployed](employment-status-paulden-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/paulden-az>
+- [Employment and Unemployment in Paulding, OH: 9.1% Unemployed](employment-status-paulding-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/paulding-oh>
+- [Employment and Unemployment in Paullina, IA: 0.0% Unemployed](employment-status-paullina-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/paullina-ia>
+- [Employment and Unemployment in Pawhuska, OK: 3.0% Unemployed](employment-status-pawhuska-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/pawhuska-ok>
+- [Employment and Unemployment in Pawnee County, KS: 1.2% Unemployed](employment-status-pawnee-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/pawnee-county-ks>
+- [Employment and Unemployment in Payette, ID: 5.2% Unemployed](employment-status-payette-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/payette-id>
+- [Employment and Unemployment in Payne County, OK: 5.7% Unemployed](employment-status-payne-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/payne-county-ok>
+- [Employment and Unemployment in Payne, OH: 5.1% Unemployed](employment-status-payne-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/payne-oh>
+- [Employment and Unemployment in Payson, AZ: 7.1% Unemployed](employment-status-payson-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/payson-az>
+- [Employment and Unemployment in Payson, UT: 5.8% Unemployed](employment-status-payson-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/payson-ut>
+- [Employment and Unemployment in Pea Ridge, AL: 3.1% Unemployed](employment-status-pea-ridge-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/pea-ridge-al>
+- [Employment and Unemployment in Pea Ridge, AR: 1.3% Unemployed](employment-status-pea-ridge-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/pea-ridge-ar>
+- [Employment and Unemployment in Pea Ridge, FL: 2.1% Unemployed](employment-status-pea-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pea-ridge-fl>
+- [Employment and Unemployment in Peach County, GA: 6.6% Unemployed](employment-status-peach-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/peach-county-ga>
+- [Employment and Unemployment in Peach Lake, NY: 3.5% Unemployed](employment-status-peach-lake-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/peach-lake-ny>
+- [Employment and Unemployment in Peapack and Gladstone, NJ: 3.0% Unemployed](employment-status-peapack-and-gladstone-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/peapack-and-gladstone-nj>
+- [Employment and Unemployment in Pearl City, HI: 2.8% Unemployed](employment-status-pearl-city-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pearl-city-hi>
+- [Employment and Unemployment in Pearl, MS: 4.3% Unemployed](employment-status-pearl-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/pearl-ms>
+- [Employment and Unemployment in Pearl River, MS: 7.4% Unemployed](employment-status-pearl-river-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/pearl-river-ms>
+- [Employment and Unemployment in Pearson, GA: 6.0% Unemployed](employment-status-pearson-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/pearson-ga>
+- [Employment and Unemployment in Pebble Creek, FL: 2.4% Unemployed](employment-status-pebble-creek-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pebble-creek-fl>
+- [Employment and Unemployment in Pecan Plantation, TX: 19.2% Unemployed](employment-status-pecan-plantation-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pecan-plantation-tx>
+- [Employment and Unemployment in Pecos County, TX: 2.6% Unemployed](employment-status-pecos-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pecos-county-tx>
+- [Employment and Unemployment in Peekskill, NY: 6.7% Unemployed](employment-status-peekskill-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/peekskill-ny>
+- [Employment and Unemployment in Peeples Valley, AZ: 4.1% Unemployed](employment-status-peeples-valley-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/peeples-valley-az>
+- [Employment and Unemployment in Peggs, OK: 3.7% Unemployed](employment-status-peggs-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/peggs-ok>
+- [Employment and Unemployment in Pegram, TN: 3.6% Unemployed](employment-status-pegram-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/pegram-tn>
+- [Employment and Unemployment in Pelahatchie, MS: 4.0% Unemployed](employment-status-pelahatchie-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/pelahatchie-ms>
+- [Employment and Unemployment in Pelham, NY: 5.3% Unemployed](employment-status-pelham-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/pelham-ny>
+- [Employment and Unemployment in Pelham, TN: 10.2% Unemployed](employment-status-pelham-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/pelham-tn>
+- [Employment and Unemployment in Pelican Bay, FL: 8.3% Unemployed](employment-status-pelican-bay-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pelican-bay-fl>
+- [Employment and Unemployment in Pelican Bay, TX: 5.9% Unemployed](employment-status-pelican-bay-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pelican-bay-tx>
+- [Employment and Unemployment in Pelican Rapids, MN: 4.5% Unemployed](employment-status-pelican-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/pelican-rapids-mn>
+- [Employment and Unemployment in Pell City, AL: 7.4% Unemployed](employment-status-pell-city-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/pell-city-al>
+- [Employment and Unemployment in Pelzer, SC: 5.7% Unemployed](employment-status-pelzer-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pelzer-sc>
+- [Employment and Unemployment in Pemberwick, CT: 2.1% Unemployed](employment-status-pemberwick-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/pemberwick-ct>
+- [Employment and Unemployment in Pembroke, GA: 2.0% Unemployed](employment-status-pembroke-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/pembroke-ga>
+- [Employment and Unemployment in Pembroke Park, FL: 3.9% Unemployed](employment-status-pembroke-park-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pembroke-park-fl>
+- [Employment and Unemployment in Pen Mar, PA: 4.2% Unemployed](employment-status-pen-mar-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pen-mar-pa>
+- [Employment and Unemployment in Peña Blanca, NM: 7.9% Unemployed](employment-status-pena-blanca-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/pena-blanca-nm>
+- [Employment and Unemployment in Penbrook, PA: 8.8% Unemployed](employment-status-penbrook-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/penbrook-pa>
+- [Employment and Unemployment in Pendergrass, GA: 3.3% Unemployed](employment-status-pendergrass-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/pendergrass-ga>
+- [Employment and Unemployment in Pendleton County, KY: 4.5% Unemployed](employment-status-pendleton-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/pendleton-county-ky>
+- [Employment and Unemployment in Pendleton County, WV: 6.3% Unemployed](employment-status-pendleton-county-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/pendleton-county-wv>
+- [Employment and Unemployment in Pendleton, TX: 0.0% Unemployed](employment-status-pendleton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pendleton-tx>
+- [Employment and Unemployment in Peninsula, OH: 5.0% Unemployed](employment-status-peninsula-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/peninsula-oh>
+- [Employment and Unemployment in Penns Creek, PA: 2.1% Unemployed](employment-status-penns-creek-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/penns-creek-pa>
+- [Employment and Unemployment in Pennsburg, PA: 1.7% Unemployed](employment-status-pennsburg-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pennsburg-pa>
+- [Employment and Unemployment in Pennsbury Village, PA: 2.9% Unemployed](employment-status-pennsbury-village-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pennsbury-village-pa>
+- [Employment and Unemployment in Pennside, PA: 2.2% Unemployed](employment-status-pennside-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pennside-pa>
+- [Employment and Unemployment in Pennville, PA: 5.7% Unemployed](employment-status-pennville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pennville-pa>
+- [Employment and Unemployment in Penryn, CA: 5.5% Unemployed](employment-status-penryn-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/penryn-ca>
+- [Employment and Unemployment in Pensacola, FL: 6.3% Unemployed](employment-status-pensacola-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pensacola-fl>
+- [Employment and Unemployment in Pentwater, MI: 5.5% Unemployed](employment-status-pentwater-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pentwater-mi>
+- [Employment and Unemployment in Peoria, AZ: 4.0% Unemployed](employment-status-peoria-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/peoria-az>
+- [Employment and Unemployment in Peoria, IL: 7.5% Unemployed](employment-status-peoria-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/peoria-il>
+- [Employment and Unemployment in Pepeekeo, HI: 9.1% Unemployed](employment-status-pepeekeo-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pepeekeo-hi>
+- [Employment and Unemployment in Pepper Pike, OH: 2.2% Unemployed](employment-status-pepper-pike-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/pepper-pike-oh>
+- [Employment and Unemployment in Peppermill Village, MD: 5.4% Unemployed](employment-status-peppermill-village-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/peppermill-village-md>
+- [Employment and Unemployment in Perris, CA: 7.9% Unemployed](employment-status-perris-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/perris-ca>
+- [Employment and Unemployment in Perry County, IN: 4.5% Unemployed](employment-status-perry-county-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/perry-county-in>
+- [Employment and Unemployment in Perry County, KY: 5.8% Unemployed](employment-status-perry-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/perry-county-ky>
+- [Employment and Unemployment in Perry County, MO: 4.9% Unemployed](employment-status-perry-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/perry-county-mo>
+- [Employment and Unemployment in Perry, OH: 1.9% Unemployed](employment-status-perry-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/perry-oh>
+- [Employment and Unemployment in Perryton, TX: 0.3% Unemployed](employment-status-perryton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/perryton-tx>
+- [Employment and Unemployment in Perth Amboy, NJ: 14.3% Unemployed](employment-status-perth-amboy-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/perth-amboy-nj>
+- [Employment and Unemployment in Petaluma, CA: 4.6% Unemployed](employment-status-petaluma-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/petaluma-ca>
+- [Employment and Unemployment in Petaluma Center, CA: 7.1% Unemployed](employment-status-petaluma-center-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/petaluma-center-ca>
+- [Employment and Unemployment in Peters, CA: 9.0% Unemployed](employment-status-peters-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/peters-ca>
+- [Employment and Unemployment in Petersburg city, VA: 10.0% Unemployed](employment-status-petersburg-city-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/petersburg-city-va>
+- [Employment and Unemployment in Petersburg, IN: 1.7% Unemployed](employment-status-petersburg-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/petersburg-in>
+- [Employment and Unemployment in Petersburg, MI: 1.7% Unemployed](employment-status-petersburg-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/petersburg-mi>
+- [Employment and Unemployment in Petersburg, TX: 1.3% Unemployed](employment-status-petersburg-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/petersburg-tx>
+- [Employment and Unemployment in Petersburg, WV: 2.1% Unemployed](employment-status-petersburg-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/petersburg-wv>
+- [Employment and Unemployment in Pettit, OK: 0.0% Unemployed](employment-status-pettit-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/pettit-ok>
+- [Employment and Unemployment in Pflugerville, TX: 5.3% Unemployed](employment-status-pflugerville-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pflugerville-tx>
+- [Employment and Unemployment in Pharr, TX: 7.2% Unemployed](employment-status-pharr-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pharr-tx>
+- [Employment and Unemployment in Phelan, CA: 12.9% Unemployed](employment-status-phelan-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/phelan-ca>
+- [Employment and Unemployment in Philadelphia, NY: 4.4% Unemployed](employment-status-philadelphia-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/philadelphia-ny>
+- [Employment and Unemployment in Philadelphia, PA: 8.1% Unemployed](employment-status-philadelphia-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/philadelphia-pa>
+- [Employment and Unemployment in Philipsburg, MT: 11.4% Unemployed](employment-status-philipsburg-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/philipsburg-mt>
+- [Employment and Unemployment in Phillips County, KS: 3.2% Unemployed](employment-status-phillips-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/phillips-county-ks>
+- [Employment and Unemployment in Philo, IL: 0.9% Unemployed](employment-status-philo-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/philo-il>
+- [Employment and Unemployment in Piatt County, IL: 2.8% Unemployed](employment-status-piatt-county-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/piatt-county-il>
+- [Employment and Unemployment in Pickens County, AL: 4.7% Unemployed](employment-status-pickens-county-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/pickens-county-al>
+- [Employment and Unemployment in Pickens, SC: 1.3% Unemployed](employment-status-pickens-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pickens-sc>
+- [Employment and Unemployment in Pickensville, AL: 10.4% Unemployed](employment-status-pickensville-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/pickensville-al>
+- [Employment and Unemployment in Picture Rocks, AZ: 6.4% Unemployed](employment-status-picture-rocks-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/picture-rocks-az>
+- [Employment and Unemployment in Piedmont, OK: 3.3% Unemployed](employment-status-piedmont-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/piedmont-ok>
+- [Employment and Unemployment in Pierce, CO: 15.6% Unemployed](employment-status-pierce-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/pierce-co>
+- [Employment and Unemployment in Pierce County, GA: 2.6% Unemployed](employment-status-pierce-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/pierce-county-ga>
+- [Employment and Unemployment in Pierce County, NE: 2.1% Unemployed](employment-status-pierce-county-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/pierce-county-ne>
+- [Employment and Unemployment in Pierson, FL: 0.0% Unemployed](employment-status-pierson-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pierson-fl>
+- [Employment and Unemployment in Pierz, MN: 1.6% Unemployed](employment-status-pierz-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/pierz-mn>
+- [Employment and Unemployment in Pigeon Forge, TN: 3.5% Unemployed](employment-status-pigeon-forge-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/pigeon-forge-tn>
+- [Employment and Unemployment in Pike County, IN: 3.2% Unemployed](employment-status-pike-county-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/pike-county-in>
+- [Employment and Unemployment in Pike County, KY: 5.2% Unemployed](employment-status-pike-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/pike-county-ky>
+- [Employment and Unemployment in Piketon, OH: 10.0% Unemployed](employment-status-piketon-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/piketon-oh>
+- [Employment and Unemployment in Pikeville, NC: 0.0% Unemployed](employment-status-pikeville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pikeville-nc>
+- [Employment and Unemployment in Pima, AZ: 4.1% Unemployed](employment-status-pima-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/pima-az>
+- [Employment and Unemployment in Pimmit Hills, VA: 1.3% Unemployed](employment-status-pimmit-hills-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/pimmit-hills-va>
+- [Employment and Unemployment in Pinardville, NH: 1.2% Unemployed](employment-status-pinardville-nh.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinardville-nh>
+- [Employment and Unemployment in Pinckneyville, IL: 3.3% Unemployed](employment-status-pinckneyville-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinckneyville-il>
+- [Employment and Unemployment in Pinconning, MI: 4.2% Unemployed](employment-status-pinconning-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinconning-mi>
+- [Employment and Unemployment in Pine Air, FL: 3.6% Unemployed](employment-status-pine-air-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-air-fl>
+- [Employment and Unemployment in Pine Brook, NJ: 3.9% Unemployed](employment-status-pine-brook-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-brook-nj>
+- [Employment and Unemployment in Pine Hills, FL: 11.6% Unemployed](employment-status-pine-hills-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-hills-fl>
+- [Employment and Unemployment in Pine Hollow, OR: 0.0% Unemployed](employment-status-pine-hollow-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-hollow-or>
+- [Employment and Unemployment in Pine Island Center, FL: 4.0% Unemployed](employment-status-pine-island-center-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-island-center-fl>
+- [Employment and Unemployment in Pine Lake Park, NJ: 5.8% Unemployed](employment-status-pine-lake-park-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-lake-park-nj>
+- [Employment and Unemployment in Pine Level, AL: 3.8% Unemployed](employment-status-pine-level-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-level-al>
+- [Employment and Unemployment in Pine Level, NC: 3.8% Unemployed](employment-status-pine-level-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-level-nc>
+- [Employment and Unemployment in Pine Manor, FL: 12.2% Unemployed](employment-status-pine-manor-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-manor-fl>
+- [Employment and Unemployment in Pine Mountain Club, CA: 9.9% Unemployed](employment-status-pine-mountain-club-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-mountain-club-ca>
+- [Employment and Unemployment in Pine Ridge at Crestwood, NJ: 6.2% Unemployed](employment-status-pine-ridge-at-crestwood-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-ridge-at-crestwood-nj>
+- [Employment and Unemployment in Pine Ridge CDP (Collier County), FL](employment-status-pine-ridge-cdp-collier-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-ridge-cdp-collier-county-fl>
+- [Employment and Unemployment in Pine Ridge, PA: 6.7% Unemployed](employment-status-pine-ridge-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-ridge-pa>
+- [Employment and Unemployment in Pine Ridge, SC: 22.5% Unemployed](employment-status-pine-ridge-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-ridge-sc>
+- [Employment and Unemployment in Pine Valley, CA: 28.9% Unemployed](employment-status-pine-valley-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-valley-ca>
+- [Employment and Unemployment in Pine Valley, NY: 9.2% Unemployed](employment-status-pine-valley-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/pine-valley-ny>
+- [Employment and Unemployment in Pinebluff, NC: 7.1% Unemployed](employment-status-pinebluff-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinebluff-nc>
+- [Employment and Unemployment in Pinedale, WY: 0.0% Unemployed](employment-status-pinedale-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinedale-wy>
+- [Employment and Unemployment in Pinehurst, ID: 1.3% Unemployed](employment-status-pinehurst-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinehurst-id>
+- [Employment and Unemployment in Pinehurst, NC: 5.2% Unemployed](employment-status-pinehurst-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinehurst-nc>
+- [Employment and Unemployment in Pinehurst, TX: 3.0% Unemployed](employment-status-pinehurst-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinehurst-tx>
+- [Employment and Unemployment in Pinetops, NC: 2.7% Unemployed](employment-status-pinetops-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinetops-nc>
+- [Employment and Unemployment in Pineville, KY: 15.0% Unemployed](employment-status-pineville-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/pineville-ky>
+- [Employment and Unemployment in Pinewood, FL: 7.2% Unemployed](employment-status-pinewood-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinewood-fl>
+- [Employment and Unemployment in Piney Point, MD: 5.2% Unemployed](employment-status-piney-point-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/piney-point-md>
+- [Employment and Unemployment in Piney Point Village, TX: 8.5% Unemployed](employment-status-piney-point-village-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/piney-point-village-tx>
+- [Employment and Unemployment in Piney View, WV: 2.4% Unemployed](employment-status-piney-view-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/piney-view-wv>
+- [Employment and Unemployment in Pingree Grove, IL: 3.7% Unemployed](employment-status-pingree-grove-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/pingree-grove-il>
+- [Employment and Unemployment in Pinnacle, NC: 4.0% Unemployed](employment-status-pinnacle-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pinnacle-nc>
+- [Employment and Unemployment in Pioneer Village, KY: 1.6% Unemployed](employment-status-pioneer-village-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/pioneer-village-ky>
+- [Employment and Unemployment in Pipestone, MN: 3.0% Unemployed](employment-status-pipestone-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/pipestone-mn>
+- [Employment and Unemployment in Piscataquis County, ME: 3.6% Unemployed](employment-status-piscataquis-county-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/piscataquis-county-me>
+- [Employment and Unemployment in Pisgah, AL: 4.2% Unemployed](employment-status-pisgah-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/pisgah-al>
+- [Employment and Unemployment in Pittsboro, NC: 1.1% Unemployed](employment-status-pittsboro-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pittsboro-nc>
+- [Employment and Unemployment in Pittsburg, KS: 4.0% Unemployed](employment-status-pittsburg-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/pittsburg-ks>
+- [Employment and Unemployment in Pittsville, MD: 4.0% Unemployed](employment-status-pittsville-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/pittsville-md>
+- [Employment and Unemployment in Placentia, CA: 5.5% Unemployed](employment-status-placentia-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/placentia-ca>
+- [Employment and Unemployment in Plain City, OH: 2.7% Unemployed](employment-status-plain-city-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/plain-city-oh>
+- [Employment and Unemployment in Plainedge, NY: 4.6% Unemployed](employment-status-plainedge-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/plainedge-ny>
+- [Employment and Unemployment in Plainfield Village, CT: 7.2% Unemployed](employment-status-plainfield-village-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/plainfield-village-ct>
+- [Employment and Unemployment in Planada, CA: 8.1% Unemployed](employment-status-planada-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/planada-ca>
+- [Employment and Unemployment in Plano, IL: 4.8% Unemployed](employment-status-plano-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/plano-il>
+- [Employment and Unemployment in Plantersville, MS: 0.8% Unemployed](employment-status-plantersville-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/plantersville-ms>
+- [Employment and Unemployment in Plaquemines Parish, LA: 4.2% Unemployed](employment-status-plaquemines-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/plaquemines-parish-la>
+- [Employment and Unemployment in Platte County, WY: 4.6% Unemployed](employment-status-platte-county-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/platte-county-wy>
+- [Employment and Unemployment in Plattsburgh, NY: 5.9% Unemployed](employment-status-plattsburgh-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/plattsburgh-ny>
+- [Employment and Unemployment in Plattsville, CT: 0.8% Unemployed](employment-status-plattsville-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/plattsville-ct>
+- [Employment and Unemployment in Pleasant Hill, NC: 0.0% Unemployed](employment-status-pleasant-hill-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasant-hill-nc>
+- [Employment and Unemployment in Pleasant Hill, TX: 23.2% Unemployed](employment-status-pleasant-hill-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasant-hill-tx>
+- [Employment and Unemployment in Pleasant Hills, MD: 3.6% Unemployed](employment-status-pleasant-hills-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasant-hills-md>
+- [Employment and Unemployment in Pleasant Hills, PA: 5.1% Unemployed](employment-status-pleasant-hills-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasant-hills-pa>
+- [Employment and Unemployment in Pleasant Plains, IL: 4.2% Unemployed](employment-status-pleasant-plains-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasant-plains-il>
+- [Employment and Unemployment in Pleasant Ridge, MI: 5.7% Unemployed](employment-status-pleasant-ridge-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasant-ridge-mi>
+- [Employment and Unemployment in Pleasanton, KS: 6.9% Unemployed](employment-status-pleasanton-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasanton-ks>
+- [Employment and Unemployment in Pleasantville, IA: 2.1% Unemployed](employment-status-pleasantville-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasantville-ia>
+- [Employment and Unemployment in Pleasantville, NY: 7.7% Unemployed](employment-status-pleasantville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasantville-ny>
+- [Employment and Unemployment in Pleasureville, PA: 2.3% Unemployed](employment-status-pleasureville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/pleasureville-pa>
+- [Employment and Unemployment in Plum Creek, VA: 10.0% Unemployed](employment-status-plum-creek-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/plum-creek-va>
+- [Employment and Unemployment in Plumas County, CA: 9.2% Unemployed](employment-status-plumas-county-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/plumas-county-ca>
+- [Employment and Unemployment in Plymouth County, MA: 5.1% Unemployed](employment-status-plymouth-county-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/plymouth-county-ma>
+- [Employment and Unemployment in Plymouth, IN: 3.4% Unemployed](employment-status-plymouth-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/plymouth-in>
+- [Employment and Unemployment in Plymouth, MI: 2.3% Unemployed](employment-status-plymouth-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/plymouth-mi>
+- [Employment and Unemployment in Plymouth, PA: 6.8% Unemployed](employment-status-plymouth-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/plymouth-pa>
+- [Employment and Unemployment in Plymptonville, PA: 1.5% Unemployed](employment-status-plymptonville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/plymptonville-pa>
+- [Employment and Unemployment in Pocahontas County, IA: 5.4% Unemployed](employment-status-pocahontas-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/pocahontas-county-ia>
+- [Employment and Unemployment in Pocahontas, IA: 4.1% Unemployed](employment-status-pocahontas-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/pocahontas-ia>
+- [Employment and Unemployment in Pocahontas, IL: 1.4% Unemployed](employment-status-pocahontas-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/pocahontas-il>
+- [Employment and Unemployment in Pocola, OK: 2.9% Unemployed](employment-status-pocola-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/pocola-ok>
+- [Employment and Unemployment in Poestenkill, NY: 0.0% Unemployed](employment-status-poestenkill-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/poestenkill-ny>
+- [Employment and Unemployment in Poinciana, FL: 6.3% Unemployed](employment-status-poinciana-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/poinciana-fl>
+- [Employment and Unemployment in Point Baker, FL: 10.1% Unemployed](employment-status-point-baker-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/point-baker-fl>
+- [Employment and Unemployment in Point Blank, TX: 9.7% Unemployed](employment-status-point-blank-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/point-blank-tx>
+- [Employment and Unemployment in Point of Rocks, MD: 4.0% Unemployed](employment-status-point-of-rocks-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/point-of-rocks-md>
+- [Employment and Unemployment in Point Pleasant, WV: 8.1% Unemployed](employment-status-point-pleasant-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/point-pleasant-wv>
+- [Employment and Unemployment in Pointe Coupee Parish, LA: 7.0% Unemployed](employment-status-pointe-coupee-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/pointe-coupee-parish-la>
+- [Employment and Unemployment in Poland, OH: 3.9% Unemployed](employment-status-poland-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/poland-oh>
+- [Employment and Unemployment in Polk City, FL: 3.1% Unemployed](employment-status-polk-city-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/polk-city-fl>
+- [Employment and Unemployment in Polk County, FL: 4.8% Unemployed](employment-status-polk-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/polk-county-fl>
+- [Employment and Unemployment in Polk County, MN: 3.6% Unemployed](employment-status-polk-county-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/polk-county-mn>
+- [Employment and Unemployment in Polk County, TX: 8.1% Unemployed](employment-status-polk-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/polk-county-tx>
+- [Employment and Unemployment in Polkton, NC: 2.5% Unemployed](employment-status-polkton-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/polkton-nc>
+- [Employment and Unemployment in Pollock Pines, CA: 5.1% Unemployed](employment-status-pollock-pines-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/pollock-pines-ca>
+- [Employment and Unemployment in Polo, IL: 3.0% Unemployed](employment-status-polo-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/polo-il>
+- [Employment and Unemployment in Pomeroy, OH: 2.8% Unemployed](employment-status-pomeroy-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/pomeroy-oh>
+- [Employment and Unemployment in Pomfret, MD: 6.3% Unemployed](employment-status-pomfret-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/pomfret-md>
+- [Employment and Unemployment in Pomona, NJ: 9.4% Unemployed](employment-status-pomona-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/pomona-nj>
+- [Employment and Unemployment in Pomona, NY: 4.2% Unemployed](employment-status-pomona-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/pomona-ny>
+- [Employment and Unemployment in Pompano Beach, FL: 8.0% Unemployed](employment-status-pompano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pompano-beach-fl>
+- [Employment and Unemployment in Pompton Plains, NJ: 4.2% Unemployed](employment-status-pompton-plains-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/pompton-plains-nj>
+- [Employment and Unemployment in Ponca City, OK: 6.9% Unemployed](employment-status-ponca-city-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/ponca-city-ok>
+- [Employment and Unemployment in Ponderay, ID: 6.5% Unemployed](employment-status-ponderay-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/ponderay-id>
+- [Employment and Unemployment in Pontiac, MI: 10.1% Unemployed](employment-status-pontiac-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/pontiac-mi>
+- [Employment and Unemployment in Pontotoc County, MS: 3.1% Unemployed](employment-status-pontotoc-county-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/pontotoc-county-ms>
+- [Employment and Unemployment in Poolesville, MD: 4.0% Unemployed](employment-status-poolesville-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/poolesville-md>
+- [Employment and Unemployment in Pope County, AR: 5.1% Unemployed](employment-status-pope-county-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/pope-county-ar>
+- [Employment and Unemployment in Poquonock Bridge, CT: 22.4% Unemployed](employment-status-poquonock-bridge-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/poquonock-bridge-ct>
+- [Employment and Unemployment in Port Barre, LA: 4.4% Unemployed](employment-status-port-barre-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-barre-la>
+- [Employment and Unemployment in Port Charlotte, FL: 6.8% Unemployed](employment-status-port-charlotte-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-charlotte-fl>
+- [Employment and Unemployment in Port Dickinson, NY: 4.2% Unemployed](employment-status-port-dickinson-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-dickinson-ny>
+- [Employment and Unemployment in Port Gibson, MS: 15.6% Unemployed](employment-status-port-gibson-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-gibson-ms>
+- [Employment and Unemployment in Port Hadlock-Irondale, WA: 6.8% Unemployed](employment-status-port-hadlock-irondale-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-hadlock-irondale-wa>
+- [Employment and Unemployment in Port LaBelle, FL: 4.4% Unemployed](employment-status-port-labelle-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-labelle-fl>
+- [Employment and Unemployment in Port Monmouth, NJ: 5.2% Unemployed](employment-status-port-monmouth-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-monmouth-nj>
+- [Employment and Unemployment in Port Morris, NJ: 14.5% Unemployed](employment-status-port-morris-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-morris-nj>
+- [Employment and Unemployment in Port Norris, NJ: 4.6% Unemployed](employment-status-port-norris-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-norris-nj>
+- [Employment and Unemployment in Port O'Connor, TX: 0.3% Unemployed](employment-status-port-oconnor-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-oconnor-tx>
+- [Employment and Unemployment in Port Orchard, WA: 3.9% Unemployed](employment-status-port-orchard-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-orchard-wa>
+- [Employment and Unemployment in Port Royal, PA: 0.9% Unemployed](employment-status-port-royal-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-royal-pa>
+- [Employment and Unemployment in Port St. John, FL: 6.3% Unemployed](employment-status-port-st-john-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-st-john-fl>
+- [Employment and Unemployment in Port Sulphur, LA: 12.6% Unemployed](employment-status-port-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-sulphur-la>
+- [Employment and Unemployment in Port Vincent, LA: 1.6% Unemployed](employment-status-port-vincent-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/port-vincent-la>
+- [Employment and Unemployment in Portage, PA: 5.0% Unemployed](employment-status-portage-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/portage-pa>
+- [Employment and Unemployment in Porter County, IN: 4.7% Unemployed](employment-status-porter-county-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/porter-county-in>
+- [Employment and Unemployment in Porters Neck, NC: 12.5% Unemployed](employment-status-porters-neck-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/porters-neck-nc>
+- [Employment and Unemployment in Portola, CA: 12.4% Unemployed](employment-status-portola-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/portola-ca>
+- [Employment and Unemployment in Portsmouth, NH: 2.5% Unemployed](employment-status-portsmouth-nh.md) — source: <https://www.aptologia.com/us/studies/employment-status/portsmouth-nh>
+- [Employment and Unemployment in Portsmouth, OH: 8.2% Unemployed](employment-status-portsmouth-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/portsmouth-oh>
+- [Employment and Unemployment in Portville, NY: 2.6% Unemployed](employment-status-portville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/portville-ny>
+- [Employment and Unemployment in Post Oak Bend, TX: 2.7% Unemployed](employment-status-post-oak-bend-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/post-oak-bend-tx>
+- [Employment and Unemployment in Potlatch, ID: 6.7% Unemployed](employment-status-potlatch-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/potlatch-id>
+- [Employment and Unemployment in Potomac, MD: 3.6% Unemployed](employment-status-potomac-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/potomac-md>
+- [Employment and Unemployment in Potomac Mills, VA: 4.8% Unemployed](employment-status-potomac-mills-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/potomac-mills-va>
+- [Employment and Unemployment in Potomac Park, MD: 5.5% Unemployed](employment-status-potomac-park-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/potomac-park-md>
+- [Employment and Unemployment in Pottawattamie County, IA: 3.8% Unemployed](employment-status-pottawattamie-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/pottawattamie-county-ia>
+- [Employment and Unemployment in Pottsville, AR: 2.2% Unemployed](employment-status-pottsville-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/pottsville-ar>
+- [Employment and Unemployment in Poway, CA: 5.2% Unemployed](employment-status-poway-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/poway-ca>
+- [Employment and Unemployment in Powder Horn, WY: 0.0% Unemployed](employment-status-powder-horn-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/powder-horn-wy>
+- [Employment and Unemployment in Powell, AL: 5.5% Unemployed](employment-status-powell-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/powell-al>
+- [Employment and Unemployment in Powell County, KY: 5.8% Unemployed](employment-status-powell-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/powell-county-ky>
+- [Employment and Unemployment in Powell, WY: 3.7% Unemployed](employment-status-powell-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/powell-wy>
+- [Employment and Unemployment in Poweshiek County, IA: 3.6% Unemployed](employment-status-poweshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/poweshiek-county-ia>
+- [Employment and Unemployment in Powhatan Point, OH: 6.7% Unemployed](employment-status-powhatan-point-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/powhatan-point-oh>
+- [Employment and Unemployment in Pownal, VT: 10.3% Unemployed](employment-status-pownal-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/pownal-vt>
+- [Employment and Unemployment in Poydras, LA: 1.3% Unemployed](employment-status-poydras-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/poydras-la>
+- [Employment and Unemployment in Prairie County, AR: 3.0% Unemployed](employment-status-prairie-county-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/prairie-county-ar>
+- [Employment and Unemployment in Prairie du Sac, WI: 0.7% Unemployed](employment-status-prairie-du-sac-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/prairie-du-sac-wi>
+- [Employment and Unemployment in Pray, MT: 0.0% Unemployed](employment-status-pray-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/pray-mt>
+- [Employment and Unemployment in Premont, TX: 14.8% Unemployed](employment-status-premont-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/premont-tx>
+- [Employment and Unemployment in Prescott Valley, AZ: 2.8% Unemployed](employment-status-prescott-valley-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/prescott-valley-az>
+- [Employment and Unemployment in Prescott, WI: 3.1% Unemployed](employment-status-prescott-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/prescott-wi>
+- [Employment and Unemployment in Presidential Lakes Estates, NJ: 8.2% Unemployed](employment-status-presidential-lakes-estates-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/presidential-lakes-estates-nj>
+- [Employment and Unemployment in Presque Isle Harbor, MI: 6.1% Unemployed](employment-status-presque-isle-harbor-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/presque-isle-harbor-mi>
+- [Employment and Unemployment in Preston County, WV: 5.3% Unemployed](employment-status-preston-county-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/preston-county-wv>
+- [Employment and Unemployment in Preston Heights, IL: 7.2% Unemployed](employment-status-preston-heights-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/preston-heights-il>
+- [Employment and Unemployment in Preston, IA: 4.6% Unemployed](employment-status-preston-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/preston-ia>
+- [Employment and Unemployment in Preston, MD: 1.8% Unemployed](employment-status-preston-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/preston-md>
+- [Employment and Unemployment in Preston, TX: 11.6% Unemployed](employment-status-preston-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/preston-tx>
+- [Employment and Unemployment in Pretty Bayou, FL: 4.7% Unemployed](employment-status-pretty-bayou-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/pretty-bayou-fl>
+- [Employment and Unemployment in Pretty Prairie, KS: 1.3% Unemployed](employment-status-pretty-prairie-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/pretty-prairie-ks>
+- [Employment and Unemployment in Prewitt, NM: 24.7% Unemployed](employment-status-prewitt-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/prewitt-nm>
+- [Employment and Unemployment in Prices Fork, VA: 3.8% Unemployed](employment-status-prices-fork-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/prices-fork-va>
+- [Employment and Unemployment in Primghar, IA: 1.3% Unemployed](employment-status-primghar-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/primghar-ia>
+- [Employment and Unemployment in Prince George's County, MD: 6.4% Unemployed](employment-status-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/prince-georges-county-md>
+- [Employment and Unemployment in Prince of Wales-Hyder Census Area, AK](employment-status-prince-of-wales-hyder-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/employment-status/prince-of-wales-hyder-census-area-ak>
+- [Employment and Unemployment in Princess Anne, MD: 5.9% Unemployed](employment-status-princess-anne-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/princess-anne-md>
+- [Employment and Unemployment in Princeton, FL: 5.1% Unemployed](employment-status-princeton-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/princeton-fl>
+- [Employment and Unemployment in Princeton, KY: 4.5% Unemployed](employment-status-princeton-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/princeton-ky>
+- [Employment and Unemployment in Princeton, MN: 1.6% Unemployed](employment-status-princeton-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/princeton-mn>

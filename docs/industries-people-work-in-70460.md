@@ -1,0 +1,102 @@
+---
+title: "Industries People Work In in ZIP Code 70460 (Slidell, LA)"
+description: "In ZIP Code 70460 (Slidell, LA), 19.9% of workers are in education, health care or social assistance. That is 3.6 percentage points below the U.S. sha"
+---
+
+# Industries People Work In in ZIP Code 70460 (Slidell, LA)
+
+In ZIP Code 70460 (Slidell, LA), 19.9% of workers are in education, health care or social assistance. That is 3.6 percentage points below the U.S. share…
+
+It also stands out on “Construction”: 11.5%, against 6.9% nationwide.
+
+ZIP 70460 has the 72nd lowest share of 358 Louisiana ZIP codes.
+
+## How it compares
+
+ZIP 70460 19.9% St. Tammany Parish 25.5% Louisiana 25.5% United States 23.5%
+
+## The full picture in ZIP 70460
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.6% Construction 11.5% Manufacturing 5.1% Wholesale 2.6% Retail 11.9% Transportation and utilities 4.9% Information 1.5% Finance and real estate 9.0% Professional and administrative 10.1% Education and health care 19.9% Arts, food and lodging 10.8% Other services 5.9% Public administration 6.3% Group Workers Share Louisiana U.S.
+
+Farming, forestry and mining 50 0.6% 3.1% 1.6%
+
+Construction 1,044 11.5% 8.4% 6.9%
+
+Manufacturing 460 5.1% 7.5% 9.9%
+
+Wholesale 233 2.6% 2.2% 2.2%
+
+Retail 1,079 11.9% 11.1% 10.8%
+
+Transportation and utilities 445 4.9% 5.9% 5.9%
+
+Information 134 1.5% 1.3% 1.9%
+
+Finance and real estate 812 9.0% 5.2% 6.7%
+
+Professional and administrative 914 10.1% 9.8% 12.6%
+
+Education and health care 1,803 19.9% 25.5% 23.5%
+
+Arts, food and lodging 980 10.8% 9.2% 8.7%
+
+Other services 538 5.9% 5.2% 4.7%
+
+Public administration 573 6.3% 5.5% 4.7%
+
+## Where ZIP 70460 falls among Louisiana ZIP codes
+
+Each bar counts Louisiana ZIP codes. The purple bar is where ZIP 70460 falls. The ends group the lowest and highest 1%.
+
+## ZIP 70460's statistical twins
+
+We compared ZIP 70460 with 387 other Louisiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 70072.
+
+ZIP code Residents Share of workers in education and health care
+
+ZIP 70460 21,669 19.9%
+
+ZIP 70072 55,693 20.9%
+
+ZIP 70068 32,720 25.8%
+
+ZIP 70364 28,716 24.9%
+
+ZIP 70058 39,578 26.6%
+
+ZIP 70634 25,194 23.4%
+
+## Highest and lowest in St. Tammany Parish
+
+ZIP code Share of workers in education and health care
+
+ZIP 70447 32.2%
+
+ZIP 70420 31.4%
+
+ZIP 70461 29.2%
+
+ZIP 70437 26.7%
+
+ZIP 70433 26.1%
+
+ZIP 70452 23.0%
+
+ZIP 70431 21.8%
+
+ZIP 70471 21.5%
+
+ZIP 70460 19.9%
+
+ZIP 70445 19.8%
+
+13 ZIP codes in St. Tammany Parish have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/70460](https://www.aptologia.com/us/studies/industries-people-work-in/70460)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

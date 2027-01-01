@@ -68001,3 +68001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Internet Access at Home in Roosevelt County, MT: 25.1% Have No Internet](internet-access-roosevelt-county-mt.md) — source: <https://www.aptologia.com/us/studies/internet-access/roosevelt-county-mt>
 - [Internet Access at Home in Rosemount, MN: 1.5% Have No Internet](internet-access-rosemount-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/rosemount-mn>
 - [Internet Access at Home in Royal Pines, NC: 0.8% Have No Internet](internet-access-royal-pines-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/royal-pines-nc>
+- [Internet Access at Home in Rush County, KS: 8.6% Have No Internet](internet-access-rush-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/rush-county-ks>
+- [Internet Access at Home in Russell County, KS: 8.2% Have No Internet](internet-access-russell-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/russell-county-ks>
+- [Internet Access at Home in Russell County, KY: 15.3% Have No Internet](internet-access-russell-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/russell-county-ky>
+- [Internet Access at Home in Russell County, VA: 25.6% Have No Internet](internet-access-russell-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/russell-county-va>
+- [Internet Access at Home in Rutherford County, NC: 14.8% Have No Internet](internet-access-rutherford-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/rutherford-county-nc>
+- [Internet Access at Home in Sac County, IA: 11.3% Have No Internet](internet-access-sac-county-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/sac-county-ia>
+- [Internet Access at Home in Salem County, NJ: 6.8% Have No Internet](internet-access-salem-county-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/salem-county-nj>
+- [Internet Access at Home in Salem, MA: 7.7% Have No Internet](internet-access-salem-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/salem-ma>
+- [Internet Access at Home in Salem, NJ: 17.5% Have No Internet](internet-access-salem-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/salem-nj>
+- [Internet Access at Home in Saline County, KS: 8.2% Have No Internet](internet-access-saline-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/saline-county-ks>
+- [Internet Access at Home in Saline County, NE: 10.1% Have No Internet](internet-access-saline-county-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/saline-county-ne>
+- [Internet Access at Home in Salisbury, NC: 8.8% Have No Internet](internet-access-salisbury-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/salisbury-nc>
+- [Internet Access at Home in San Angelo, TX: 8.8% Have No Internet](internet-access-san-angelo-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/san-angelo-tx>
+- [Internet Access at Home in San Bernardino County, CA: 4.6% Have No Internet](internet-access-san-bernardino-county-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/san-bernardino-county-ca>
+- [Internet Access at Home in San Juan County, NM: 19.3% Have No Internet](internet-access-san-juan-county-nm.md) — source: <https://www.aptologia.com/us/studies/internet-access/san-juan-county-nm>
+- [Internet Access at Home in San Luis, AZ: 13.1% Have No Internet](internet-access-san-luis-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/san-luis-az>
+- [Internet Access at Home in San Luis Obispo County, CA: 4.7% Have No Internet](internet-access-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/san-luis-obispo-county-ca>
+- [Internet Access at Home in Sandy Hook, CT: 0.9% Have No Internet](internet-access-sandy-hook-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/sandy-hook-ct>
+- [Internet Access at Home in Sanford, FL: 4.6% Have No Internet](internet-access-sanford-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/sanford-fl>
+- [Internet Access at Home in Sangaree, SC: 1.9% Have No Internet](internet-access-sangaree-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/sangaree-sc>
+- [Internet Access at Home in Santa Clara County, CA: 2.8% Have No Internet](internet-access-santa-clara-county-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/santa-clara-county-ca>
+- [Internet Access at Home in Santa Fe County, NM: 7.7% Have No Internet](internet-access-santa-fe-county-nm.md) — source: <https://www.aptologia.com/us/studies/internet-access/santa-fe-county-nm>
+- [Internet Access at Home in Santa Fe, NM: 6.3% Have No Internet](internet-access-santa-fe-nm.md) — source: <https://www.aptologia.com/us/studies/internet-access/santa-fe-nm>
+- [Internet Access at Home in Sargent County, ND: 8.0% Have No Internet](internet-access-sargent-county-nd.md) — source: <https://www.aptologia.com/us/studies/internet-access/sargent-county-nd>
+- [Internet Access at Home in Sauk County, WI: 7.4% Have No Internet](internet-access-sauk-county-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/sauk-county-wi>
+- [Internet Access at Home in Savannah, GA: 6.8% Have No Internet](internet-access-savannah-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/savannah-ga>
+- [Internet Access at Home in Savannah, MO: 14.7% Have No Internet](internet-access-savannah-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/savannah-mo>
+- [Internet Access at Home in Schererville, IN: 4.3% Have No Internet](internet-access-schererville-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/schererville-in>
+- [Internet Access at Home in Schleicher County, TX: 26.1% Have No Internet](internet-access-schleicher-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/schleicher-county-tx>
+- [Internet Access at Home in Schuyler, NE: 6.1% Have No Internet](internet-access-schuyler-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/schuyler-ne>
+- [Internet Access at Home in Schuylkill County, PA: 11.5% Have No Internet](internet-access-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/schuylkill-county-pa>
+- [Internet Access at Home in Scioto County, OH: 11.2% Have No Internet](internet-access-scioto-county-oh.md) — source: <https://www.aptologia.com/us/studies/internet-access/scioto-county-oh>
+- [Internet Access at Home in Scotland County, MO: 16.8% Have No Internet](internet-access-scotland-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/scotland-county-mo>
+- [Internet Access at Home in Scotland County, NC: 10.8% Have No Internet](internet-access-scotland-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/scotland-county-nc>
+- [Internet Access at Home in Scott County, IA: 6.7% Have No Internet](internet-access-scott-county-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/scott-county-ia>
+- [Internet Access at Home in Scott County, IL: 14.8% Have No Internet](internet-access-scott-county-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/scott-county-il>
+- [Internet Access at Home in Scott County, VA: 19.7% Have No Internet](internet-access-scott-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/scott-county-va>
+- [Internet Access at Home in Secaucus, NJ: 7.8% Have No Internet](internet-access-secaucus-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/secaucus-nj>
+- [Internet Access at Home in Seminole County, GA: 24.6% Have No Internet](internet-access-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/seminole-county-ga>
+- [Internet Access at Home in Sevier County, AR: 16.1% Have No Internet](internet-access-sevier-county-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/sevier-county-ar>
+- [Internet Access at Home in Seward, NE: 5.8% Have No Internet](internet-access-seward-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/seward-ne>
+- [Internet Access at Home in Seymour, IN: 12.1% Have No Internet](internet-access-seymour-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/seymour-in>
+- [Internet Access at Home in Sharon, MA: 0.3% Have No Internet](internet-access-sharon-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/sharon-ma>
+- [Internet Access at Home in Shasta County, CA: 6.4% Have No Internet](internet-access-shasta-county-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/shasta-county-ca>
+- [Internet Access at Home in Shawano County, WI: 11.9% Have No Internet](internet-access-shawano-county-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/shawano-county-wi>
+- [Internet Access at Home in Sheboygan County, WI: 6.0% Have No Internet](internet-access-sheboygan-county-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/sheboygan-county-wi>
+- [Internet Access at Home in Shelby County, IL: 8.9% Have No Internet](internet-access-shelby-county-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/shelby-county-il>
+- [Internet Access at Home in Shelby County, KY: 6.8% Have No Internet](internet-access-shelby-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/shelby-county-ky>
+- [Internet Access at Home in Shelby, NC: 12.8% Have No Internet](internet-access-shelby-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/shelby-nc>
+- [Internet Access at Home in Shenandoah, LA: 2.5% Have No Internet](internet-access-shenandoah-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/shenandoah-la>
+- [Internet Access at Home in Sheridan County, KS: 7.4% Have No Internet](internet-access-sheridan-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/sheridan-county-ks>
+- [Internet Access at Home in Sheridan County, WY: 6.4% Have No Internet](internet-access-sheridan-county-wy.md) — source: <https://www.aptologia.com/us/studies/internet-access/sheridan-county-wy>
+- [Internet Access at Home in Sheridan, WY: 6.8% Have No Internet](internet-access-sheridan-wy.md) — source: <https://www.aptologia.com/us/studies/internet-access/sheridan-wy>
+- [Internet Access at Home in Sherman County, OR: 11.4% Have No Internet](internet-access-sherman-county-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/sherman-county-or>
+- [Internet Access at Home in Sherwood, AR: 5.9% Have No Internet](internet-access-sherwood-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/sherwood-ar>
+- [Internet Access at Home in Shiprock, NM: 28.0% Have No Internet](internet-access-shiprock-nm.md) — source: <https://www.aptologia.com/us/studies/internet-access/shiprock-nm>
+- [Internet Access at Home in Shoreline, WA: 3.8% Have No Internet](internet-access-shoreline-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/shoreline-wa>
+- [Internet Access at Home in Shorewood, MN: 0.8% Have No Internet](internet-access-shorewood-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/shorewood-mn>
+- [Internet Access at Home in Short Hills, NJ: 0.0% Have No Internet](internet-access-short-hills-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/short-hills-nj>
+- [Internet Access at Home in Shreveport, LA: 12.0% Have No Internet](internet-access-shreveport-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/shreveport-la>
+- [Internet Access at Home in Siloam Springs, AR: 5.5% Have No Internet](internet-access-siloam-springs-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/siloam-springs-ar>
+- [Internet Access at Home in Simi Valley, CA: 3.4% Have No Internet](internet-access-simi-valley-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/simi-valley-ca>
+- [Internet Access at Home in Smith County, MS: 29.1% Have No Internet](internet-access-smith-county-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/smith-county-ms>
+- [Internet Access at Home in Smithfield, UT: 2.6% Have No Internet](internet-access-smithfield-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/smithfield-ut>
+- [Internet Access at Home in Smyrna, TN: 3.4% Have No Internet](internet-access-smyrna-tn.md) — source: <https://www.aptologia.com/us/studies/internet-access/smyrna-tn>
+- [Internet Access at Home in Smyth County, VA: 15.8% Have No Internet](internet-access-smyth-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/smyth-county-va>
+- [Internet Access at Home in Snyderville, UT: 0.7% Have No Internet](internet-access-snyderville-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/snyderville-ut>
+- [Internet Access at Home in Socastee, SC: 7.3% Have No Internet](internet-access-socastee-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/socastee-sc>
+- [Internet Access at Home in Somerville, MA: 3.8% Have No Internet](internet-access-somerville-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/somerville-ma>
+- [Internet Access at Home in South Berwick, ME: 3.4% Have No Internet](internet-access-south-berwick-me.md) — source: <https://www.aptologia.com/us/studies/internet-access/south-berwick-me>
+- [Internet Access at Home in South Hutchinson, KS: 27.6% Have No Internet](internet-access-south-hutchinson-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/south-hutchinson-ks>
+- [Internet Access at Home in South Laurel, MD: 4.7% Have No Internet](internet-access-south-laurel-md.md) — source: <https://www.aptologia.com/us/studies/internet-access/south-laurel-md>
+- [Internet Access at Home in South Russell, OH: 0.0% Have No Internet](internet-access-south-russell-oh.md) — source: <https://www.aptologia.com/us/studies/internet-access/south-russell-oh>
+- [Internet Access at Home in South Sioux City, NE: 10.1% Have No Internet](internet-access-south-sioux-city-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/south-sioux-city-ne>
+- [Internet Access at Home in South Tucson, AZ: 18.1% Have No Internet](internet-access-south-tucson-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/south-tucson-az>
+- [Internet Access at Home in Southern Gateway, VA: 0.0% Have No Internet](internet-access-southern-gateway-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/southern-gateway-va>
+- [Internet Access at Home in Southern Shops, SC: 37.7% Have No Internet](internet-access-southern-shops-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/southern-shops-sc>
+- [Internet Access at Home in Spalding County, GA: 9.1% Have No Internet](internet-access-spalding-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/spalding-county-ga>
+- [Internet Access at Home in Spearfish, SD: 5.2% Have No Internet](internet-access-spearfish-sd.md) — source: <https://www.aptologia.com/us/studies/internet-access/spearfish-sd>
+- [Internet Access at Home in Spokane County, WA: 5.3% Have No Internet](internet-access-spokane-county-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/spokane-county-wa>
+- [Internet Access at Home in Spokane Valley, WA: 6.5% Have No Internet](internet-access-spokane-valley-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/spokane-valley-wa>
+- [Internet Access at Home in Spotsylvania County, VA: 3.1% Have No Internet](internet-access-spotsylvania-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/spotsylvania-county-va>
+- [Internet Access at Home in Spring Hill, KS: 3.2% Have No Internet](internet-access-spring-hill-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/spring-hill-ks>
+- [Internet Access at Home in Spring Valley, NV: 5.0% Have No Internet](internet-access-spring-valley-nv.md) — source: <https://www.aptologia.com/us/studies/internet-access/spring-valley-nv>
+- [Internet Access at Home in Springdale, AR: 6.1% Have No Internet](internet-access-springdale-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/springdale-ar>
+- [Internet Access at Home in Springfield, VA: 3.9% Have No Internet](internet-access-springfield-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/springfield-va>
+- [Internet Access at Home in St. Albans, VT: 8.1% Have No Internet](internet-access-st-albans-vt.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-albans-vt>
+- [Internet Access at Home in St. Anthony, ID: 7.0% Have No Internet](internet-access-st-anthony-id.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-anthony-id>
+- [Internet Access at Home in St. Augusta, MN: 1.0% Have No Internet](internet-access-st-augusta-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-augusta-mn>
+- [Internet Access at Home in St. Charles, IL: 3.4% Have No Internet](internet-access-st-charles-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-charles-il>
+- [Internet Access at Home in St. Charles Parish, LA: 5.1% Have No Internet](internet-access-st-charles-parish-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-charles-parish-la>
+- [Internet Access at Home in St. Clair County, MI: 6.9% Have No Internet](internet-access-st-clair-county-mi.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-clair-county-mi>
+- [Internet Access at Home in St. Johns County, FL: 2.9% Have No Internet](internet-access-st-johns-county-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-johns-county-fl>
+- [Internet Access at Home in St. Joseph, MO: 11.3% Have No Internet](internet-access-st-joseph-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-joseph-mo>
+- [Internet Access at Home in St. Landry Parish, LA: 19.3% Have No Internet](internet-access-st-landry-parish-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-landry-parish-la>
+- [Internet Access at Home in St. Louis city, MO: 9.8% Have No Internet](internet-access-st-louis-city-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-louis-city-mo>
+- [Internet Access at Home in St. Louis Park, MN: 2.9% Have No Internet](internet-access-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-louis-park-mn>
+- [Internet Access at Home in St. Lucie County, FL: 5.0% Have No Internet](internet-access-st-lucie-county-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-lucie-county-fl>
+- [Internet Access at Home in St. Matthews, KY: 4.1% Have No Internet](internet-access-st-matthews-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-matthews-ky>
+- [Internet Access at Home in St. Paul, MN: 5.1% Have No Internet](internet-access-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-paul-mn>
+- [Internet Access at Home in St. Petersburg, FL: 4.8% Have No Internet](internet-access-st-petersburg-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-petersburg-fl>
+- [Internet Access at Home in Stanford, KY: 15.0% Have No Internet](internet-access-stanford-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/stanford-ky>
+- [Internet Access at Home in Starr County, TX: 19.9% Have No Internet](internet-access-starr-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/starr-county-tx>
+- [Internet Access at Home in Staunton, VA: 9.4% Have No Internet](internet-access-staunton-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/staunton-va>
+- [Internet Access at Home in Steele County, MN: 8.5% Have No Internet](internet-access-steele-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/steele-county-mn>
+- [Internet Access at Home in Stephens County, TX: 10.2% Have No Internet](internet-access-stephens-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/stephens-county-tx>
+- [Internet Access at Home in Stepney, CT: 0.0% Have No Internet](internet-access-stepney-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/stepney-ct>
+- [Internet Access at Home in Stockbridge, GA: 2.1% Have No Internet](internet-access-stockbridge-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/stockbridge-ga>
+- [Internet Access at Home in Stockton, CA: 5.7% Have No Internet](internet-access-stockton-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/stockton-ca>
+- [Internet Access at Home in Stone County, MS: 13.5% Have No Internet](internet-access-stone-county-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/stone-county-ms>
+- [Internet Access at Home in Storey County, NV: 4.1% Have No Internet](internet-access-storey-county-nv.md) — source: <https://www.aptologia.com/us/studies/internet-access/storey-county-nv>
+- [Internet Access at Home in Strafford County, NH: 3.8% Have No Internet](internet-access-strafford-county-nh.md) — source: <https://www.aptologia.com/us/studies/internet-access/strafford-county-nh>
+- [Internet Access at Home in Streamwood, IL: 3.6% Have No Internet](internet-access-streamwood-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/streamwood-il>
+- [Internet Access at Home in Sublimity, OR: 10.1% Have No Internet](internet-access-sublimity-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/sublimity-or>
+- [Internet Access at Home in Suffolk city, VA: 6.4% Have No Internet](internet-access-suffolk-city-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/suffolk-city-va>
+- [Internet Access at Home in Suffolk County, MA: 6.0% Have No Internet](internet-access-suffolk-county-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/suffolk-county-ma>
+- [Internet Access at Home in Sully County, SD: 14.3% Have No Internet](internet-access-sully-county-sd.md) — source: <https://www.aptologia.com/us/studies/internet-access/sully-county-sd>
+- [Internet Access at Home in Summit County, CO: 0.5% Have No Internet](internet-access-summit-county-co.md) — source: <https://www.aptologia.com/us/studies/internet-access/summit-county-co>
+- [Internet Access at Home in Summit County, UT: 2.4% Have No Internet](internet-access-summit-county-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/summit-county-ut>
+- [Internet Access at Home in Sumner County, KS: 11.8% Have No Internet](internet-access-sumner-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/sumner-county-ks>
+- [Internet Access at Home in Sumter County, FL: 5.9% Have No Internet](internet-access-sumter-county-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/sumter-county-fl>
+- [Internet Access at Home in Sun Valley, NV: 10.4% Have No Internet](internet-access-sun-valley-nv.md) — source: <https://www.aptologia.com/us/studies/internet-access/sun-valley-nv>
+- [Internet Access at Home in Sunrise Manor, NV: 7.5% Have No Internet](internet-access-sunrise-manor-nv.md) — source: <https://www.aptologia.com/us/studies/internet-access/sunrise-manor-nv>
+- [Internet Access at Home in Surprise, AZ: 2.6% Have No Internet](internet-access-surprise-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/surprise-az>
+- [Internet Access at Home in Suwanee, GA: 0.6% Have No Internet](internet-access-suwanee-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/suwanee-ga>
+- [Internet Access at Home in Suwannee County, FL: 11.1% Have No Internet](internet-access-suwannee-county-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/suwannee-county-fl>
+- [Internet Access at Home in Talbot County, GA: 22.1% Have No Internet](internet-access-talbot-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/talbot-county-ga>
+- [Internet Access at Home in Talladega County, AL: 11.1% Have No Internet](internet-access-talladega-county-al.md) — source: <https://www.aptologia.com/us/studies/internet-access/talladega-county-al>
+- [Internet Access at Home in Tallahassee, FL: 4.1% Have No Internet](internet-access-tallahassee-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/tallahassee-fl>
+- [Internet Access at Home in Tamarac, FL: 8.0% Have No Internet](internet-access-tamarac-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/tamarac-fl>
+- [Internet Access at Home in Tampa, FL: 4.2% Have No Internet](internet-access-tampa-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/tampa-fl>
+- [Internet Access at Home in Tattnall County, GA: 13.8% Have No Internet](internet-access-tattnall-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/tattnall-county-ga>
+- [Internet Access at Home in Taylor County, IA: 11.9% Have No Internet](internet-access-taylor-county-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/taylor-county-ia>
+- [Internet Access at Home in Taylor County, KY: 9.3% Have No Internet](internet-access-taylor-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/taylor-county-ky>
+- [Internet Access at Home in Tazewell, VA: 15.3% Have No Internet](internet-access-tazewell-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/tazewell-va>
+- [Internet Access at Home in Tea, SD: 1.0% Have No Internet](internet-access-tea-sd.md) — source: <https://www.aptologia.com/us/studies/internet-access/tea-sd>
+- [Internet Access at Home in Teays Valley, WV: 5.4% Have No Internet](internet-access-teays-valley-wv.md) — source: <https://www.aptologia.com/us/studies/internet-access/teays-valley-wv>
+- [Internet Access at Home in Tega Cay, SC: 3.6% Have No Internet](internet-access-tega-cay-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/tega-cay-sc>
+- [Internet Access at Home in Telfair County, GA: 16.6% Have No Internet](internet-access-telfair-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/telfair-county-ga>
+- [Internet Access at Home in Teller County, CO: 6.6% Have No Internet](internet-access-teller-county-co.md) — source: <https://www.aptologia.com/us/studies/internet-access/teller-county-co>
+- [Internet Access at Home in Temple, TX: 6.3% Have No Internet](internet-access-temple-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/temple-tx>
+- [Internet Access at Home in Terrell County, GA: 14.2% Have No Internet](internet-access-terrell-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/terrell-county-ga>
+- [Internet Access at Home in Texas County, MO: 16.6% Have No Internet](internet-access-texas-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/texas-county-mo>
+- [Internet Access at Home in The Village, OK: 8.0% Have No Internet](internet-access-the-village-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/the-village-ok>
+- [Internet Access at Home in Thiensville, WI: 0.1% Have No Internet](internet-access-thiensville-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/thiensville-wi>
+- [Internet Access at Home in Thomas County, KS: 10.2% Have No Internet](internet-access-thomas-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/thomas-county-ks>
+- [Internet Access at Home in Thorndale, PA: 0.0% Have No Internet](internet-access-thorndale-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/thorndale-pa>
+- [Internet Access at Home in Three Oaks, FL: 0.0% Have No Internet](internet-access-three-oaks-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/three-oaks-fl>
+- [Internet Access at Home in Throckmorton County, TX: 5.8% Have No Internet](internet-access-throckmorton-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/throckmorton-county-tx>
+- [Internet Access at Home in Thurston County, NE: 8.2% Have No Internet](internet-access-thurston-county-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/thurston-county-ne>
+- [Internet Access at Home in Tiburon, CA: 0.0% Have No Internet](internet-access-tiburon-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/tiburon-ca>
+- [Internet Access at Home in Tigard, OR: 1.9% Have No Internet](internet-access-tigard-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/tigard-or>
+- [Internet Access at Home in Timberlane, LA: 9.8% Have No Internet](internet-access-timberlane-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/timberlane-la>
+- [Internet Access at Home in Todd County, KY: 19.3% Have No Internet](internet-access-todd-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/todd-county-ky>
+- [Internet Access at Home in Todd County, MN: 15.4% Have No Internet](internet-access-todd-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/todd-county-mn>
+- [Internet Access at Home in Tolono, IL: 0.7% Have No Internet](internet-access-tolono-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/tolono-il>
+- [Internet Access at Home in Tontitown, AR: 5.7% Have No Internet](internet-access-tontitown-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/tontitown-ar>
+- [Internet Access at Home in Toombs County, GA: 12.1% Have No Internet](internet-access-toombs-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/toombs-county-ga>
+- [Internet Access at Home in Torrance County, NM: 12.9% Have No Internet](internet-access-torrance-county-nm.md) — source: <https://www.aptologia.com/us/studies/internet-access/torrance-county-nm>
+- [Internet Access at Home in Transylvania County, NC: 8.4% Have No Internet](internet-access-transylvania-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/transylvania-county-nc>
+- [Internet Access at Home in Tremonton, UT: 5.2% Have No Internet](internet-access-tremonton-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/tremonton-ut>
+- [Internet Access at Home in Tres Arroyos, NM: 2.1% Have No Internet](internet-access-tres-arroyos-nm.md) — source: <https://www.aptologia.com/us/studies/internet-access/tres-arroyos-nm>
+- [Internet Access at Home in Trexlertown, PA: 0.0% Have No Internet](internet-access-trexlertown-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/trexlertown-pa>
+- [Internet Access at Home in Troup County, GA: 8.1% Have No Internet](internet-access-troup-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/troup-county-ga>
+- [Internet Access at Home in Troutdale, OR: 3.9% Have No Internet](internet-access-troutdale-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/troutdale-or>
+- [Internet Access at Home in Trumbull Center, CT: 6.1% Have No Internet](internet-access-trumbull-center-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/trumbull-center-ct>
+- [Internet Access at Home in Tualatin, OR: 2.6% Have No Internet](internet-access-tualatin-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/tualatin-or>
+- [Internet Access at Home in Tulsa County, OK: 6.0% Have No Internet](internet-access-tulsa-county-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/tulsa-county-ok>
+- [Internet Access at Home in Tulsa, OK: 7.2% Have No Internet](internet-access-tulsa-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/tulsa-ok>
+- [Internet Access at Home in Tumwater, WA: 4.1% Have No Internet](internet-access-tumwater-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/tumwater-wa>
+- [Internet Access at Home in Tuttle, OK: 3.5% Have No Internet](internet-access-tuttle-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/tuttle-ok>
+- [Internet Access at Home in Uintah County, UT: 6.4% Have No Internet](internet-access-uintah-county-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/uintah-county-ut>
+- [Internet Access at Home in Union City, NJ: 11.9% Have No Internet](internet-access-union-city-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/union-city-nj>
+- [Internet Access at Home in Union County, GA: 7.0% Have No Internet](internet-access-union-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/union-county-ga>
+- [Internet Access at Home in Union County, KY: 8.7% Have No Internet](internet-access-union-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/union-county-ky>
+- [Internet Access at Home in Union County, SC: 15.6% Have No Internet](internet-access-union-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/union-county-sc>
+- [Internet Access at Home in Union, KY: 4.5% Have No Internet](internet-access-union-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/union-ky>
+- [Internet Access at Home in Union Mill, VA: 0.0% Have No Internet](internet-access-union-mill-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/union-mill-va>
+- [Internet Access at Home in Upshur County, TX: 10.8% Have No Internet](internet-access-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/upshur-county-tx>
+- [Internet Access at Home in Upton, MA: 0.7% Have No Internet](internet-access-upton-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/upton-ma>
+- [Internet Access at Home in Urban Honolulu, HI: 6.3% Have No Internet](internet-access-urban-honolulu-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/urban-honolulu-hi>
+- [Internet Access at Home in Valdez, AK: 1.7% Have No Internet](internet-access-valdez-ak.md) — source: <https://www.aptologia.com/us/studies/internet-access/valdez-ak>
+- [Internet Access at Home in Valparaiso, IN: 3.6% Have No Internet](internet-access-valparaiso-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/valparaiso-in>
+- [Internet Access at Home in Van Zandt County, TX: 11.4% Have No Internet](internet-access-van-zandt-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/van-zandt-county-tx>
+- [Internet Access at Home in Vance County, NC: 11.8% Have No Internet](internet-access-vance-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/vance-county-nc>
+- [Internet Access at Home in Venango County, PA: 9.9% Have No Internet](internet-access-venango-county-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/venango-county-pa>
+- [Internet Access at Home in Venersborg, WA: 0.0% Have No Internet](internet-access-venersborg-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/venersborg-wa>
+- [Internet Access at Home in Verdigris, OK: 4.2% Have No Internet](internet-access-verdigris-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/verdigris-ok>
+- [Internet Access at Home in Vermillion County, IN: 10.7% Have No Internet](internet-access-vermillion-county-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/vermillion-county-in>
+- [Internet Access at Home in Vernon County, MO: 13.5% Have No Internet](internet-access-vernon-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/vernon-county-mo>
+- [Internet Access at Home in Vigo County, IN: 9.8% Have No Internet](internet-access-vigo-county-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/vigo-county-in>
+- [Internet Access at Home in Vineyard Haven, MA: 0.0% Have No Internet](internet-access-vineyard-haven-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/vineyard-haven-ma>
+- [Internet Access at Home in Virginia, MN: 18.4% Have No Internet](internet-access-virginia-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/virginia-mn>
+- [Internet Access at Home in Volusia County, FL: 5.9% Have No Internet](internet-access-volusia-county-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/volusia-county-fl>
+- [Internet Access at Home in Wabasha County, MN: 11.4% Have No Internet](internet-access-wabasha-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/wabasha-county-mn>
+- [Internet Access at Home in Wadena County, MN: 12.2% Have No Internet](internet-access-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/wadena-county-mn>
+- [Internet Access at Home in Wahiawa, HI: 5.5% Have No Internet](internet-access-wahiawa-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/wahiawa-hi>
+- [Internet Access at Home in Wahoo, NE: 6.3% Have No Internet](internet-access-wahoo-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/wahoo-ne>
+- [Internet Access at Home in Wailua Homesteads, HI: 2.1% Have No Internet](internet-access-wailua-homesteads-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/wailua-homesteads-hi>
+- [Internet Access at Home in Waimanalo Beach, HI: 9.2% Have No Internet](internet-access-waimanalo-beach-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/waimanalo-beach-hi>
+- [Internet Access at Home in Waimanalo, HI: 1.4% Have No Internet](internet-access-waimanalo-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/waimanalo-hi>
+- [Internet Access at Home in Walker County, TX: 7.8% Have No Internet](internet-access-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/walker-county-tx>
+- [Internet Access at Home in Waltham, MA: 5.1% Have No Internet](internet-access-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/waltham-ma>
+- [Internet Access at Home in Wamego, KS: 1.6% Have No Internet](internet-access-wamego-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/wamego-ks>
+- [Internet Access at Home in Ward, AR: 1.2% Have No Internet](internet-access-ward-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/ward-ar>
+- [Internet Access at Home in Ward County, TX: 9.9% Have No Internet](internet-access-ward-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/ward-county-tx>
+- [Internet Access at Home in Ware County, GA: 13.9% Have No Internet](internet-access-ware-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/ware-county-ga>
+- [Internet Access at Home in Warr Acres, OK: 9.3% Have No Internet](internet-access-warr-acres-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/warr-acres-ok>
+- [Internet Access at Home in Warren County, KY: 5.6% Have No Internet](internet-access-warren-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/warren-county-ky>
+- [Internet Access at Home in Warren County, MO: 6.8% Have No Internet](internet-access-warren-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/warren-county-mo>
+- [Internet Access at Home in Washington County, CO: 11.5% Have No Internet](internet-access-washington-county-co.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-co>
+- [Internet Access at Home in Washington County, ID: 9.7% Have No Internet](internet-access-washington-county-id.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-id>
+- [Internet Access at Home in Washington County, NC: 18.8% Have No Internet](internet-access-washington-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-nc>
+- [Internet Access at Home in Washington County, NE: 6.5% Have No Internet](internet-access-washington-county-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-ne>
+- [Internet Access at Home in Washington County, PA: 8.1% Have No Internet](internet-access-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-pa>
+- [Internet Access at Home in Washington County, VA: 12.6% Have No Internet](internet-access-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-va>
+- [Internet Access at Home in Washington County, VT: 5.3% Have No Internet](internet-access-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-vt>
+- [Internet Access at Home in Washington County, WI: 5.5% Have No Internet](internet-access-washington-county-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-wi>
+- [Internet Access at Home in Washington Parish, LA: 22.5% Have No Internet](internet-access-washington-parish-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-parish-la>
+- [Internet Access at Home in Washtenaw County, MI: 3.2% Have No Internet](internet-access-washtenaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/internet-access/washtenaw-county-mi>
+- [Internet Access at Home in Wasilla, AK: 6.5% Have No Internet](internet-access-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/internet-access/wasilla-ak>
+- [Internet Access at Home in Watauga County, NC: 5.7% Have No Internet](internet-access-watauga-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/watauga-county-nc>
+- [Internet Access at Home in Watergate, FL: 0.0% Have No Internet](internet-access-watergate-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/watergate-fl>
+- [Internet Access at Home in Watford City, ND: 2.2% Have No Internet](internet-access-watford-city-nd.md) — source: <https://www.aptologia.com/us/studies/internet-access/watford-city-nd>
+- [Internet Access at Home in Waukee, IA: 2.3% Have No Internet](internet-access-waukee-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/waukee-ia>
+- [Internet Access at Home in Waukegan, IL: 7.4% Have No Internet](internet-access-waukegan-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/waukegan-il>
+- [Internet Access at Home in Wayne County, IA: 17.1% Have No Internet](internet-access-wayne-county-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/wayne-county-ia>
+- [Internet Access at Home in Wayne County, MI: 7.6% Have No Internet](internet-access-wayne-county-mi.md) — source: <https://www.aptologia.com/us/studies/internet-access/wayne-county-mi>
+- [Internet Access at Home in Wayne County, MO: 17.3% Have No Internet](internet-access-wayne-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/wayne-county-mo>
+- [Internet Access at Home in Wayne County, NC: 8.5% Have No Internet](internet-access-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/wayne-county-nc>
+- [Internet Access at Home in Waynesboro, VA: 6.4% Have No Internet](internet-access-waynesboro-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/waynesboro-va>
+- [Internet Access at Home in Webster County, GA: 25.3% Have No Internet](internet-access-webster-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/webster-county-ga>
+- [Internet Access at Home in Webster Parish, LA: 28.9% Have No Internet](internet-access-webster-parish-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/webster-parish-la>
+- [Internet Access at Home in Weddington, NC: 0.6% Have No Internet](internet-access-weddington-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/weddington-nc>
+- [Internet Access at Home in Weiser, ID: 9.3% Have No Internet](internet-access-weiser-id.md) — source: <https://www.aptologia.com/us/studies/internet-access/weiser-id>
+- [Internet Access at Home in Welby, CO: 6.1% Have No Internet](internet-access-welby-co.md) — source: <https://www.aptologia.com/us/studies/internet-access/welby-co>
+- [Internet Access at Home in Wellesley, MA: 1.7% Have No Internet](internet-access-wellesley-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/wellesley-ma>
+- [Internet Access at Home in Wellington, KS: 15.5% Have No Internet](internet-access-wellington-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/wellington-ks>
+- [Internet Access at Home in Wells County, ND: 9.7% Have No Internet](internet-access-wells-county-nd.md) — source: <https://www.aptologia.com/us/studies/internet-access/wells-county-nd>
+- [Internet Access at Home in Wells, MN: 13.5% Have No Internet](internet-access-wells-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/wells-mn>
+- [Internet Access at Home in Wendell, ID: 20.8% Have No Internet](internet-access-wendell-id.md) — source: <https://www.aptologia.com/us/studies/internet-access/wendell-id>
+- [Internet Access at Home in West Bountiful, UT: 0.0% Have No Internet](internet-access-west-bountiful-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-bountiful-ut>
+- [Internet Access at Home in West Des Moines, IA: 2.2% Have No Internet](internet-access-west-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-des-moines-ia>
+- [Internet Access at Home in West Feliciana Parish, LA: 10.3% Have No Internet](internet-access-west-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-feliciana-parish-la>
+- [Internet Access at Home in West Hartford, CT: 4.0% Have No Internet](internet-access-west-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-hartford-ct>
+- [Internet Access at Home in West Haven, UT: 2.2% Have No Internet](internet-access-west-haven-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-haven-ut>
+- [Internet Access at Home in West Jordan, UT: 1.5% Have No Internet](internet-access-west-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-jordan-ut>
+- [Internet Access at Home in West Nyack, NY: 0.0% Have No Internet](internet-access-west-nyack-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-nyack-ny>
+- [Internet Access at Home in West Palm Beach, FL: 7.1% Have No Internet](internet-access-west-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-palm-beach-fl>
+- [Internet Access at Home in West Springfield Town, MA: 8.2% Have No Internet](internet-access-west-springfield-town-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-springfield-town-ma>
+- [Internet Access at Home in Westchester County, NY: 4.3% Have No Internet](internet-access-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/westchester-county-ny>
+- [Internet Access at Home in Westlake, FL: 0.1% Have No Internet](internet-access-westlake-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/westlake-fl>
+- [Internet Access at Home in Westlake, LA: 23.0% Have No Internet](internet-access-westlake-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/westlake-la>
+- [Internet Access at Home in Weston, FL: 0.8% Have No Internet](internet-access-weston-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/weston-fl>
+- [Internet Access at Home in Westport Village, CT: 1.3% Have No Internet](internet-access-westport-village-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/westport-village-ct>
+- [Internet Access at Home in Wheat Ridge, CO: 5.8% Have No Internet](internet-access-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/internet-access/wheat-ridge-co>
+- [Internet Access at Home in Wheatland County, MT: 15.4% Have No Internet](internet-access-wheatland-county-mt.md) — source: <https://www.aptologia.com/us/studies/internet-access/wheatland-county-mt>
+- [Internet Access at Home in Wheaton, IL: 2.4% Have No Internet](internet-access-wheaton-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/wheaton-il>
+- [Internet Access at Home in Wheaton, MD: 2.7% Have No Internet](internet-access-wheaton-md.md) — source: <https://www.aptologia.com/us/studies/internet-access/wheaton-md>
+- [Internet Access at Home in White City, OR: 5.7% Have No Internet](internet-access-white-city-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/white-city-or>
+- [Internet Access at Home in White Pine County, NV: 7.3% Have No Internet](internet-access-white-pine-county-nv.md) — source: <https://www.aptologia.com/us/studies/internet-access/white-pine-county-nv>
+- [Internet Access at Home in White Plains, NY: 4.6% Have No Internet](internet-access-white-plains-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/white-plains-ny>
+- [Internet Access at Home in Whitefish, MT: 5.5% Have No Internet](internet-access-whitefish-mt.md) — source: <https://www.aptologia.com/us/studies/internet-access/whitefish-mt>
+- [Internet Access at Home in Whitehall, PA: 5.5% Have No Internet](internet-access-whitehall-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/whitehall-pa>
+- [Internet Access at Home in Whitley County, KY: 13.8% Have No Internet](internet-access-whitley-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/whitley-county-ky>
+- [Internet Access at Home in Whitney, NV: 5.7% Have No Internet](internet-access-whitney-nv.md) — source: <https://www.aptologia.com/us/studies/internet-access/whitney-nv>
+- [Internet Access at Home in Wichita, KS: 6.3% Have No Internet](internet-access-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/wichita-ks>
+- [Internet Access at Home in Wilcox County, GA: 18.1% Have No Internet](internet-access-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/wilcox-county-ga>
+- [Internet Access at Home in Wildwood, MO: 1.6% Have No Internet](internet-access-wildwood-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/wildwood-mo>
+- [Internet Access at Home in Wilkes-Barre, PA: 12.3% Have No Internet](internet-access-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/wilkes-barre-pa>
+- [Internet Access at Home in Will County, IL: 4.2% Have No Internet](internet-access-will-county-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/will-county-il>
+- [Internet Access at Home in Williamson County, TX: 2.4% Have No Internet](internet-access-williamson-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/williamson-county-tx>
+- [Internet Access at Home in Wilmington, DE: 9.3% Have No Internet](internet-access-wilmington-de.md) — source: <https://www.aptologia.com/us/studies/internet-access/wilmington-de>
+- [Internet Access at Home in Wilmington Manor, DE: 6.9% Have No Internet](internet-access-wilmington-manor-de.md) — source: <https://www.aptologia.com/us/studies/internet-access/wilmington-manor-de>
+- [Internet Access at Home in Wilson County, TN: 4.7% Have No Internet](internet-access-wilson-county-tn.md) — source: <https://www.aptologia.com/us/studies/internet-access/wilson-county-tn>
+- [Internet Access at Home in Windsor, VT: 8.1% Have No Internet](internet-access-windsor-vt.md) — source: <https://www.aptologia.com/us/studies/internet-access/windsor-vt>
+- [Internet Access at Home in Winnebago County, WI: 5.8% Have No Internet](internet-access-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/winnebago-county-wi>
+- [Internet Access at Home in Winner, SD: 7.4% Have No Internet](internet-access-winner-sd.md) — source: <https://www.aptologia.com/us/studies/internet-access/winner-sd>
+- [Internet Access at Home in Winona, MS: 19.0% Have No Internet](internet-access-winona-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/winona-ms>
+- [Internet Access at Home in Winston County, AL: 16.7% Have No Internet](internet-access-winston-county-al.md) — source: <https://www.aptologia.com/us/studies/internet-access/winston-county-al>
+- [Internet Access at Home in Winston-Salem, NC: 8.0% Have No Internet](internet-access-winston-salem-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/winston-salem-nc>
+- [Internet Access at Home in Wirt County, WV: 13.8% Have No Internet](internet-access-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/internet-access/wirt-county-wv>
+- [Internet Access at Home in Wisconsin Dells, WI: 20.6% Have No Internet](internet-access-wisconsin-dells-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/wisconsin-dells-wi>
+- [Internet Access at Home in Wood County, TX: 10.0% Have No Internet](internet-access-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/wood-county-tx>
+- [Internet Access at Home in Woodbourne, PA: 0.0% Have No Internet](internet-access-woodbourne-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/woodbourne-pa>
+- [Internet Access at Home in Woodlands, CA: 0.0% Have No Internet](internet-access-woodlands-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/woodlands-ca>
+- [Internet Access at Home in Woodlawn CDP (Fairfax County), VA](internet-access-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/woodlawn-cdp-fairfax-county-va>
+- [Internet Access at Home in Woodville, FL: 21.2% Have No Internet](internet-access-woodville-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/woodville-fl>
+- [Internet Access at Home in Woodward County, OK: 9.9% Have No Internet](internet-access-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/woodward-county-ok>
+- [Internet Access at Home in Worth County, GA: 23.5% Have No Internet](internet-access-worth-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/worth-county-ga>
+- [Internet Access at Home in Worth, IL: 17.4% Have No Internet](internet-access-worth-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/worth-il>
+- [Internet Access at Home in Wright County, MN: 4.6% Have No Internet](internet-access-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/wright-county-mn>
+- [Internet Access at Home in Xenia, OH: 8.1% Have No Internet](internet-access-xenia-oh.md) — source: <https://www.aptologia.com/us/studies/internet-access/xenia-oh>
+- [Internet Access at Home in Yavapai County, AZ: 5.9% Have No Internet](internet-access-yavapai-county-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/yavapai-county-az>
+- [Internet Access at Home in Yazoo City, MS: 14.7% Have No Internet](internet-access-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/yazoo-city-ms>
+- [Internet Access at Home in Yellowstone County, MT: 6.2% Have No Internet](internet-access-yellowstone-county-mt.md) — source: <https://www.aptologia.com/us/studies/internet-access/yellowstone-county-mt>
+- [Internet Access at Home in Yonkers, NY: 6.1% Have No Internet](internet-access-yonkers-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/yonkers-ny>
+- [Internet Access at Home in York County, SC: 4.7% Have No Internet](internet-access-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/york-county-sc>
+- [Internet Access at Home in York, NE: 6.1% Have No Internet](internet-access-york-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/york-ne>
+- [Internet Access at Home in York, PA: 10.4% Have No Internet](internet-access-york-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/york-pa>
+- [Internet Access at Home in Yukon-Koyukuk Census Area, AK](internet-access-yukon-koyukuk-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/internet-access/yukon-koyukuk-census-area-ak>
+- [Internet Access at Home in Yuma County, AZ: 8.9% Have No Internet](internet-access-yuma-county-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/yuma-county-az>
+- [Internet Access at Home in Zavala County, TX: 13.3% Have No Internet](internet-access-zavala-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/zavala-county-tx>
+- [Internet Access at Home in Zionsville, IN: 3.2% Have No Internet](internet-access-zionsville-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/zionsville-in>
+- [Languages Spoken at Home in ZIP Code 01108 (Springfield, MA)](languages-spoken-at-home-01108.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01108>
+- [Languages Spoken at Home in ZIP Code 01604 (Worcester, MA)](languages-spoken-at-home-01604.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01604>
+- [Languages Spoken at Home in ZIP Code 01702 (Framingham, MA)](languages-spoken-at-home-01702.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01702>
+- [Languages Spoken at Home in ZIP Code 01757 (Milford, MA)](languages-spoken-at-home-01757.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01757>
+- [Languages Spoken at Home in ZIP Code 01760 (Natick, MA)](languages-spoken-at-home-01760.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01760>
+- [Languages Spoken at Home in ZIP Code 01826 (Dracut, MA)](languages-spoken-at-home-01826.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01826>
+- [Languages Spoken at Home in ZIP Code 01841 (Lawrence, MA)](languages-spoken-at-home-01841.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01841>
+- [Languages Spoken at Home in ZIP Code 01844 (Methuen, MA)](languages-spoken-at-home-01844.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01844>
+- [Languages Spoken at Home in ZIP Code 01876 (Tewksbury, MA)](languages-spoken-at-home-01876.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01876>
+- [Languages Spoken at Home in ZIP Code 01905 (Lynn, MA)](languages-spoken-at-home-01905.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01905>
+- [Languages Spoken at Home in ZIP Code 01915 (Beverly, MA)](languages-spoken-at-home-01915.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01915>
+- [Languages Spoken at Home in ZIP Code 01930 (Gloucester, MA)](languages-spoken-at-home-01930.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01930>
+- [Languages Spoken at Home in ZIP Code 02072 (Stoughton, MA)](languages-spoken-at-home-02072.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02072>
+- [Languages Spoken at Home in ZIP Code 02121 (Dorchester, MA)](languages-spoken-at-home-02121.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02121>
+- [Languages Spoken at Home in ZIP Code 02130 (Jamaica Plain, MA)](languages-spoken-at-home-02130.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02130>
+- [Languages Spoken at Home in ZIP Code 02135 (Brighton, MA)](languages-spoken-at-home-02135.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02135>
+- [Languages Spoken at Home in ZIP Code 02148 (Malden, MA)](languages-spoken-at-home-02148.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02148>
+- [Languages Spoken at Home in ZIP Code 02453 (Waltham, MA)](languages-spoken-at-home-02453.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02453>
+- [Languages Spoken at Home in ZIP Code 02474 (Arlington, MA)](languages-spoken-at-home-02474.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02474>
+- [Languages Spoken at Home in ZIP Code 02809 (Bristol, RI)](languages-spoken-at-home-02809.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02809>
+- [Languages Spoken at Home in ZIP Code 02825 (Foster, RI)](languages-spoken-at-home-02825.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02825>
+- [Languages Spoken at Home in ZIP Code 02830 (Harrisville, RI)](languages-spoken-at-home-02830.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02830>
+- [Languages Spoken at Home in ZIP Code 02857 (North Scituate, RI)](languages-spoken-at-home-02857.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02857>
+- [Languages Spoken at Home in ZIP Code 02871 (Portsmouth, RI)](languages-spoken-at-home-02871.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02871>
+- [Languages Spoken at Home in ZIP Code 02881 (Kingston, RI)](languages-spoken-at-home-02881.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02881>
+- [Languages Spoken at Home in ZIP Code 02882 (Narragansett, RI)](languages-spoken-at-home-02882.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02882>
+- [Languages Spoken at Home in ZIP Code 02885 (Warren, RI)](languages-spoken-at-home-02885.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02885>
+- [Languages Spoken at Home in ZIP Code 02888 (Warwick, RI)](languages-spoken-at-home-02888.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02888>
+- [Languages Spoken at Home in ZIP Code 02894 (Wood River Junction, RI)](languages-spoken-at-home-02894.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02894>
+- [Languages Spoken at Home in ZIP Code 02896 (North Smithfield, RI)](languages-spoken-at-home-02896.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02896>
+- [Languages Spoken at Home in ZIP Code 02903 (Providence, RI)](languages-spoken-at-home-02903.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02903>
+- [Languages Spoken at Home in ZIP Code 03032 (Auburn, NH)](languages-spoken-at-home-03032.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03032>
+- [Languages Spoken at Home in ZIP Code 03053 (Londonderry, NH)](languages-spoken-at-home-03053.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03053>
+- [Languages Spoken at Home in ZIP Code 03071 (New Ipswich, NH)](languages-spoken-at-home-03071.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03071>
+- [Languages Spoken at Home in ZIP Code 03104 (Manchester, NH)](languages-spoken-at-home-03104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03104>
+- [Languages Spoken at Home in ZIP Code 03106 (Hooksett, NH)](languages-spoken-at-home-03106.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03106>
+- [Languages Spoken at Home in ZIP Code 03244 (Hillsborough, NH)](languages-spoken-at-home-03244.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03244>
+- [Languages Spoken at Home in ZIP Code 03253 (Meredith, NH)](languages-spoken-at-home-03253.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03253>
+- [Languages Spoken at Home in ZIP Code 03254 (Moultonborough, NH)](languages-spoken-at-home-03254.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03254>
+- [Languages Spoken at Home in ZIP Code 03452 (Jaffrey, NH)](languages-spoken-at-home-03452.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03452>
+- [Languages Spoken at Home in ZIP Code 03458 (Peterborough, NH)](languages-spoken-at-home-03458.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03458>
+- [Languages Spoken at Home in ZIP Code 03461 (Rindge, NH)](languages-spoken-at-home-03461.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03461>
+- [Languages Spoken at Home in ZIP Code 03824 (Durham, NH)](languages-spoken-at-home-03824.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03824>
+- [Languages Spoken at Home in ZIP Code 03833 (Exeter, NH)](languages-spoken-at-home-03833.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03833>
+- [Languages Spoken at Home in ZIP Code 03868 (Rochester, NH)](languages-spoken-at-home-03868.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03868>
+- [Languages Spoken at Home in ZIP Code 03873 (Sandown, NH)](languages-spoken-at-home-03873.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03873>
+- [Languages Spoken at Home in ZIP Code 03904 (Kittery, ME)](languages-spoken-at-home-03904.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03904>
+- [Languages Spoken at Home in ZIP Code 04038 (Gorham, ME)](languages-spoken-at-home-04038.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04038>
+- [Languages Spoken at Home in ZIP Code 04046 (Kennebunkport, ME)](languages-spoken-at-home-04046.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04046>
+- [Languages Spoken at Home in ZIP Code 04086 (Topsham, ME)](languages-spoken-at-home-04086.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04086>
+- [Languages Spoken at Home in ZIP Code 04093 (Buxton, ME)](languages-spoken-at-home-04093.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04093>
+- [Languages Spoken at Home in ZIP Code 04102 (Portland, ME)](languages-spoken-at-home-04102.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04102>
+- [Languages Spoken at Home in ZIP Code 04210 (Auburn, ME)](languages-spoken-at-home-04210.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04210>
+- [Languages Spoken at Home in ZIP Code 04280 (Sabattus, ME)](languages-spoken-at-home-04280.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04280>
+- [Languages Spoken at Home in ZIP Code 04416 (Bucksport, ME)](languages-spoken-at-home-04416.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04416>
+- [Languages Spoken at Home in ZIP Code 04426 (Dover Foxcroft, ME)](languages-spoken-at-home-04426.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04426>
+- [Languages Spoken at Home in ZIP Code 04457 (Lincoln, ME)](languages-spoken-at-home-04457.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04457>
+- [Languages Spoken at Home in ZIP Code 04530 (Bath, ME)](languages-spoken-at-home-04530.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04530>
+- [Languages Spoken at Home in ZIP Code 04609 (Bar Harbor, ME)](languages-spoken-at-home-04609.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04609>
+- [Languages Spoken at Home in ZIP Code 04769 (Presque Isle, ME)](languages-spoken-at-home-04769.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04769>
+- [Languages Spoken at Home in ZIP Code 04843 (Camden, ME)](languages-spoken-at-home-04843.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04843>
+- [Languages Spoken at Home in ZIP Code 04901 (Waterville, ME)](languages-spoken-at-home-04901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04901>
+- [Languages Spoken at Home in ZIP Code 04915 (Belfast, ME)](languages-spoken-at-home-04915.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04915>
+- [Languages Spoken at Home in ZIP Code 05001 (White River Junction, VT)](languages-spoken-at-home-05001.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05001>
+- [Languages Spoken at Home in ZIP Code 05033 (Bradford, VT)](languages-spoken-at-home-05033.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05033>
+- [Languages Spoken at Home in ZIP Code 05068 (South Royalton, VT)](languages-spoken-at-home-05068.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05068>
+- [Languages Spoken at Home in ZIP Code 05143 (Chester, VT)](languages-spoken-at-home-05143.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05143>
+- [Languages Spoken at Home in ZIP Code 05156 (Springfield, VT)](languages-spoken-at-home-05156.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05156>
+- [Languages Spoken at Home in ZIP Code 05401 (Burlington, VT)](languages-spoken-at-home-05401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05401>
+- [Languages Spoken at Home in ZIP Code 05403 (South Burlington, VT)](languages-spoken-at-home-05403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05403>
+- [Languages Spoken at Home in ZIP Code 05405 (Burlington, VT)](languages-spoken-at-home-05405.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05405>
+- [Languages Spoken at Home in ZIP Code 05458 (Grand Isle, VT)](languages-spoken-at-home-05458.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05458>
+- [Languages Spoken at Home in ZIP Code 05459 (Highgate Center, VT)](languages-spoken-at-home-05459.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05459>
+- [Languages Spoken at Home in ZIP Code 05461 (Hinesburg, VT)](languages-spoken-at-home-05461.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05461>
+- [Languages Spoken at Home in ZIP Code 05465 (Jericho, VT)](languages-spoken-at-home-05465.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05465>
+- [Languages Spoken at Home in ZIP Code 05477 (Richmond, VT)](languages-spoken-at-home-05477.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05477>
+- [Languages Spoken at Home in ZIP Code 05489 (Underhill, VT)](languages-spoken-at-home-05489.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05489>
+- [Languages Spoken at Home in ZIP Code 05641 (Barre, VT)](languages-spoken-at-home-05641.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05641>
+- [Languages Spoken at Home in ZIP Code 05663 (Northfield, VT)](languages-spoken-at-home-05663.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05663>
+- [Languages Spoken at Home in ZIP Code 05676 (Waterbury, VT)](languages-spoken-at-home-05676.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05676>
+- [Languages Spoken at Home in ZIP Code 05677 (Waterbury Center, VT)](languages-spoken-at-home-05677.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05677>
+- [Languages Spoken at Home in ZIP Code 05701 (Rutland, VT)](languages-spoken-at-home-05701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05701>
+- [Languages Spoken at Home in ZIP Code 05777 (West Rutland, VT)](languages-spoken-at-home-05777.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05777>
+- [Languages Spoken at Home in ZIP Code 06002 (Bloomfield, CT)](languages-spoken-at-home-06002.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06002>
+- [Languages Spoken at Home in ZIP Code 06032 (Farmington, CT)](languages-spoken-at-home-06032.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06032>
+- [Languages Spoken at Home in ZIP Code 06040 (Manchester, CT)](languages-spoken-at-home-06040.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06040>
+- [Languages Spoken at Home in ZIP Code 06062 (Plainville, CT)](languages-spoken-at-home-06062.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06062>
+- [Languages Spoken at Home in ZIP Code 06105 (Hartford, CT)](languages-spoken-at-home-06105.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06105>
+- [Languages Spoken at Home in ZIP Code 06401 (Ansonia, CT)](languages-spoken-at-home-06401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06401>
+- [Languages Spoken at Home in ZIP Code 06443 (Madison, CT)](languages-spoken-at-home-06443.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06443>
+- [Languages Spoken at Home in ZIP Code 06468 (Monroe, CT)](languages-spoken-at-home-06468.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06468>
+- [Languages Spoken at Home in ZIP Code 06516 (West Haven, CT)](languages-spoken-at-home-06516.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06516>
+- [Languages Spoken at Home in ZIP Code 06605 (Bridgeport, CT)](languages-spoken-at-home-06605.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06605>
+- [Languages Spoken at Home in ZIP Code 06606 (Bridgeport, CT)](languages-spoken-at-home-06606.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06606>
+- [Languages Spoken at Home in ZIP Code 06704 (Waterbury, CT)](languages-spoken-at-home-06704.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06704>
+- [Languages Spoken at Home in ZIP Code 06804 (Brookfield, CT)](languages-spoken-at-home-06804.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06804>
+- [Languages Spoken at Home in ZIP Code 06825 (Fairfield, CT)](languages-spoken-at-home-06825.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06825>
+- [Languages Spoken at Home in ZIP Code 06877 (Ridgefield, CT)](languages-spoken-at-home-06877.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06877>
+- [Languages Spoken at Home in ZIP Code 06897 (Wilton, CT)](languages-spoken-at-home-06897.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06897>
+- [Languages Spoken at Home in ZIP Code 07030 (Hoboken, NJ)](languages-spoken-at-home-07030.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07030>
+- [Languages Spoken at Home in ZIP Code 07036 (Linden, NJ)](languages-spoken-at-home-07036.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07036>
+- [Languages Spoken at Home in ZIP Code 07050 (Orange, NJ)](languages-spoken-at-home-07050.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07050>
+- [Languages Spoken at Home in ZIP Code 07083 (Union, NJ)](languages-spoken-at-home-07083.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07083>
+- [Languages Spoken at Home in ZIP Code 07104 (Newark, NJ)](languages-spoken-at-home-07104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07104>
+- [Languages Spoken at Home in ZIP Code 07105 (Newark, NJ)](languages-spoken-at-home-07105.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07105>
+- [Languages Spoken at Home in ZIP Code 07106 (Newark, NJ)](languages-spoken-at-home-07106.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07106>
+- [Languages Spoken at Home in ZIP Code 07302 (Jersey City, NJ)](languages-spoken-at-home-07302.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07302>
+- [Languages Spoken at Home in ZIP Code 07304 (Jersey City, NJ)](languages-spoken-at-home-07304.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07304>
+- [Languages Spoken at Home in ZIP Code 07501 (Paterson, NJ)](languages-spoken-at-home-07501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07501>
+- [Languages Spoken at Home in ZIP Code 07601 (Hackensack, NJ)](languages-spoken-at-home-07601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07601>
+- [Languages Spoken at Home in ZIP Code 07666 (Teaneck, NJ)](languages-spoken-at-home-07666.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07666>
+- [Languages Spoken at Home in ZIP Code 07731 (Howell, NJ)](languages-spoken-at-home-07731.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07731>
+- [Languages Spoken at Home in ZIP Code 08016 (Burlington, NJ)](languages-spoken-at-home-08016.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08016>
+- [Languages Spoken at Home in ZIP Code 08053 (Marlton, NJ)](languages-spoken-at-home-08053.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08053>
+- [Languages Spoken at Home in ZIP Code 08081 (Sicklerville, NJ)](languages-spoken-at-home-08081.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08081>
+- [Languages Spoken at Home in ZIP Code 08094 (Williamstown, NJ)](languages-spoken-at-home-08094.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08094>
+- [Languages Spoken at Home in ZIP Code 08332 (Millville, NJ)](languages-spoken-at-home-08332.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08332>
+- [Languages Spoken at Home in ZIP Code 08701 (Lakewood, NJ)](languages-spoken-at-home-08701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08701>
+- [Languages Spoken at Home in ZIP Code 08759 (Manchester Township, NJ)](languages-spoken-at-home-08759.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08759>
+- [Languages Spoken at Home in ZIP Code 08820 (Edison, NJ)](languages-spoken-at-home-08820.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08820>
+- [Languages Spoken at Home in ZIP Code 08844 (Hillsborough, NJ)](languages-spoken-at-home-08844.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08844>
+- [Languages Spoken at Home in ZIP Code 08873 (Somerset, NJ)](languages-spoken-at-home-08873.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08873>
+- [Languages Spoken at Home in ZIP Code 08902 (North Brunswick, NJ)](languages-spoken-at-home-08902.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08902>
+- [Languages Spoken at Home in ZIP Code 10002 (New York, NY)](languages-spoken-at-home-10002.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10002>
+- [Languages Spoken at Home in ZIP Code 10009 (New York, NY)](languages-spoken-at-home-10009.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10009>
+- [Languages Spoken at Home in ZIP Code 10025 (New York, NY)](languages-spoken-at-home-10025.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10025>
+- [Languages Spoken at Home in ZIP Code 10027 (New York, NY)](languages-spoken-at-home-10027.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10027>
+- [Languages Spoken at Home in ZIP Code 10312 (Staten Island, NY)](languages-spoken-at-home-10312.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10312>
+- [Languages Spoken at Home in ZIP Code 10314 (Staten Island, NY)](languages-spoken-at-home-10314.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10314>
+- [Languages Spoken at Home in ZIP Code 10457 (Bronx, NY)](languages-spoken-at-home-10457.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10457>
+- [Languages Spoken at Home in ZIP Code 10462 (Bronx, NY)](languages-spoken-at-home-10462.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10462>
+- [Languages Spoken at Home in ZIP Code 10463 (Bronx, NY)](languages-spoken-at-home-10463.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10463>
+- [Languages Spoken at Home in ZIP Code 10469 (Bronx, NY)](languages-spoken-at-home-10469.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10469>
+- [Languages Spoken at Home in ZIP Code 10701 (Yonkers, NY)](languages-spoken-at-home-10701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10701>
+- [Languages Spoken at Home in ZIP Code 10940 (Middletown, NY)](languages-spoken-at-home-10940.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10940>
+- [Languages Spoken at Home in ZIP Code 11211 (Brooklyn, NY)](languages-spoken-at-home-11211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/11211>
+- [Languages Spoken at Home in ZIP Code 11234 (Brooklyn, NY)](languages-spoken-at-home-11234.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/11234>
+- [Languages Spoken at Home in ZIP Code 11550 (Hempstead, NY)](languages-spoken-at-home-11550.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/11550>
+- [Languages Spoken at Home in ZIP Code 16066 (Cranberry Township, PA)](languages-spoken-at-home-16066.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/16066>
+- [Languages Spoken at Home in ZIP Code 17042 (Lebanon, PA)](languages-spoken-at-home-17042.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/17042>
+- [Languages Spoken at Home in ZIP Code 17050 (Mechanicsburg, PA)](languages-spoken-at-home-17050.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/17050>
+- [Languages Spoken at Home in ZIP Code 17055 (Mechanicsburg, PA)](languages-spoken-at-home-17055.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/17055>
+- [Languages Spoken at Home in ZIP Code 17331 (Hanover, PA)](languages-spoken-at-home-17331.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/17331>
+- [Languages Spoken at Home in ZIP Code 17522 (Ephrata, PA)](languages-spoken-at-home-17522.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/17522>
+- [Languages Spoken at Home in ZIP Code 18042 (Easton, PA)](languages-spoken-at-home-18042.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/18042>
+- [Languages Spoken at Home in ZIP Code 18102 (Allentown, PA)](languages-spoken-at-home-18102.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/18102>
+- [Languages Spoken at Home in ZIP Code 18104 (Allentown, PA)](languages-spoken-at-home-18104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/18104>
+- [Languages Spoken at Home in ZIP Code 18702 (Wilkes Barre, PA)](languages-spoken-at-home-18702.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/18702>
+- [Languages Spoken at Home in ZIP Code 19047 (Langhorne, PA)](languages-spoken-at-home-19047.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19047>
+- [Languages Spoken at Home in ZIP Code 19063 (Media, PA)](languages-spoken-at-home-19063.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19063>
+- [Languages Spoken at Home in ZIP Code 19104 (Philadelphia, PA)](languages-spoken-at-home-19104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19104>
+- [Languages Spoken at Home in ZIP Code 19111 (Philadelphia, PA)](languages-spoken-at-home-19111.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19111>
+- [Languages Spoken at Home in ZIP Code 19121 (Philadelphia, PA)](languages-spoken-at-home-19121.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19121>
+- [Languages Spoken at Home in ZIP Code 19140 (Philadelphia, PA)](languages-spoken-at-home-19140.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19140>
+- [Languages Spoken at Home in ZIP Code 19335 (Downingtown, PA)](languages-spoken-at-home-19335.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19335>
+- [Languages Spoken at Home in ZIP Code 19460 (Phoenixville, PA)](languages-spoken-at-home-19460.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19460>
+- [Languages Spoken at Home in ZIP Code 19464 (Pottstown, PA)](languages-spoken-at-home-19464.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19464>
+- [Languages Spoken at Home in ZIP Code 19709 (Middletown, DE)](languages-spoken-at-home-19709.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19709>
+- [Languages Spoken at Home in ZIP Code 19713 (Newark, DE)](languages-spoken-at-home-19713.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19713>
+- [Languages Spoken at Home in ZIP Code 19720 (New Castle, DE)](languages-spoken-at-home-19720.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19720>
+- [Languages Spoken at Home in ZIP Code 19802 (Wilmington, DE)](languages-spoken-at-home-19802.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19802>
+- [Languages Spoken at Home in ZIP Code 19806 (Wilmington, DE)](languages-spoken-at-home-19806.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19806>
+- [Languages Spoken at Home in ZIP Code 19808 (Wilmington, DE)](languages-spoken-at-home-19808.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19808>
+- [Languages Spoken at Home in ZIP Code 19943 (Felton, DE)](languages-spoken-at-home-19943.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19943>
+- [Languages Spoken at Home in ZIP Code 19946 (Frederica, DE)](languages-spoken-at-home-19946.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19946>
+- [Languages Spoken at Home in ZIP Code 19954 (Houston, DE)](languages-spoken-at-home-19954.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19954>
+- [Languages Spoken at Home in ZIP Code 19956 (Laurel, DE)](languages-spoken-at-home-19956.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19956>
+- [Languages Spoken at Home in ZIP Code 19960 (Lincoln, DE)](languages-spoken-at-home-19960.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19960>
+- [Languages Spoken at Home in ZIP Code 19968 (Milton, DE)](languages-spoken-at-home-19968.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19968>
+- [Languages Spoken at Home in ZIP Code 19971 (Rehoboth Beach, DE)](languages-spoken-at-home-19971.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19971>
+- [Languages Spoken at Home in ZIP Code 19975 (Selbyville, DE)](languages-spoken-at-home-19975.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19975>
+- [Languages Spoken at Home in ZIP Code 20002 (Washington, DC)](languages-spoken-at-home-20002.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20002>
+- [Languages Spoken at Home in ZIP Code 20007 (Washington, DC)](languages-spoken-at-home-20007.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20007>
+- [Languages Spoken at Home in ZIP Code 20008 (Washington, DC)](languages-spoken-at-home-20008.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20008>
+- [Languages Spoken at Home in ZIP Code 20147 (Ashburn, VA)](languages-spoken-at-home-20147.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20147>
+- [Languages Spoken at Home in ZIP Code 20155 (Gainesville, VA)](languages-spoken-at-home-20155.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20155>
+- [Languages Spoken at Home in ZIP Code 20170 (Herndon, VA)](languages-spoken-at-home-20170.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20170>
+- [Languages Spoken at Home in ZIP Code 20603 (Waldorf, MD)](languages-spoken-at-home-20603.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20603>
+- [Languages Spoken at Home in ZIP Code 20707 (Laurel, MD)](languages-spoken-at-home-20707.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20707>
+- [Languages Spoken at Home in ZIP Code 20721 (Bowie, MD)](languages-spoken-at-home-20721.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20721>
+- [Languages Spoken at Home in ZIP Code 20735 (Clinton, MD)](languages-spoken-at-home-20735.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20735>
+- [Languages Spoken at Home in ZIP Code 20782 (Hyattsville, MD)](languages-spoken-at-home-20782.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20782>
+- [Languages Spoken at Home in ZIP Code 20783 (Hyattsville, MD)](languages-spoken-at-home-20783.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20783>
+- [Languages Spoken at Home in ZIP Code 20817 (Bethesda, MD)](languages-spoken-at-home-20817.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20817>
+- [Languages Spoken at Home in ZIP Code 20850 (Rockville, MD)](languages-spoken-at-home-20850.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20850>
+- [Languages Spoken at Home in ZIP Code 20853 (Rockville, MD)](languages-spoken-at-home-20853.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20853>
+- [Languages Spoken at Home in ZIP Code 21009 (Abingdon, MD)](languages-spoken-at-home-21009.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21009>
+- [Languages Spoken at Home in ZIP Code 21045 (Columbia, MD)](languages-spoken-at-home-21045.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21045>
+- [Languages Spoken at Home in ZIP Code 21117 (Owings Mills, MD)](languages-spoken-at-home-21117.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21117>
+- [Languages Spoken at Home in ZIP Code 21122 (Pasadena, MD)](languages-spoken-at-home-21122.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21122>
+- [Languages Spoken at Home in ZIP Code 21133 (Randallstown, MD)](languages-spoken-at-home-21133.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21133>
+- [Languages Spoken at Home in ZIP Code 21157 (Westminster, MD)](languages-spoken-at-home-21157.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21157>
+- [Languages Spoken at Home in ZIP Code 21207 (Gwynn Oak, MD)](languages-spoken-at-home-21207.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21207>
+- [Languages Spoken at Home in ZIP Code 21215 (Baltimore, MD)](languages-spoken-at-home-21215.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21215>
+- [Languages Spoken at Home in ZIP Code 21234 (Parkville, MD)](languages-spoken-at-home-21234.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21234>
+- [Languages Spoken at Home in ZIP Code 21236 (Nottingham, MD)](languages-spoken-at-home-21236.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21236>
+- [Languages Spoken at Home in ZIP Code 21244 (Windsor Mill, MD)](languages-spoken-at-home-21244.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21244>
+- [Languages Spoken at Home in ZIP Code 21401 (Annapolis, MD)](languages-spoken-at-home-21401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21401>
+- [Languages Spoken at Home in ZIP Code 21403 (Annapolis, MD)](languages-spoken-at-home-21403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21403>
+- [Languages Spoken at Home in ZIP Code 21502 (Cumberland, MD)](languages-spoken-at-home-21502.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21502>
+- [Languages Spoken at Home in ZIP Code 21702 (Frederick, MD)](languages-spoken-at-home-21702.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21702>
+- [Languages Spoken at Home in ZIP Code 21703 (Frederick, MD)](languages-spoken-at-home-21703.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21703>
+- [Languages Spoken at Home in ZIP Code 21742 (Hagerstown, MD)](languages-spoken-at-home-21742.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21742>
+- [Languages Spoken at Home in ZIP Code 21921 (Elkton, MD)](languages-spoken-at-home-21921.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21921>
+- [Languages Spoken at Home in ZIP Code 22003 (Annandale, VA)](languages-spoken-at-home-22003.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/22003>
+- [Languages Spoken at Home in ZIP Code 22031 (Fairfax, VA)](languages-spoken-at-home-22031.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/22031>
+- [Languages Spoken at Home in ZIP Code 22033 (Fairfax, VA)](languages-spoken-at-home-22033.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/22033>
+- [Languages Spoken at Home in ZIP Code 22630 (Front Royal, VA)](languages-spoken-at-home-22630.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/22630>
+- [Languages Spoken at Home in ZIP Code 22901 (Charlottesville, VA)](languages-spoken-at-home-22901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/22901>
+- [Languages Spoken at Home in ZIP Code 23112 (Midlothian, VA)](languages-spoken-at-home-23112.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23112>
+- [Languages Spoken at Home in ZIP Code 23185 (Williamsburg, VA)](languages-spoken-at-home-23185.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23185>
+- [Languages Spoken at Home in ZIP Code 23188 (Williamsburg, VA)](languages-spoken-at-home-23188.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23188>
+- [Languages Spoken at Home in ZIP Code 23220 (Richmond, VA)](languages-spoken-at-home-23220.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23220>
+- [Languages Spoken at Home in ZIP Code 23224 (Richmond, VA)](languages-spoken-at-home-23224.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23224>
+- [Languages Spoken at Home in ZIP Code 23229 (Henrico, VA)](languages-spoken-at-home-23229.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23229>
+- [Languages Spoken at Home in ZIP Code 23321 (Chesapeake, VA)](languages-spoken-at-home-23321.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23321>
+- [Languages Spoken at Home in ZIP Code 23452 (Virginia Beach, VA)](languages-spoken-at-home-23452.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23452>
+- [Languages Spoken at Home in ZIP Code 23455 (Virginia Beach, VA)](languages-spoken-at-home-23455.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23455>
+- [Languages Spoken at Home in ZIP Code 23464 (Virginia Beach, VA)](languages-spoken-at-home-23464.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23464>
+- [Languages Spoken at Home in ZIP Code 23803 (Petersburg, VA)](languages-spoken-at-home-23803.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23803>
+- [Languages Spoken at Home in ZIP Code 24153 (Salem, VA)](languages-spoken-at-home-24153.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/24153>
+- [Languages Spoken at Home in ZIP Code 24701 (Bluefield, WV)](languages-spoken-at-home-24701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/24701>
+- [Languages Spoken at Home in ZIP Code 25143 (Nitro, WV)](languages-spoken-at-home-25143.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25143>
+- [Languages Spoken at Home in ZIP Code 25177 (Saint Albans, WV)](languages-spoken-at-home-25177.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25177>
+- [Languages Spoken at Home in ZIP Code 25213 (Winfield, WV)](languages-spoken-at-home-25213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25213>
+- [Languages Spoken at Home in ZIP Code 25276 (Spencer, WV)](languages-spoken-at-home-25276.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25276>
+- [Languages Spoken at Home in ZIP Code 25306 (Charleston, WV)](languages-spoken-at-home-25306.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25306>
+- [Languages Spoken at Home in ZIP Code 25401 (Martinsburg, WV)](languages-spoken-at-home-25401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25401>
+- [Languages Spoken at Home in ZIP Code 25411 (Berkeley Springs, WV)](languages-spoken-at-home-25411.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25411>
+- [Languages Spoken at Home in ZIP Code 25414 (Charles Town, WV)](languages-spoken-at-home-25414.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25414>
+- [Languages Spoken at Home in ZIP Code 25428 (Inwood, WV)](languages-spoken-at-home-25428.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25428>
+- [Languages Spoken at Home in ZIP Code 25438 (Ranson, WV)](languages-spoken-at-home-25438.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25438>
+- [Languages Spoken at Home in ZIP Code 25443 (Shepherdstown, WV)](languages-spoken-at-home-25443.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25443>
+- [Languages Spoken at Home in ZIP Code 25504 (Barboursville, WV)](languages-spoken-at-home-25504.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25504>
+- [Languages Spoken at Home in ZIP Code 25508 (Chapmanville, WV)](languages-spoken-at-home-25508.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25508>
+- [Languages Spoken at Home in ZIP Code 25526 (Hurricane, WV)](languages-spoken-at-home-25526.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25526>
+- [Languages Spoken at Home in ZIP Code 25570 (Wayne, WV)](languages-spoken-at-home-25570.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25570>
+- [Languages Spoken at Home in ZIP Code 25704 (Huntington, WV)](languages-spoken-at-home-25704.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25704>
+- [Languages Spoken at Home in ZIP Code 25801 (Beckley, WV)](languages-spoken-at-home-25801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25801>
+- [Languages Spoken at Home in ZIP Code 25813 (Beaver, WV)](languages-spoken-at-home-25813.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25813>
+- [Languages Spoken at Home in ZIP Code 26041 (Moundsville, WV)](languages-spoken-at-home-26041.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26041>
+- [Languages Spoken at Home in ZIP Code 26062 (Weirton, WV)](languages-spoken-at-home-26062.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26062>
+- [Languages Spoken at Home in ZIP Code 26155 (New Martinsville, WV)](languages-spoken-at-home-26155.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26155>
+- [Languages Spoken at Home in ZIP Code 26164 (Ravenswood, WV)](languages-spoken-at-home-26164.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26164>
+- [Languages Spoken at Home in ZIP Code 26187 (Williamstown, WV)](languages-spoken-at-home-26187.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26187>
+- [Languages Spoken at Home in ZIP Code 26241 (Elkins, WV)](languages-spoken-at-home-26241.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26241>
+- [Languages Spoken at Home in ZIP Code 26354 (Grafton, WV)](languages-spoken-at-home-26354.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26354>
+- [Languages Spoken at Home in ZIP Code 26431 (Shinnston, WV)](languages-spoken-at-home-26431.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26431>
+- [Languages Spoken at Home in ZIP Code 26452 (Weston, WV)](languages-spoken-at-home-26452.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26452>
+- [Languages Spoken at Home in ZIP Code 26508 (Morgantown, WV)](languages-spoken-at-home-26508.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26508>
+- [Languages Spoken at Home in ZIP Code 27107 (Winston-Salem, NC)](languages-spoken-at-home-27107.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27107>
+- [Languages Spoken at Home in ZIP Code 27127 (Winston-Salem, NC)](languages-spoken-at-home-27127.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27127>
+- [Languages Spoken at Home in ZIP Code 27295 (Lexington, NC)](languages-spoken-at-home-27295.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27295>
+- [Languages Spoken at Home in ZIP Code 27360 (Thomasville, NC)](languages-spoken-at-home-27360.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27360>
+- [Languages Spoken at Home in ZIP Code 27410 (Greensboro, NC)](languages-spoken-at-home-27410.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27410>
+- [Languages Spoken at Home in ZIP Code 27516 (Chapel Hill, NC)](languages-spoken-at-home-27516.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27516>
+- [Languages Spoken at Home in ZIP Code 27520 (Clayton, NC)](languages-spoken-at-home-27520.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27520>
+- [Languages Spoken at Home in ZIP Code 27604 (Raleigh, NC)](languages-spoken-at-home-27604.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27604>
+- [Languages Spoken at Home in ZIP Code 27616 (Raleigh, NC)](languages-spoken-at-home-27616.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27616>
+- [Languages Spoken at Home in ZIP Code 27703 (Durham, NC)](languages-spoken-at-home-27703.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27703>
+- [Languages Spoken at Home in ZIP Code 27704 (Durham, NC)](languages-spoken-at-home-27704.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27704>
+- [Languages Spoken at Home in ZIP Code 28027 (Concord, NC)](languages-spoken-at-home-28027.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28027>
+- [Languages Spoken at Home in ZIP Code 28054 (Gastonia, NC)](languages-spoken-at-home-28054.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28054>
+- [Languages Spoken at Home in ZIP Code 28092 (Lincolnton, NC)](languages-spoken-at-home-28092.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28092>
+- [Languages Spoken at Home in ZIP Code 28117 (Mooresville, NC)](languages-spoken-at-home-28117.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28117>
+- [Languages Spoken at Home in ZIP Code 28210 (Charlotte, NC)](languages-spoken-at-home-28210.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28210>
+- [Languages Spoken at Home in ZIP Code 28212 (Charlotte, NC)](languages-spoken-at-home-28212.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28212>
+- [Languages Spoken at Home in ZIP Code 28213 (Charlotte, NC)](languages-spoken-at-home-28213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28213>
+- [Languages Spoken at Home in ZIP Code 28215 (Charlotte, NC)](languages-spoken-at-home-28215.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28215>
+- [Languages Spoken at Home in ZIP Code 28216 (Charlotte, NC)](languages-spoken-at-home-28216.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28216>
+- [Languages Spoken at Home in ZIP Code 28226 (Charlotte, NC)](languages-spoken-at-home-28226.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28226>
+- [Languages Spoken at Home in ZIP Code 28262 (Charlotte, NC)](languages-spoken-at-home-28262.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28262>
+- [Languages Spoken at Home in ZIP Code 28269 (Charlotte, NC)](languages-spoken-at-home-28269.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28269>
+- [Languages Spoken at Home in ZIP Code 28314 (Fayetteville, NC)](languages-spoken-at-home-28314.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28314>
+- [Languages Spoken at Home in ZIP Code 28403 (Wilmington, NC)](languages-spoken-at-home-28403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28403>
+- [Languages Spoken at Home in ZIP Code 28451 (Leland, NC)](languages-spoken-at-home-28451.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28451>
+- [Languages Spoken at Home in ZIP Code 28645 (Lenoir, NC)](languages-spoken-at-home-28645.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28645>
+- [Languages Spoken at Home in ZIP Code 29045 (Elgin, SC)](languages-spoken-at-home-29045.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29045>
+- [Languages Spoken at Home in ZIP Code 29072 (Lexington, SC)](languages-spoken-at-home-29072.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29072>
+- [Languages Spoken at Home in ZIP Code 29150 (Sumter, SC)](languages-spoken-at-home-29150.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29150>
+- [Languages Spoken at Home in ZIP Code 29223 (Columbia, SC)](languages-spoken-at-home-29223.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29223>
+- [Languages Spoken at Home in ZIP Code 29229 (Columbia, SC)](languages-spoken-at-home-29229.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29229>
+- [Languages Spoken at Home in ZIP Code 29301 (Spartanburg, SC)](languages-spoken-at-home-29301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29301>
+- [Languages Spoken at Home in ZIP Code 29303 (Spartanburg, SC)](languages-spoken-at-home-29303.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29303>
+- [Languages Spoken at Home in ZIP Code 29349 (Inman, SC)](languages-spoken-at-home-29349.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29349>
+- [Languages Spoken at Home in ZIP Code 29405 (North Charleston, SC)](languages-spoken-at-home-29405.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29405>
+- [Languages Spoken at Home in ZIP Code 29406 (Charleston, SC)](languages-spoken-at-home-29406.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29406>
+- [Languages Spoken at Home in ZIP Code 29407 (Charleston, SC)](languages-spoken-at-home-29407.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29407>
+- [Languages Spoken at Home in ZIP Code 29414 (Charleston, SC)](languages-spoken-at-home-29414.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29414>
+- [Languages Spoken at Home in ZIP Code 29420 (North Charleston, SC)](languages-spoken-at-home-29420.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29420>
+- [Languages Spoken at Home in ZIP Code 29464 (Mount Pleasant, SC)](languages-spoken-at-home-29464.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29464>
+- [Languages Spoken at Home in ZIP Code 29486 (Summerville, SC)](languages-spoken-at-home-29486.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29486>
+- [Languages Spoken at Home in ZIP Code 29501 (Florence, SC)](languages-spoken-at-home-29501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29501>
+- [Languages Spoken at Home in ZIP Code 29505 (Florence, SC)](languages-spoken-at-home-29505.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29505>
+- [Languages Spoken at Home in ZIP Code 29577 (Myrtle Beach, SC)](languages-spoken-at-home-29577.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29577>
+- [Languages Spoken at Home in ZIP Code 29625 (Anderson, SC)](languages-spoken-at-home-29625.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29625>
+- [Languages Spoken at Home in ZIP Code 29642 (Easley, SC)](languages-spoken-at-home-29642.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29642>
+- [Languages Spoken at Home in ZIP Code 29673 (Piedmont, SC)](languages-spoken-at-home-29673.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29673>
+- [Languages Spoken at Home in ZIP Code 29687 (Taylors, SC)](languages-spoken-at-home-29687.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29687>
+- [Languages Spoken at Home in ZIP Code 29708 (Fort Mill, SC)](languages-spoken-at-home-29708.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29708>
+- [Languages Spoken at Home in ZIP Code 29710 (Clover, SC)](languages-spoken-at-home-29710.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29710>
+- [Languages Spoken at Home in ZIP Code 29730 (Rock Hill, SC)](languages-spoken-at-home-29730.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29730>
+- [Languages Spoken at Home in ZIP Code 29732 (Rock Hill, SC)](languages-spoken-at-home-29732.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29732>
+- [Languages Spoken at Home in ZIP Code 29801 (Aiken, SC)](languages-spoken-at-home-29801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29801>
+- [Languages Spoken at Home in ZIP Code 29803 (Aiken, SC)](languages-spoken-at-home-29803.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29803>
+- [Languages Spoken at Home in ZIP Code 29906 (Beaufort, SC)](languages-spoken-at-home-29906.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29906>
+- [Languages Spoken at Home in ZIP Code 30016 (Covington, GA)](languages-spoken-at-home-30016.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30016>
+- [Languages Spoken at Home in ZIP Code 30019 (Dacula, GA)](languages-spoken-at-home-30019.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30019>
+- [Languages Spoken at Home in ZIP Code 30039 (Snellville, GA)](languages-spoken-at-home-30039.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30039>
+- [Languages Spoken at Home in ZIP Code 30040 (Cumming, GA)](languages-spoken-at-home-30040.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30040>
+- [Languages Spoken at Home in ZIP Code 30041 (Cumming, GA)](languages-spoken-at-home-30041.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30041>
+- [Languages Spoken at Home in ZIP Code 30047 (Lilburn, GA)](languages-spoken-at-home-30047.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30047>
+- [Languages Spoken at Home in ZIP Code 30120 (Cartersville, GA)](languages-spoken-at-home-30120.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30120>
+- [Languages Spoken at Home in ZIP Code 30132 (Dallas, GA)](languages-spoken-at-home-30132.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30132>
+- [Languages Spoken at Home in ZIP Code 30135 (Douglasville, GA)](languages-spoken-at-home-30135.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30135>
+- [Languages Spoken at Home in ZIP Code 30144 (Kennesaw, GA)](languages-spoken-at-home-30144.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30144>
+- [Languages Spoken at Home in ZIP Code 30213 (Fairburn, GA)](languages-spoken-at-home-30213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30213>
+- [Languages Spoken at Home in ZIP Code 30236 (Jonesboro, GA)](languages-spoken-at-home-30236.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30236>
+- [Languages Spoken at Home in ZIP Code 30281 (Stockbridge, GA)](languages-spoken-at-home-30281.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30281>
+- [Languages Spoken at Home in ZIP Code 30318 (Atlanta, GA)](languages-spoken-at-home-30318.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30318>
+- [Languages Spoken at Home in ZIP Code 30349 (Atlanta, GA)](languages-spoken-at-home-30349.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30349>
+- [Languages Spoken at Home in ZIP Code 30606 (Athens, GA)](languages-spoken-at-home-30606.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30606>
+- [Languages Spoken at Home in ZIP Code 30680 (Winder, GA)](languages-spoken-at-home-30680.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30680>
+- [Languages Spoken at Home in ZIP Code 30701 (Calhoun, GA)](languages-spoken-at-home-30701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30701>
+- [Languages Spoken at Home in ZIP Code 30815 (Hephzibah, GA)](languages-spoken-at-home-30815.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30815>
+- [Languages Spoken at Home in ZIP Code 30906 (Augusta, GA)](languages-spoken-at-home-30906.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30906>
+- [Languages Spoken at Home in ZIP Code 31088 (Warner Robins, GA)](languages-spoken-at-home-31088.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/31088>
+- [Languages Spoken at Home in ZIP Code 31313 (Hinesville, GA)](languages-spoken-at-home-31313.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/31313>
+- [Languages Spoken at Home in ZIP Code 31907 (Columbus, GA)](languages-spoken-at-home-31907.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/31907>
+- [Languages Spoken at Home in ZIP Code 32092 (Saint Augustine, FL)](languages-spoken-at-home-32092.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32092>
+- [Languages Spoken at Home in ZIP Code 32174 (Ormond Beach, FL)](languages-spoken-at-home-32174.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32174>
+- [Languages Spoken at Home in ZIP Code 32244 (Jacksonville, FL)](languages-spoken-at-home-32244.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32244>
+- [Languages Spoken at Home in ZIP Code 32256 (Jacksonville, FL)](languages-spoken-at-home-32256.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32256>
+- [Languages Spoken at Home in ZIP Code 32259 (Saint Johns, FL)](languages-spoken-at-home-32259.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32259>
+- [Languages Spoken at Home in ZIP Code 32703 (Apopka, FL)](languages-spoken-at-home-32703.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32703>
+- [Languages Spoken at Home in ZIP Code 32765 (Oviedo, FL)](languages-spoken-at-home-32765.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32765>
+- [Languages Spoken at Home in ZIP Code 32771 (Sanford, FL)](languages-spoken-at-home-32771.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32771>
+- [Languages Spoken at Home in ZIP Code 32824 (Orlando, FL)](languages-spoken-at-home-32824.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32824>
+- [Languages Spoken at Home in ZIP Code 32839 (Orlando, FL)](languages-spoken-at-home-32839.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32839>
+- [Languages Spoken at Home in ZIP Code 33033 (Homestead, FL)](languages-spoken-at-home-33033.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33033>
+- [Languages Spoken at Home in ZIP Code 33065 (Pompano Beach, FL)](languages-spoken-at-home-33065.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33065>
+- [Languages Spoken at Home in ZIP Code 33068 (Pompano Beach, FL)](languages-spoken-at-home-33068.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33068>
+- [Languages Spoken at Home in ZIP Code 33147 (Miami, FL)](languages-spoken-at-home-33147.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33147>
+- [Languages Spoken at Home in ZIP Code 33178 (Miami, FL)](languages-spoken-at-home-33178.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33178>
+- [Languages Spoken at Home in ZIP Code 33179 (Miami, FL)](languages-spoken-at-home-33179.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33179>
+- [Languages Spoken at Home in ZIP Code 33463 (Lake Worth, FL)](languages-spoken-at-home-33463.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33463>
+- [Languages Spoken at Home in ZIP Code 33467 (Lake Worth, FL)](languages-spoken-at-home-33467.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33467>
+- [Languages Spoken at Home in ZIP Code 33647 (Tampa, FL)](languages-spoken-at-home-33647.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33647>
+- [Languages Spoken at Home in ZIP Code 33810 (Lakeland, FL)](languages-spoken-at-home-33810.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33810>
+- [Languages Spoken at Home in ZIP Code 33844 (Haines City, FL)](languages-spoken-at-home-33844.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33844>
+- [Languages Spoken at Home in ZIP Code 34293 (Venice, FL)](languages-spoken-at-home-34293.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/34293>
+- [Languages Spoken at Home in ZIP Code 34744 (Kissimmee, FL)](languages-spoken-at-home-34744.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/34744>
+- [Languages Spoken at Home in ZIP Code 35022 (Bessemer, AL)](languages-spoken-at-home-35022.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35022>
+- [Languages Spoken at Home in ZIP Code 35023 (Bessemer, AL)](languages-spoken-at-home-35023.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35023>
+- [Languages Spoken at Home in ZIP Code 35111 (Mc Calla, AL)](languages-spoken-at-home-35111.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35111>
+- [Languages Spoken at Home in ZIP Code 35205 (Birmingham, AL)](languages-spoken-at-home-35205.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35205>
+- [Languages Spoken at Home in ZIP Code 35209 (Birmingham, AL)](languages-spoken-at-home-35209.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35209>
+- [Languages Spoken at Home in ZIP Code 35211 (Birmingham, AL)](languages-spoken-at-home-35211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35211>
+- [Languages Spoken at Home in ZIP Code 35242 (Birmingham, AL)](languages-spoken-at-home-35242.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35242>
+- [Languages Spoken at Home in ZIP Code 35475 (Northport, AL)](languages-spoken-at-home-35475.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35475>
+- [Languages Spoken at Home in ZIP Code 35633 (Florence, AL)](languages-spoken-at-home-35633.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35633>
+- [Languages Spoken at Home in ZIP Code 35640 (Hartselle, AL)](languages-spoken-at-home-35640.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35640>
+- [Languages Spoken at Home in ZIP Code 35758 (Madison, AL)](languages-spoken-at-home-35758.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35758>
+- [Languages Spoken at Home in ZIP Code 35763 (Owens Cross Roads, AL)](languages-spoken-at-home-35763.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35763>
+- [Languages Spoken at Home in ZIP Code 35801 (Huntsville, AL)](languages-spoken-at-home-35801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35801>
+- [Languages Spoken at Home in ZIP Code 35803 (Huntsville, AL)](languages-spoken-at-home-35803.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35803>
+- [Languages Spoken at Home in ZIP Code 35811 (Huntsville, AL)](languages-spoken-at-home-35811.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35811>
+- [Languages Spoken at Home in ZIP Code 35950 (Albertville, AL)](languages-spoken-at-home-35950.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35950>
+- [Languages Spoken at Home in ZIP Code 36067 (Prattville, AL)](languages-spoken-at-home-36067.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36067>
+- [Languages Spoken at Home in ZIP Code 36092 (Wetumpka, AL)](languages-spoken-at-home-36092.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36092>
+- [Languages Spoken at Home in ZIP Code 36207 (Anniston, AL)](languages-spoken-at-home-36207.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36207>
+- [Languages Spoken at Home in ZIP Code 36265 (Jacksonville, AL)](languages-spoken-at-home-36265.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36265>
+- [Languages Spoken at Home in ZIP Code 36301 (Dothan, AL)](languages-spoken-at-home-36301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36301>
+- [Languages Spoken at Home in ZIP Code 36330 (Enterprise, AL)](languages-spoken-at-home-36330.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36330>
+- [Languages Spoken at Home in ZIP Code 36526 (Daphne, AL)](languages-spoken-at-home-36526.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36526>
+- [Languages Spoken at Home in ZIP Code 36532 (Fairhope, AL)](languages-spoken-at-home-36532.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36532>
+- [Languages Spoken at Home in ZIP Code 36535 (Foley, AL)](languages-spoken-at-home-36535.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36535>
+- [Languages Spoken at Home in ZIP Code 36575 (Semmes, AL)](languages-spoken-at-home-36575.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36575>
+- [Languages Spoken at Home in ZIP Code 36605 (Mobile, AL)](languages-spoken-at-home-36605.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36605>
+- [Languages Spoken at Home in ZIP Code 36608 (Mobile, AL)](languages-spoken-at-home-36608.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36608>
+- [Languages Spoken at Home in ZIP Code 36804 (Opelika, AL)](languages-spoken-at-home-36804.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36804>
+- [Languages Spoken at Home in ZIP Code 37042 (Clarksville, TN)](languages-spoken-at-home-37042.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37042>
+- [Languages Spoken at Home in ZIP Code 37043 (Clarksville, TN)](languages-spoken-at-home-37043.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37043>
+- [Languages Spoken at Home in ZIP Code 37075 (Hendersonville, TN)](languages-spoken-at-home-37075.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37075>
+- [Languages Spoken at Home in ZIP Code 37076 (Hermitage, TN)](languages-spoken-at-home-37076.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37076>
+- [Languages Spoken at Home in ZIP Code 37115 (Madison, TN)](languages-spoken-at-home-37115.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37115>
+- [Languages Spoken at Home in ZIP Code 37172 (Springfield, TN)](languages-spoken-at-home-37172.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37172>
+- [Languages Spoken at Home in ZIP Code 37207 (Nashville, TN)](languages-spoken-at-home-37207.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37207>
+- [Languages Spoken at Home in ZIP Code 37217 (Nashville, TN)](languages-spoken-at-home-37217.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37217>
+- [Languages Spoken at Home in ZIP Code 37221 (Nashville, TN)](languages-spoken-at-home-37221.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37221>
+- [Languages Spoken at Home in ZIP Code 37421 (Chattanooga, TN)](languages-spoken-at-home-37421.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37421>
+- [Languages Spoken at Home in ZIP Code 37601 (Johnson City, TN)](languages-spoken-at-home-37601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37601>
+- [Languages Spoken at Home in ZIP Code 37604 (Johnson City, TN)](languages-spoken-at-home-37604.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37604>
+- [Languages Spoken at Home in ZIP Code 37876 (Sevierville, TN)](languages-spoken-at-home-37876.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37876>
+- [Languages Spoken at Home in ZIP Code 37919 (Knoxville, TN)](languages-spoken-at-home-37919.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37919>
+- [Languages Spoken at Home in ZIP Code 37921 (Knoxville, TN)](languages-spoken-at-home-37921.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37921>
+- [Languages Spoken at Home in ZIP Code 37922 (Knoxville, TN)](languages-spoken-at-home-37922.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37922>
+- [Languages Spoken at Home in ZIP Code 37931 (Knoxville, TN)](languages-spoken-at-home-37931.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37931>
+- [Languages Spoken at Home in ZIP Code 38018 (Cordova, TN)](languages-spoken-at-home-38018.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38018>
+- [Languages Spoken at Home in ZIP Code 38111 (Memphis, TN)](languages-spoken-at-home-38111.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38111>
+- [Languages Spoken at Home in ZIP Code 38127 (Memphis, TN)](languages-spoken-at-home-38127.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38127>
+- [Languages Spoken at Home in ZIP Code 38128 (Memphis, TN)](languages-spoken-at-home-38128.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38128>
+- [Languages Spoken at Home in ZIP Code 38305 (Jackson, TN)](languages-spoken-at-home-38305.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38305>
+- [Languages Spoken at Home in ZIP Code 38401 (Columbia, TN)](languages-spoken-at-home-38401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38401>
+- [Languages Spoken at Home in ZIP Code 38614 (Clarksdale, MS)](languages-spoken-at-home-38614.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38614>
+- [Languages Spoken at Home in ZIP Code 38668 (Senatobia, MS)](languages-spoken-at-home-38668.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38668>
+- [Languages Spoken at Home in ZIP Code 38671 (Southaven, MS)](languages-spoken-at-home-38671.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38671>
+- [Languages Spoken at Home in ZIP Code 38672 (Southaven, MS)](languages-spoken-at-home-38672.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38672>
+- [Languages Spoken at Home in ZIP Code 38801 (Tupelo, MS)](languages-spoken-at-home-38801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38801>
+- [Languages Spoken at Home in ZIP Code 38804 (Tupelo, MS)](languages-spoken-at-home-38804.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38804>
+- [Languages Spoken at Home in ZIP Code 38829 (Booneville, MS)](languages-spoken-at-home-38829.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38829>
+- [Languages Spoken at Home in ZIP Code 38834 (Corinth, MS)](languages-spoken-at-home-38834.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38834>
+- [Languages Spoken at Home in ZIP Code 39042 (Brandon, MS)](languages-spoken-at-home-39042.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39042>
+- [Languages Spoken at Home in ZIP Code 39046 (Canton, MS)](languages-spoken-at-home-39046.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39046>
+- [Languages Spoken at Home in ZIP Code 39051 (Carthage, MS)](languages-spoken-at-home-39051.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39051>
+- [Languages Spoken at Home in ZIP Code 39110 (Madison, MS)](languages-spoken-at-home-39110.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39110>
+- [Languages Spoken at Home in ZIP Code 39180 (Vicksburg, MS)](languages-spoken-at-home-39180.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39180>
+- [Languages Spoken at Home in ZIP Code 39204 (Jackson, MS)](languages-spoken-at-home-39204.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39204>
+- [Languages Spoken at Home in ZIP Code 39208 (Pearl, MS)](languages-spoken-at-home-39208.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39208>
+- [Languages Spoken at Home in ZIP Code 39213 (Jackson, MS)](languages-spoken-at-home-39213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39213>
+- [Languages Spoken at Home in ZIP Code 39350 (Philadelphia, MS)](languages-spoken-at-home-39350.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39350>
+- [Languages Spoken at Home in ZIP Code 39402 (Hattiesburg, MS)](languages-spoken-at-home-39402.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39402>
+- [Languages Spoken at Home in ZIP Code 39475 (Purvis, MS)](languages-spoken-at-home-39475.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39475>
+- [Languages Spoken at Home in ZIP Code 39520 (Bay Saint Louis, MS)](languages-spoken-at-home-39520.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39520>
+- [Languages Spoken at Home in ZIP Code 39540 (Diberville, MS)](languages-spoken-at-home-39540.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39540>
+- [Languages Spoken at Home in ZIP Code 39553 (Gautier, MS)](languages-spoken-at-home-39553.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39553>
+- [Languages Spoken at Home in ZIP Code 39648 (Mccomb, MS)](languages-spoken-at-home-39648.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39648>
+- [Languages Spoken at Home in ZIP Code 39759 (Starkville, MS)](languages-spoken-at-home-39759.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39759>
+- [Languages Spoken at Home in ZIP Code 39773 (West Point, MS)](languages-spoken-at-home-39773.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39773>
+- [Languages Spoken at Home in ZIP Code 40031 (La Grange, KY)](languages-spoken-at-home-40031.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40031>
+- [Languages Spoken at Home in ZIP Code 40047 (Mount Washington, KY)](languages-spoken-at-home-40047.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40047>
+- [Languages Spoken at Home in ZIP Code 40215 (Louisville, KY)](languages-spoken-at-home-40215.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40215>
+- [Languages Spoken at Home in ZIP Code 40216 (Louisville, KY)](languages-spoken-at-home-40216.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40216>
+- [Languages Spoken at Home in ZIP Code 40222 (Louisville, KY)](languages-spoken-at-home-40222.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40222>
+- [Languages Spoken at Home in ZIP Code 40272 (Louisville, KY)](languages-spoken-at-home-40272.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40272>
+- [Languages Spoken at Home in ZIP Code 40324 (Georgetown, KY)](languages-spoken-at-home-40324.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40324>
+- [Languages Spoken at Home in ZIP Code 40330 (Harrodsburg, KY)](languages-spoken-at-home-40330.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40330>
+- [Languages Spoken at Home in ZIP Code 40351 (Morehead, KY)](languages-spoken-at-home-40351.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40351>
+- [Languages Spoken at Home in ZIP Code 40356 (Nicholasville, KY)](languages-spoken-at-home-40356.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40356>
+- [Languages Spoken at Home in ZIP Code 40403 (Berea, KY)](languages-spoken-at-home-40403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40403>
+- [Languages Spoken at Home in ZIP Code 40504 (Lexington, KY)](languages-spoken-at-home-40504.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40504>
+- [Languages Spoken at Home in ZIP Code 40511 (Lexington, KY)](languages-spoken-at-home-40511.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40511>
+- [Languages Spoken at Home in ZIP Code 40517 (Lexington, KY)](languages-spoken-at-home-40517.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40517>
+- [Languages Spoken at Home in ZIP Code 40741 (London, KY)](languages-spoken-at-home-40741.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40741>
+- [Languages Spoken at Home in ZIP Code 40744 (London, KY)](languages-spoken-at-home-40744.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40744>
+- [Languages Spoken at Home in ZIP Code 41011 (Covington, KY)](languages-spoken-at-home-41011.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/41011>
+- [Languages Spoken at Home in ZIP Code 41017 (Ft Mitchell, KY)](languages-spoken-at-home-41017.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/41017>
+- [Languages Spoken at Home in ZIP Code 42025 (Benton, KY)](languages-spoken-at-home-42025.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/42025>
+- [Languages Spoken at Home in ZIP Code 42104 (Bowling Green, KY)](languages-spoken-at-home-42104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/42104>
+- [Languages Spoken at Home in ZIP Code 42141 (Glasgow, KY)](languages-spoken-at-home-42141.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/42141>
+- [Languages Spoken at Home in ZIP Code 42240 (Hopkinsville, KY)](languages-spoken-at-home-42240.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/42240>
+- [Languages Spoken at Home in ZIP Code 42431 (Madisonville, KY)](languages-spoken-at-home-42431.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/42431>
+- [Languages Spoken at Home in ZIP Code 42701 (Elizabethtown, KY)](languages-spoken-at-home-42701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/42701>
+- [Languages Spoken at Home in ZIP Code 42718 (Campbellsville, KY)](languages-spoken-at-home-42718.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/42718>
+- [Languages Spoken at Home in ZIP Code 43015 (Delaware, OH)](languages-spoken-at-home-43015.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43015>
+- [Languages Spoken at Home in ZIP Code 43035 (Lewis Center, OH)](languages-spoken-at-home-43035.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43035>
+- [Languages Spoken at Home in ZIP Code 43055 (Newark, OH)](languages-spoken-at-home-43055.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43055>
+- [Languages Spoken at Home in ZIP Code 43130 (Lancaster, OH)](languages-spoken-at-home-43130.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43130>
+- [Languages Spoken at Home in ZIP Code 43147 (Pickerington, OH)](languages-spoken-at-home-43147.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43147>
+- [Languages Spoken at Home in ZIP Code 43201 (Columbus, OH)](languages-spoken-at-home-43201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43201>
+- [Languages Spoken at Home in ZIP Code 43204 (Columbus, OH)](languages-spoken-at-home-43204.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43204>
+- [Languages Spoken at Home in ZIP Code 43701 (Zanesville, OH)](languages-spoken-at-home-43701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43701>
+- [Languages Spoken at Home in ZIP Code 44039 (North Ridgeville, OH)](languages-spoken-at-home-44039.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44039>
+- [Languages Spoken at Home in ZIP Code 44102 (Cleveland, OH)](languages-spoken-at-home-44102.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44102>
+- [Languages Spoken at Home in ZIP Code 44107 (Lakewood, OH)](languages-spoken-at-home-44107.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44107>
+- [Languages Spoken at Home in ZIP Code 44118 (Cleveland, OH)](languages-spoken-at-home-44118.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44118>
+- [Languages Spoken at Home in ZIP Code 44120 (Cleveland, OH)](languages-spoken-at-home-44120.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44120>
+- [Languages Spoken at Home in ZIP Code 44130 (Cleveland, OH)](languages-spoken-at-home-44130.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44130>
+- [Languages Spoken at Home in ZIP Code 44145 (Westlake, OH)](languages-spoken-at-home-44145.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44145>
+- [Languages Spoken at Home in ZIP Code 44212 (Brunswick, OH)](languages-spoken-at-home-44212.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44212>
+- [Languages Spoken at Home in ZIP Code 44256 (Medina, OH)](languages-spoken-at-home-44256.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44256>
+- [Languages Spoken at Home in ZIP Code 44646 (Massillon, OH)](languages-spoken-at-home-44646.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44646>
+- [Languages Spoken at Home in ZIP Code 45013 (Hamilton, OH)](languages-spoken-at-home-45013.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45013>
+- [Languages Spoken at Home in ZIP Code 45044 (Middletown, OH)](languages-spoken-at-home-45044.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45044>
+- [Languages Spoken at Home in ZIP Code 45150 (Milford, OH)](languages-spoken-at-home-45150.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45150>
+- [Languages Spoken at Home in ZIP Code 45211 (Cincinnati, OH)](languages-spoken-at-home-45211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45211>
+- [Languages Spoken at Home in ZIP Code 45342 (Miamisburg, OH)](languages-spoken-at-home-45342.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45342>
+- [Languages Spoken at Home in ZIP Code 45701 (Athens, OH)](languages-spoken-at-home-45701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45701>
+- [Languages Spoken at Home in ZIP Code 45840 (Findlay, OH)](languages-spoken-at-home-45840.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45840>
+- [Languages Spoken at Home in ZIP Code 46060 (Noblesville, IN)](languages-spoken-at-home-46060.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46060>
+- [Languages Spoken at Home in ZIP Code 46074 (Westfield, IN)](languages-spoken-at-home-46074.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46074>
+- [Languages Spoken at Home in ZIP Code 46112 (Brownsburg, IN)](languages-spoken-at-home-46112.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46112>
+- [Languages Spoken at Home in ZIP Code 46142 (Greenwood, IN)](languages-spoken-at-home-46142.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46142>
+- [Languages Spoken at Home in ZIP Code 46168 (Plainfield, IN)](languages-spoken-at-home-46168.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46168>
+- [Languages Spoken at Home in ZIP Code 46201 (Indianapolis, IN)](languages-spoken-at-home-46201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46201>
+- [Languages Spoken at Home in ZIP Code 46217 (Indianapolis, IN)](languages-spoken-at-home-46217.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46217>
+- [Languages Spoken at Home in ZIP Code 46226 (Indianapolis, IN)](languages-spoken-at-home-46226.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46226>
+- [Languages Spoken at Home in ZIP Code 46229 (Indianapolis, IN)](languages-spoken-at-home-46229.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46229>
+- [Languages Spoken at Home in ZIP Code 46254 (Indianapolis, IN)](languages-spoken-at-home-46254.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46254>
+- [Languages Spoken at Home in ZIP Code 46304 (Chesterton, IN)](languages-spoken-at-home-46304.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46304>
+- [Languages Spoken at Home in ZIP Code 46516 (Elkhart, IN)](languages-spoken-at-home-46516.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46516>
+- [Languages Spoken at Home in ZIP Code 46530 (Granger, IN)](languages-spoken-at-home-46530.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46530>
+- [Languages Spoken at Home in ZIP Code 46614 (South Bend, IN)](languages-spoken-at-home-46614.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46614>
+- [Languages Spoken at Home in ZIP Code 46815 (Fort Wayne, IN)](languages-spoken-at-home-46815.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46815>
+- [Languages Spoken at Home in ZIP Code 46845 (Fort Wayne, IN)](languages-spoken-at-home-46845.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46845>
+- [Languages Spoken at Home in ZIP Code 46902 (Kokomo, IN)](languages-spoken-at-home-46902.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46902>
+- [Languages Spoken at Home in ZIP Code 46947 (Logansport, IN)](languages-spoken-at-home-46947.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46947>
+- [Languages Spoken at Home in ZIP Code 47201 (Columbus, IN)](languages-spoken-at-home-47201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/47201>
+- [Languages Spoken at Home in ZIP Code 47403 (Bloomington, IN)](languages-spoken-at-home-47403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/47403>
+- [Languages Spoken at Home in ZIP Code 47630 (Newburgh, IN)](languages-spoken-at-home-47630.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/47630>
+- [Languages Spoken at Home in ZIP Code 47933 (Crawfordsville, IN)](languages-spoken-at-home-47933.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/47933>
+- [Languages Spoken at Home in ZIP Code 48038 (Clinton Township, MI)](languages-spoken-at-home-48038.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48038>
+- [Languages Spoken at Home in ZIP Code 48044 (Macomb, MI)](languages-spoken-at-home-48044.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48044>
+- [Languages Spoken at Home in ZIP Code 48060 (Port Huron, MI)](languages-spoken-at-home-48060.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48060>
+- [Languages Spoken at Home in ZIP Code 48089 (Warren, MI)](languages-spoken-at-home-48089.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48089>
+- [Languages Spoken at Home in ZIP Code 48103 (Ann Arbor, MI)](languages-spoken-at-home-48103.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48103>
+- [Languages Spoken at Home in ZIP Code 48146 (Lincoln Park, MI)](languages-spoken-at-home-48146.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48146>
+- [Languages Spoken at Home in ZIP Code 48154 (Livonia, MI)](languages-spoken-at-home-48154.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48154>
+- [Languages Spoken at Home in ZIP Code 48174 (Romulus, MI)](languages-spoken-at-home-48174.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48174>
+- [Languages Spoken at Home in ZIP Code 48197 (Ypsilanti, MI)](languages-spoken-at-home-48197.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48197>
+- [Languages Spoken at Home in ZIP Code 48205 (Detroit, MI)](languages-spoken-at-home-48205.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48205>
+- [Languages Spoken at Home in ZIP Code 48219 (Detroit, MI)](languages-spoken-at-home-48219.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48219>
+- [Languages Spoken at Home in ZIP Code 48221 (Detroit, MI)](languages-spoken-at-home-48221.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48221>
+- [Languages Spoken at Home in ZIP Code 48307 (Rochester, MI)](languages-spoken-at-home-48307.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48307>
+- [Languages Spoken at Home in ZIP Code 48322 (West Bloomfield, MI)](languages-spoken-at-home-48322.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48322>
+- [Languages Spoken at Home in ZIP Code 48430 (Fenton, MI)](languages-spoken-at-home-48430.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48430>
+- [Languages Spoken at Home in ZIP Code 48601 (Saginaw, MI)](languages-spoken-at-home-48601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48601>
+- [Languages Spoken at Home in ZIP Code 49201 (Jackson, MI)](languages-spoken-at-home-49201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/49201>
+- [Languages Spoken at Home in ZIP Code 49203 (Jackson, MI)](languages-spoken-at-home-49203.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/49203>
+- [Languages Spoken at Home in ZIP Code 49341 (Rockford, MI)](languages-spoken-at-home-49341.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/49341>
+- [Languages Spoken at Home in ZIP Code 49441 (Muskegon, MI)](languages-spoken-at-home-49441.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/49441>
+- [Languages Spoken at Home in ZIP Code 50009 (Altoona, IA)](languages-spoken-at-home-50009.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50009>
+- [Languages Spoken at Home in ZIP Code 50010 (Ames, IA)](languages-spoken-at-home-50010.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50010>
+- [Languages Spoken at Home in ZIP Code 50014 (Ames, IA)](languages-spoken-at-home-50014.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50014>
+- [Languages Spoken at Home in ZIP Code 50021 (Ankeny, IA)](languages-spoken-at-home-50021.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50021>
+- [Languages Spoken at Home in ZIP Code 50023 (Ankeny, IA)](languages-spoken-at-home-50023.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50023>
+- [Languages Spoken at Home in ZIP Code 50035 (Bondurant, IA)](languages-spoken-at-home-50035.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50035>
+- [Languages Spoken at Home in ZIP Code 50131 (Johnston, IA)](languages-spoken-at-home-50131.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50131>
+- [Languages Spoken at Home in ZIP Code 50158 (Marshalltown, IA)](languages-spoken-at-home-50158.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50158>
+- [Languages Spoken at Home in ZIP Code 50266 (West Des Moines, IA)](languages-spoken-at-home-50266.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50266>
+- [Languages Spoken at Home in ZIP Code 50313 (Des Moines, IA)](languages-spoken-at-home-50313.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50313>
+- [Languages Spoken at Home in ZIP Code 50315 (Des Moines, IA)](languages-spoken-at-home-50315.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50315>
+- [Languages Spoken at Home in ZIP Code 50325 (Clive, IA)](languages-spoken-at-home-50325.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50325>
+- [Languages Spoken at Home in ZIP Code 50401 (Mason City, IA)](languages-spoken-at-home-50401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50401>
+- [Languages Spoken at Home in ZIP Code 50613 (Cedar Falls, IA)](languages-spoken-at-home-50613.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50613>
+- [Languages Spoken at Home in ZIP Code 50702 (Waterloo, IA)](languages-spoken-at-home-50702.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50702>
+- [Languages Spoken at Home in ZIP Code 51031 (Le Mars, IA)](languages-spoken-at-home-51031.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/51031>
+- [Languages Spoken at Home in ZIP Code 51301 (Spencer, IA)](languages-spoken-at-home-51301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/51301>
+- [Languages Spoken at Home in ZIP Code 52001 (Dubuque, IA)](languages-spoken-at-home-52001.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52001>
+- [Languages Spoken at Home in ZIP Code 52245 (Iowa City, IA)](languages-spoken-at-home-52245.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52245>
+- [Languages Spoken at Home in ZIP Code 52405 (Cedar Rapids, IA)](languages-spoken-at-home-52405.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52405>
+- [Languages Spoken at Home in ZIP Code 52577 (Oskaloosa, IA)](languages-spoken-at-home-52577.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52577>
+- [Languages Spoken at Home in ZIP Code 52641 (Mount Pleasant, IA)](languages-spoken-at-home-52641.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52641>
+- [Languages Spoken at Home in ZIP Code 52732 (Clinton, IA)](languages-spoken-at-home-52732.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52732>
+- [Languages Spoken at Home in ZIP Code 52804 (Davenport, IA)](languages-spoken-at-home-52804.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52804>
+- [Languages Spoken at Home in ZIP Code 52806 (Davenport, IA)](languages-spoken-at-home-52806.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/52806>
+- [Languages Spoken at Home in ZIP Code 53081 (Sheboygan, WI)](languages-spoken-at-home-53081.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53081>
+- [Languages Spoken at Home in ZIP Code 53095 (West Bend, WI)](languages-spoken-at-home-53095.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53095>
+- [Languages Spoken at Home in ZIP Code 53105 (Burlington, WI)](languages-spoken-at-home-53105.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53105>
+- [Languages Spoken at Home in ZIP Code 53132 (Franklin, WI)](languages-spoken-at-home-53132.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53132>
+- [Languages Spoken at Home in ZIP Code 53142 (Kenosha, WI)](languages-spoken-at-home-53142.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53142>
+- [Languages Spoken at Home in ZIP Code 53150 (Muskego, WI)](languages-spoken-at-home-53150.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53150>
+- [Languages Spoken at Home in ZIP Code 53154 (Oak Creek, WI)](languages-spoken-at-home-53154.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53154>
+- [Languages Spoken at Home in ZIP Code 53188 (Waukesha, WI)](languages-spoken-at-home-53188.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53188>
+- [Languages Spoken at Home in ZIP Code 53189 (Waukesha, WI)](languages-spoken-at-home-53189.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53189>
+- [Languages Spoken at Home in ZIP Code 53209 (Milwaukee, WI)](languages-spoken-at-home-53209.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53209>
+- [Languages Spoken at Home in ZIP Code 53213 (Milwaukee, WI)](languages-spoken-at-home-53213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53213>
+- [Languages Spoken at Home in ZIP Code 53214 (Milwaukee, WI)](languages-spoken-at-home-53214.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53214>
+- [Languages Spoken at Home in ZIP Code 53221 (Milwaukee, WI)](languages-spoken-at-home-53221.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53221>
+- [Languages Spoken at Home in ZIP Code 53225 (Milwaukee, WI)](languages-spoken-at-home-53225.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53225>
+- [Languages Spoken at Home in ZIP Code 53403 (Racine, WI)](languages-spoken-at-home-53403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53403>
+- [Languages Spoken at Home in ZIP Code 53405 (Racine, WI)](languages-spoken-at-home-53405.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53405>
+- [Languages Spoken at Home in ZIP Code 53406 (Racine, WI)](languages-spoken-at-home-53406.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53406>
+- [Languages Spoken at Home in ZIP Code 53546 (Janesville, WI)](languages-spoken-at-home-53546.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53546>
+- [Languages Spoken at Home in ZIP Code 53705 (Madison, WI)](languages-spoken-at-home-53705.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53705>
+- [Languages Spoken at Home in ZIP Code 54022 (River Falls, WI)](languages-spoken-at-home-54022.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54022>
+- [Languages Spoken at Home in ZIP Code 54130 (Kaukauna, WI)](languages-spoken-at-home-54130.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54130>
+- [Languages Spoken at Home in ZIP Code 54304 (Green Bay, WI)](languages-spoken-at-home-54304.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54304>
+- [Languages Spoken at Home in ZIP Code 54701 (Eau Claire, WI)](languages-spoken-at-home-54701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54701>
+- [Languages Spoken at Home in ZIP Code 54751 (Menomonie, WI)](languages-spoken-at-home-54751.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54751>
+- [Languages Spoken at Home in ZIP Code 54911 (Appleton, WI)](languages-spoken-at-home-54911.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54911>
+- [Languages Spoken at Home in ZIP Code 54914 (Appleton, WI)](languages-spoken-at-home-54914.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54914>
+- [Languages Spoken at Home in ZIP Code 55025 (Forest Lake, MN)](languages-spoken-at-home-55025.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55025>
+- [Languages Spoken at Home in ZIP Code 55104 (Saint Paul, MN)](languages-spoken-at-home-55104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55104>
+- [Languages Spoken at Home in ZIP Code 55105 (Saint Paul, MN)](languages-spoken-at-home-55105.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55105>
+- [Languages Spoken at Home in ZIP Code 55109 (Saint Paul, MN)](languages-spoken-at-home-55109.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55109>
+- [Languages Spoken at Home in ZIP Code 55110 (Saint Paul, MN)](languages-spoken-at-home-55110.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55110>
+- [Languages Spoken at Home in ZIP Code 55113 (Saint Paul, MN)](languages-spoken-at-home-55113.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55113>
+- [Languages Spoken at Home in ZIP Code 55117 (Saint Paul, MN)](languages-spoken-at-home-55117.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55117>
+- [Languages Spoken at Home in ZIP Code 55122 (Saint Paul, MN)](languages-spoken-at-home-55122.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55122>
+- [Languages Spoken at Home in ZIP Code 55124 (Saint Paul, MN)](languages-spoken-at-home-55124.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55124>
+- [Languages Spoken at Home in ZIP Code 55129 (Saint Paul, MN)](languages-spoken-at-home-55129.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55129>
+- [Languages Spoken at Home in ZIP Code 55304 (Andover, MN)](languages-spoken-at-home-55304.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55304>
+- [Languages Spoken at Home in ZIP Code 55311 (Maple Grove, MN)](languages-spoken-at-home-55311.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55311>
+- [Languages Spoken at Home in ZIP Code 55313 (Buffalo, MN)](languages-spoken-at-home-55313.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55313>
+- [Languages Spoken at Home in ZIP Code 55337 (Burnsville, MN)](languages-spoken-at-home-55337.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55337>
+- [Languages Spoken at Home in ZIP Code 55347 (Eden Prairie, MN)](languages-spoken-at-home-55347.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55347>
+- [Languages Spoken at Home in ZIP Code 55416 (Minneapolis, MN)](languages-spoken-at-home-55416.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55416>
+- [Languages Spoken at Home in ZIP Code 55417 (Minneapolis, MN)](languages-spoken-at-home-55417.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55417>
+- [Languages Spoken at Home in ZIP Code 55418 (Minneapolis, MN)](languages-spoken-at-home-55418.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55418>
+- [Languages Spoken at Home in ZIP Code 55422 (Minneapolis, MN)](languages-spoken-at-home-55422.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55422>
+- [Languages Spoken at Home in ZIP Code 55426 (Minneapolis, MN)](languages-spoken-at-home-55426.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55426>
+- [Languages Spoken at Home in ZIP Code 55433 (Minneapolis, MN)](languages-spoken-at-home-55433.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55433>
+- [Languages Spoken at Home in ZIP Code 55811 (Duluth, MN)](languages-spoken-at-home-55811.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55811>
+- [Languages Spoken at Home in ZIP Code 55901 (Rochester, MN)](languages-spoken-at-home-55901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55901>
+- [Languages Spoken at Home in ZIP Code 56560 (Moorhead, MN)](languages-spoken-at-home-56560.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/56560>
+- [Languages Spoken at Home in ZIP Code 57004 (Beresford, SD)](languages-spoken-at-home-57004.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57004>
+- [Languages Spoken at Home in ZIP Code 57013 (Canton, SD)](languages-spoken-at-home-57013.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57013>
+- [Languages Spoken at Home in ZIP Code 57022 (Dell Rapids, SD)](languages-spoken-at-home-57022.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57022>
+- [Languages Spoken at Home in ZIP Code 57025 (Elk Point, SD)](languages-spoken-at-home-57025.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57025>
+- [Languages Spoken at Home in ZIP Code 57038 (Jefferson, SD)](languages-spoken-at-home-57038.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57038>
+- [Languages Spoken at Home in ZIP Code 57053 (Parker, SD)](languages-spoken-at-home-57053.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57053>
+- [Languages Spoken at Home in ZIP Code 57064 (Tea, SD): 97.8% Speak Only English](languages-spoken-at-home-57064.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57064>
+- [Languages Spoken at Home in ZIP Code 57105 (Sioux Falls, SD)](languages-spoken-at-home-57105.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57105>
+- [Languages Spoken at Home in ZIP Code 57107 (Sioux Falls, SD)](languages-spoken-at-home-57107.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57107>
+- [Languages Spoken at Home in ZIP Code 57110 (Sioux Falls, SD)](languages-spoken-at-home-57110.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57110>
+- [Languages Spoken at Home in ZIP Code 57226 (Clear Lake, SD)](languages-spoken-at-home-57226.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57226>
+- [Languages Spoken at Home in ZIP Code 57252 (Milbank, SD)](languages-spoken-at-home-57252.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57252>
+- [Languages Spoken at Home in ZIP Code 57350 (Huron, SD)](languages-spoken-at-home-57350.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57350>
+- [Languages Spoken at Home in ZIP Code 57451 (Ipswich, SD)](languages-spoken-at-home-57451.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57451>
+- [Languages Spoken at Home in ZIP Code 57532 (Fort Pierre, SD)](languages-spoken-at-home-57532.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57532>
+- [Languages Spoken at Home in ZIP Code 57555 (Mission, SD)](languages-spoken-at-home-57555.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57555>
+- [Languages Spoken at Home in ZIP Code 57580 (Winner, SD)](languages-spoken-at-home-57580.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57580>
+- [Languages Spoken at Home in ZIP Code 57745 (Hill City, SD)](languages-spoken-at-home-57745.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57745>
+- [Languages Spoken at Home in ZIP Code 57785 (Sturgis, SD)](languages-spoken-at-home-57785.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57785>
+- [Languages Spoken at Home in ZIP Code 58012 (Casselton, ND)](languages-spoken-at-home-58012.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58012>
+- [Languages Spoken at Home in ZIP Code 58042 (Harwood, ND)](languages-spoken-at-home-58042.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58042>
+- [Languages Spoken at Home in ZIP Code 58054 (Lisbon, ND)](languages-spoken-at-home-58054.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58054>
+- [Languages Spoken at Home in ZIP Code 58059 (Mapleton, ND)](languages-spoken-at-home-58059.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58059>
+- [Languages Spoken at Home in ZIP Code 58202 (Grand Forks, ND)](languages-spoken-at-home-58202.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58202>
+- [Languages Spoken at Home in ZIP Code 58220 (Cavalier, ND)](languages-spoken-at-home-58220.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58220>
+- [Languages Spoken at Home in ZIP Code 58237 (Grafton, ND)](languages-spoken-at-home-58237.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58237>
+- [Languages Spoken at Home in ZIP Code 58261 (Minto, ND)](languages-spoken-at-home-58261.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58261>
+- [Languages Spoken at Home in ZIP Code 58270 (Park River, ND)](languages-spoken-at-home-58270.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58270>
+- [Languages Spoken at Home in ZIP Code 58335 (Fort Totten, ND)](languages-spoken-at-home-58335.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58335>
+- [Languages Spoken at Home in ZIP Code 58356 (New Rockford, ND)](languages-spoken-at-home-58356.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58356>
+- [Languages Spoken at Home in ZIP Code 58401 (Jamestown, ND)](languages-spoken-at-home-58401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58401>
+- [Languages Spoken at Home in ZIP Code 58425 (Cooperstown, ND)](languages-spoken-at-home-58425.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58425>
+- [Languages Spoken at Home in ZIP Code 58474 (Oakes, ND)](languages-spoken-at-home-58474.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58474>
+- [Languages Spoken at Home in ZIP Code 58501 (Bismarck, ND)](languages-spoken-at-home-58501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58501>
+- [Languages Spoken at Home in ZIP Code 58523 (Beulah, ND)](languages-spoken-at-home-58523.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58523>
+- [Languages Spoken at Home in ZIP Code 58538 (Fort Yates, ND)](languages-spoken-at-home-58538.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58538>
+- [Languages Spoken at Home in ZIP Code 58545 (Hazen, ND)](languages-spoken-at-home-58545.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58545>
+- [Languages Spoken at Home in ZIP Code 58552 (Linton, ND)](languages-spoken-at-home-58552.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58552>
+- [Languages Spoken at Home in ZIP Code 58601 (Dickinson, ND)](languages-spoken-at-home-58601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58601>
+- [Languages Spoken at Home in ZIP Code 58621 (Beach, ND)](languages-spoken-at-home-58621.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58621>
+- [Languages Spoken at Home in ZIP Code 58722 (Burlington, ND)](languages-spoken-at-home-58722.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58722>
+- [Languages Spoken at Home in ZIP Code 58746 (Kenmare, ND)](languages-spoken-at-home-58746.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58746>
+- [Languages Spoken at Home in ZIP Code 58801 (Williston, ND)](languages-spoken-at-home-58801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58801>
+- [Languages Spoken at Home in ZIP Code 58852 (Tioga, ND)](languages-spoken-at-home-58852.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58852>
+- [Languages Spoken at Home in ZIP Code 58854 (Watford City, ND)](languages-spoken-at-home-58854.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58854>
+- [Languages Spoken at Home in ZIP Code 59079 (Shepherd, MT)](languages-spoken-at-home-59079.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59079>
+- [Languages Spoken at Home in ZIP Code 59101 (Billings, MT)](languages-spoken-at-home-59101.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59101>
+- [Languages Spoken at Home in ZIP Code 59106 (Billings, MT)](languages-spoken-at-home-59106.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59106>
+- [Languages Spoken at Home in ZIP Code 59201 (Wolf Point, MT)](languages-spoken-at-home-59201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59201>
+- [Languages Spoken at Home in ZIP Code 59230 (Glasgow, MT)](languages-spoken-at-home-59230.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59230>
+- [Languages Spoken at Home in ZIP Code 59327 (Forsyth, MT)](languages-spoken-at-home-59327.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59327>
+- [Languages Spoken at Home in ZIP Code 59401 (Great Falls, MT)](languages-spoken-at-home-59401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59401>
+- [Languages Spoken at Home in ZIP Code 59404 (Great Falls, MT)](languages-spoken-at-home-59404.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59404>
+- [Languages Spoken at Home in ZIP Code 59422 (Choteau, MT)](languages-spoken-at-home-59422.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59422>
+- [Languages Spoken at Home in ZIP Code 59427 (Cut Bank, MT)](languages-spoken-at-home-59427.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59427>
+- [Languages Spoken at Home in ZIP Code 59523 (Chinook, MT)](languages-spoken-at-home-59523.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59523>
+- [Languages Spoken at Home in ZIP Code 59538 (Malta, MT)](languages-spoken-at-home-59538.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59538>
+- [Languages Spoken at Home in ZIP Code 59602 (Helena, MT)](languages-spoken-at-home-59602.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59602>
+- [Languages Spoken at Home in ZIP Code 59634 (Clancy, MT)](languages-spoken-at-home-59634.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59634>
+- [Languages Spoken at Home in ZIP Code 59644 (Townsend, MT)](languages-spoken-at-home-59644.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59644>
+- [Languages Spoken at Home in ZIP Code 59752 (Three Forks, MT)](languages-spoken-at-home-59752.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59752>
+- [Languages Spoken at Home in ZIP Code 59808 (Missoula, MT)](languages-spoken-at-home-59808.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59808>
+- [Languages Spoken at Home in ZIP Code 59821 (Arlee, MT)](languages-spoken-at-home-59821.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59821>
+- [Languages Spoken at Home in ZIP Code 59825 (Clinton, MT)](languages-spoken-at-home-59825.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59825>
+- [Languages Spoken at Home in ZIP Code 59833 (Florence, MT)](languages-spoken-at-home-59833.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59833>
+- [Languages Spoken at Home in ZIP Code 59859 (Plains, MT)](languages-spoken-at-home-59859.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59859>
+- [Languages Spoken at Home in ZIP Code 59865 (Saint Ignatius, MT)](languages-spoken-at-home-59865.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59865>
+- [Languages Spoken at Home in ZIP Code 59912 (Columbia Falls, MT)](languages-spoken-at-home-59912.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59912>
+- [Languages Spoken at Home in ZIP Code 60025 (Glenview, IL)](languages-spoken-at-home-60025.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60025>
+- [Languages Spoken at Home in ZIP Code 60047 (Lake Zurich, IL)](languages-spoken-at-home-60047.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60047>
+- [Languages Spoken at Home in ZIP Code 60062 (Northbrook, IL)](languages-spoken-at-home-60062.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60062>
+- [Languages Spoken at Home in ZIP Code 60120 (Elgin, IL)](languages-spoken-at-home-60120.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60120>
+- [Languages Spoken at Home in ZIP Code 60188 (Carol Stream, IL)](languages-spoken-at-home-60188.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60188>
+- [Languages Spoken at Home in ZIP Code 60446 (Romeoville, IL)](languages-spoken-at-home-60446.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60446>
+- [Languages Spoken at Home in ZIP Code 60462 (Orland Park, IL)](languages-spoken-at-home-60462.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60462>
+- [Languages Spoken at Home in ZIP Code 60506 (Aurora, IL)](languages-spoken-at-home-60506.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60506>
+- [Languages Spoken at Home in ZIP Code 60609 (Chicago, IL)](languages-spoken-at-home-60609.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60609>
+- [Languages Spoken at Home in ZIP Code 60615 (Chicago, IL)](languages-spoken-at-home-60615.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60615>
+- [Languages Spoken at Home in ZIP Code 60617 (Chicago, IL)](languages-spoken-at-home-60617.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60617>
+- [Languages Spoken at Home in ZIP Code 60620 (Chicago, IL)](languages-spoken-at-home-60620.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60620>
+- [Languages Spoken at Home in ZIP Code 60622 (Chicago, IL)](languages-spoken-at-home-60622.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60622>
+- [Languages Spoken at Home in ZIP Code 60626 (Chicago, IL)](languages-spoken-at-home-60626.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60626>
+- [Languages Spoken at Home in ZIP Code 60628 (Chicago, IL)](languages-spoken-at-home-60628.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60628>
+- [Languages Spoken at Home in ZIP Code 60634 (Chicago, IL)](languages-spoken-at-home-60634.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60634>
+- [Languages Spoken at Home in ZIP Code 60641 (Chicago, IL)](languages-spoken-at-home-60641.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60641>
+- [Languages Spoken at Home in ZIP Code 60644 (Chicago, IL)](languages-spoken-at-home-60644.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60644>
+- [Languages Spoken at Home in ZIP Code 60647 (Chicago, IL)](languages-spoken-at-home-60647.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60647>
+- [Languages Spoken at Home in ZIP Code 60649 (Chicago, IL)](languages-spoken-at-home-60649.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60649>
+- [Languages Spoken at Home in ZIP Code 60651 (Chicago, IL)](languages-spoken-at-home-60651.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60651>
+- [Languages Spoken at Home in ZIP Code 60652 (Chicago, IL)](languages-spoken-at-home-60652.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60652>
+- [Languages Spoken at Home in ZIP Code 61265 (Moline, IL)](languages-spoken-at-home-61265.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/61265>
+- [Languages Spoken at Home in ZIP Code 61761 (Normal, IL)](languages-spoken-at-home-61761.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/61761>
+- [Languages Spoken at Home in ZIP Code 61820 (Champaign, IL)](languages-spoken-at-home-61820.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/61820>
+- [Languages Spoken at Home in ZIP Code 63052 (Imperial, MO)](languages-spoken-at-home-63052.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63052>
+- [Languages Spoken at Home in ZIP Code 63090 (Washington, MO)](languages-spoken-at-home-63090.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63090>
+- [Languages Spoken at Home in ZIP Code 63121 (Saint Louis, MO)](languages-spoken-at-home-63121.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63121>
+- [Languages Spoken at Home in ZIP Code 63129 (Saint Louis, MO)](languages-spoken-at-home-63129.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63129>
+- [Languages Spoken at Home in ZIP Code 63136 (Saint Louis, MO)](languages-spoken-at-home-63136.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63136>
+- [Languages Spoken at Home in ZIP Code 63146 (Saint Louis, MO)](languages-spoken-at-home-63146.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63146>
+- [Languages Spoken at Home in ZIP Code 63301 (Saint Charles, MO)](languages-spoken-at-home-63301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63301>

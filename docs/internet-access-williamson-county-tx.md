@@ -1,0 +1,124 @@
+---
+title: "Internet Access at Home in Williamson County, TX: 2.4% Have No Internet"
+description: "In Williamson County, TX, 2.4% of households have no internet access. That is less than half the U.S. share (6.5%). Williamson County has the 4th lowe"
+---
+
+# Internet Access at Home in Williamson County, TX: 2.4% Have No Internet
+
+In Williamson County, TX, 2.4% of households have no internet access. That is less than half the U.S. share (6.5%). Williamson County has the 4th lowest…
+
+## Internet Access at Home in Williamson County, TX
+
+In Williamson County, TX, 2.4% of households have no internet access. That is less than half the U.S. share (6.5%).
+
+Williamson County has the 4th lowest share of 241 Texas counties.
+
+It is lower than in about 99% of U.S. counties.
+
+It also stands out on “Cellular plan only”: 7.2%, against 11.5% nationwide.
+
+## How it compares
+
+Williamson County 2.4% Texas 6.2% United States 6.5%
+
+## The full picture in Williamson County
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Cable, fiber or DSL 85.6% Cellular data plan 92.4% Cellular plan only 7.2% Satellite 6.3% Access without paying 1.8% No internet access 2.4% Group Households Share Texas U.S.
+
+Cable, fiber or DSL 215,931 85.6% 74.1% 75.6%
+
+Cellular data plan 233,242 92.4% 86.2% 85.2%
+
+Cellular plan only 18,089 7.2% 12.6% 11.5%
+
+Satellite 15,934 6.3% 8.5% 6.6%
+
+Access without paying 4,537 1.8% 2.3% 2.4%
+
+No internet access 5,983 2.4% 6.2% 6.5%
+
+## Where Williamson County falls among Texas counties
+
+Each bar counts Texas counties. The purple bar is where Williamson County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 245 Texas counties with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of households without internet (correlation 0.66). Williamson County's share of homeowners with no mortgage is 30.1%. Going by that alone, you would expect its share of households without internet to be about 2.9%. It is 2.4%, close to what you would expect.
+
+↑ Share of households without internet (2.4% to 27.1%) Share of homeowners with no mortgage (30.1% to 86.9%) → Each dot is one of the Texas counties. The purple dot is Williamson County. Two things moving together does not mean one causes the other.
+
+## Williamson County's statistical twins
+
+We compared Williamson County with 244 other Texas counties across up to 35 measures of housing, income, work and daily life. The closest match is Denton County.
+
+County Residents Share of households without internet
+
+Williamson County 672,688 2.4%
+
+Denton County 979,561 2.2%
+
+Collin County 1,163,337 2.4%
+
+Montgomery County 684,432 3.2%
+
+Hays County 268,638 3.1%
+
+Comal County 183,826 3.0%
+
+## What else is unusual about Williamson County
+
+Measure Williamson County Against U.S. counties
+
+Share of homes built since 2010 39.4% higher than about 99%
+
+Share of households that moved in since 2020 35.6% higher than about 99%
+
+Share of workers who work from home 25.4% higher than about 99%
+
+Median household income $111,340 higher than about 98%
+
+Share of workers in management, science and arts 52.9% higher than about 98%
+
+Share of adults with a bachelor's degree 48.4% higher than about 97%
+
+## Cities and towns in Williamson County
+
+City or town Residents Share of households without internet
+
+Round Rock 127,786 3.4%
+
+Georgetown 85,999 3.1%
+
+Cedar Park 78,301 1.3%
+
+Leander 74,067 0.8%
+
+Hutto 35,483 0.8%
+
+Brushy Creek 19,576 0.3%
+
+Taylor 17,136 6.6%
+
+Sonterra 10,563 1.8%
+
+Liberty Hill 8,371 0.9%
+
+Santa Rita Ranch 6,586 0.0%
+
+Jarrell 3,295 4.5%
+
+Bartlett 1,941 11.8%
+
+Serenada 1,444 0.0%
+
+Florence 1,061 1.2%
+
+Granger 1,046 20.5%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/internet-access/williamson-county-tx](https://www.aptologia.com/us/studies/internet-access/williamson-county-tx)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,80 @@
+---
+title: "Industries People Work In in Mount Pleasant, IA: 29.5% In Education and Health"
+description: "In Mount Pleasant, IA, 29.5% of workers are in education, health care or social assistance. That is 6.0 percentage points above the U.S. share (23.5%)"
+---
+
+# Industries People Work In in Mount Pleasant, IA: 29.5% In Education and Health
+
+In Mount Pleasant, IA, 29.5% of workers are in education, health care or social assistance. That is 6.0 percentage points above the U.S. share (23.5%). It…
+
+## Industries People Work In in Mount Pleasant, IA
+
+In Mount Pleasant, IA, 29.5% of workers are in education, health care or social assistance. That is 6.0 percentage points above the U.S. share (23.5%).
+
+It also stands out on “Manufacturing”: 23.1%, against 9.9% nationwide.
+
+Mount Pleasant has the 63rd highest share of 287 Iowa cities and towns.
+
+## How it compares
+
+Mount Pleasant 29.5% Henry County 26.1% Iowa 24.2% United States 23.5%
+
+## The full picture in Mount Pleasant
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.3% Construction 5.1% Manufacturing 23.1% Wholesale 0.3% Retail 10.1% Transportation and utilities 8.4% Information 0.6% Finance and real estate 4.9% Professional and administrative 4.6% Education and health care 29.5% Arts, food and lodging 5.7% Other services 3.8% Public administration 3.6% Group Workers Share Iowa U.S.
+
+Farming, forestry and mining 11 0.3% 3.7% 1.6%
+
+Construction 212 5.1% 6.9% 6.9%
+
+Manufacturing 959 23.1% 14.7% 9.9%
+
+Wholesale 11 0.3% 2.4% 2.2%
+
+Retail 419 10.1% 11.5% 10.8%
+
+Transportation and utilities 348 8.4% 5.1% 5.9%
+
+Information 24 0.6% 1.4% 1.9%
+
+Finance and real estate 203 4.9% 7.6% 6.7%
+
+Professional and administrative 192 4.6% 7.6% 12.6%
+
+Education and health care 1,222 29.5% 24.2% 23.5%
+
+Arts, food and lodging 236 5.7% 7.0% 8.7%
+
+Other services 159 3.8% 4.4% 4.7%
+
+Public administration 150 3.6% 3.4% 4.7%
+
+## Where Mount Pleasant falls among Iowa cities and towns
+
+Each bar counts Iowa cities and towns. The purple bar is where Mount Pleasant falls. The ends group the lowest and highest 1%.
+
+## Mount Pleasant's statistical twins
+
+We compared Mount Pleasant with 280 other Iowa cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Dubuque.
+
+City or town Residents Share of workers in education and health care
+
+Mount Pleasant 8,951 29.5%
+
+Dubuque 59,174 25.9%
+
+Oskaloosa 11,504 23.4%
+
+Mason City 27,050 23.3%
+
+Burlington 23,728 25.3%
+
+Boone 12,424 28.3%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/mount-pleasant-ia](https://www.aptologia.com/us/studies/industries-people-work-in/mount-pleasant-ia)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

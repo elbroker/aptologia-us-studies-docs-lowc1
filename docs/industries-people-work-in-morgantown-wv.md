@@ -1,0 +1,122 @@
+---
+title: "Industries People Work In in Morgantown, WV: 38.7% In Education and Health"
+description: "In Morgantown, WV, 38.7% of workers are in education, health care or social assistance. That is 15.2 percentage points above the U.S. share (23.5%). I"
+---
+
+# Industries People Work In in Morgantown, WV: 38.7% In Education and Health
+
+In Morgantown, WV, 38.7% of workers are in education, health care or social assistance. That is 15.2 percentage points above the U.S. share (23.5%). It is…
+
+## Industries People Work In in Morgantown, WV
+
+In Morgantown, WV, 38.7% of workers are in education, health care or social assistance. That is 15.2 percentage points above the U.S. share (23.5%).
+
+It is higher than in about 97% of U.S. cities and towns.
+
+It also stands out on “Arts, food and lodging”: 15.4%, against 8.7% nationwide.
+
+Morgantown has the 11th highest share of 121 West Virginia cities and towns.
+
+## How it compares
+
+Morgantown 38.7% Monongalia County 38.2% West Virginia 28.1% United States 23.5%
+
+## The full picture in Morgantown
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.7% Construction 3.3% Manufacturing 2.9% Wholesale 0.7% Retail 12.4% Transportation and utilities 2.0% Information 1.1% Finance and real estate 4.5% Professional and administrative 11.6% Education and health care 38.7% Arts, food and lodging 15.4% Other services 3.5% Public administration 3.3% Group Workers Share West Virginia U.S.
+
+Farming, forestry and mining 100 0.7% 3.2% 1.6%
+
+Construction 510 3.3% 6.6% 6.9%
+
+Manufacturing 446 2.9% 8.0% 9.9%
+
+Wholesale 100 0.7% 1.7% 2.2%
+
+Retail 1,902 12.4% 12.0% 10.8%
+
+Transportation and utilities 309 2.0% 6.1% 5.9%
+
+Information 165 1.1% 1.5% 1.9%
+
+Finance and real estate 692 4.5% 4.7% 6.7%
+
+Professional and administrative 1,775 11.6% 8.4% 12.6%
+
+Education and health care 5,928 38.7% 28.1% 23.5%
+
+Arts, food and lodging 2,357 15.4% 8.2% 8.7%
+
+Other services 543 3.5% 4.4% 4.7%
+
+Public administration 506 3.3% 7.2% 4.7%
+
+## Where Morgantown falls among West Virginia cities and towns
+
+Each bar counts West Virginia cities and towns. The purple bar is where Morgantown falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 150 West Virginia cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in education and health care (correlation 0.40). Morgantown's share of adults with a bachelor's degree is 58.5%. Going by that alone, you would expect its share of workers in education and health care to be about 38.3%. It is 38.7%, close to what you would expect.
+
+↑ Share of workers in education and health care (6.4% to 53.8%) Share of adults with a bachelor's degree (4.8% to 61.8%) → Each dot is one of the West Virginia cities and towns. The purple dot is Morgantown. Two things moving together does not mean one causes the other.
+
+## Morgantown's statistical twins
+
+We compared Morgantown with 149 other West Virginia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Star City.
+
+City or town Residents Share of workers in education and health care
+
+Morgantown 30,236 38.7%
+
+Star City 1,960 34.9%
+
+Huntington 45,787 33.3%
+
+Barboursville 4,376 34.1%
+
+Fairmont 18,221 28.6%
+
+Buckhannon 5,116 34.9%
+
+## What else is unusual about Morgantown
+
+Measure Morgantown Against U.S. cities and towns
+
+Share of residents who came from another state 15.1% higher than about 99%
+
+Median age 23.9 years lower than about 98%
+
+Income gap between owners and renters 3.61 times higher than about 97%
+
+Share of homeowners spending 30% or more on housing 9.9% lower than about 96%
+
+Share of households that rent 56.3% higher than about 95%
+
+## Highest and lowest in Monongalia County
+
+City or town Share of workers in education and health care
+
+Cassville 41.9%
+
+Morgantown 38.7%
+
+Cheat Lake 36.9%
+
+Star City 34.9%
+
+Granville 34.6%
+
+Brookhaven 34.6%
+
+Westover 31.4%
+
+7 cities and towns in Monongalia County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/morgantown-wv](https://www.aptologia.com/us/studies/industries-people-work-in/morgantown-wv)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

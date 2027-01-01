@@ -1,0 +1,108 @@
+---
+title: "Industries People Work In in Schenectady, NY: 27.9% In Education and Health"
+description: "In Schenectady, NY, 27.9% of workers are in education, health care or social assistance. That is 4.4 percentage points above the U.S. share (23.5%). I"
+---
+
+# Industries People Work In in Schenectady, NY: 27.9% In Education and Health
+
+In Schenectady, NY, 27.9% of workers are in education, health care or social assistance. That is 4.4 percentage points above the U.S. share (23.5%). It als
+
+In Schenectady, NY, 27.9% of workers are in education, health care or social assistance. That is 4.4 percentage points above the U.S. share (23.5%). It also…
+
+## Industries People Work In in Schenectady, NY
+
+In Schenectady, NY, 27.9% of workers are in education, health care or social assistance. That is 4.4 percentage points above the U.S. share (23.5%).
+
+It also stands out on “Manufacturing”: 5.5%, against 9.9% nationwide.
+
+Schenectady has the 340th lowest share of 822 New York cities and towns.
+
+## How it compares
+
+Schenectady 27.9% Schenectady County 26.9% New York 29.3% United States 23.5%
+
+## The full picture in Schenectady
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.6% Construction 4.2% Manufacturing 5.5% Wholesale 1.9% Retail 12.5% Transportation and utilities 7.0% Information 2.3% Finance and real estate 6.2% Professional and administrative 12.8% Education and health care 27.9% Arts, food and lodging 8.2% Other services 4.4% Public administration 6.4% Group Workers Share New York U.S.
+
+Farming, forestry and mining 193 0.6% 0.6% 1.6%
+
+Construction 1,323 4.2% 5.7% 6.9%
+
+Manufacturing 1,723 5.5% 5.7% 9.9%
+
+Wholesale 587 1.9% 1.8% 2.2%
+
+Retail 3,911 12.5% 9.6% 10.8%
+
+Transportation and utilities 2,199 7.0% 5.7% 5.9%
+
+Information 728 2.3% 2.7% 1.9%
+
+Finance and real estate 1,925 6.2% 8.0% 6.7%
+
+Professional and administrative 4,013 12.8% 13.3% 12.6%
+
+Education and health care 8,734 27.9% 29.3% 23.5%
+
+Arts, food and lodging 2,571 8.2% 8.1% 8.7%
+
+Other services 1,378 4.4% 4.7% 4.7%
+
+Public administration 2,009 6.4% 4.8% 4.7%
+
+## Where Schenectady falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Schenectady falls. The ends group the lowest and highest 1%.
+
+## Schenectady's statistical twins
+
+We compared Schenectady with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Rochester.
+
+City or town Residents Share of workers in education and health care
+
+Schenectady 68,847 27.9%
+
+Rochester 208,772 34.4%
+
+Troy 51,033 27.7%
+
+Buffalo 276,854 31.1%
+
+Utica 64,217 27.3%
+
+Syracuse 146,384 35.0%
+
+## What else is unusual about Schenectady
+
+Measure Schenectady Against U.S. cities and towns
+
+Share of households without a car 21.0% higher than about 98%
+
+Share of households that rent 54.4% higher than about 94%
+
+## Highest and lowest in Schenectady County
+
+City or town Share of workers in education and health care
+
+Niskayuna 31.8%
+
+Schenectady 27.9%
+
+Mariaville Lake 27.5%
+
+East Glenville 25.4%
+
+Scotia 25.1%
+
+Rotterdam 22.7%
+
+6 cities and towns in Schenectady County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/schenectady-ny](https://www.aptologia.com/us/studies/industries-people-work-in/schenectady-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

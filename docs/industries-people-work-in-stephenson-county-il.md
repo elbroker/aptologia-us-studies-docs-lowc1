@@ -1,0 +1,118 @@
+---
+title: "Industries People Work In in Stephenson County, IL"
+description: "In Stephenson County, IL, 25.0% of workers are in education, health care or social assistance. That is 1.5 percentage points above the U.S. share (23."
+---
+
+# Industries People Work In in Stephenson County, IL
+
+In Stephenson County, IL, 25.0% of workers are in education, health care or social assistance. That is 1.5 percentage points above the U.S. share (23.5%).
+
+In Stephenson County, IL, 25.0% of workers are in education, health care or social assistance. That is 1.5 percentage points above the U.S. share (23.5%). It…
+
+In Stephenson County, IL, 25.0% of workers are in education, health care or social assistance. That is 1.5 percentage points above the U.S. share (23.5%).
+
+It also stands out on “Manufacturing”: 20.0%, against 9.9% nationwide.
+
+Stephenson County has the 44th highest share of 102 Illinois counties.
+
+## How it compares
+
+Stephenson County 25.0% Illinois 23.6% United States 23.5%
+
+## The full picture in Stephenson County
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 4.3% Construction 6.0% Manufacturing 20.0% Wholesale 2.0% Retail 10.5% Transportation and utilities 5.2% Information 0.7% Finance and real estate 5.0% Professional and administrative 6.0% Education and health care 25.0% Arts, food and lodging 6.6% Other services 6.5% Public administration 2.2% Group Workers Share Illinois U.S.
+
+Farming, forestry and mining 880 4.3% 1.0% 1.6%
+
+Construction 1,230 6.0% 5.4% 6.9%
+
+Manufacturing 4,111 20.0% 11.5% 9.9%
+
+Wholesale 411 2.0% 2.6% 2.2%
+
+Retail 2,162 10.5% 10.3% 10.8%
+
+Transportation and utilities 1,073 5.2% 7.0% 5.9%
+
+Information 154 0.7% 1.7% 1.9%
+
+Finance and real estate 1,025 5.0% 7.4% 6.7%
+
+Professional and administrative 1,234 6.0% 12.9% 12.6%
+
+Education and health care 5,135 25.0% 23.6% 23.5%
+
+Arts, food and lodging 1,352 6.6% 8.2% 8.7%
+
+Other services 1,336 6.5% 4.6% 4.7%
+
+Public administration 449 2.2% 3.8% 4.7%
+
+## Where Stephenson County falls among Illinois counties
+
+Each bar counts Illinois counties. The purple bar is where Stephenson County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 102 Illinois counties with 1,000 or more residents, those with a higher share of homes heated with electricity tend to have a higher share of workers in education and health care (correlation 0.48). Stephenson County's share of homes heated with electricity is 15.8%. Going by that alone, you would expect its share of workers in education and health care to be about 23.2%. It is 25.0%.
+
+↑ Share of workers in education and health care (19.6% to 40.8%) Share of homes heated with electricity (9.3% to 60.5%) → Each dot is one of the Illinois counties. The purple dot is Stephenson County. Two things moving together does not mean one causes the other.
+
+## Stephenson County's statistical twins
+
+We compared Stephenson County with 101 other Illinois counties across up to 35 measures of housing, income, work and daily life. The closest match is Whiteside County.
+
+County Residents Share of workers in education and health care
+
+Stephenson County 43,768 25.0%
+
+Whiteside County 54,947 24.1%
+
+Bureau County 32,866 21.8%
+
+Rock Island County 142,757 22.6%
+
+Adams County 64,754 26.0%
+
+Lee County 33,869 23.8%
+
+## What else is unusual about Stephenson County
+
+Measure Stephenson County Against U.S. counties
+
+Share of homes built since 2010 2.3% lower than about 98%
+
+## Cities and towns in Stephenson County
+
+City or town Residents Share of workers in education and health care
+
+Freeport 23,505 26.3%
+
+Lena 2,761 33.8%
+
+Orangeville 1,045 21.0%
+
+Willow Lake 764 14.3%
+
+Pearl City 745 24.4%
+
+Cedarville 690 13.4%
+
+Dakota 645 21.3%
+
+Davis 535 18.6%
+
+German Valley 467 23.7%
+
+Rock City 441 24.7%
+
+Winslow 338 14.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/stephenson-county-il](https://www.aptologia.com/us/studies/industries-people-work-in/stephenson-county-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

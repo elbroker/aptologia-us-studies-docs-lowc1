@@ -1,0 +1,70 @@
+---
+title: "Median Household Income in ZIP Code 71291 (West Monroe, LA): $71,639"
+description: "The median household income in ZIP Code 71291 (West Monroe, LA) is $71,639. That is 11% below the U.S. figure ($80,734). ZIP 71291 has the 87th highes"
+---
+
+# Median Household Income in ZIP Code 71291 (West Monroe, LA): $71,639
+
+The median household income in ZIP Code 71291 (West Monroe, LA) is $71,639. That is 11% below the U.S. figure ($80,734). ZIP 71291 has the 87th highest…
+
+## Median Household Income in ZIP Code 71291 (West Monroe, LA)
+
+The median household income in ZIP Code 71291 (West Monroe, LA) is $71,639. That is 11% below the U.S. figure ($80,734).
+
+ZIP 71291 has the 87th highest median household income of 356 Louisiana ZIP codes.
+
+## How it compares
+
+ZIP 71291 $71,639 Ouachita Parish $54,688 Louisiana $60,756 United States $80,734
+
+## Where ZIP 71291 falls among Louisiana ZIP codes
+
+Each bar counts Louisiana ZIP codes. The purple bar is where ZIP 71291 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 371 Louisiana ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher median household income (correlation 0.65). ZIP 71291's median home value is $227,000. Going by that alone, you would expect its median household income to be about $65,884. It is $71,639, close to what you would expect.
+
+↑ Median household income ($24,917 to $118,867) Median home value ($66,700 to $465,600) → Each dot is one of the Louisiana ZIP codes; 186 of 371 are drawn. The purple dot is ZIP 71291. Two things moving together does not mean one causes the other.
+
+## ZIP 71291's statistical twins
+
+We compared ZIP 71291 with 387 other Louisiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 71303.
+
+ZIP code Residents Median household income
+
+ZIP 71291 35,269 $71,639
+
+ZIP 71303 25,138 $67,156
+
+ZIP 71360 34,653 $60,527
+
+ZIP 71203 38,354 $52,326
+
+ZIP 70364 28,716 $68,843
+
+ZIP 70301 50,095 $58,394
+
+## Highest and lowest in Ouachita Parish
+
+ZIP code Median household income
+
+ZIP 71225 $74,873
+
+ZIP 71291 $71,639
+
+ZIP 71201 $65,446
+
+ZIP 71203 $52,326
+
+ZIP 71292 $51,355
+
+ZIP 71202 $28,213
+
+6 ZIP codes in Ouachita Parish have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-household-income/71291](https://www.aptologia.com/us/studies/median-household-income/71291)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,110 @@
+---
+title: "Industries People Work In in ZIP Code 21206 (Baltimore, MD)"
+description: "In ZIP Code 21206 (Baltimore, MD), 29.8% of workers are in education, health care or social assistance. That is 6.3 percentage points above the U.S. s"
+---
+
+# Industries People Work In in ZIP Code 21206 (Baltimore, MD)
+
+In ZIP Code 21206 (Baltimore, MD), 29.8% of workers are in education, health care or social assistance. That is 6.3 percentage points above the U.S. share…
+
+It also stands out on “Public administration”: 11.0%, against 4.7% nationwide.
+
+ZIP 21206 has the 38th highest share of 340 Maryland ZIP codes.
+
+## How it compares
+
+ZIP 21206 29.8% Baltimore city 31.6% Maryland 23.9% United States 23.5%
+
+## The full picture in ZIP 21206
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.2% Construction 3.5% Manufacturing 4.9% Wholesale 2.9% Retail 11.2% Transportation and utilities 9.0% Information 1.5% Finance and real estate 5.5% Professional and administrative 10.1% Education and health care 29.8% Arts, food and lodging 6.1% Other services 4.2% Public administration 11.0% Group Workers Share Maryland U.S.
+
+Farming, forestry and mining 59 0.2% 0.5% 1.6%
+
+Construction 853 3.5% 7.3% 6.9%
+
+Manufacturing 1,176 4.9% 4.8% 9.9%
+
+Wholesale 701 2.9% 1.6% 2.2%
+
+Retail 2,698 11.2% 8.9% 10.8%
+
+Transportation and utilities 2,174 9.0% 5.2% 5.9%
+
+Information 371 1.5% 1.8% 1.9%
+
+Finance and real estate 1,320 5.5% 5.8% 6.7%
+
+Professional and administrative 2,441 10.1% 16.5% 12.6%
+
+Education and health care 7,204 29.8% 23.9% 23.5%
+
+Arts, food and lodging 1,486 6.1% 7.5% 8.7%
+
+Other services 1,026 4.2% 5.2% 4.7%
+
+Public administration 2,654 11.0% 11.1% 4.7%
+
+## Where ZIP 21206 falls among Maryland ZIP codes
+
+Each bar counts Maryland ZIP codes. The purple bar is where ZIP 21206 falls. The ends group the lowest and highest 1%.
+
+## ZIP 21206's statistical twins
+
+We compared ZIP 21206 with 348 other Maryland ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 21229.
+
+ZIP code Residents Share of workers in education and health care
+
+ZIP 21206 48,902 29.8%
+
+ZIP 21229 46,679 26.5%
+
+ZIP 21207 47,099 26.8%
+
+ZIP 21239 27,346 34.9%
+
+ZIP 21227 34,907 22.0%
+
+ZIP 21244 38,208 31.3%
+
+## What else is unusual about ZIP 21206
+
+Measure ZIP 21206 Against U.S. ZIP codes
+
+Share of households without a car 19.0% higher than about 96%
+
+Share of homeowners with no mortgage 25.3% lower than about 95%
+
+## Highest and lowest in Baltimore city
+
+ZIP code Share of workers in education and health care
+
+ZIP 21210 42.9%
+
+ZIP 21231 38.6%
+
+ZIP 21216 35.8%
+
+ZIP 21218 35.7%
+
+ZIP 21213 35.5%
+
+ZIP 21217 29.5%
+
+ZIP 21226 28.8%
+
+ZIP 21230 27.2%
+
+ZIP 21229 26.5%
+
+ZIP 21224 23.4%
+
+20 ZIP codes in Baltimore city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/21206](https://www.aptologia.com/us/studies/industries-people-work-in/21206)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

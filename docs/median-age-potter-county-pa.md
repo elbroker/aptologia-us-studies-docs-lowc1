@@ -1,0 +1,90 @@
+---
+title: "Median Age in Potter County, PA: 48.4 years"
+description: "The median age in Potter County, PA is 48.4 years. That is 9.5 years above the U.S. figure (38.9 years). It is higher than in about 90% of U.S. counti"
+---
+
+# Median Age in Potter County, PA: 48.4 years
+
+The median age in Potter County, PA is 48.4 years. That is 9.5 years above the U.S. figure (38.9 years). It is higher than in about 90% of U.S. counties.
+
+## Median Age in Potter County, PA
+
+The median age in Potter County, PA is 48.4 years. That is 9.5 years above the U.S. figure (38.9 years).
+
+It is higher than in about 90% of U.S. counties.
+
+Men and boys have a median age of 47.5; women and girls, 48.9.
+
+## How it compares
+
+Potter County 48.4 years Pennsylvania 40.9 years United States 38.9 years
+
+## Men and women
+
+Group Potter County Pennsylvania U.S.
+
+Men and boys 47.5 39.8 37.8
+
+Women and girls 48.9 42.2 40.0
+
+## Where Potter County falls among Pennsylvania counties
+
+Each bar counts Pennsylvania counties. The purple bar is where Potter County falls. The ends group the lowest and highest 1%.
+
+## Potter County breaks a Pennsylvania pattern
+
+Across 67 Pennsylvania counties with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a lower median age (correlation -0.82). Potter County's share of households that moved in since 2020 is 16.2%. Going by that alone, you would expect its median age to be about 45.0 years. It is 48.4 years, much higher than expected.
+
+↑ Median age (34.2 years to 55.9 years) Share of households that moved in since 2020 (10.6% to 27.2%) → Each dot is one of the Pennsylvania counties. The purple dot is Potter County. Two things moving together does not mean one causes the other.
+
+## Potter County's statistical twins
+
+We compared Potter County with 66 other Pennsylvania counties across up to 35 measures of housing, income, work and daily life. The closest match is Tioga County.
+
+County Residents Median age
+
+Potter County 16,188 48.4 years
+
+Tioga County 40,945 45.1 years
+
+Warren County 37,920 47.1 years
+
+Somerset County 72,799 46.9 years
+
+Venango County 49,801 47.6 years
+
+Susquehanna County 38,219 48.6 years
+
+## What else is unusual about Potter County
+
+Measure Potter County Against U.S. counties
+
+Share of homes heated with electricity 7.8% lower than about 97%
+
+Share of vacant homes kept for seasonal use 86.2% higher than about 97%
+
+## Cities and towns in Potter County
+
+City or town Residents Median age
+
+Coudersport 2,174 46.5 years
+
+Shinglehouse 1,076 36.9 years
+
+Galeton 789 54.0 years
+
+Roulette 635 50.4 years
+
+Austin 606 40.0 years
+
+Ulysses 532 35.3 years
+
+Genesee 252 51.0 years
+
+Sweden Valley 166 54.8 years
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-age/potter-county-pa](https://www.aptologia.com/us/studies/median-age/potter-county-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

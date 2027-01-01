@@ -73001,3 +73001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Age in Eudora, AR: 51.4 years](median-age-eudora-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/eudora-ar>
 - [Median Age in Eudora, KS: 39.2 years](median-age-eudora-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/eudora-ks>
 - [Median Age in Eufaula, AL: 36.8 years](median-age-eufaula-al.md) — source: <https://www.aptologia.com/us/studies/median-age/eufaula-al>
+- [Median Age in Evans County, GA: 38.3 years](median-age-evans-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/evans-county-ga>
+- [Median Age in Evansville, IN: 38.2 years](median-age-evansville-in.md) — source: <https://www.aptologia.com/us/studies/median-age/evansville-in>
+- [Median Age in Everett, WA: 37.2 years](median-age-everett-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/everett-wa>
+- [Median Age in Factoryville, PA: 20.7 years](median-age-factoryville-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/factoryville-pa>
+- [Median Age in Fairbanks North Star Borough, AK: 32.5 years](median-age-fairbanks-north-star-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/fairbanks-north-star-borough-ak>
+- [Median Age in Fairchild AFB, WA: 22.6 years](median-age-fairchild-afb-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/fairchild-afb-wa>
+- [Median Age in Fairfax, VT: 40.3 years](median-age-fairfax-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/fairfax-vt>
+- [Median Age in Fairfield County, SC: 47.4 years](median-age-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/fairfield-county-sc>
+- [Median Age in Fairfield Harbour, NC: 62.2 years](median-age-fairfield-harbour-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/fairfield-harbour-nc>
+- [Median Age in Fairhope, AL: 48.2 years](median-age-fairhope-al.md) — source: <https://www.aptologia.com/us/studies/median-age/fairhope-al>
+- [Median Age in Fairland, MD: 38.5 years](median-age-fairland-md.md) — source: <https://www.aptologia.com/us/studies/median-age/fairland-md>
+- [Median Age in Fannin County, GA: 54.0 years](median-age-fannin-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/fannin-county-ga>
+- [Median Age in Faribault, MN: 38.7 years](median-age-faribault-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/faribault-mn>
+- [Median Age in Farmington Hills, MI: 42.6 years](median-age-farmington-hills-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/farmington-hills-mi>
+- [Median Age in Farmington, ME: 29.7 years](median-age-farmington-me.md) — source: <https://www.aptologia.com/us/studies/median-age/farmington-me>
+- [Median Age in Farmington, MN: 35.4 years](median-age-farmington-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/farmington-mn>
+- [Median Age in Fauquier County, VA: 41.2 years](median-age-fauquier-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/fauquier-county-va>
+- [Median Age in Fayette County, AL: 43.3 years](median-age-fayette-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/fayette-county-al>
+- [Median Age in Fayette County, IN: 44.0 years](median-age-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/fayette-county-in>
+- [Median Age in Fayette County, KY: 35.3 years](median-age-fayette-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/fayette-county-ky>
+- [Median Age in Fayette County, TN: 47.4 years](median-age-fayette-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/fayette-county-tn>
+- [Median Age in Fayette, IA: 23.4 years](median-age-fayette-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/fayette-ia>
+- [Median Age in Fayetteville, AL: 58.2 years](median-age-fayetteville-al.md) — source: <https://www.aptologia.com/us/studies/median-age/fayetteville-al>
+- [Median Age in Fayetteville, AR: 28.8 years](median-age-fayetteville-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/fayetteville-ar>
+- [Median Age in Fergus County, MT: 44.4 years](median-age-fergus-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/fergus-county-mt>
+- [Median Age in Fernley, NV: 36.4 years](median-age-fernley-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/fernley-nv>
+- [Median Age in Filer, ID: 33.7 years](median-age-filer-id.md) — source: <https://www.aptologia.com/us/studies/median-age/filer-id>
+- [Median Age in Fillmore County, MN: 42.3 years](median-age-fillmore-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/fillmore-county-mn>
+- [Median Age in Findlay, OH: 38.0 years](median-age-findlay-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/findlay-oh>
+- [Median Age in Fitchburg, WI: 34.4 years](median-age-fitchburg-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/fitchburg-wi>
+- [Median Age in Flagstaff, AZ: 25.9 years](median-age-flagstaff-az.md) — source: <https://www.aptologia.com/us/studies/median-age/flagstaff-az>
+- [Median Age in Flat Top Mountain, TN: 25.0 years](median-age-flat-top-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/flat-top-mountain-tn>
+- [Median Age in Florence, AL: 35.1 years](median-age-florence-al.md) — source: <https://www.aptologia.com/us/studies/median-age/florence-al>
+- [Median Age in Florence County, SC: 39.4 years](median-age-florence-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/florence-county-sc>
+- [Median Age in Florence County, WI: 55.3 years](median-age-florence-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/florence-county-wi>
+- [Median Age in Fluvanna County, VA: 43.5 years](median-age-fluvanna-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/fluvanna-county-va>
+- [Median Age in Fond du Lac, WI: 36.9 years](median-age-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/fond-du-lac-wi>
+- [Median Age in Ford Heights, IL: 52.4 years](median-age-ford-heights-il.md) — source: <https://www.aptologia.com/us/studies/median-age/ford-heights-il>
+- [Median Age in Forest County, PA: 48.7 years](median-age-forest-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/forest-county-pa>
+- [Median Age in Forest Lake, MN: 39.6 years](median-age-forest-lake-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/forest-lake-mn>
+- [Median Age in Forest Park, GA: 32.1 years](median-age-forest-park-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/forest-park-ga>
+- [Median Age in Forrest City, AR: 36.9 years](median-age-forrest-city-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/forrest-city-ar>
+- [Median Age in Forsyth County, GA: 39.7 years](median-age-forsyth-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/forsyth-county-ga>
+- [Median Age in Fort Belknap Agency, MT: 28.1 years](median-age-fort-belknap-agency-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-belknap-agency-mt>
+- [Median Age in Fort Bliss, TX: 21.8 years](median-age-fort-bliss-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-bliss-tx>
+- [Median Age in Fort Clark Springs, TX: 65.4 years](median-age-fort-clark-springs-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-clark-springs-tx>
+- [Median Age in Fort Hood, TX: 22.0 years](median-age-fort-hood-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-hood-tx>
+- [Median Age in Fort Meade, MD: 25.1 years](median-age-fort-meade-md.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-meade-md>
+- [Median Age in Fort Pierre, SD: 44.2 years](median-age-fort-pierre-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-pierre-sd>
+- [Median Age in Fort Polk South, LA: 23.0 years](median-age-fort-polk-south-la.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-polk-south-la>
+- [Median Age in Fort Rucker, AL: 25.1 years](median-age-fort-rucker-al.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-rucker-al>
+- [Median Age in Fort Totten, ND: 13.0 years](median-age-fort-totten-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/fort-totten-nd>
+- [Median Age in Fortuna Foothills, AZ: 61.1 years](median-age-fortuna-foothills-az.md) — source: <https://www.aptologia.com/us/studies/median-age/fortuna-foothills-az>
+- [Median Age in Fountain Hills, AZ: 61.5 years](median-age-fountain-hills-az.md) — source: <https://www.aptologia.com/us/studies/median-age/fountain-hills-az>
+- [Median Age in Four Corners, OR: 37.4 years](median-age-four-corners-or.md) — source: <https://www.aptologia.com/us/studies/median-age/four-corners-or>
+- [Median Age in Framingham, MA: 37.5 years](median-age-framingham-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/framingham-ma>
+- [Median Age in Francisville, KY: 38.9 years](median-age-francisville-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/francisville-ky>
+- [Median Age in Frankfort, MI: 62.3 years](median-age-frankfort-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/frankfort-mi>
+- [Median Age in Franklin County, AR: 42.3 years](median-age-franklin-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-ar>
+- [Median Age in Franklin County, ID: 33.3 years](median-age-franklin-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-id>
+- [Median Age in Franklin County, IL: 43.4 years](median-age-franklin-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-il>
+- [Median Age in Franklin County, KS: 39.7 years](median-age-franklin-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-ks>
+- [Median Age in Franklin County, KY: 40.8 years](median-age-franklin-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-ky>
+- [Median Age in Franklin County, MA: 47.2 years](median-age-franklin-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-ma>
+- [Median Age in Franklin County, ME: 46.1 years](median-age-franklin-county-me.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-me>
+- [Median Age in Franklin County, MO: 41.8 years](median-age-franklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-mo>
+- [Median Age in Franklin County, NE: 49.0 years](median-age-franklin-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-ne>
+- [Median Age in Franklin County, OH: 34.8 years](median-age-franklin-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-county-oh>
+- [Median Age in Franklin Parish, LA: 39.2 years](median-age-franklin-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-parish-la>
+- [Median Age in Franklin Park, PA: 41.3 years](median-age-franklin-park-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-park-pa>
+- [Median Age in Franklin, WI: 43.0 years](median-age-franklin-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/franklin-wi>
+- [Median Age in Frederick County, VA: 40.8 years](median-age-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/frederick-county-va>
+- [Median Age in Frederick, MD: 37.1 years](median-age-frederick-md.md) — source: <https://www.aptologia.com/us/studies/median-age/frederick-md>
+- [Median Age in Freeport, NY: 40.0 years](median-age-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/freeport-ny>
+- [Median Age in Fremont, CA: 39.1 years](median-age-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/fremont-ca>
+- [Median Age in Frio County, TX: 32.3 years](median-age-frio-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/frio-county-tx>
+- [Median Age in Frostburg, MD: 25.6 years](median-age-frostburg-md.md) — source: <https://www.aptologia.com/us/studies/median-age/frostburg-md>
+- [Median Age in Fruita, CO: 41.5 years](median-age-fruita-co.md) — source: <https://www.aptologia.com/us/studies/median-age/fruita-co>
+- [Median Age in Fruitland, ID: 34.8 years](median-age-fruitland-id.md) — source: <https://www.aptologia.com/us/studies/median-age/fruitland-id>
+- [Median Age in Fulton County, NY: 44.1 years](median-age-fulton-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/fulton-county-ny>
+- [Median Age in Fulton County, PA: 46.1 years](median-age-fulton-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/fulton-county-pa>
+- [Median Age in Funny River, AK: 60.6 years](median-age-funny-river-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/funny-river-ak>
+- [Median Age in Furnas County, NE: 47.3 years](median-age-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/furnas-county-ne>
+- [Median Age in Gaffney, SC: 31.9 years](median-age-gaffney-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/gaffney-sc>
+- [Median Age in Gaines County, TX: 29.3 years](median-age-gaines-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/gaines-county-tx>
+- [Median Age in Galena, IL: 57.0 years](median-age-galena-il.md) — source: <https://www.aptologia.com/us/studies/median-age/galena-il>
+- [Median Age in Gallatin County, KY: 39.6 years](median-age-gallatin-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/gallatin-county-ky>
+- [Median Age in Galveston County, TX: 38.8 years](median-age-galveston-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/galveston-county-tx>
+- [Median Age in Gamerco, NM: 28.6 years](median-age-gamerco-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/gamerco-nm>
+- [Median Age in Garden City, MI: 40.9 years](median-age-garden-city-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/garden-city-mi>
+- [Median Age in Garden City, SC: 62.2 years](median-age-garden-city-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/garden-city-sc>
+- [Median Age in Garden Plain, KS: 27.5 years](median-age-garden-plain-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/garden-plain-ks>
+- [Median Age in Gardere, LA: 25.8 years](median-age-gardere-la.md) — source: <https://www.aptologia.com/us/studies/median-age/gardere-la>
+- [Median Age in Gardnerville, NV: 55.7 years](median-age-gardnerville-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/gardnerville-nv>
+- [Median Age in Garfield County, CO: 37.6 years](median-age-garfield-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/garfield-county-co>
+- [Median Age in Garfield County, OK: 36.0 years](median-age-garfield-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/garfield-county-ok>
+- [Median Age in Garfield County, WA: 47.8 years](median-age-garfield-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/garfield-county-wa>
+- [Median Age in Garfield, NJ: 38.8 years](median-age-garfield-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/garfield-nj>
+- [Median Age in Garland County, AR: 45.5 years](median-age-garland-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/garland-county-ar>
+- [Median Age in Garland, TX: 35.0 years](median-age-garland-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/garland-tx>
+- [Median Age in Garretson, SD: 48.5 years](median-age-garretson-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/garretson-sd>
+- [Median Age in Garvin County, OK: 38.6 years](median-age-garvin-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/garvin-county-ok>
+- [Median Age in Gasconade County, MO: 46.8 years](median-age-gasconade-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/gasconade-county-mo>
+- [Median Age in Gaston County, NC: 39.1 years](median-age-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/gaston-county-nc>
+- [Median Age in Gates County, NC: 47.6 years](median-age-gates-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/gates-county-nc>
+- [Median Age in Geary County, KS: 27.1 years](median-age-geary-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/geary-county-ks>
+- [Median Age in Geneva, AL: 52.5 years](median-age-geneva-al.md) — source: <https://www.aptologia.com/us/studies/median-age/geneva-al>
+- [Median Age in Geneva County, AL: 43.7 years](median-age-geneva-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/geneva-county-al>
+- [Median Age in Geneva, NE: 41.2 years](median-age-geneva-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/geneva-ne>
+- [Median Age in Gentry County, MO: 40.2 years](median-age-gentry-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/gentry-county-mo>
+- [Median Age in George County, MS: 36.3 years](median-age-george-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/george-county-ms>
+- [Median Age in Georgetown, CA: 63.8 years](median-age-georgetown-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/georgetown-ca>
+- [Median Age in Georgetown, TX: 42.6 years](median-age-georgetown-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/georgetown-tx>
+- [Median Age in Gering, NE: 35.8 years](median-age-gering-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/gering-ne>
+- [Median Age in Gilbert, AZ: 36.1 years](median-age-gilbert-az.md) — source: <https://www.aptologia.com/us/studies/median-age/gilbert-az>
+- [Median Age in Gilchrist County, FL: 43.2 years](median-age-gilchrist-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/gilchrist-county-fl>
+- [Median Age in Gladstone, OR: 44.8 years](median-age-gladstone-or.md) — source: <https://www.aptologia.com/us/studies/median-age/gladstone-or>
+- [Median Age in Glasgow, KY: 37.8 years](median-age-glasgow-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/glasgow-ky>
+- [Median Age in Glasscock County, TX: 39.5 years](median-age-glasscock-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/glasscock-county-tx>
+- [Median Age in Glenn County, CA: 36.2 years](median-age-glenn-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/glenn-county-ca>
+- [Median Age in Glenpool, OK: 35.1 years](median-age-glenpool-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/glenpool-ok>
+- [Median Age in Gloucester, MA: 50.2 years](median-age-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/gloucester-ma>
+- [Median Age in Golden Valley, MN: 44.2 years](median-age-golden-valley-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/golden-valley-mn>
+- [Median Age in Gonzales County, TX: 39.3 years](median-age-gonzales-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/gonzales-county-tx>
+- [Median Age in Gonzales, LA: 38.9 years](median-age-gonzales-la.md) — source: <https://www.aptologia.com/us/studies/median-age/gonzales-la>
+- [Median Age in Goochland County, VA: 50.5 years](median-age-goochland-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/goochland-county-va>
+- [Median Age in Goodhue County, MN: 42.5 years](median-age-goodhue-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/goodhue-county-mn>
+- [Median Age in Gooding, ID: 32.6 years](median-age-gooding-id.md) — source: <https://www.aptologia.com/us/studies/median-age/gooding-id>
+- [Median Age in Goodyear, AZ: 42.1 years](median-age-goodyear-az.md) — source: <https://www.aptologia.com/us/studies/median-age/goodyear-az>
+- [Median Age in Gordo, AL: 23.8 years](median-age-gordo-al.md) — source: <https://www.aptologia.com/us/studies/median-age/gordo-al>
+- [Median Age in Gorham, NH: 54.5 years](median-age-gorham-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/gorham-nh>
+- [Median Age in Goshen County, WY: 42.8 years](median-age-goshen-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/goshen-county-wy>
+- [Median Age in Gosper County, NE: 48.4 years](median-age-gosper-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/gosper-county-ne>
+- [Median Age in Grady County, OK: 40.0 years](median-age-grady-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/grady-county-ok>
+- [Median Age in Grafton County, NH: 44.1 years](median-age-grafton-county-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/grafton-county-nh>
+- [Median Age in Graham County, AZ: 34.9 years](median-age-graham-county-az.md) — source: <https://www.aptologia.com/us/studies/median-age/graham-county-az>
+- [Median Age in Grand Forks County, ND: 30.9 years](median-age-grand-forks-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/grand-forks-county-nd>
+- [Median Age in Grand Forks, ND: 29.6 years](median-age-grand-forks-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/grand-forks-nd>
+- [Median Age in Grand Isle County, VT: 48.9 years](median-age-grand-isle-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/grand-isle-county-vt>
+- [Median Age in Grandview, MO: 34.7 years](median-age-grandview-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/grandview-mo>
+- [Median Age in Granite County, MT: 53.0 years](median-age-granite-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/granite-county-mt>
+- [Median Age in Grant County, NE: 40.4 years](median-age-grant-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/grant-county-ne>
+- [Median Age in Grant County, WI: 36.8 years](median-age-grant-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/grant-county-wi>
+- [Median Age in Gray County, KS: 37.9 years](median-age-gray-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/gray-county-ks>
+- [Median Age in Great Bend, KS: 36.5 years](median-age-great-bend-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/great-bend-ks>
+- [Median Age in Green Bay, WI: 36.0 years](median-age-green-bay-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/green-bay-wi>
+- [Median Age in Green Lake, WI: 54.1 years](median-age-green-lake-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/green-lake-wi>
+- [Median Age in Green River, WY: 37.2 years](median-age-green-river-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/green-river-wy>
+- [Median Age in Green Valley, SD: 36.9 years](median-age-green-valley-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/green-valley-sd>
+- [Median Age in Greenbelt, MD: 34.6 years](median-age-greenbelt-md.md) — source: <https://www.aptologia.com/us/studies/median-age/greenbelt-md>
+- [Median Age in Greenbrier County, WV: 46.8 years](median-age-greenbrier-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/greenbrier-county-wv>
+- [Median Age in Greene County, GA: 53.1 years](median-age-greene-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/greene-county-ga>
+- [Median Age in Greene County, TN: 44.7 years](median-age-greene-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/greene-county-tn>
+- [Median Age in Greenfield, IN: 38.8 years](median-age-greenfield-in.md) — source: <https://www.aptologia.com/us/studies/median-age/greenfield-in>
+- [Median Age in Greenlee County, AZ: 36.3 years](median-age-greenlee-county-az.md) — source: <https://www.aptologia.com/us/studies/median-age/greenlee-county-az>
+- [Median Age in Greensboro, NC: 34.3 years](median-age-greensboro-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/greensboro-nc>
+- [Median Age in Greenville, MS: 37.8 years](median-age-greenville-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/greenville-ms>
+- [Median Age in Greenwich, CT: 43.9 years](median-age-greenwich-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/greenwich-ct>
+- [Median Age in Greenwood County, SC: 40.1 years](median-age-greenwood-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/greenwood-county-sc>
+- [Median Age in Greenwood, IN: 36.4 years](median-age-greenwood-in.md) — source: <https://www.aptologia.com/us/studies/median-age/greenwood-in>
+- [Median Age in Greenwood, SC: 34.3 years](median-age-greenwood-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/greenwood-sc>
+- [Median Age in Gregg County, TX: 35.9 years](median-age-gregg-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/gregg-county-tx>
+- [Median Age in Gresham, OR: 37.0 years](median-age-gresham-or.md) — source: <https://www.aptologia.com/us/studies/median-age/gresham-or>
+- [Median Age in Gretna, LA: 38.3 years](median-age-gretna-la.md) — source: <https://www.aptologia.com/us/studies/median-age/gretna-la>
+- [Median Age in Gretna, NE: 36.3 years](median-age-gretna-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/gretna-ne>
+- [Median Age in Greybull, WY: 35.5 years](median-age-greybull-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/greybull-wy>
+- [Median Age in Griffin, GA: 33.6 years](median-age-griffin-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/griffin-ga>
+- [Median Age in Griffith, IN: 37.5 years](median-age-griffith-in.md) — source: <https://www.aptologia.com/us/studies/median-age/griffith-in>
+- [Median Age in Grimes County, TX: 40.1 years](median-age-grimes-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/grimes-county-tx>
+- [Median Age in Grinnell, IA: 36.5 years](median-age-grinnell-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/grinnell-ia>
+- [Median Age in Groton, CT: 39.0 years](median-age-groton-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/groton-ct>
+- [Median Age in Grundy County, IL: 38.3 years](median-age-grundy-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/grundy-county-il>
+- [Median Age in Guadalupe County, TX: 37.6 years](median-age-guadalupe-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/guadalupe-county-tx>
+- [Median Age in Guilford County, NC: 37.5 years](median-age-guilford-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/guilford-county-nc>
+- [Median Age in Gulf County, FL: 46.9 years](median-age-gulf-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/gulf-county-fl>
+- [Median Age in Gulf Hills, MS: 35.1 years](median-age-gulf-hills-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/gulf-hills-ms>
+- [Median Age in Gunnison, CO: 25.2 years](median-age-gunnison-co.md) — source: <https://www.aptologia.com/us/studies/median-age/gunnison-co>
+- [Median Age in Guymon, OK: 30.7 years](median-age-guymon-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/guymon-ok>
+- [Median Age in Gwinnett County, GA: 36.0 years](median-age-gwinnett-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/gwinnett-county-ga>
+- [Median Age in Habersham County, GA: 39.4 years](median-age-habersham-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/habersham-county-ga>
+- [Median Age in Hackensack, NJ: 41.8 years](median-age-hackensack-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/hackensack-nj>
+- [Median Age in Hagerstown, MD: 35.8 years](median-age-hagerstown-md.md) — source: <https://www.aptologia.com/us/studies/median-age/hagerstown-md>
+- [Median Age in Haiku-Pauwela, HI: 39.1 years](median-age-haiku-pauwela-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/haiku-pauwela-hi>
+- [Median Age in Hailey, ID: 41.3 years](median-age-hailey-id.md) — source: <https://www.aptologia.com/us/studies/median-age/hailey-id>
+- [Median Age in Halawa, HI: 45.7 years](median-age-halawa-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/halawa-hi>
+- [Median Age in Haleiwa, HI: 45.0 years](median-age-haleiwa-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/haleiwa-hi>
+- [Median Age in Hamblen County, TN: 40.1 years](median-age-hamblen-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/hamblen-county-tn>
+- [Median Age in Hamilton County, IA: 41.7 years](median-age-hamilton-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/hamilton-county-ia>
+- [Median Age in Hamilton, IN: 52.7 years](median-age-hamilton-in.md) — source: <https://www.aptologia.com/us/studies/median-age/hamilton-in>
+- [Median Age in Hamlin County, SD: 31.8 years](median-age-hamlin-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/hamlin-county-sd>
+- [Median Age in Hampden, ME: 41.1 years](median-age-hampden-me.md) — source: <https://www.aptologia.com/us/studies/median-age/hampden-me>
+- [Median Age in Hampshire County, WV: 48.5 years](median-age-hampshire-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/hampshire-county-wv>
+- [Median Age in Hampton Beach, NH: 60.4 years](median-age-hampton-beach-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/hampton-beach-nh>
+- [Median Age in Hampton, IA: 48.4 years](median-age-hampton-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/hampton-ia>
+- [Median Age in Hamtramck, MI: 26.5 years](median-age-hamtramck-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/hamtramck-mi>
+- [Median Age in Hancock County, MS: 46.6 years](median-age-hancock-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/hancock-county-ms>
+- [Median Age in Hancock County, WV: 47.0 years](median-age-hancock-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/hancock-county-wv>
+- [Median Age in Hanna City, IL: 56.8 years](median-age-hanna-city-il.md) — source: <https://www.aptologia.com/us/studies/median-age/hanna-city-il>
+- [Median Age in Hanover, NH: 21.8 years](median-age-hanover-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/hanover-nh>
+- [Median Age in Hanover Park, IL: 35.3 years](median-age-hanover-park-il.md) — source: <https://www.aptologia.com/us/studies/median-age/hanover-park-il>
+- [Median Age in Hanscom AFB, MA: 25.0 years](median-age-hanscom-afb-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/hanscom-afb-ma>
+- [Median Age in Hanson County, SD: 38.3 years](median-age-hanson-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/hanson-county-sd>
+- [Median Age in Harahan, LA: 50.0 years](median-age-harahan-la.md) — source: <https://www.aptologia.com/us/studies/median-age/harahan-la>
+- [Median Age in Hardee County, FL: 35.8 years](median-age-hardee-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/hardee-county-fl>
+- [Median Age in Hardeeville, SC: 61.4 years](median-age-hardeeville-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/hardeeville-sc>
+- [Median Age in Hardeman County, TX: 44.4 years](median-age-hardeman-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/hardeman-county-tx>
+- [Median Age in Hardin County, KY: 37.3 years](median-age-hardin-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/hardin-county-ky>
+- [Median Age in Harding County, SD: 46.3 years](median-age-harding-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/harding-county-sd>
+- [Median Age in Hardy County, WV: 46.7 years](median-age-hardy-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/hardy-county-wv>
+- [Median Age in Harford County, MD: 40.5 years](median-age-harford-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/harford-county-md>
+- [Median Age in Harlan County, KY: 40.9 years](median-age-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/harlan-county-ky>
+- [Median Age in Harlowton, MT: 50.5 years](median-age-harlowton-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/harlowton-mt>
+- [Median Age in Harper County, KS: 40.6 years](median-age-harper-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/harper-county-ks>
+- [Median Age in Harrington, DE: 32.2 years](median-age-harrington-de.md) — source: <https://www.aptologia.com/us/studies/median-age/harrington-de>
+- [Median Age in Harris County, TX: 34.6 years](median-age-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/harris-county-tx>
+- [Median Age in Harrisburg, NC: 40.1 years](median-age-harrisburg-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/harrisburg-nc>
+- [Median Age in Harrison County, IN: 43.0 years](median-age-harrison-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/harrison-county-in>
+- [Median Age in Harrison County, MO: 41.8 years](median-age-harrison-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/harrison-county-mo>
+- [Median Age in Harrison County, OH: 45.5 years](median-age-harrison-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/harrison-county-oh>
+- [Median Age in Harrison, NJ: 33.8 years](median-age-harrison-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/harrison-nj>
+- [Median Age in Harrison, NY: 37.2 years](median-age-harrison-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/harrison-ny>
+- [Median Age in Harrisonburg city, VA: 25.0 years](median-age-harrisonburg-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/harrisonburg-city-va>
+- [Median Age in Harrisonburg, VA: 25.0 years](median-age-harrisonburg-va.md) — source: <https://www.aptologia.com/us/studies/median-age/harrisonburg-va>
+- [Median Age in Hart County, KY: 40.4 years](median-age-hart-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/hart-county-ky>
+- [Median Age in Hartington, NE: 44.6 years](median-age-hartington-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/hartington-ne>
+- [Median Age in Hartley County, TX: 38.7 years](median-age-hartley-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/hartley-county-tx>
+- [Median Age in Harvard, IL: 28.0 years](median-age-harvard-il.md) — source: <https://www.aptologia.com/us/studies/median-age/harvard-il>
+- [Median Age in Haskell County, TX: 43.1 years](median-age-haskell-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/haskell-county-tx>
+- [Median Age in Haskell, OK: 52.0 years](median-age-haskell-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/haskell-ok>
+- [Median Age in Hastings, NE: 37.3 years](median-age-hastings-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/hastings-ne>
+- [Median Age in Havelock, NC: 24.7 years](median-age-havelock-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/havelock-nc>
+- [Median Age in Haverford College, PA: 20.3 years](median-age-haverford-college-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/haverford-college-pa>
+- [Median Age in Haverhill, MA: 39.4 years](median-age-haverhill-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/haverhill-ma>
+- [Median Age in Havre, MT: 32.1 years](median-age-havre-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/havre-mt>
+- [Median Age in Hawaiian Ocean View, HI: 53.9 years](median-age-hawaiian-ocean-view-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/hawaiian-ocean-view-hi>
+- [Median Age in Hayesville, OR: 32.2 years](median-age-hayesville-or.md) — source: <https://www.aptologia.com/us/studies/median-age/hayesville-or>
+- [Median Age in Hays County, TX: 34.1 years](median-age-hays-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/hays-county-tx>
+- [Median Age in Hays, KS: 30.2 years](median-age-hays-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/hays-ks>
+- [Median Age in Haywood County, NC: 47.8 years](median-age-haywood-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/haywood-county-nc>
+- [Median Age in Haywood County, TN: 43.2 years](median-age-haywood-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/haywood-county-tn>
+- [Median Age in Hazardville, CT: 43.2 years](median-age-hazardville-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/hazardville-ct>
+- [Median Age in Hazel Dell, WA: 37.7 years](median-age-hazel-dell-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/hazel-dell-wa>
+- [Median Age in Heber Springs, AR: 46.7 years](median-age-heber-springs-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/heber-springs-ar>
+- [Median Age in Hebron Estates, KY: 52.7 years](median-age-hebron-estates-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/hebron-estates-ky>
+- [Median Age in Hebron, NE: 51.7 years](median-age-hebron-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/hebron-ne>
+- [Median Age in Helemano, HI: 23.2 years](median-age-helemano-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/helemano-hi>
+- [Median Age in Henderson County, KY: 40.9 years](median-age-henderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/henderson-county-ky>
+- [Median Age in Henderson County, TX: 43.8 years](median-age-henderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/henderson-county-tx>
+- [Median Age in Henderson, TN: 28.1 years](median-age-henderson-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/henderson-tn>
+- [Median Age in Hendricks County, IN: 38.5 years](median-age-hendricks-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/hendricks-county-in>
+- [Median Age in Hendron, KY: 52.2 years](median-age-hendron-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/hendron-ky>
+- [Median Age in Henrico County, VA: 39.4 years](median-age-henrico-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/henrico-county-va>
+- [Median Age in Henry County, IL: 43.6 years](median-age-henry-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/henry-county-il>
+- [Median Age in Henry County, OH: 41.6 years](median-age-henry-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/henry-county-oh>
+- [Median Age in Heritage Hills, NY: 71.8 years](median-age-heritage-hills-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/heritage-hills-ny>
+- [Median Age in Heritage Pines, FL: 76.2 years](median-age-heritage-pines-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/heritage-pines-fl>
+- [Median Age in Heritage Village, CT: 73.2 years](median-age-heritage-village-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/heritage-village-ct>
+- [Median Age in Herkimer County, NY: 44.8 years](median-age-herkimer-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/herkimer-county-ny>
+- [Median Age in Hermitage, PA: 49.9 years](median-age-hermitage-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/hermitage-pa>
+- [Median Age in Hernando, MS: 38.6 years](median-age-hernando-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/hernando-ms>
+- [Median Age in Herriman, UT: 29.8 years](median-age-herriman-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/herriman-ut>
+- [Median Age in Hertford County, NC: 42.6 years](median-age-hertford-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/hertford-county-nc>
+- [Median Age in Hettinger, ND: 39.0 years](median-age-hettinger-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/hettinger-nd>
+- [Median Age in Hidden Springs, ID: 43.4 years](median-age-hidden-springs-id.md) — source: <https://www.aptologia.com/us/studies/median-age/hidden-springs-id>
+- [Median Age in Higginson, AR: 29.0 years](median-age-higginson-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/higginson-ar>
+- [Median Age in Highfill, AR: 29.8 years](median-age-highfill-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/highfill-ar>
+- [Median Age in Highland, KS: 20.7 years](median-age-highland-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/highland-ks>
+- [Median Age in Highland Park, PA: 57.6 years](median-age-highland-park-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/highland-park-pa>
+- [Median Age in Hill County, MT: 34.5 years](median-age-hill-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/hill-county-mt>
+- [Median Age in Hilliard, OH: 35.8 years](median-age-hilliard-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/hilliard-oh>
+- [Median Age in Hillsboro, OR: 35.0 years](median-age-hillsboro-or.md) — source: <https://www.aptologia.com/us/studies/median-age/hillsboro-or>
+- [Median Age in Hobbs, NM: 32.5 years](median-age-hobbs-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/hobbs-nm>
+- [Median Age in Hoboken, NJ: 31.9 years](median-age-hoboken-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/hoboken-nj>
+- [Median Age in Hollywood, FL: 40.9 years](median-age-hollywood-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/hollywood-fl>
+- [Median Age in Holmes County, FL: 43.7 years](median-age-holmes-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/holmes-county-fl>
+- [Median Age in Holmes County, OH: 32.7 years](median-age-holmes-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/holmes-county-oh>
+- [Median Age in Holt County, NE: 41.6 years](median-age-holt-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/holt-county-ne>
+- [Median Age in Homer, AK: 40.0 years](median-age-homer-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/homer-ak>
+- [Median Age in Homestead Base, FL: 19.2 years](median-age-homestead-base-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/homestead-base-fl>
+- [Median Age in Hooker County, NE: 43.6 years](median-age-hooker-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/hooker-county-ne>
+- [Median Age in Hooksett, NH: 42.6 years](median-age-hooksett-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/hooksett-nh>
+- [Median Age in Hope, AR: 41.3 years](median-age-hope-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/hope-ar>
+- [Median Age in Hope Mills, NC: 34.0 years](median-age-hope-mills-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/hope-mills-nc>
+- [Median Age in Hopewell city, VA: 37.5 years](median-age-hopewell-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/hopewell-city-va>
+- [Median Age in Hopewell, VA: 37.5 years](median-age-hopewell-va.md) — source: <https://www.aptologia.com/us/studies/median-age/hopewell-va>
+- [Median Age in Hopkinsville, KY: 34.6 years](median-age-hopkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/hopkinsville-ky>
+- [Median Age in Horizon West, FL: 35.6 years](median-age-horizon-west-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/horizon-west-fl>
+- [Median Age in Horseshoe Bay, TX: 64.6 years](median-age-horseshoe-bay-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/horseshoe-bay-tx>
+- [Median Age in Horseshoe Bend, AR: 53.4 years](median-age-horseshoe-bend-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/horseshoe-bend-ar>
+- [Median Age in Hot Springs, AR: 45.3 years](median-age-hot-springs-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/hot-springs-ar>
+- [Median Age in Hot Springs Village, AR: 69.6 years](median-age-hot-springs-village-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/hot-springs-village-ar>
+- [Median Age in Houghton County, MI: 32.2 years](median-age-houghton-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/houghton-county-mi>
+- [Median Age in Houghton, MI: 21.7 years](median-age-houghton-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/houghton-mi>
+- [Median Age in Houston County, MN: 45.1 years](median-age-houston-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/houston-county-mn>
+- [Median Age in Howard County, MD: 39.8 years](median-age-howard-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/howard-county-md>
+- [Median Age in Howard County, MO: 39.0 years](median-age-howard-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/howard-county-mo>
+- [Median Age in Howell County, MO: 40.3 years](median-age-howell-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/howell-county-mo>
+- [Median Age in Hudson, NH: 46.3 years](median-age-hudson-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/hudson-nh>
+- [Median Age in Hudspeth County, TX: 37.6 years](median-age-hudspeth-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/hudspeth-county-tx>
+- [Median Age in Huerfano County, CO: 55.3 years](median-age-huerfano-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/huerfano-county-co>
+- [Median Age in Hughes County, OK: 38.8 years](median-age-hughes-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/hughes-county-ok>
+- [Median Age in Humphreys County, MS: 39.6 years](median-age-humphreys-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/humphreys-county-ms>
+- [Median Age in Hunterdon County, NJ: 46.1 years](median-age-hunterdon-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/hunterdon-county-nj>
+- [Median Age in Huntington Bay, NY: 59.4 years](median-age-huntington-bay-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/huntington-bay-ny>
+- [Median Age in Huntington Beach, CA: 44.0 years](median-age-huntington-beach-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/huntington-beach-ca>
+- [Median Age in Huntington County, IN: 40.4 years](median-age-huntington-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/huntington-county-in>
+- [Median Age in Huron, SD: 36.1 years](median-age-huron-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/huron-sd>
+- [Median Age in Hurricane, UT: 42.7 years](median-age-hurricane-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/hurricane-ut>
+- [Median Age in Hurricane, WV: 41.2 years](median-age-hurricane-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/hurricane-wv>
+- [Median Age in Hurstbourne Acres, KY: 29.2 years](median-age-hurstbourne-acres-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/hurstbourne-acres-ky>
+- [Median Age in Ida County, IA: 42.0 years](median-age-ida-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/ida-county-ia>
+- [Median Age in Ilchester, MD: 36.8 years](median-age-ilchester-md.md) — source: <https://www.aptologia.com/us/studies/median-age/ilchester-md>
+- [Median Age in Independence, OR: 30.7 years](median-age-independence-or.md) — source: <https://www.aptologia.com/us/studies/median-age/independence-or>
+- [Median Age in Indian Hills, NV: 55.4 years](median-age-indian-hills-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/indian-hills-nv>
+- [Median Age in Indian Springs, NV: 43.4 years](median-age-indian-springs-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/indian-springs-nv>
+- [Median Age in Indiana County, PA: 40.0 years](median-age-indiana-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/indiana-county-pa>
+- [Median Age in Indiana, PA: 23.4 years](median-age-indiana-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/indiana-pa>
+- [Median Age in Inverness, CA: 68.9 years](median-age-inverness-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/inverness-ca>
+- [Median Age in Inwood, WV: 41.7 years](median-age-inwood-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/inwood-wv>
+- [Median Age in Inyo County, CA: 45.5 years](median-age-inyo-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/inyo-county-ca>
+- [Median Age in Iosco County, MI: 53.5 years](median-age-iosco-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/iosco-county-mi>
+- [Median Age in Irion County, TX: 40.5 years](median-age-irion-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/irion-county-tx>
+- [Median Age in Iron County, WI: 56.1 years](median-age-iron-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/iron-county-wi>
+- [Median Age in Irondale, AL: 38.3 years](median-age-irondale-al.md) — source: <https://www.aptologia.com/us/studies/median-age/irondale-al>
+- [Median Age in Irondequoit, NY: 43.3 years](median-age-irondequoit-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/irondequoit-ny>
+- [Median Age in Iroquois County, IL: 44.4 years](median-age-iroquois-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/iroquois-county-il>
+- [Median Age in Iroquois Point, HI: 28.6 years](median-age-iroquois-point-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/iroquois-point-hi>
+- [Median Age in Irrigon, OR: 31.3 years](median-age-irrigon-or.md) — source: <https://www.aptologia.com/us/studies/median-age/irrigon-or>
+- [Median Age in Isabella County, MI: 30.1 years](median-age-isabella-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/isabella-county-mi>
+- [Median Age in Isle of Hope, GA: 50.1 years](median-age-isle-of-hope-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/isle-of-hope-ga>
+- [Median Age in Issaquah, WA: 37.5 years](median-age-issaquah-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/issaquah-wa>
+- [Median Age in Issaquena County, MS: 49.8 years](median-age-issaquena-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/issaquena-county-ms>
+- [Median Age in Ithaca, NY: 23.3 years](median-age-ithaca-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/ithaca-ny>
+- [Median Age in Izard County, AR: 46.3 years](median-age-izard-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/izard-county-ar>
+- [Median Age in Jack County, TX: 40.0 years](median-age-jack-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/jack-county-tx>
+- [Median Age in Jackson County, AR: 40.2 years](median-age-jackson-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-county-ar>
+- [Median Age in Jackson County, IA: 44.7 years](median-age-jackson-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-county-ia>
+- [Median Age in Jackson County, KY: 40.8 years](median-age-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-county-ky>
+- [Median Age in Jackson County, TN: 46.9 years](median-age-jackson-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-county-tn>
+- [Median Age in Jackson County, TX: 41.7 years](median-age-jackson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-county-tx>
+- [Median Age in Jackson County, WV: 43.4 years](median-age-jackson-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-county-wv>
+- [Median Age in Jackson, SC: 59.8 years](median-age-jackson-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-sc>
+- [Median Age in Jackson, WY: 35.3 years](median-age-jackson-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/jackson-wy>
+- [Median Age in Jacksonville, NC: 23.4 years](median-age-jacksonville-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/jacksonville-nc>
+- [Median Age in Jaffrey, NH: 36.9 years](median-age-jaffrey-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/jaffrey-nh>
+- [Median Age in James Island, SC: 41.7 years](median-age-james-island-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/james-island-sc>
+- [Median Age in Janesville, WI: 40.7 years](median-age-janesville-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/janesville-wi>
+- [Median Age in Jasper County, IA: 41.3 years](median-age-jasper-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/jasper-county-ia>
+- [Median Age in Jasper County, TX: 42.8 years](median-age-jasper-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/jasper-county-tx>
+- [Median Age in Jasper, IN: 37.7 years](median-age-jasper-in.md) — source: <https://www.aptologia.com/us/studies/median-age/jasper-in>
+- [Median Age in Jeff Davis County, TX: 58.0 years](median-age-jeff-davis-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/jeff-davis-county-tx>
+- [Median Age in Jefferson County, FL: 47.6 years](median-age-jefferson-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/jefferson-county-fl>
+- [Median Age in Jefferson County, GA: 40.9 years](median-age-jefferson-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/jefferson-county-ga>
+- [Median Age in Jefferson County, IA: 43.7 years](median-age-jefferson-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/jefferson-county-ia>
+- [Median Age in Jefferson County, KY: 38.4 years](median-age-jefferson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/jefferson-county-ky>
+- [Median Age in Jefferson County, MO: 40.3 years](median-age-jefferson-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/jefferson-county-mo>
+- [Median Age in Jefferson County, OK: 41.8 years](median-age-jefferson-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/jefferson-county-ok>
+- [Median Age in Jefferson County, TX: 37.0 years](median-age-jefferson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/jefferson-county-tx>
+- [Median Age in Jeffersontown, KY: 40.5 years](median-age-jeffersontown-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/jeffersontown-ky>
+- [Median Age in Jennings County, IN: 40.3 years](median-age-jennings-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/jennings-county-in>
+- [Median Age in Jennings, LA: 39.8 years](median-age-jennings-la.md) — source: <https://www.aptologia.com/us/studies/median-age/jennings-la>
+- [Median Age in Jersey City, NJ: 34.7 years](median-age-jersey-city-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/jersey-city-nj>
+- [Median Age in Jessamine County, KY: 38.7 years](median-age-jessamine-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/jessamine-county-ky>
+- [Median Age in Jim Wells County, TX: 35.7 years](median-age-jim-wells-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/jim-wells-county-tx>
+- [Median Age in Jimmerson Lake, IN: 53.9 years](median-age-jimmerson-lake-in.md) — source: <https://www.aptologia.com/us/studies/median-age/jimmerson-lake-in>
+- [Median Age in Johnson County, GA: 43.7 years](median-age-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/johnson-county-ga>
+- [Median Age in Johnson County, IL: 41.4 years](median-age-johnson-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/johnson-county-il>
+- [Median Age in Johnson County, KS: 38.6 years](median-age-johnson-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/johnson-county-ks>
+- [Median Age in Johnson County, KY: 42.0 years](median-age-johnson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/johnson-county-ky>
+- [Median Age in Johnson County, NE: 41.1 years](median-age-johnson-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/johnson-county-ne>
+- [Median Age in Johnston County, OK: 39.3 years](median-age-johnston-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/johnston-county-ok>
+- [Median Age in Johnstown, CO: 34.9 years](median-age-johnstown-co.md) — source: <https://www.aptologia.com/us/studies/median-age/johnstown-co>
+- [Median Age in Jones County, NC: 47.2 years](median-age-jones-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/jones-county-nc>
+- [Median Age in Jonesboro, AR: 33.9 years](median-age-jonesboro-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/jonesboro-ar>
+- [Median Age in Juneau City and Borough, AK: 40.0 years](median-age-juneau-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/juneau-city-and-borough-ak>
+- [Median Age in Kaanapali, HI: 61.4 years](median-age-kaanapali-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/kaanapali-hi>
+- [Median Age in Kahaluu, HI: 44.6 years](median-age-kahaluu-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/kahaluu-hi>
+- [Median Age in Kahului, HI: 43.0 years](median-age-kahului-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/kahului-hi>
+- [Median Age in Kalamazoo County, MI: 35.0 years](median-age-kalamazoo-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/kalamazoo-county-mi>
+- [Median Age in Kalispell, MT: 36.2 years](median-age-kalispell-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/kalispell-mt>
+- [Median Age in Kanab, UT: 42.6 years](median-age-kanab-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/kanab-ut>
+- [Median Age in Kane County, IL: 38.8 years](median-age-kane-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/kane-county-il>
+- [Median Age in Kay County, OK: 38.5 years](median-age-kay-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/kay-county-ok>
+- [Median Age in Kaysville, UT: 32.4 years](median-age-kaysville-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/kaysville-ut>
+- [Median Age in Kean University, NJ: 19.7 years](median-age-kean-university-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/kean-university-nj>
+- [Median Age in Kearney County, NE: 40.2 years](median-age-kearney-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/kearney-county-ne>
+- [Median Age in Kearney, NE: 32.8 years](median-age-kearney-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/kearney-ne>
+- [Median Age in Kendall, FL: 42.0 years](median-age-kendall-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/kendall-fl>
+- [Median Age in Kenmore, WA: 39.1 years](median-age-kenmore-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/kenmore-wa>
+- [Median Age in Kennebunkport, ME: 63.1 years](median-age-kennebunkport-me.md) — source: <https://www.aptologia.com/us/studies/median-age/kennebunkport-me>
+- [Median Age in Kennewick, WA: 35.7 years](median-age-kennewick-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/kennewick-wa>
+- [Median Age in Kenosha County, WI: 39.4 years](median-age-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/kenosha-county-wi>
+- [Median Age in Kenosha, WI: 37.1 years](median-age-kenosha-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/kenosha-wi>
+- [Median Age in Kensington, CT: 48.7 years](median-age-kensington-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/kensington-ct>
+- [Median Age in Kent County, MD: 48.6 years](median-age-kent-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/kent-county-md>
+- [Median Age in Kent, WA: 35.5 years](median-age-kent-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/kent-wa>
+- [Median Age in Kerr County, TX: 48.8 years](median-age-kerr-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/kerr-county-tx>
+- [Median Age in Keweenaw County, MI: 57.1 years](median-age-keweenaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/keweenaw-county-mi>
+- [Median Age in Kimberling City, MO: 62.4 years](median-age-kimberling-city-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/kimberling-city-mo>
+- [Median Age in Kincaid, IL: 52.5 years](median-age-kincaid-il.md) — source: <https://www.aptologia.com/us/studies/median-age/kincaid-il>
+- [Median Age in Kingfisher County, OK: 38.2 years](median-age-kingfisher-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/kingfisher-county-ok>
+- [Median Age in Kingsland, GA: 33.9 years](median-age-kingsland-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/kingsland-ga>
+- [Median Age in Kingsport, TN: 43.0 years](median-age-kingsport-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/kingsport-tn>
+- [Median Age in Kirkland, WA: 38.3 years](median-age-kirkland-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/kirkland-wa>
+- [Median Age in Kirtland AFB, NM: 24.4 years](median-age-kirtland-afb-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/kirtland-afb-nm>
+- [Median Age in Kissimmee, FL: 36.1 years](median-age-kissimmee-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/kissimmee-fl>
+- [Median Age in Kittery, ME: 39.4 years](median-age-kittery-me.md) — source: <https://www.aptologia.com/us/studies/median-age/kittery-me>
+- [Median Age in Kittson County, MN: 47.8 years](median-age-kittson-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/kittson-county-mn>
+- [Median Age in Klamath Falls, OR: 35.2 years](median-age-klamath-falls-or.md) — source: <https://www.aptologia.com/us/studies/median-age/klamath-falls-or>
+- [Median Age in Knik-Fairview, AK: 33.2 years](median-age-knik-fairview-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/knik-fairview-ak>
+- [Median Age in Knoxville, TN: 33.5 years](median-age-knoxville-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/knoxville-tn>
+- [Median Age in Kodiak, AK: 40.2 years](median-age-kodiak-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/kodiak-ak>
+- [Median Age in Kodiak Station, AK: 23.9 years](median-age-kodiak-station-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/kodiak-station-ak>
+- [Median Age in Koochiching County, MN: 51.6 years](median-age-koochiching-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/koochiching-county-mn>
+- [Median Age in Kosciusko County, IN: 39.1 years](median-age-kosciusko-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/kosciusko-county-in>
+- [Median Age in Kotzebue, AK: 31.0 years](median-age-kotzebue-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/kotzebue-ak>
+- [Median Age in Kremmling, CO: 27.6 years](median-age-kremmling-co.md) — source: <https://www.aptologia.com/us/studies/median-age/kremmling-co>
+- [Median Age in Kuna, ID: 31.8 years](median-age-kuna-id.md) — source: <https://www.aptologia.com/us/studies/median-age/kuna-id>
+- [Median Age in La Salle County, TX: 35.5 years](median-age-la-salle-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/la-salle-county-tx>
+- [Median Age in Lac qui Parle County, MN: 47.4 years](median-age-lac-qui-parle-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/lac-qui-parle-county-mn>
+- [Median Age in Laconia, NH: 45.3 years](median-age-laconia-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/laconia-nh>
+- [Median Age in Lafayette County, FL: 42.3 years](median-age-lafayette-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/lafayette-county-fl>
+- [Median Age in Lafayette County, MS: 30.7 years](median-age-lafayette-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/lafayette-county-ms>
+- [Median Age in Lafayette, IN: 33.0 years](median-age-lafayette-in.md) — source: <https://www.aptologia.com/us/studies/median-age/lafayette-in>
+- [Median Age in Lafayette Parish, LA: 36.5 years](median-age-lafayette-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/lafayette-parish-la>
+- [Median Age in Lake and Peninsula Borough, AK: 33.7 years](median-age-lake-and-peninsula-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-and-peninsula-borough-ak>
+- [Median Age in Lake County, CA: 44.1 years](median-age-lake-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-county-ca>
+- [Median Age in Lake County, CO: 37.3 years](median-age-lake-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-county-co>
+- [Median Age in Lake County, FL: 46.5 years](median-age-lake-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-county-fl>
+- [Median Age in Lake County, OH: 44.1 years](median-age-lake-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-county-oh>
+- [Median Age in Lake Havasu City, AZ: 56.1 years](median-age-lake-havasu-city-az.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-havasu-city-az>
+- [Median Age in Lake Kiowa, TX: 60.3 years](median-age-lake-kiowa-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-kiowa-tx>
+- [Median Age in Lake Koshkonong, WI: 54.0 years](median-age-lake-koshkonong-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-koshkonong-wi>
+- [Median Age in Lake Oswego, OR: 46.7 years](median-age-lake-oswego-or.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-oswego-or>
+- [Median Age in Lake Shore, MN: 54.7 years](median-age-lake-shore-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/lake-shore-mn>
+- [Median Age in Lakeland, MN: 56.2 years](median-age-lakeland-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/lakeland-mn>
+- [Median Age in Lakewood, NJ: 17.5 years](median-age-lakewood-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/lakewood-nj>
+- [Median Age in Lamar County, MS: 37.7 years](median-age-lamar-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/lamar-county-ms>
+- [Median Age in Lamb County, TX: 37.1 years](median-age-lamb-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/lamb-county-tx>
+- [Median Age in Lamoille County, VT: 41.8 years](median-age-lamoille-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/lamoille-county-vt>
+- [Median Age in Lancaster, NH: 38.6 years](median-age-lancaster-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/lancaster-nh>
+- [Median Age in Landisville, PA: 60.1 years](median-age-landisville-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/landisville-pa>
+- [Median Age in Langdon, ND: 49.1 years](median-age-langdon-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/langdon-nd>
+- [Median Age in Langley Park, MD: 29.5 years](median-age-langley-park-md.md) — source: <https://www.aptologia.com/us/studies/median-age/langley-park-md>
+- [Median Age in Langston, OK: 21.2 years](median-age-langston-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/langston-ok>
+- [Median Age in Lansdale, PA: 37.2 years](median-age-lansdale-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/lansdale-pa>
+- [Median Age in LaPorte County, IN: 41.1 years](median-age-laporte-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/laporte-county-in>
+- [Median Age in Laramie County, WY: 38.5 years](median-age-laramie-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/laramie-county-wy>
+- [Median Age in Laramie, WY: 26.9 years](median-age-laramie-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/laramie-wy>
+- [Median Age in Laredo, TX: 29.9 years](median-age-laredo-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/laredo-tx>
+- [Median Age in Las Campanas, NM: 64.5 years](median-age-las-campanas-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/las-campanas-nm>
+- [Median Age in Lauderdale County, MS: 39.7 years](median-age-lauderdale-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/lauderdale-county-ms>
+- [Median Age in Laughlin, NV: 57.6 years](median-age-laughlin-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/laughlin-nv>
+- [Median Age in Laurel Bay, SC: 23.0 years](median-age-laurel-bay-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/laurel-bay-sc>
+- [Median Age in Lawrence County, SD: 44.8 years](median-age-lawrence-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/lawrence-county-sd>
+- [Median Age in Lawrence, IN: 34.3 years](median-age-lawrence-in.md) — source: <https://www.aptologia.com/us/studies/median-age/lawrence-in>
+- [Median Age in Le Flore County, OK: 38.7 years](median-age-le-flore-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/le-flore-county-ok>
+- [Median Age in Le Sueur County, MN: 41.8 years](median-age-le-sueur-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/le-sueur-county-mn>
+- [Median Age in Lea County, NM: 32.5 years](median-age-lea-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/lea-county-nm>
+- [Median Age in Leavenworth County, KS: 38.0 years](median-age-leavenworth-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/leavenworth-county-ks>
+- [Median Age in Lebanon, IN: 34.6 years](median-age-lebanon-in.md) — source: <https://www.aptologia.com/us/studies/median-age/lebanon-in>
+- [Median Age in Lebanon, MO: 37.4 years](median-age-lebanon-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/lebanon-mo>
+- [Median Age in Lebanon, NH: 38.9 years](median-age-lebanon-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/lebanon-nh>
+- [Median Age in Lebanon, PA: 37.9 years](median-age-lebanon-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/lebanon-pa>
+- [Median Age in Lebanon, TN: 35.0 years](median-age-lebanon-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/lebanon-tn>
+- [Median Age in Lee County, FL: 49.0 years](median-age-lee-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/lee-county-fl>
+- [Median Age in Lee County, MS: 37.5 years](median-age-lee-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/lee-county-ms>
+- [Median Age in Lee County, VA: 45.5 years](median-age-lee-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/lee-county-va>
+- [Median Age in Leelanau County, MI: 55.9 years](median-age-leelanau-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/leelanau-county-mi>
+- [Median Age in Lehigh County, PA: 39.6 years](median-age-lehigh-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/lehigh-county-pa>
+- [Median Age in Leisure World, MD: 76.0 years](median-age-leisure-world-md.md) — source: <https://www.aptologia.com/us/studies/median-age/leisure-world-md>
+- [Median Age in Leland, NC: 47.3 years](median-age-leland-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/leland-nc>
+- [Median Age in Lemhi County, ID: 53.3 years](median-age-lemhi-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/lemhi-county-id>
+- [Median Age in Lennox, SD: 38.0 years](median-age-lennox-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/lennox-sd>
+- [Median Age in Lenox, MA: 67.0 years](median-age-lenox-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/lenox-ma>
+- [Median Age in Leon County, TX: 44.6 years](median-age-leon-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/leon-county-tx>
+- [Median Age in Leslie County, KY: 42.3 years](median-age-leslie-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/leslie-county-ky>
+- [Median Age in Lewis County, NY: 41.9 years](median-age-lewis-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/lewis-county-ny>
+- [Median Age in Lewis County, WA: 42.2 years](median-age-lewis-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/lewis-county-wa>
+- [Median Age in Lewisburg, WV: 40.7 years](median-age-lewisburg-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/lewisburg-wv>
+- [Median Age in Lewiston, ID: 39.8 years](median-age-lewiston-id.md) — source: <https://www.aptologia.com/us/studies/median-age/lewiston-id>
+- [Median Age in Lewistown, MT: 44.7 years](median-age-lewistown-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/lewistown-mt>
+- [Median Age in Lexington city, VA: 22.6 years](median-age-lexington-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/lexington-city-va>
+- [Median Age in Lexington, MA: 47.3 years](median-age-lexington-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/lexington-ma>
+- [Median Age in Liberal, KS: 30.6 years](median-age-liberal-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/liberal-ks>
+- [Median Age in Liberty, MO: 37.8 years](median-age-liberty-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/liberty-mo>
+- [Median Age in Lihue, HI: 42.3 years](median-age-lihue-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/lihue-hi>
+- [Median Age in Lincoln Beach, OR: 60.9 years](median-age-lincoln-beach-or.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-beach-or>
+- [Median Age in Lincoln County, AR: 40.3 years](median-age-lincoln-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-ar>
+- [Median Age in Lincoln County, CO: 40.9 years](median-age-lincoln-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-co>
+- [Median Age in Lincoln County, ID: 37.2 years](median-age-lincoln-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-id>
+- [Median Age in Lincoln County, KY: 40.7 years](median-age-lincoln-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-ky>
+- [Median Age in Lincoln County, MO: 37.5 years](median-age-lincoln-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-mo>
+- [Median Age in Lincoln County, MS: 41.5 years](median-age-lincoln-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-ms>
+- [Median Age in Lincoln County, NC: 44.4 years](median-age-lincoln-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-nc>
+- [Median Age in Lincoln County, SD: 35.9 years](median-age-lincoln-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-sd>
+- [Median Age in Lincoln County, WA: 46.9 years](median-age-lincoln-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-wa>
+- [Median Age in Lincoln County, WI: 49.3 years](median-age-lincoln-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-county-wi>
+- [Median Age in Lincoln, ME: 55.3 years](median-age-lincoln-me.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-me>
+- [Median Age in Lincoln, NE: 33.4 years](median-age-lincoln-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-ne>
+- [Median Age in Lincoln Park, MI: 35.2 years](median-age-lincoln-park-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-park-mi>
+- [Median Age in Lincoln University, PA: 19.7 years](median-age-lincoln-university-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/lincoln-university-pa>
+- [Median Age in Linden, NJ: 40.1 years](median-age-linden-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/linden-nj>
+- [Median Age in Linden, TN: 52.9 years](median-age-linden-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/linden-tn>
+- [Median Age in Lineville, AL: 53.4 years](median-age-lineville-al.md) — source: <https://www.aptologia.com/us/studies/median-age/lineville-al>
+- [Median Age in Linn County, KS: 45.7 years](median-age-linn-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/linn-county-ks>
+- [Median Age in Linn County, MO: 42.1 years](median-age-linn-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/linn-county-mo>
+- [Median Age in Lino Lakes, MN: 41.5 years](median-age-lino-lakes-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/lino-lakes-mn>
+- [Median Age in Lipscomb County, TX: 36.3 years](median-age-lipscomb-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/lipscomb-county-tx>
+- [Median Age in Litchfield Beach, SC: 64.1 years](median-age-litchfield-beach-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/litchfield-beach-sc>
+- [Median Age in Little River County, AR: 42.6 years](median-age-little-river-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/little-river-county-ar>
+- [Median Age in Little Rock, AR: 35.9 years](median-age-little-rock-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/little-rock-ar>
+- [Median Age in Little Round Lake, WI: 29.4 years](median-age-little-round-lake-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/little-round-lake-wi>
+- [Median Age in Livingston, AL: 20.7 years](median-age-livingston-al.md) — source: <https://www.aptologia.com/us/studies/median-age/livingston-al>
+- [Median Age in Livingston County, IL: 41.8 years](median-age-livingston-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/livingston-county-il>
+- [Median Age in Livonia, LA: 47.7 years](median-age-livonia-la.md) — source: <https://www.aptologia.com/us/studies/median-age/livonia-la>
+- [Median Age in Logan County, AR: 43.6 years](median-age-logan-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/logan-county-ar>
+- [Median Age in Logan County, IL: 41.1 years](median-age-logan-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/logan-county-il>
+- [Median Age in Logan County, NE: 45.5 years](median-age-logan-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/logan-county-ne>
+- [Median Age in Logan County, WV: 44.1 years](median-age-logan-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/logan-county-wv>
+- [Median Age in Logansport, IN: 37.1 years](median-age-logansport-in.md) — source: <https://www.aptologia.com/us/studies/median-age/logansport-in>
+- [Median Age in Loma, CO: 19.6 years](median-age-loma-co.md) — source: <https://www.aptologia.com/us/studies/median-age/loma-co>
+- [Median Age in Long Beach, IN: 64.9 years](median-age-long-beach-in.md) — source: <https://www.aptologia.com/us/studies/median-age/long-beach-in>
+- [Median Age in Long Beach, MS: 39.6 years](median-age-long-beach-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/long-beach-ms>
+- [Median Age in Long Hill CDP (Greater Bridgeport County), CT: 41.1 years](median-age-long-hill-cdp-greater-bridgeport-county-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/long-hill-cdp-greater-bridgeport-county-ct>
+- [Median Age in Longmont, CO: 40.3 years](median-age-longmont-co.md) — source: <https://www.aptologia.com/us/studies/median-age/longmont-co>
+- [Median Age in Longtown, OK: 59.8 years](median-age-longtown-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/longtown-ok>
+- [Median Age in Loretto, PA: 20.5 years](median-age-loretto-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/loretto-pa>
+- [Median Age in Los Angeles, CA: 37.2 years](median-age-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/los-angeles-ca>
+- [Median Age in Los Angeles County, CA: 38.2 years](median-age-los-angeles-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/los-angeles-county-ca>
+- [Median Age in Los Ranchos de Albuquerque, NM: 46.1 years](median-age-los-ranchos-de-albuquerque-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/los-ranchos-de-albuquerque-nm>
+- [Median Age in Louisville/Jefferson County metro government (balance), KY](median-age-louisville-jefferson-county-metro-government-balance-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/louisville-jefferson-county-metro-government-balance-ky>
+- [Median Age in Loveland, CO: 40.7 years](median-age-loveland-co.md) — source: <https://www.aptologia.com/us/studies/median-age/loveland-co>
+- [Median Age in Lovell, WY: 41.9 years](median-age-lovell-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/lovell-wy>
+- [Median Age in Lovelock, NV: 39.8 years](median-age-lovelock-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/lovelock-nv>
+- [Median Age in Lowell, AR: 32.3 years](median-age-lowell-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/lowell-ar>
+- [Median Age in Lowell, MA: 35.6 years](median-age-lowell-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/lowell-ma>
+- [Median Age in Lowndes County, AL: 42.7 years](median-age-lowndes-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/lowndes-county-al>
+- [Median Age in Lowndes County, GA: 31.8 years](median-age-lowndes-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/lowndes-county-ga>
+- [Median Age in Lubbock, TX: 30.5 years](median-age-lubbock-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/lubbock-tx>
+- [Median Age in Lucas County, OH: 38.5 years](median-age-lucas-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/lucas-county-oh>
+- [Median Age in Luna County, NM: 36.3 years](median-age-luna-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/luna-county-nm>
+- [Median Age in Lunenburg County, VA: 44.6 years](median-age-lunenburg-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/lunenburg-county-va>
+- [Median Age in Lusk, WY: 52.1 years](median-age-lusk-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/lusk-wy>
+- [Median Age in Luzerne County, PA: 42.0 years](median-age-luzerne-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/luzerne-county-pa>
+- [Median Age in Lyman, WY: 34.9 years](median-age-lyman-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/lyman-wy>
+- [Median Age in Lynn, MA: 36.5 years](median-age-lynn-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/lynn-ma>
+- [Median Age in Lynnwood, WA: 37.5 years](median-age-lynnwood-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/lynnwood-wa>
+- [Median Age in Lyon County, KS: 33.1 years](median-age-lyon-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/lyon-county-ks>
+- [Median Age in Lyon County, NV: 43.2 years](median-age-lyon-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/lyon-county-nv>
+- [Median Age in Mabton, WA: 23.3 years](median-age-mabton-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/mabton-wa>
+- [Median Age in Macomb County, MI: 41.3 years](median-age-macomb-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/macomb-county-mi>
+- [Median Age in Macon-Bibb County, GA: 36.8 years](median-age-macon-bibb-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/macon-bibb-county-ga>
+- [Median Age in Macon County, MO: 43.5 years](median-age-macon-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/macon-county-mo>
+- [Median Age in Madawaska, ME: 53.2 years](median-age-madawaska-me.md) — source: <https://www.aptologia.com/us/studies/median-age/madawaska-me>
+- [Median Age in Madison County, AR: 41.7 years](median-age-madison-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/madison-county-ar>
+- [Median Age in Madison County, FL: 44.8 years](median-age-madison-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/madison-county-fl>
+- [Median Age in Madison County, IA: 40.6 years](median-age-madison-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/madison-county-ia>
+- [Median Age in Madison County, ID: 21.4 years](median-age-madison-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/madison-county-id>
+- [Median Age in Madison County, KY: 34.7 years](median-age-madison-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/madison-county-ky>
+- [Median Age in Madison, ME: 44.9 years](median-age-madison-me.md) — source: <https://www.aptologia.com/us/studies/median-age/madison-me>
+- [Median Age in Magoffin County, KY: 42.6 years](median-age-magoffin-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/magoffin-county-ky>
+- [Median Age in Maize, KS: 38.0 years](median-age-maize-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/maize-ks>
+- [Median Age in Major County, OK: 42.0 years](median-age-major-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/major-county-ok>
+- [Median Age in Makawao, HI: 42.8 years](median-age-makawao-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/makawao-hi>
+- [Median Age in Manchester, MO: 38.2 years](median-age-manchester-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/manchester-mo>
+- [Median Age in Manhattan, KS: 25.7 years](median-age-manhattan-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/manhattan-ks>
+- [Median Age in Manistee County, MI: 50.3 years](median-age-manistee-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/manistee-county-mi>
+- [Median Age in Manitowoc, WI: 42.8 years](median-age-manitowoc-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/manitowoc-wi>
+- [Median Age in Mankato, MN: 26.5 years](median-age-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/mankato-mn>
+- [Median Age in Maple Grove, MN: 40.9 years](median-age-maple-grove-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/maple-grove-mn>
+- [Median Age in Mapleton, UT: 30.8 years](median-age-mapleton-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/mapleton-ut>
+- [Median Age in Maricopa, AZ: 36.8 years](median-age-maricopa-az.md) — source: <https://www.aptologia.com/us/studies/median-age/maricopa-az>
+- [Median Age in Maricopa County, AZ: 37.6 years](median-age-maricopa-county-az.md) — source: <https://www.aptologia.com/us/studies/median-age/maricopa-county-az>
+- [Median Age in Marinette County, WI: 48.7 years](median-age-marinette-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/marinette-county-wi>
+- [Median Age in Marion, AR: 35.8 years](median-age-marion-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/marion-ar>
+- [Median Age in Marion County, AR: 51.8 years](median-age-marion-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/marion-county-ar>
+- [Median Age in Marion County, MS: 40.8 years](median-age-marion-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/marion-county-ms>
+- [Median Age in Marion, KS: 47.4 years](median-age-marion-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/marion-ks>
+- [Median Age in Marion, MT: 49.0 years](median-age-marion-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/marion-mt>
+- [Median Age in Marquette County, MI: 39.3 years](median-age-marquette-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/marquette-county-mi>
+- [Median Age in Marquette County, WI: 50.7 years](median-age-marquette-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/marquette-county-wi>
+- [Median Age in Marshall County, KY: 45.1 years](median-age-marshall-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/marshall-county-ky>
+- [Median Age in Marshall County, MN: 43.2 years](median-age-marshall-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/marshall-county-mn>
+- [Median Age in Marshall County, OK: 41.6 years](median-age-marshall-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/marshall-county-ok>
+- [Median Age in Marshall County, SD: 42.5 years](median-age-marshall-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/marshall-county-sd>
+- [Median Age in Marshfield, WI: 43.2 years](median-age-marshfield-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/marshfield-wi>
+- [Median Age in Marsing, ID: 45.1 years](median-age-marsing-id.md) — source: <https://www.aptologia.com/us/studies/median-age/marsing-id>
+- [Median Age in Martin County, MN: 43.9 years](median-age-martin-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/martin-county-mn>
+- [Median Age in Martin County, NC: 46.8 years](median-age-martin-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/martin-county-nc>
+- [Median Age in Martin, TN: 24.5 years](median-age-martin-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/martin-tn>
+- [Median Age in Martinsville city, VA: 38.4 years](median-age-martinsville-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/martinsville-city-va>
+- [Median Age in Marysville, OH: 36.5 years](median-age-marysville-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/marysville-oh>
+- [Median Age in Mason County, IL: 45.4 years](median-age-mason-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/mason-county-il>
+- [Median Age in Mason County, KY: 42.5 years](median-age-mason-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/mason-county-ky>
+- [Median Age in Mason County, MI: 47.3 years](median-age-mason-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/mason-county-mi>
+- [Median Age in Mason County, WA: 44.7 years](median-age-mason-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/mason-county-wa>
+- [Median Age in Mason, OH: 42.4 years](median-age-mason-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/mason-oh>
+- [Median Age in Massillon, OH: 41.0 years](median-age-massillon-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/massillon-oh>
+- [Median Age in Matthews, NC: 40.1 years](median-age-matthews-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/matthews-nc>
+- [Median Age in Maumelle, AR: 39.5 years](median-age-maumelle-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/maumelle-ar>
+- [Median Age in Maury County, TN: 39.1 years](median-age-maury-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/maury-county-tn>
+- [Median Age in Maverick County, TX: 30.3 years](median-age-maverick-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/maverick-county-tx>
+- [Median Age in Mayes County, OK: 40.4 years](median-age-mayes-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/mayes-county-ok>
+- [Median Age in McAlester, OK: 35.6 years](median-age-mcalester-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/mcalester-ok>
+- [Median Age in McCall, ID: 38.9 years](median-age-mccall-id.md) — source: <https://www.aptologia.com/us/studies/median-age/mccall-id>
+- [Median Age in McChord AFB, WA: 23.4 years](median-age-mcchord-afb-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/mcchord-afb-wa>
+- [Median Age in McClain County, OK: 38.6 years](median-age-mcclain-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/mcclain-county-ok>
+- [Median Age in McDonough, GA: 33.2 years](median-age-mcdonough-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/mcdonough-ga>
+- [Median Age in McGuire AFB, NJ: 23.7 years](median-age-mcguire-afb-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/mcguire-afb-nj>
+- [Median Age in McHenry County, ND: 43.4 years](median-age-mchenry-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/mchenry-county-nd>
+- [Median Age in McLean County, IL: 34.3 years](median-age-mclean-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/mclean-county-il>
+- [Median Age in McMinn County, TN: 42.4 years](median-age-mcminn-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/mcminn-county-tn>
+- [Median Age in McMinnville, TN: 37.0 years](median-age-mcminnville-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/mcminnville-tn>
+- [Median Age in Meade County, SD: 37.3 years](median-age-meade-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/meade-county-sd>
+- [Median Age in Meagher County, MT: 58.3 years](median-age-meagher-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/meagher-county-mt>
+- [Median Age in Mebane, NC: 38.5 years](median-age-mebane-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/mebane-nc>
+- [Median Age in Mechanicsville, VA: 41.8 years](median-age-mechanicsville-va.md) — source: <https://www.aptologia.com/us/studies/median-age/mechanicsville-va>
+- [Median Age in Medford, MA: 35.9 years](median-age-medford-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/medford-ma>
+- [Median Age in Medina, OH: 40.7 years](median-age-medina-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/medina-oh>
+- [Median Age in Mehlville, MO: 42.4 years](median-age-mehlville-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/mehlville-mo>
+- [Median Age in Mellette County, SD: 37.5 years](median-age-mellette-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/mellette-county-sd>
+- [Median Age in Melrose, MA: 43.6 years](median-age-melrose-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/melrose-ma>
+- [Median Age in Menominee County, WI: 34.3 years](median-age-menominee-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/menominee-county-wi>
+- [Median Age in Menomonee Falls, WI: 42.4 years](median-age-menomonee-falls-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/menomonee-falls-wi>
+- [Median Age in Mentor, OH: 46.5 years](median-age-mentor-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/mentor-oh>
+- [Median Age in Mercer County, KY: 42.9 years](median-age-mercer-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/mercer-county-ky>
+- [Median Age in Mercer County, PA: 45.1 years](median-age-mercer-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/mercer-county-pa>
+- [Median Age in Mercer Island, WA: 46.4 years](median-age-mercer-island-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/mercer-island-wa>
+- [Median Age in Merriam, KS: 39.3 years](median-age-merriam-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/merriam-ks>
+- [Median Age in Merrick County, NE: 43.2 years](median-age-merrick-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/merrick-county-ne>
+- [Median Age in Merrimack County, NH: 42.9 years](median-age-merrimack-county-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/merrimack-county-nh>
+- [Median Age in Metairie, LA: 41.3 years](median-age-metairie-la.md) — source: <https://www.aptologia.com/us/studies/median-age/metairie-la>
+- [Median Age in Metcalfe County, KY: 42.0 years](median-age-metcalfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/metcalfe-county-ky>
+- [Median Age in Metcalfe, MS: 20.6 years](median-age-metcalfe-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/metcalfe-ms>
+- [Median Age in Methuen, MA: 39.9 years](median-age-methuen-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/methuen-ma>
+- [Median Age in Michigan City, IN: 38.8 years](median-age-michigan-city-in.md) — source: <https://www.aptologia.com/us/studies/median-age/michigan-city-in>
+- [Median Age in Middle Valley, TN: 45.4 years](median-age-middle-valley-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/middle-valley-tn>
+- [Median Age in Middlebury, VT: 23.7 years](median-age-middlebury-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/middlebury-vt>
+- [Median Age in Middleton, ID: 36.1 years](median-age-middleton-id.md) — source: <https://www.aptologia.com/us/studies/median-age/middleton-id>
+- [Median Age in Middletown, OH: 38.6 years](median-age-middletown-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/middletown-oh>
+- [Median Age in Midland County, MI: 41.8 years](median-age-midland-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/midland-county-mi>
+- [Median Age in Midland, TX: 31.5 years](median-age-midland-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/midland-tx>
+- [Median Age in Midtown, TN: 52.9 years](median-age-midtown-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/midtown-tn>
+- [Median Age in Midway, AR: 51.6 years](median-age-midway-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/midway-ar>
+- [Median Age in Milam, TX: 63.3 years](median-age-milam-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/milam-tx>
+- [Median Age in Milford, DE: 41.9 years](median-age-milford-de.md) — source: <https://www.aptologia.com/us/studies/median-age/milford-de>
+- [Median Age in Milford, NE: 33.1 years](median-age-milford-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/milford-ne>
+- [Median Age in Milford, NH: 36.7 years](median-age-milford-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/milford-nh>
+- [Median Age in Millbrook, AL: 38.5 years](median-age-millbrook-al.md) — source: <https://www.aptologia.com/us/studies/median-age/millbrook-al>
+- [Median Age in Miller County, AR: 39.3 years](median-age-miller-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/miller-county-ar>
+- [Median Age in Miller County, GA: 43.6 years](median-age-miller-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/miller-county-ga>
+- [Median Age in Miller, SD: 41.9 years](median-age-miller-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/miller-sd>
+- [Median Age in Millington, TN: 37.6 years](median-age-millington-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/millington-tn>
+- [Median Age in Millinocket, ME: 57.5 years](median-age-millinocket-me.md) — source: <https://www.aptologia.com/us/studies/median-age/millinocket-me>
+- [Median Age in Mills, WY: 36.5 years](median-age-mills-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/mills-wy>
+- [Median Age in Milton, WV: 33.7 years](median-age-milton-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/milton-wv>
+- [Median Age in Minden, NE: 38.6 years](median-age-minden-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/minden-ne>
+- [Median Age in Mineral County, MT: 50.0 years](median-age-mineral-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/mineral-county-mt>
+- [Median Age in Mineral County, NV: 44.3 years](median-age-mineral-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/mineral-county-nv>
+- [Median Age in Minneapolis, MN: 33.4 years](median-age-minneapolis-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/minneapolis-mn>
+- [Median Age in Minnehaha County, SD: 36.0 years](median-age-minnehaha-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/minnehaha-county-sd>
+- [Median Age in Minnetonka, MN: 42.9 years](median-age-minnetonka-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/minnetonka-mn>
+- [Median Age in Mint Hill, NC: 45.1 years](median-age-mint-hill-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/mint-hill-nc>
+- [Median Age in Mishawaka, IN: 36.0 years](median-age-mishawaka-in.md) — source: <https://www.aptologia.com/us/studies/median-age/mishawaka-in>
+- [Median Age in Mission, SD: 24.9 years](median-age-mission-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/mission-sd>
+- [Median Age in Mission, TX: 34.9 years](median-age-mission-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/mission-tx>
+- [Median Age in Mississippi County, AR: 37.3 years](median-age-mississippi-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/mississippi-county-ar>
+- [Median Age in Missoula, MT: 34.7 years](median-age-missoula-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/missoula-mt>
+- [Median Age in Missouri City, TX: 40.5 years](median-age-missouri-city-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/missouri-city-tx>
+- [Median Age in Mitchell County, KS: 43.1 years](median-age-mitchell-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/mitchell-county-ks>
+- [Median Age in Mitchell County, TX: 36.7 years](median-age-mitchell-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/mitchell-county-tx>
+- [Median Age in Moapa Valley, NV: 35.6 years](median-age-moapa-valley-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/moapa-valley-nv>
+- [Median Age in Mobridge, SD: 41.7 years](median-age-mobridge-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/mobridge-sd>
+- [Median Age in Modoc County, CA: 47.5 years](median-age-modoc-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/modoc-county-ca>
+- [Median Age in Moffat County, CO: 40.1 years](median-age-moffat-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/moffat-county-co>
+- [Median Age in Mohave County, AZ: 53.6 years](median-age-mohave-county-az.md) — source: <https://www.aptologia.com/us/studies/median-age/mohave-county-az>
+- [Median Age in Molalla, OR: 32.2 years](median-age-molalla-or.md) — source: <https://www.aptologia.com/us/studies/median-age/molalla-or>
+- [Median Age in Moline, IL: 38.0 years](median-age-moline-il.md) — source: <https://www.aptologia.com/us/studies/median-age/moline-il>
+- [Median Age in Moncks Corner, SC: 35.4 years](median-age-moncks-corner-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/moncks-corner-sc>
+- [Median Age in Monmouth, OR: 27.1 years](median-age-monmouth-or.md) — source: <https://www.aptologia.com/us/studies/median-age/monmouth-or>
+- [Median Age in Monona County, IA: 43.7 years](median-age-monona-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/monona-county-ia>
+- [Median Age in Monroe County, IL: 43.2 years](median-age-monroe-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/monroe-county-il>
+- [Median Age in Monroe County, KY: 41.1 years](median-age-monroe-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/monroe-county-ky>
+- [Median Age in Monroe County, WI: 39.7 years](median-age-monroe-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/monroe-county-wi>
+- [Median Age in Monroe, MI: 37.6 years](median-age-monroe-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/monroe-mi>
+- [Median Age in Monterey, TN: 27.0 years](median-age-monterey-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/monterey-tn>
+- [Median Age in Montevallo, AL: 26.0 years](median-age-montevallo-al.md) — source: <https://www.aptologia.com/us/studies/median-age/montevallo-al>
+- [Median Age in Montgomery, AL: 36.6 years](median-age-montgomery-al.md) — source: <https://www.aptologia.com/us/studies/median-age/montgomery-al>
+- [Median Age in Montour County, PA: 42.9 years](median-age-montour-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/montour-county-pa>
+- [Median Age in Montpelier, VT: 42.3 years](median-age-montpelier-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/montpelier-vt>
+- [Median Age in Moody County, SD: 40.8 years](median-age-moody-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/moody-county-sd>
+- [Median Age in Moorcroft, WY: 25.4 years](median-age-moorcroft-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/moorcroft-wy>
+- [Median Age in Moore County, TN: 46.2 years](median-age-moore-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/moore-county-tn>
+- [Median Age in Moose Wilson Road, WY: 54.7 years](median-age-moose-wilson-road-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/moose-wilson-road-wy>
+- [Median Age in Moreno Valley, CA: 32.5 years](median-age-moreno-valley-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/moreno-valley-ca>
+- [Median Age in Morgan City, LA: 38.6 years](median-age-morgan-city-la.md) — source: <https://www.aptologia.com/us/studies/median-age/morgan-city-la>
+- [Median Age in Morgan County, CO: 37.5 years](median-age-morgan-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/morgan-county-co>
+- [Median Age in Morgan County, IN: 41.7 years](median-age-morgan-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/morgan-county-in>
+- [Median Age in Morgan County, WV: 48.8 years](median-age-morgan-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/morgan-county-wv>
+- [Median Age in Morris County, KS: 46.4 years](median-age-morris-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/morris-county-ks>
+- [Median Age in Morris County, TX: 42.1 years](median-age-morris-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/morris-county-tx>
+- [Median Age in Morse, LA: 28.2 years](median-age-morse-la.md) — source: <https://www.aptologia.com/us/studies/median-age/morse-la>
+- [Median Age in Moultrie County, IL: 40.1 years](median-age-moultrie-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/moultrie-county-il>
+- [Median Age in Mound City, MO: 51.5 years](median-age-mound-city-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/mound-city-mo>
+- [Median Age in Mounds, OK: 29.8 years](median-age-mounds-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/mounds-ok>
+- [Median Age in Mount Pleasant, IA: 37.5 years](median-age-mount-pleasant-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/mount-pleasant-ia>
+- [Median Age in Mount Pleasant, MI: 23.9 years](median-age-mount-pleasant-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/mount-pleasant-mi>
+- [Median Age in Mount Pleasant, WI: 44.7 years](median-age-mount-pleasant-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/mount-pleasant-wi>
+- [Median Age in Mount Prospect, IL: 41.1 years](median-age-mount-prospect-il.md) — source: <https://www.aptologia.com/us/studies/median-age/mount-prospect-il>
+- [Median Age in Mount Vernon, IA: 25.3 years](median-age-mount-vernon-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/mount-vernon-ia>
+- [Median Age in Mountain Brook, AL: 42.9 years](median-age-mountain-brook-al.md) — source: <https://www.aptologia.com/us/studies/median-age/mountain-brook-al>
+- [Median Age in Mountain City, TN: 52.2 years](median-age-mountain-city-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/mountain-city-tn>
+- [Median Age in Mountlake Terrace, WA: 38.3 years](median-age-mountlake-terrace-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/mountlake-terrace-wa>
+- [Median Age in Mowbray Mountain, TN: 53.0 years](median-age-mowbray-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/mowbray-mountain-tn>
+- [Median Age in Mower County, MN: 39.2 years](median-age-mower-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/mower-county-mn>
+- [Median Age in Murray County, GA: 39.4 years](median-age-murray-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/murray-county-ga>
+- [Median Age in Murray County, OK: 41.6 years](median-age-murray-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/murray-county-ok>
+- [Median Age in Murray, KY: 25.8 years](median-age-murray-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/murray-ky>
+- [Median Age in Muscatine, IA: 37.0 years](median-age-muscatine-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/muscatine-ia>
+- [Median Age in Musselshell County, MT: 51.3 years](median-age-musselshell-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/musselshell-county-mt>
+- [Median Age in Mustang, OK: 39.1 years](median-age-mustang-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/mustang-ok>
+- [Median Age in Myrtle Beach, SC: 47.3 years](median-age-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/myrtle-beach-sc>
+- [Median Age in Mystic, CT: 57.0 years](median-age-mystic-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/mystic-ct>
+- [Median Age in Nacogdoches County, TX: 31.9 years](median-age-nacogdoches-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/nacogdoches-county-tx>
+- [Median Age in Nampa, ID: 33.9 years](median-age-nampa-id.md) — source: <https://www.aptologia.com/us/studies/median-age/nampa-id>
+- [Median Age in Nanakuli, HI: 36.7 years](median-age-nanakuli-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/nanakuli-hi>
+- [Median Age in Narragansett Pier, RI: 57.1 years](median-age-narragansett-pier-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/narragansett-pier-ri>
+- [Median Age in Nash County, NC: 41.5 years](median-age-nash-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/nash-county-nc>
+- [Median Age in Natchitoches Parish, LA: 33.4 years](median-age-natchitoches-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/natchitoches-parish-la>
+- [Median Age in Naugatuck Valley Planning Region, CT: 41.8 years](median-age-naugatuck-valley-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/naugatuck-valley-planning-region-ct>
+- [Median Age in Navarro County, TX: 36.7 years](median-age-navarro-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/navarro-county-tx>
+- [Median Age in Needham, MA: 43.1 years](median-age-needham-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/needham-ma>
+- [Median Age in Nellis AFB, NV: 20.8 years](median-age-nellis-afb-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/nellis-afb-nv>
+- [Median Age in Nelson County, ND: 50.1 years](median-age-nelson-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/nelson-county-nd>
+- [Median Age in Neosho County, KS: 39.2 years](median-age-neosho-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/neosho-county-ks>
+- [Median Age in Nevada County, AR: 44.9 years](median-age-nevada-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/nevada-county-ar>
+- [Median Age in Nevada, IA: 40.2 years](median-age-nevada-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/nevada-ia>
+- [Median Age in New Britain, CT: 34.3 years](median-age-new-britain-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/new-britain-ct>
+- [Median Age in New Castle County, DE: 39.3 years](median-age-new-castle-county-de.md) — source: <https://www.aptologia.com/us/studies/median-age/new-castle-county-de>
+- [Median Age in New City, NY: 42.8 years](median-age-new-city-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/new-city-ny>
+- [Median Age in New Concord, OH: 22.7 years](median-age-new-concord-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/new-concord-oh>
+- [Median Age in New Hanover County, NC: 39.9 years](median-age-new-hanover-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/new-hanover-county-nc>
+- [Median Age in New Hope, OR: 61.4 years](median-age-new-hope-or.md) — source: <https://www.aptologia.com/us/studies/median-age/new-hope-or>
+- [Median Age in New Kent County, VA: 42.9 years](median-age-new-kent-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/new-kent-county-va>
+- [Median Age in New London, NH: 21.5 years](median-age-new-london-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/new-london-nh>
+- [Median Age in New Madrid County, MO: 41.3 years](median-age-new-madrid-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/new-madrid-county-mo>
+- [Median Age in New Martinsville, WV: 44.5 years](median-age-new-martinsville-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/new-martinsville-wv>
+- [Median Age in New Milford, CT: 38.6 years](median-age-new-milford-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/new-milford-ct>
+- [Median Age in New Orleans Station, LA: 25.6 years](median-age-new-orleans-station-la.md) — source: <https://www.aptologia.com/us/studies/median-age/new-orleans-station-la>
+- [Median Age in New Rochelle, NY: 42.3 years](median-age-new-rochelle-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/new-rochelle-ny>
+- [Median Age in New Town, ND: 28.2 years](median-age-new-town-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/new-town-nd>
+- [Median Age in Newberry, SC: 29.3 years](median-age-newberry-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/newberry-sc>
+- [Median Age in Newcastle, WY: 38.6 years](median-age-newcastle-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/newcastle-wy>
+- [Median Age in Newport County, RI: 46.9 years](median-age-newport-county-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/newport-county-ri>
+- [Median Age in Newport News, VA: 34.4 years](median-age-newport-news-va.md) — source: <https://www.aptologia.com/us/studies/median-age/newport-news-va>
+- [Median Age in Newton, IA: 42.6 years](median-age-newton-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/newton-ia>
+- [Median Age in Newton, KS: 39.9 years](median-age-newton-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/newton-ks>
+- [Median Age in Newton, MA: 42.1 years](median-age-newton-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/newton-ma>
+- [Median Age in Nicholas County, WV: 46.1 years](median-age-nicholas-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/nicholas-county-wv>
+- [Median Age in Nisswa, MN: 54.7 years](median-age-nisswa-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/nisswa-mn>
+- [Median Age in Nitro, WV: 44.5 years](median-age-nitro-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/nitro-wv>
+- [Median Age in Noble County, IN: 39.4 years](median-age-noble-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/noble-county-in>
+- [Median Age in Noble County, OH: 53.4 years](median-age-noble-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/noble-county-oh>
+- [Median Age in Nobles County, MN: 35.7 years](median-age-nobles-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/nobles-county-mn>
+- [Median Age in Noblesville, IN: 35.9 years](median-age-noblesville-in.md) — source: <https://www.aptologia.com/us/studies/median-age/noblesville-in>
+- [Median Age in Nogales, AZ: 36.4 years](median-age-nogales-az.md) — source: <https://www.aptologia.com/us/studies/median-age/nogales-az>
+- [Median Age in Nolensville, TN: 37.3 years](median-age-nolensville-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/nolensville-tn>
+- [Median Age in Norman, OK: 32.5 years](median-age-norman-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/norman-ok>
+- [Median Age in Normandy, MO: 24.4 years](median-age-normandy-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/normandy-mo>
+- [Median Age in Norris, TN: 58.5 years](median-age-norris-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/norris-tn>
+- [Median Age in Norristown, PA: 33.2 years](median-age-norristown-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/norristown-pa>
+- [Median Age in North Augusta, SC: 42.3 years](median-age-north-augusta-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/north-augusta-sc>
+- [Median Age in North Bethesda, MD: 40.7 years](median-age-north-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/median-age/north-bethesda-md>
+- [Median Age in North Haven, CT: 45.7 years](median-age-north-haven-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/north-haven-ct>
+- [Median Age in North Hills, NY: 61.3 years](median-age-north-hills-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/north-hills-ny>
+- [Median Age in North Hobbs, NM: 31.7 years](median-age-north-hobbs-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/north-hobbs-nm>
+- [Median Age in North Lakes, AK: 36.2 years](median-age-north-lakes-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/north-lakes-ak>
+- [Median Age in North Laurel, MD: 35.5 years](median-age-north-laurel-md.md) — source: <https://www.aptologia.com/us/studies/median-age/north-laurel-md>
+- [Median Age in North Myrtle Beach, SC: 61.9 years](median-age-north-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/north-myrtle-beach-sc>
+- [Median Age in North Ogden, UT: 33.1 years](median-age-north-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/north-ogden-ut>
+- [Median Age in North Platte, NE: 40.2 years](median-age-north-platte-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/north-platte-ne>
+- [Median Age in North Puyallup, WA: 62.7 years](median-age-north-puyallup-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/north-puyallup-wa>
+- [Median Age in North Richland Hills, TX: 39.6 years](median-age-north-richland-hills-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/north-richland-hills-tx>
+- [Median Age in North Ridgeville, OH: 41.5 years](median-age-north-ridgeville-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/north-ridgeville-oh>
+- [Median Age in North Royalton, OH: 45.7 years](median-age-north-royalton-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/north-royalton-oh>
+- [Median Age in North Salt Lake, UT: 32.7 years](median-age-north-salt-lake-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/north-salt-lake-ut>
+- [Median Age in North Tonawanda, NY: 43.1 years](median-age-north-tonawanda-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/north-tonawanda-ny>
+- [Median Age in Northampton County, VA: 52.5 years](median-age-northampton-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/northampton-county-va>
+- [Median Age in Northfield, MN: 28.2 years](median-age-northfield-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/northfield-mn>
+- [Median Age in Northford, CT: 48.1 years](median-age-northford-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/northford-ct>
+- [Median Age in Norton Center, MA: 21.4 years](median-age-norton-center-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/norton-center-ma>
+- [Median Age in Norton County, KS: 41.3 years](median-age-norton-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/norton-county-ks>
+- [Median Age in Noxubee County, MS: 40.1 years](median-age-noxubee-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/noxubee-county-ms>
+- [Median Age in Oak Creek, WI: 39.4 years](median-age-oak-creek-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/oak-creek-wi>
+- [Median Age in Oak Grove, OR: 44.7 years](median-age-oak-grove-or.md) — source: <https://www.aptologia.com/us/studies/median-age/oak-grove-or>
+- [Median Age in Oak Grove, SC: 37.0 years](median-age-oak-grove-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/oak-grove-sc>
+- [Median Age in Oak Hill, ME: 51.3 years](median-age-oak-hill-me.md) — source: <https://www.aptologia.com/us/studies/median-age/oak-hill-me>
+- [Median Age in Oak Island, NC: 62.3 years](median-age-oak-island-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/oak-island-nc>
+- [Median Age in Oak Park, MI: 38.1 years](median-age-oak-park-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/oak-park-mi>
+- [Median Age in Oakbrook, KY: 43.4 years](median-age-oakbrook-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/oakbrook-ky>
+- [Median Age in Oakdale, MN: 39.7 years](median-age-oakdale-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/oakdale-mn>
+- [Median Age in Oakes, ND: 38.8 years](median-age-oakes-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/oakes-nd>
+- [Median Age in Oakhurst, OK: 48.0 years](median-age-oakhurst-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/oakhurst-ok>
+- [Median Age in Oakland, CA: 37.9 years](median-age-oakland-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/oakland-ca>
+- [Median Age in Oakland County, MI: 41.3 years](median-age-oakland-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/oakland-county-mi>
+- [Median Age in Oakland, MO: 53.6 years](median-age-oakland-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/oakland-mo>
+- [Median Age in Oberlin, OH: 27.3 years](median-age-oberlin-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/oberlin-oh>
+- [Median Age in Ocean City, MD: 55.6 years](median-age-ocean-city-md.md) — source: <https://www.aptologia.com/us/studies/median-age/ocean-city-md>
+- [Median Age in Ocean Pointe, HI: 32.6 years](median-age-ocean-pointe-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/ocean-pointe-hi>
+- [Median Age in Ocean Shores, WA: 63.9 years](median-age-ocean-shores-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/ocean-shores-wa>
+- [Median Age in Ocean View, DE: 66.1 years](median-age-ocean-view-de.md) — source: <https://www.aptologia.com/us/studies/median-age/ocean-view-de>
+- [Median Age in Oceana County, MI: 44.2 years](median-age-oceana-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/oceana-county-mi>
+- [Median Age in Oconee County, SC: 47.3 years](median-age-oconee-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/oconee-county-sc>
+- [Median Age in Offutt AFB, NE: 24.6 years](median-age-offutt-afb-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/offutt-afb-ne>
+- [Median Age in Ogallala, NE: 47.1 years](median-age-ogallala-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/ogallala-ne>
+- [Median Age in Ogden, UT: 33.6 years](median-age-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/ogden-ut>
+- [Median Age in Oglethorpe County, GA: 43.2 years](median-age-oglethorpe-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/oglethorpe-county-ga>
+- [Median Age in Ohatchee, AL: 56.3 years](median-age-ohatchee-al.md) — source: <https://www.aptologia.com/us/studies/median-age/ohatchee-al>
+- [Median Age in Okaloosa County, FL: 37.4 years](median-age-okaloosa-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/okaloosa-county-fl>
+- [Median Age in Okanogan County, WA: 43.2 years](median-age-okanogan-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/okanogan-county-wa>
+- [Median Age in Okeechobee County, FL: 40.8 years](median-age-okeechobee-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/okeechobee-county-fl>
+- [Median Age in Olathe, KS: 37.2 years](median-age-olathe-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/olathe-ks>
+- [Median Age in Old Bridge, NJ: 42.3 years](median-age-old-bridge-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/old-bridge-nj>
+- [Median Age in Old Jamestown, MO: 41.1 years](median-age-old-jamestown-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/old-jamestown-mo>
+- [Median Age in Old Orchard Beach, ME: 58.0 years](median-age-old-orchard-beach-me.md) — source: <https://www.aptologia.com/us/studies/median-age/old-orchard-beach-me>
+- [Median Age in Old Saybrook Center, CT: 62.5 years](median-age-old-saybrook-center-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/old-saybrook-center-ct>
+- [Median Age in Olivet, MI: 21.2 years](median-age-olivet-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/olivet-mi>
+- [Median Age in Olney, MD: 41.6 years](median-age-olney-md.md) — source: <https://www.aptologia.com/us/studies/median-age/olney-md>
+- [Median Age in Omaha, NE: 35.3 years](median-age-omaha-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/omaha-ne>
+- [Median Age in Oneida County, NY: 40.7 years](median-age-oneida-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/oneida-county-ny>
+- [Median Age in O'Neill, NE: 41.9 years](median-age-oneill-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/oneill-ne>
+- [Median Age in Onslow County, NC: 27.7 years](median-age-onslow-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/onslow-county-nc>
+- [Median Age in Ontario, CA: 33.5 years](median-age-ontario-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/ontario-ca>
+- [Median Age in Ontario County, NY: 44.2 years](median-age-ontario-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/ontario-county-ny>
+- [Median Age in Orange County, CA: 39.4 years](median-age-orange-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/orange-county-ca>
+- [Median Age in Orange County, TX: 38.3 years](median-age-orange-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/orange-county-tx>
+- [Median Age in Orchards, WA: 35.3 years](median-age-orchards-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/orchards-wa>
+- [Median Age in Oregon County, MO: 44.5 years](median-age-oregon-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/oregon-county-mo>
+- [Median Age in Orland Park, IL: 46.3 years](median-age-orland-park-il.md) — source: <https://www.aptologia.com/us/studies/median-age/orland-park-il>
+- [Median Age in Orono, ME: 21.6 years](median-age-orono-me.md) — source: <https://www.aptologia.com/us/studies/median-age/orono-me>
+- [Median Age in Oronoque, CT: 66.6 years](median-age-oronoque-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/oronoque-ct>
+- [Median Age in Osage County, OK: 43.5 years](median-age-osage-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/osage-county-ok>
+- [Median Age in Osceola County, MI: 43.9 years](median-age-osceola-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/osceola-county-mi>
+- [Median Age in Oshkosh, WI: 34.4 years](median-age-oshkosh-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/oshkosh-wi>
+- [Median Age in Oswego, IL: 38.7 years](median-age-oswego-il.md) — source: <https://www.aptologia.com/us/studies/median-age/oswego-il>
+- [Median Age in Otero County, NM: 36.4 years](median-age-otero-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/otero-county-nm>
+- [Median Age in Othello, WA: 23.2 years](median-age-othello-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/othello-wa>
+- [Median Age in Otoe County, NE: 41.7 years](median-age-otoe-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/otoe-county-ne>
+- [Median Age in Otsego County, MI: 44.4 years](median-age-otsego-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/otsego-county-mi>
+- [Median Age in Otsego County, NY: 39.9 years](median-age-otsego-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/otsego-county-ny>
+- [Median Age in Ottawa County, OK: 37.2 years](median-age-ottawa-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/ottawa-county-ok>
+- [Median Age in Otter Tail County, MN: 46.2 years](median-age-otter-tail-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/otter-tail-county-mn>
+- [Median Age in Ouachita County, AR: 43.8 years](median-age-ouachita-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/ouachita-county-ar>
+- [Median Age in Outagamie County, WI: 38.9 years](median-age-outagamie-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/outagamie-county-wi>
+- [Median Age in Overland Park, KS: 38.6 years](median-age-overland-park-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/overland-park-ks>
+- [Median Age in Owatonna, MN: 40.4 years](median-age-owatonna-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/owatonna-mn>
+- [Median Age in Owen County, IN: 45.0 years](median-age-owen-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/owen-county-in>
+- [Median Age in Owensboro, KY: 37.5 years](median-age-owensboro-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/owensboro-ky>
+- [Median Age in Owings Mills, MD: 33.4 years](median-age-owings-mills-md.md) — source: <https://www.aptologia.com/us/studies/median-age/owings-mills-md>
+- [Median Age in Ozark, AL: 43.1 years](median-age-ozark-al.md) — source: <https://www.aptologia.com/us/studies/median-age/ozark-al>
+- [Median Age in Ozark, MO: 33.8 years](median-age-ozark-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/ozark-mo>
+- [Median Age in Ozaukee County, WI: 43.9 years](median-age-ozaukee-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/ozaukee-county-wi>
+- [Median Age in Page County, VA: 45.4 years](median-age-page-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/page-county-va>
+- [Median Age in Palisades Park, NJ: 42.9 years](median-age-palisades-park-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/palisades-park-nj>
+- [Median Age in Palmer, AK: 32.9 years](median-age-palmer-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/palmer-ak>
+- [Median Age in Palmer Lake, CO: 51.9 years](median-age-palmer-lake-co.md) — source: <https://www.aptologia.com/us/studies/median-age/palmer-lake-co>
+- [Median Age in Panola County, MS: 39.4 years](median-age-panola-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/panola-county-ms>
+- [Median Age in Parachute, CO: 26.1 years](median-age-parachute-co.md) — source: <https://www.aptologia.com/us/studies/median-age/parachute-co>
+- [Median Age in Paragould, AR: 36.2 years](median-age-paragould-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/paragould-ar>
+- [Median Age in Park County, CO: 51.2 years](median-age-park-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/park-county-co>
+- [Median Age in Park Hill, OK: 26.8 years](median-age-park-hill-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/park-hill-ok>
+- [Median Age in Parkston, SD: 39.4 years](median-age-parkston-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/parkston-sd>
+- [Median Age in Parma, OH: 42.4 years](median-age-parma-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/parma-oh>
+- [Median Age in Parole, MD: 53.8 years](median-age-parole-md.md) — source: <https://www.aptologia.com/us/studies/median-age/parole-md>
+- [Median Age in Parsons, KS: 42.4 years](median-age-parsons-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/parsons-ks>
+- [Median Age in Pascoag, RI: 39.1 years](median-age-pascoag-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/pascoag-ri>
+- [Median Age in Pasquotank County, NC: 39.6 years](median-age-pasquotank-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/pasquotank-county-nc>
+- [Median Age in Paulding County, GA: 36.9 years](median-age-paulding-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/paulding-county-ga>
+- [Median Age in Payette County, ID: 38.9 years](median-age-payette-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/payette-county-id>
+- [Median Age in Peach Springs, AZ: 20.5 years](median-age-peach-springs-az.md) — source: <https://www.aptologia.com/us/studies/median-age/peach-springs-az>
+- [Median Age in Peachtree Corners, GA: 38.1 years](median-age-peachtree-corners-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/peachtree-corners-ga>
+- [Median Age in Pearl, MS: 36.4 years](median-age-pearl-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/pearl-ms>
+- [Median Age in Pearland, TX: 37.1 years](median-age-pearland-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/pearland-tx>
+- [Median Age in Pecos County, TX: 36.9 years](median-age-pecos-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/pecos-county-tx>
+- [Median Age in Pell City, AL: 42.0 years](median-age-pell-city-al.md) — source: <https://www.aptologia.com/us/studies/median-age/pell-city-al>
+- [Median Age in Pella, IA: 35.2 years](median-age-pella-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/pella-ia>
+- [Median Age in Pembina County, ND: 45.5 years](median-age-pembina-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/pembina-county-nd>
+- [Median Age in Pender County, NC: 41.6 years](median-age-pender-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/pender-county-nc>
+- [Median Age in Penns Grove, NJ: 25.1 years](median-age-penns-grove-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/penns-grove-nj>
+- [Median Age in Penobscot County, ME: 42.5 years](median-age-penobscot-county-me.md) — source: <https://www.aptologia.com/us/studies/median-age/penobscot-county-me>
+- [Median Age in Peoria, IL: 35.5 years](median-age-peoria-il.md) — source: <https://www.aptologia.com/us/studies/median-age/peoria-il>
+- [Median Age in Perry County, TN: 43.3 years](median-age-perry-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/perry-county-tn>
+- [Median Age in Perry, GA: 36.2 years](median-age-perry-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/perry-ga>
+- [Median Age in Petal, MS: 37.0 years](median-age-petal-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/petal-ms>
+- [Median Age in Peterborough, NH: 55.5 years](median-age-peterborough-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/peterborough-nh>
+- [Median Age in Petersburg Borough, AK: 45.7 years](median-age-petersburg-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/petersburg-borough-ak>
+- [Median Age in Petersburg city, VA: 35.8 years](median-age-petersburg-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/petersburg-city-va>
+- [Median Age in Pewaukee, WI: 44.1 years](median-age-pewaukee-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/pewaukee-wi>
+- [Median Age in Pharr, TX: 29.7 years](median-age-pharr-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/pharr-tx>
+- [Median Age in Phelps County, MO: 35.8 years](median-age-phelps-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/phelps-county-mo>
+- [Median Age in Phelps County, NE: 41.4 years](median-age-phelps-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/phelps-county-ne>
+- [Median Age in Philadelphia, PA: 35.3 years](median-age-philadelphia-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/philadelphia-pa>
+- [Median Age in Phillips County, AR: 40.9 years](median-age-phillips-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/phillips-county-ar>
+- [Median Age in Phillips County, MT: 45.6 years](median-age-phillips-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/phillips-county-mt>
+- [Median Age in Piatt County, IL: 42.8 years](median-age-piatt-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/piatt-county-il>
+- [Median Age in Picayune, MS: 41.8 years](median-age-picayune-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/picayune-ms>
+- [Median Age in Pickens County, GA: 46.7 years](median-age-pickens-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/pickens-county-ga>
+- [Median Age in Pierce County, GA: 40.2 years](median-age-pierce-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/pierce-county-ga>
+- [Median Age in Pierce County, NE: 39.6 years](median-age-pierce-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/pierce-county-ne>
+- [Median Age in Pike County, MS: 37.9 years](median-age-pike-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/pike-county-ms>
+- [Median Age in Pima County, AZ: 39.8 years](median-age-pima-county-az.md) — source: <https://www.aptologia.com/us/studies/median-age/pima-county-az>
+- [Median Age in Pine Bluffs, WY: 44.8 years](median-age-pine-bluffs-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/pine-bluffs-wy>
+- [Median Age in Pine Ridge, SD: 29.6 years](median-age-pine-ridge-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/pine-ridge-sd>
+- [Median Age in Pinehurst, ID: 44.5 years](median-age-pinehurst-id.md) — source: <https://www.aptologia.com/us/studies/median-age/pinehurst-id>
+- [Median Age in Pinellas County, FL: 49.0 years](median-age-pinellas-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/pinellas-county-fl>
+- [Median Age in Pineville, LA: 36.2 years](median-age-pineville-la.md) — source: <https://www.aptologia.com/us/studies/median-age/pineville-la>
+- [Median Age in Pipestone County, MN: 40.4 years](median-age-pipestone-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/pipestone-county-mn>
+- [Median Age in Pittsburgh, PA: 33.6 years](median-age-pittsburgh-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/pittsburgh-pa>
+- [Median Age in Pittsfield, ME: 35.6 years](median-age-pittsfield-me.md) — source: <https://www.aptologia.com/us/studies/median-age/pittsfield-me>
+- [Median Age in Pixley, CA: 22.1 years](median-age-pixley-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/pixley-ca>
+- [Median Age in Plainfield, IL: 37.5 years](median-age-plainfield-il.md) — source: <https://www.aptologia.com/us/studies/median-age/plainfield-il>
+- [Median Age in Plainfield, NJ: 32.4 years](median-age-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/plainfield-nj>
+- [Median Age in Plainfield Village, CT: 27.4 years](median-age-plainfield-village-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/plainfield-village-ct>
+- [Median Age in Plattsburg, MO: 52.3 years](median-age-plattsburg-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/plattsburg-mo>
+- [Median Age in Pleasant Prairie, WI: 44.4 years](median-age-pleasant-prairie-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/pleasant-prairie-wi>
+- [Median Age in Plum, PA: 44.4 years](median-age-plum-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/plum-pa>
+- [Median Age in Plymouth County, MA: 43.0 years](median-age-plymouth-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/plymouth-county-ma>
+- [Median Age in Pocahontas, AR: 35.6 years](median-age-pocahontas-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/pocahontas-ar>
+- [Median Age in Pocahontas County, WV: 49.5 years](median-age-pocahontas-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/pocahontas-county-wv>
+- [Median Age in Pocatello, ID: 33.1 years](median-age-pocatello-id.md) — source: <https://www.aptologia.com/us/studies/median-age/pocatello-id>
+- [Median Age in Poinciana, FL: 39.5 years](median-age-poinciana-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/poinciana-fl>
+- [Median Age in Point MacKenzie, AK: 46.1 years](median-age-point-mackenzie-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/point-mackenzie-ak>
+- [Median Age in Point Pleasant, WV: 48.5 years](median-age-point-pleasant-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/point-pleasant-wv>
+- [Median Age in Polk County, GA: 38.0 years](median-age-polk-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-ga>
+- [Median Age in Polk County, MO: 38.1 years](median-age-polk-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-mo>
+- [Median Age in Polk County, TN: 46.9 years](median-age-polk-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-tn>
+- [Median Age in Polk County, TX: 44.0 years](median-age-polk-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-tx>
+- [Median Age in Pomona, CA: 36.0 years](median-age-pomona-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/pomona-ca>
+- [Median Age in Pondera County, MT: 42.0 years](median-age-pondera-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/pondera-county-mt>
+- [Median Age in Poplar Bluff, MO: 37.3 years](median-age-poplar-bluff-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/poplar-bluff-mo>
+- [Median Age in Port Orange, FL: 46.9 years](median-age-port-orange-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/port-orange-fl>
+- [Median Age in Port St. Lucie, FL: 43.9 years](median-age-port-st-lucie-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/port-st-lucie-fl>
+- [Median Age in Portage County, WI: 38.0 years](median-age-portage-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/portage-county-wi>
+- [Median Age in Portage, MI: 38.5 years](median-age-portage-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/portage-mi>
+- [Median Age in Portsmouth city, VA: 35.9 years](median-age-portsmouth-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/portsmouth-city-va>
+- [Median Age in Potomac, MD: 47.4 years](median-age-potomac-md.md) — source: <https://www.aptologia.com/us/studies/median-age/potomac-md>
+- [Median Age in Pottawatomie County, OK: 37.9 years](median-age-pottawatomie-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/pottawatomie-county-ok>
+- [Median Age in Potter County, PA: 48.4 years](median-age-potter-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/potter-county-pa>
+- [Median Age in Potter County, SD: 49.9 years](median-age-potter-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/potter-county-sd>
+- [Median Age in Pottstown, PA: 36.6 years](median-age-pottstown-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/pottstown-pa>
+- [Median Age in Pottsville, PA: 43.4 years](median-age-pottsville-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/pottsville-pa>
+- [Median Age in Poughkeepsie, NY: 38.1 years](median-age-poughkeepsie-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/poughkeepsie-ny>
+- [Median Age in Poultney, VT: 28.2 years](median-age-poultney-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/poultney-vt>
+- [Median Age in Pray, MT: 55.7 years](median-age-pray-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/pray-mt>
+- [Median Age in Preble County, OH: 43.3 years](median-age-preble-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/preble-county-oh>
+- [Median Age in Prescott, AZ: 59.7 years](median-age-prescott-az.md) — source: <https://www.aptologia.com/us/studies/median-age/prescott-az>
+- [Median Age in Presque Isle, ME: 44.1 years](median-age-presque-isle-me.md) — source: <https://www.aptologia.com/us/studies/median-age/presque-isle-me>
+- [Median Age in Preston, ID: 34.2 years](median-age-preston-id.md) — source: <https://www.aptologia.com/us/studies/median-age/preston-id>
+- [Median Age in Prince Edward County, VA: 32.6 years](median-age-prince-edward-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/prince-edward-county-va>
+- [Median Age in Prince George's County, MD: 38.5 years](median-age-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/prince-georges-county-md>
+- [Median Age in Prince of Wales-Hyder Census Area, AK: 43.4 years](median-age-prince-of-wales-hyder-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/prince-of-wales-hyder-census-area-ak>
+- [Median Age in Princeville, HI: 53.3 years](median-age-princeville-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/princeville-hi>
+- [Median Age in Prudhoe Bay, AK: 40.0 years](median-age-prudhoe-bay-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/prudhoe-bay-ak>
+- [Median Age in Pryor Creek, OK: 32.1 years](median-age-pryor-creek-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/pryor-creek-ok>
+- [Median Age in Pulaski County, AR: 37.6 years](median-age-pulaski-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/pulaski-county-ar>
+- [Median Age in Pulaski County, GA: 45.2 years](median-age-pulaski-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/pulaski-county-ga>
+- [Median Age in Pulaski County, IN: 42.6 years](median-age-pulaski-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/pulaski-county-in>
+- [Median Age in Pulaski County, MO: 27.8 years](median-age-pulaski-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/pulaski-county-mo>
+- [Median Age in Pulaski County, VA: 46.8 years](median-age-pulaski-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/pulaski-county-va>
+- [Median Age in Pulaski, WI: 28.6 years](median-age-pulaski-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/pulaski-wi>
+- [Median Age in Pullman, WA: 23.2 years](median-age-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/pullman-wa>
+- [Median Age in Punta Rassa, FL: 80.9 years](median-age-punta-rassa-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/punta-rassa-fl>
+- [Median Age in Quantico Base, VA: 22.3 years](median-age-quantico-base-va.md) — source: <https://www.aptologia.com/us/studies/median-age/quantico-base-va>
+- [Median Age in Quincy, IL: 39.7 years](median-age-quincy-il.md) — source: <https://www.aptologia.com/us/studies/median-age/quincy-il>
+- [Median Age in Quinnipiac University, CT: 19.9 years](median-age-quinnipiac-university-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/quinnipiac-university-ct>
+- [Median Age in Racine, WI: 34.7 years](median-age-racine-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/racine-wi>
+- [Median Age in Rains County, TX: 46.4 years](median-age-rains-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/rains-county-tx>
+- [Median Age in Ralston, NE: 37.3 years](median-age-ralston-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/ralston-ne>
+- [Median Age in Rancho Cucamonga, CA: 38.6 years](median-age-rancho-cucamonga-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/rancho-cucamonga-ca>
+- [Median Age in Rancho Mirage, CA: 66.1 years](median-age-rancho-mirage-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/rancho-mirage-ca>
+- [Median Age in Randall County, TX: 36.7 years](median-age-randall-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/randall-county-tx>
+- [Median Age in Randolph AFB, TX: 22.6 years](median-age-randolph-afb-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-afb-tx>
+- [Median Age in Randolph County, GA: 34.9 years](median-age-randolph-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-county-ga>
+- [Median Age in Randolph County, IL: 43.7 years](median-age-randolph-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-county-il>
+- [Median Age in Randolph County, IN: 42.3 years](median-age-randolph-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-county-in>
+- [Median Age in Randolph County, MO: 40.0 years](median-age-randolph-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-county-mo>
+- [Median Age in Randolph, VT: 50.5 years](median-age-randolph-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-vt>
+- [Median Age in Rapid City, SD: 39.1 years](median-age-rapid-city-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/rapid-city-sd>
+- [Median Age in Rapid Valley, SD: 43.2 years](median-age-rapid-valley-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/rapid-valley-sd>
+- [Median Age in Ravenswood, WV: 49.0 years](median-age-ravenswood-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/ravenswood-wv>
+- [Median Age in Ray County, MO: 41.9 years](median-age-ray-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/ray-county-mo>
+- [Median Age in Raymore, MO: 41.1 years](median-age-raymore-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/raymore-mo>
+- [Median Age in Red Bank, SC: 36.9 years](median-age-red-bank-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/red-bank-sc>
+- [Median Age in Red Hill, SC: 46.9 years](median-age-red-hill-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/red-hill-sc>
+- [Median Age in Redby, MN: 17.9 years](median-age-redby-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/redby-mn>
+- [Median Age in Redkey, IN: 28.4 years](median-age-redkey-in.md) — source: <https://www.aptologia.com/us/studies/median-age/redkey-in>
+- [Median Age in Redmond, WA: 35.0 years](median-age-redmond-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/redmond-wa>
+- [Median Age in Rehoboth Beach, DE: 62.9 years](median-age-rehoboth-beach-de.md) — source: <https://www.aptologia.com/us/studies/median-age/rehoboth-beach-de>
+- [Median Age in Reisterstown, MD: 41.8 years](median-age-reisterstown-md.md) — source: <https://www.aptologia.com/us/studies/median-age/reisterstown-md>

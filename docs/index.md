@@ -69001,3 +69001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Languages Spoken at Home in ZIP Code 63136 (Saint Louis, MO)](languages-spoken-at-home-63136.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63136>
 - [Languages Spoken at Home in ZIP Code 63146 (Saint Louis, MO)](languages-spoken-at-home-63146.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63146>
 - [Languages Spoken at Home in ZIP Code 63301 (Saint Charles, MO)](languages-spoken-at-home-63301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63301>
+- [Languages Spoken at Home in ZIP Code 63366 (O Fallon, MO)](languages-spoken-at-home-63366.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63366>
+- [Languages Spoken at Home in ZIP Code 63367 (Lake Saint Louis, MO)](languages-spoken-at-home-63367.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63367>
+- [Languages Spoken at Home in ZIP Code 63376 (Saint Peters, MO)](languages-spoken-at-home-63376.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63376>
+- [Languages Spoken at Home in ZIP Code 63755 (Jackson, MO)](languages-spoken-at-home-63755.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63755>
+- [Languages Spoken at Home in ZIP Code 63901 (Poplar Bluff, MO)](languages-spoken-at-home-63901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63901>
+- [Languages Spoken at Home in ZIP Code 64086 (Lees Summit, MO)](languages-spoken-at-home-64086.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/64086>
+- [Languages Spoken at Home in ZIP Code 64114 (Kansas City, MO)](languages-spoken-at-home-64114.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/64114>
+- [Languages Spoken at Home in ZIP Code 64138 (Kansas City, MO)](languages-spoken-at-home-64138.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/64138>
+- [Languages Spoken at Home in ZIP Code 64151 (Kansas City, MO)](languages-spoken-at-home-64151.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/64151>
+- [Languages Spoken at Home in ZIP Code 64157 (Kansas City, MO)](languages-spoken-at-home-64157.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/64157>
+- [Languages Spoken at Home in ZIP Code 64801 (Joplin, MO)](languages-spoken-at-home-64801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/64801>
+- [Languages Spoken at Home in ZIP Code 65109 (Jefferson City, MO)](languages-spoken-at-home-65109.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/65109>
+- [Languages Spoken at Home in ZIP Code 65203 (Columbia, MO)](languages-spoken-at-home-65203.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/65203>
+- [Languages Spoken at Home in ZIP Code 65401 (Rolla, MO)](languages-spoken-at-home-65401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/65401>
+- [Languages Spoken at Home in ZIP Code 65536 (Lebanon, MO)](languages-spoken-at-home-65536.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/65536>
+- [Languages Spoken at Home in ZIP Code 65804 (Springfield, MO)](languages-spoken-at-home-65804.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/65804>
+- [Languages Spoken at Home in ZIP Code 65810 (Springfield, MO)](languages-spoken-at-home-65810.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/65810>
+- [Languages Spoken at Home in ZIP Code 66044 (Lawrence, KS)](languages-spoken-at-home-66044.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66044>
+- [Languages Spoken at Home in ZIP Code 66061 (Olathe, KS)](languages-spoken-at-home-66061.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66061>
+- [Languages Spoken at Home in ZIP Code 66083 (Spring Hill, KS)](languages-spoken-at-home-66083.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66083>
+- [Languages Spoken at Home in ZIP Code 66104 (Kansas City, KS)](languages-spoken-at-home-66104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66104>
+- [Languages Spoken at Home in ZIP Code 66106 (Kansas City, KS)](languages-spoken-at-home-66106.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66106>
+- [Languages Spoken at Home in ZIP Code 66202 (Mission, KS)](languages-spoken-at-home-66202.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66202>
+- [Languages Spoken at Home in ZIP Code 66207 (Overland Park, KS)](languages-spoken-at-home-66207.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66207>
+- [Languages Spoken at Home in ZIP Code 66210 (Overland Park, KS)](languages-spoken-at-home-66210.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66210>
+- [Languages Spoken at Home in ZIP Code 66212 (Overland Park, KS)](languages-spoken-at-home-66212.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66212>
+- [Languages Spoken at Home in ZIP Code 66213 (Overland Park, KS)](languages-spoken-at-home-66213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66213>
+- [Languages Spoken at Home in ZIP Code 66221 (Overland Park, KS)](languages-spoken-at-home-66221.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66221>
+- [Languages Spoken at Home in ZIP Code 66224 (Overland Park, KS)](languages-spoken-at-home-66224.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66224>
+- [Languages Spoken at Home in ZIP Code 66502 (Manhattan, KS)](languages-spoken-at-home-66502.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66502>
+- [Languages Spoken at Home in ZIP Code 66503 (Manhattan, KS)](languages-spoken-at-home-66503.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66503>
+- [Languages Spoken at Home in ZIP Code 66762 (Pittsburg, KS)](languages-spoken-at-home-66762.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66762>
+- [Languages Spoken at Home in ZIP Code 67005 (Arkansas City, KS)](languages-spoken-at-home-67005.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67005>
+- [Languages Spoken at Home in ZIP Code 67037 (Derby, KS)](languages-spoken-at-home-67037.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67037>
+- [Languages Spoken at Home in ZIP Code 67206 (Wichita, KS)](languages-spoken-at-home-67206.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67206>
+- [Languages Spoken at Home in ZIP Code 67207 (Wichita, KS)](languages-spoken-at-home-67207.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67207>
+- [Languages Spoken at Home in ZIP Code 67212 (Wichita, KS)](languages-spoken-at-home-67212.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67212>
+- [Languages Spoken at Home in ZIP Code 67219 (Wichita, KS)](languages-spoken-at-home-67219.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67219>
+- [Languages Spoken at Home in ZIP Code 67220 (Wichita, KS)](languages-spoken-at-home-67220.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67220>
+- [Languages Spoken at Home in ZIP Code 67226 (Wichita, KS)](languages-spoken-at-home-67226.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67226>
+- [Languages Spoken at Home in ZIP Code 67235 (Wichita, KS)](languages-spoken-at-home-67235.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67235>
+- [Languages Spoken at Home in ZIP Code 67301 (Independence, KS)](languages-spoken-at-home-67301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67301>
+- [Languages Spoken at Home in ZIP Code 67401 (Salina, KS)](languages-spoken-at-home-67401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67401>
+- [Languages Spoken at Home in ZIP Code 67460 (Mcpherson, KS)](languages-spoken-at-home-67460.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67460>
+- [Languages Spoken at Home in ZIP Code 67601 (Hays, KS)](languages-spoken-at-home-67601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67601>
+- [Languages Spoken at Home in ZIP Code 68028 (Gretna, NE)](languages-spoken-at-home-68028.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68028>
+- [Languages Spoken at Home in ZIP Code 68104 (Omaha, NE)](languages-spoken-at-home-68104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68104>
+- [Languages Spoken at Home in ZIP Code 68124 (Omaha, NE)](languages-spoken-at-home-68124.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68124>
+- [Languages Spoken at Home in ZIP Code 68127 (Omaha, NE)](languages-spoken-at-home-68127.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68127>
+- [Languages Spoken at Home in ZIP Code 68130 (Omaha, NE)](languages-spoken-at-home-68130.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68130>
+- [Languages Spoken at Home in ZIP Code 68133 (Papillion, NE)](languages-spoken-at-home-68133.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68133>
+- [Languages Spoken at Home in ZIP Code 68135 (Omaha, NE)](languages-spoken-at-home-68135.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68135>
+- [Languages Spoken at Home in ZIP Code 68144 (Omaha, NE)](languages-spoken-at-home-68144.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68144>
+- [Languages Spoken at Home in ZIP Code 68147 (Bellevue, NE)](languages-spoken-at-home-68147.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68147>
+- [Languages Spoken at Home in ZIP Code 68164 (Omaha, NE)](languages-spoken-at-home-68164.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68164>
+- [Languages Spoken at Home in ZIP Code 68410 (Nebraska City, NE)](languages-spoken-at-home-68410.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68410>
+- [Languages Spoken at Home in ZIP Code 68434 (Seward, NE)](languages-spoken-at-home-68434.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68434>
+- [Languages Spoken at Home in ZIP Code 68504 (Lincoln, NE)](languages-spoken-at-home-68504.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68504>
+- [Languages Spoken at Home in ZIP Code 68505 (Lincoln, NE)](languages-spoken-at-home-68505.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68505>
+- [Languages Spoken at Home in ZIP Code 68508 (Lincoln, NE)](languages-spoken-at-home-68508.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68508>
+- [Languages Spoken at Home in ZIP Code 68510 (Lincoln, NE)](languages-spoken-at-home-68510.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68510>
+- [Languages Spoken at Home in ZIP Code 68516 (Lincoln, NE)](languages-spoken-at-home-68516.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68516>
+- [Languages Spoken at Home in ZIP Code 68526 (Lincoln, NE)](languages-spoken-at-home-68526.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68526>
+- [Languages Spoken at Home in ZIP Code 68528 (Lincoln, NE)](languages-spoken-at-home-68528.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68528>
+- [Languages Spoken at Home in ZIP Code 68803 (Grand Island, NE)](languages-spoken-at-home-68803.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68803>
+- [Languages Spoken at Home in ZIP Code 69162 (Sidney, NE)](languages-spoken-at-home-69162.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/69162>
+- [Languages Spoken at Home in ZIP Code 69361 (Scottsbluff, NE)](languages-spoken-at-home-69361.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/69361>
+- [Languages Spoken at Home in ZIP Code 70001 (Metairie, LA)](languages-spoken-at-home-70001.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70001>
+- [Languages Spoken at Home in ZIP Code 70003 (Metairie, LA)](languages-spoken-at-home-70003.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70003>
+- [Languages Spoken at Home in ZIP Code 70056 (Gretna, LA)](languages-spoken-at-home-70056.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70056>
+- [Languages Spoken at Home in ZIP Code 70115 (New Orleans, LA)](languages-spoken-at-home-70115.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70115>
+- [Languages Spoken at Home in ZIP Code 70117 (New Orleans, LA)](languages-spoken-at-home-70117.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70117>
+- [Languages Spoken at Home in ZIP Code 70123 (New Orleans, LA)](languages-spoken-at-home-70123.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70123>
+- [Languages Spoken at Home in ZIP Code 70433 (Covington, LA)](languages-spoken-at-home-70433.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70433>
+- [Languages Spoken at Home in ZIP Code 70458 (Slidell, LA)](languages-spoken-at-home-70458.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70458>
+- [Languages Spoken at Home in ZIP Code 70461 (Slidell, LA)](languages-spoken-at-home-70461.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70461>
+- [Languages Spoken at Home in ZIP Code 70471 (Mandeville, LA)](languages-spoken-at-home-70471.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70471>
+- [Languages Spoken at Home in ZIP Code 70506 (Lafayette, LA)](languages-spoken-at-home-70506.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70506>
+- [Languages Spoken at Home in ZIP Code 70570 (Opelousas, LA)](languages-spoken-at-home-70570.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70570>
+- [Languages Spoken at Home in ZIP Code 70601 (Lake Charles, LA)](languages-spoken-at-home-70601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70601>
+- [Languages Spoken at Home in ZIP Code 70605 (Lake Charles, LA)](languages-spoken-at-home-70605.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70605>
+- [Languages Spoken at Home in ZIP Code 70726 (Denham Springs, LA)](languages-spoken-at-home-70726.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70726>
+- [Languages Spoken at Home in ZIP Code 70802 (Baton Rouge, LA)](languages-spoken-at-home-70802.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70802>
+- [Languages Spoken at Home in ZIP Code 70806 (Baton Rouge, LA)](languages-spoken-at-home-70806.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70806>
+- [Languages Spoken at Home in ZIP Code 70815 (Baton Rouge, LA)](languages-spoken-at-home-70815.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70815>
+- [Languages Spoken at Home in ZIP Code 70816 (Baton Rouge, LA)](languages-spoken-at-home-70816.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70816>
+- [Languages Spoken at Home in ZIP Code 70817 (Baton Rouge, LA)](languages-spoken-at-home-70817.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70817>
+- [Languages Spoken at Home in ZIP Code 71201 (Monroe, LA)](languages-spoken-at-home-71201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/71201>
+- [Languages Spoken at Home in ZIP Code 71203 (Monroe, LA)](languages-spoken-at-home-71203.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/71203>
+- [Languages Spoken at Home in ZIP Code 71360 (Pineville, LA)](languages-spoken-at-home-71360.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/71360>
+- [Languages Spoken at Home in ZIP Code 71655 (Monticello, AR)](languages-spoken-at-home-71655.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/71655>
+- [Languages Spoken at Home in ZIP Code 71901 (Hot Springs National Park, AR)](languages-spoken-at-home-71901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/71901>
+- [Languages Spoken at Home in ZIP Code 71953 (Mena, AR)](languages-spoken-at-home-71953.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/71953>
+- [Languages Spoken at Home in ZIP Code 72086 (Lonoke, AR)](languages-spoken-at-home-72086.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72086>
+- [Languages Spoken at Home in ZIP Code 72104 (Malvern, AR)](languages-spoken-at-home-72104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72104>
+- [Languages Spoken at Home in ZIP Code 72117 (North Little Rock, AR)](languages-spoken-at-home-72117.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72117>
+- [Languages Spoken at Home in ZIP Code 72120 (Sherwood, AR)](languages-spoken-at-home-72120.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72120>
+- [Languages Spoken at Home in ZIP Code 72150 (Sheridan, AR)](languages-spoken-at-home-72150.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72150>
+- [Languages Spoken at Home in ZIP Code 72204 (Little Rock, AR)](languages-spoken-at-home-72204.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72204>
+- [Languages Spoken at Home in ZIP Code 72209 (Little Rock, AR)](languages-spoken-at-home-72209.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72209>
+- [Languages Spoken at Home in ZIP Code 72210 (Little Rock, AR)](languages-spoken-at-home-72210.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72210>
+- [Languages Spoken at Home in ZIP Code 72315 (Blytheville, AR)](languages-spoken-at-home-72315.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72315>
+- [Languages Spoken at Home in ZIP Code 72335 (Forrest City, AR)](languages-spoken-at-home-72335.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72335>
+- [Languages Spoken at Home in ZIP Code 72401 (Jonesboro, AR)](languages-spoken-at-home-72401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72401>
+- [Languages Spoken at Home in ZIP Code 72501 (Batesville, AR)](languages-spoken-at-home-72501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72501>
+- [Languages Spoken at Home in ZIP Code 72704 (Fayetteville, AR)](languages-spoken-at-home-72704.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72704>
+- [Languages Spoken at Home in ZIP Code 72714 (Bella Vista, AR)](languages-spoken-at-home-72714.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72714>
+- [Languages Spoken at Home in ZIP Code 72715 (Bella Vista, AR)](languages-spoken-at-home-72715.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72715>
+- [Languages Spoken at Home in ZIP Code 72745 (Lowell, AR)](languages-spoken-at-home-72745.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72745>
+- [Languages Spoken at Home in ZIP Code 72758 (Rogers, AR)](languages-spoken-at-home-72758.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72758>
+- [Languages Spoken at Home in ZIP Code 72761 (Siloam Springs, AR)](languages-spoken-at-home-72761.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72761>
+- [Languages Spoken at Home in ZIP Code 72801 (Russellville, AR)](languages-spoken-at-home-72801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72801>
+- [Languages Spoken at Home in ZIP Code 72901 (Fort Smith, AR)](languages-spoken-at-home-72901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72901>
+- [Languages Spoken at Home in ZIP Code 72904 (Fort Smith, AR)](languages-spoken-at-home-72904.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72904>
+- [Languages Spoken at Home in ZIP Code 73020 (Choctaw, OK)](languages-spoken-at-home-73020.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73020>
+- [Languages Spoken at Home in ZIP Code 73072 (Norman, OK)](languages-spoken-at-home-73072.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73072>
+- [Languages Spoken at Home in ZIP Code 73099 (Yukon, OK)](languages-spoken-at-home-73099.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73099>
+- [Languages Spoken at Home in ZIP Code 73107 (Oklahoma City, OK)](languages-spoken-at-home-73107.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73107>
+- [Languages Spoken at Home in ZIP Code 73109 (Oklahoma City, OK)](languages-spoken-at-home-73109.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73109>
+- [Languages Spoken at Home in ZIP Code 73115 (Oklahoma City, OK)](languages-spoken-at-home-73115.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73115>
+- [Languages Spoken at Home in ZIP Code 73135 (Oklahoma City, OK)](languages-spoken-at-home-73135.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73135>
+- [Languages Spoken at Home in ZIP Code 73160 (Oklahoma City, OK)](languages-spoken-at-home-73160.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73160>
+- [Languages Spoken at Home in ZIP Code 73170 (Oklahoma City, OK)](languages-spoken-at-home-73170.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73170>
+- [Languages Spoken at Home in ZIP Code 73401 (Ardmore, OK)](languages-spoken-at-home-73401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73401>
+- [Languages Spoken at Home in ZIP Code 73507 (Lawton, OK)](languages-spoken-at-home-73507.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73507>
+- [Languages Spoken at Home in ZIP Code 73703 (Enid, OK)](languages-spoken-at-home-73703.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73703>
+- [Languages Spoken at Home in ZIP Code 74012 (Broken Arrow, OK)](languages-spoken-at-home-74012.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74012>
+- [Languages Spoken at Home in ZIP Code 74014 (Broken Arrow, OK)](languages-spoken-at-home-74014.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74014>
+- [Languages Spoken at Home in ZIP Code 74019 (Claremore, OK)](languages-spoken-at-home-74019.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74019>
+- [Languages Spoken at Home in ZIP Code 74055 (Owasso, OK)](languages-spoken-at-home-74055.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74055>
+- [Languages Spoken at Home in ZIP Code 74063 (Sand Springs, OK)](languages-spoken-at-home-74063.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74063>
+- [Languages Spoken at Home in ZIP Code 74066 (Sapulpa, OK)](languages-spoken-at-home-74066.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74066>
+- [Languages Spoken at Home in ZIP Code 74105 (Tulsa, OK)](languages-spoken-at-home-74105.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74105>
+- [Languages Spoken at Home in ZIP Code 74133 (Tulsa, OK)](languages-spoken-at-home-74133.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74133>
+- [Languages Spoken at Home in ZIP Code 74146 (Tulsa, OK)](languages-spoken-at-home-74146.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74146>
+- [Languages Spoken at Home in ZIP Code 74601 (Ponca City, OK)](languages-spoken-at-home-74601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74601>
+- [Languages Spoken at Home in ZIP Code 75040 (Garland, TX)](languages-spoken-at-home-75040.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75040>
+- [Languages Spoken at Home in ZIP Code 75043 (Garland, TX)](languages-spoken-at-home-75043.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75043>
+- [Languages Spoken at Home in ZIP Code 75052 (Grand Prairie, TX)](languages-spoken-at-home-75052.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75052>
+- [Languages Spoken at Home in ZIP Code 75056 (The Colony, TX)](languages-spoken-at-home-75056.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75056>
+- [Languages Spoken at Home in ZIP Code 75068 (Little Elm, TX)](languages-spoken-at-home-75068.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75068>
+- [Languages Spoken at Home in ZIP Code 75070 (Mckinney, TX)](languages-spoken-at-home-75070.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75070>
+- [Languages Spoken at Home in ZIP Code 75211 (Dallas, TX)](languages-spoken-at-home-75211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75211>
+- [Languages Spoken at Home in ZIP Code 75228 (Dallas, TX)](languages-spoken-at-home-75228.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/75228>
+- [Languages Spoken at Home in ZIP Code 76179 (Fort Worth, TX)](languages-spoken-at-home-76179.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/76179>
+- [Languages Spoken at Home in ZIP Code 77095 (Houston, TX)](languages-spoken-at-home-77095.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/77095>
+- [Languages Spoken at Home in ZIP Code 77375 (Tomball, TX)](languages-spoken-at-home-77375.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/77375>
+- [Languages Spoken at Home in ZIP Code 77433 (Cypress, TX)](languages-spoken-at-home-77433.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/77433>
+- [Languages Spoken at Home in ZIP Code 77469 (Richmond, TX)](languages-spoken-at-home-77469.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/77469>
+- [Languages Spoken at Home in ZIP Code 77479 (Sugar Land, TX)](languages-spoken-at-home-77479.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/77479>
+- [Languages Spoken at Home in ZIP Code 77584 (Pearland, TX)](languages-spoken-at-home-77584.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/77584>
+- [Languages Spoken at Home in ZIP Code 78046 (Laredo, TX)](languages-spoken-at-home-78046.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78046>
+- [Languages Spoken at Home in ZIP Code 78109 (Converse, TX)](languages-spoken-at-home-78109.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78109>
+- [Languages Spoken at Home in ZIP Code 78254 (San Antonio, TX)](languages-spoken-at-home-78254.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78254>
+- [Languages Spoken at Home in ZIP Code 78613 (Cedar Park, TX)](languages-spoken-at-home-78613.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78613>
+- [Languages Spoken at Home in ZIP Code 78640 (Kyle, TX)](languages-spoken-at-home-78640.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78640>
+- [Languages Spoken at Home in ZIP Code 78641 (Leander, TX)](languages-spoken-at-home-78641.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78641>
+- [Languages Spoken at Home in ZIP Code 78665 (Round Rock, TX)](languages-spoken-at-home-78665.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78665>
+- [Languages Spoken at Home in ZIP Code 78745 (Austin, TX)](languages-spoken-at-home-78745.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78745>
+- [Languages Spoken at Home in ZIP Code 79912 (El Paso, TX)](languages-spoken-at-home-79912.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/79912>
+- [Languages Spoken at Home in ZIP Code 79924 (El Paso, TX)](languages-spoken-at-home-79924.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/79924>
+- [Languages Spoken at Home in ZIP Code 79936 (El Paso, TX)](languages-spoken-at-home-79936.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/79936>
+- [Languages Spoken at Home in ZIP Code 80010 (Aurora, CO)](languages-spoken-at-home-80010.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80010>
+- [Languages Spoken at Home in ZIP Code 80012 (Aurora, CO)](languages-spoken-at-home-80012.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80012>
+- [Languages Spoken at Home in ZIP Code 80013 (Aurora, CO)](languages-spoken-at-home-80013.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80013>
+- [Languages Spoken at Home in ZIP Code 80015 (Aurora, CO)](languages-spoken-at-home-80015.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80015>
+- [Languages Spoken at Home in ZIP Code 80017 (Aurora, CO)](languages-spoken-at-home-80017.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80017>
+- [Languages Spoken at Home in ZIP Code 80026 (Lafayette, CO)](languages-spoken-at-home-80026.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80026>
+- [Languages Spoken at Home in ZIP Code 80104 (Castle Rock, CO)](languages-spoken-at-home-80104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80104>
+- [Languages Spoken at Home in ZIP Code 80211 (Denver, CO)](languages-spoken-at-home-80211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80211>
+- [Languages Spoken at Home in ZIP Code 80226 (Denver, CO)](languages-spoken-at-home-80226.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80226>
+- [Languages Spoken at Home in ZIP Code 80227 (Denver, CO)](languages-spoken-at-home-80227.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80227>
+- [Languages Spoken at Home in ZIP Code 80231 (Denver, CO)](languages-spoken-at-home-80231.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80231>
+- [Languages Spoken at Home in ZIP Code 80233 (Denver, CO)](languages-spoken-at-home-80233.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80233>
+- [Languages Spoken at Home in ZIP Code 80260 (Denver, CO)](languages-spoken-at-home-80260.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80260>
+- [Languages Spoken at Home in ZIP Code 80504 (Longmont, CO)](languages-spoken-at-home-80504.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80504>
+- [Languages Spoken at Home in ZIP Code 80521 (Fort Collins, CO)](languages-spoken-at-home-80521.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80521>
+- [Languages Spoken at Home in ZIP Code 80525 (Fort Collins, CO)](languages-spoken-at-home-80525.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80525>
+- [Languages Spoken at Home in ZIP Code 80537 (Loveland, CO)](languages-spoken-at-home-80537.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80537>
+- [Languages Spoken at Home in ZIP Code 80538 (Loveland, CO)](languages-spoken-at-home-80538.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80538>
+- [Languages Spoken at Home in ZIP Code 80601 (Brighton, CO)](languages-spoken-at-home-80601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80601>
+- [Languages Spoken at Home in ZIP Code 80910 (Colorado Springs, CO)](languages-spoken-at-home-80910.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80910>
+- [Languages Spoken at Home in ZIP Code 81001 (Pueblo, CO)](languages-spoken-at-home-81001.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/81001>
+- [Languages Spoken at Home in ZIP Code 81007 (Pueblo, CO)](languages-spoken-at-home-81007.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/81007>
+- [Languages Spoken at Home in ZIP Code 81212 (Canon City, CO)](languages-spoken-at-home-81212.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/81212>
+- [Languages Spoken at Home in ZIP Code 81504 (Grand Junction, CO)](languages-spoken-at-home-81504.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/81504>
+- [Languages Spoken at Home in ZIP Code 82001 (Cheyenne, WY)](languages-spoken-at-home-82001.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82001>
+- [Languages Spoken at Home in ZIP Code 82070 (Laramie, WY)](languages-spoken-at-home-82070.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82070>
+- [Languages Spoken at Home in ZIP Code 82213 (Glendo, WY)](languages-spoken-at-home-82213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82213>
+- [Languages Spoken at Home in ZIP Code 82225 (Lusk, WY)](languages-spoken-at-home-82225.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82225>
+- [Languages Spoken at Home in ZIP Code 82401 (Worland, WY)](languages-spoken-at-home-82401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82401>
+- [Languages Spoken at Home in ZIP Code 82414 (Cody, WY)](languages-spoken-at-home-82414.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82414>
+- [Languages Spoken at Home in ZIP Code 82420 (Cowley, WY)](languages-spoken-at-home-82420.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82420>
+- [Languages Spoken at Home in ZIP Code 82426 (Greybull, WY)](languages-spoken-at-home-82426.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82426>
+- [Languages Spoken at Home in ZIP Code 82435 (Powell, WY)](languages-spoken-at-home-82435.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82435>
+- [Languages Spoken at Home in ZIP Code 82501 (Riverton, WY)](languages-spoken-at-home-82501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82501>
+- [Languages Spoken at Home in ZIP Code 82513 (Dubois, WY)](languages-spoken-at-home-82513.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82513>
+- [Languages Spoken at Home in ZIP Code 82514 (Fort Washakie, WY)](languages-spoken-at-home-82514.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82514>
+- [Languages Spoken at Home in ZIP Code 82520 (Lander, WY)](languages-spoken-at-home-82520.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82520>
+- [Languages Spoken at Home in ZIP Code 82523 (Pavillion, WY)](languages-spoken-at-home-82523.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82523>
+- [Languages Spoken at Home in ZIP Code 82639 (Kaycee, WY)](languages-spoken-at-home-82639.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82639>
+- [Languages Spoken at Home in ZIP Code 82701 (Newcastle, WY)](languages-spoken-at-home-82701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82701>
+- [Languages Spoken at Home in ZIP Code 82716 (Gillette, WY)](languages-spoken-at-home-82716.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82716>
+- [Languages Spoken at Home in ZIP Code 82718 (Gillette, WY)](languages-spoken-at-home-82718.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82718>
+- [Languages Spoken at Home in ZIP Code 82727 (Rozet, WY)](languages-spoken-at-home-82727.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82727>
+- [Languages Spoken at Home in ZIP Code 82729 (Sundance, WY)](languages-spoken-at-home-82729.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82729>
+- [Languages Spoken at Home in ZIP Code 82732 (Wright, WY)](languages-spoken-at-home-82732.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82732>
+- [Languages Spoken at Home in ZIP Code 82801 (Sheridan, WY)](languages-spoken-at-home-82801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82801>
+- [Languages Spoken at Home in ZIP Code 82832 (Banner, WY)](languages-spoken-at-home-82832.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82832>
+- [Languages Spoken at Home in ZIP Code 82901 (Rock Springs, WY)](languages-spoken-at-home-82901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82901>
+- [Languages Spoken at Home in ZIP Code 82932 (Farson, WY)](languages-spoken-at-home-82932.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82932>
+- [Languages Spoken at Home in ZIP Code 82935 (Green River, WY)](languages-spoken-at-home-82935.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82935>
+- [Languages Spoken at Home in ZIP Code 82937 (Lyman, WY)](languages-spoken-at-home-82937.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82937>
+- [Languages Spoken at Home in ZIP Code 83013 (Moran, WY)](languages-spoken-at-home-83013.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83013>
+- [Languages Spoken at Home in ZIP Code 83127 (Thayne, WY)](languages-spoken-at-home-83127.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83127>
+- [Languages Spoken at Home in ZIP Code 83201 (Pocatello, ID)](languages-spoken-at-home-83201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83201>
+- [Languages Spoken at Home in ZIP Code 83355 (Wendell, ID)](languages-spoken-at-home-83355.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83355>
+- [Languages Spoken at Home in ZIP Code 83404 (Idaho Falls, ID)](languages-spoken-at-home-83404.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83404>
+- [Languages Spoken at Home in ZIP Code 83406 (Idaho Falls, ID)](languages-spoken-at-home-83406.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83406>
+- [Languages Spoken at Home in ZIP Code 83440 (Rexburg, ID)](languages-spoken-at-home-83440.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83440>
+- [Languages Spoken at Home in ZIP Code 83442 (Rigby, ID)](languages-spoken-at-home-83442.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83442>
+- [Languages Spoken at Home in ZIP Code 83445 (Saint Anthony, ID)](languages-spoken-at-home-83445.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83445>
+- [Languages Spoken at Home in ZIP Code 83605 (Caldwell, ID)](languages-spoken-at-home-83605.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83605>
+- [Languages Spoken at Home in ZIP Code 83634 (Kuna, ID)](languages-spoken-at-home-83634.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83634>
+- [Languages Spoken at Home in ZIP Code 83642 (Meridian, ID)](languages-spoken-at-home-83642.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83642>
+- [Languages Spoken at Home in ZIP Code 83672 (Weiser, ID)](languages-spoken-at-home-83672.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83672>
+- [Languages Spoken at Home in ZIP Code 83687 (Nampa, ID)](languages-spoken-at-home-83687.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83687>
+- [Languages Spoken at Home in ZIP Code 83703 (Boise, ID)](languages-spoken-at-home-83703.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83703>
+- [Languages Spoken at Home in ZIP Code 83704 (Boise, ID)](languages-spoken-at-home-83704.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83704>
+- [Languages Spoken at Home in ZIP Code 83716 (Boise, ID)](languages-spoken-at-home-83716.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83716>
+- [Languages Spoken at Home in ZIP Code 83815 (Coeur d'Alene, ID)](languages-spoken-at-home-83815.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83815>
+- [Languages Spoken at Home in ZIP Code 83843 (Moscow, ID)](languages-spoken-at-home-83843.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83843>
+- [Languages Spoken at Home in ZIP Code 83856 (Priest River, ID)](languages-spoken-at-home-83856.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83856>
+- [Languages Spoken at Home in ZIP Code 83864 (Sandpoint, ID)](languages-spoken-at-home-83864.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83864>
+- [Languages Spoken at Home in ZIP Code 84005 (Eagle Mountain, UT)](languages-spoken-at-home-84005.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84005>
+- [Languages Spoken at Home in ZIP Code 84014 (Centerville, UT)](languages-spoken-at-home-84014.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84014>
+- [Languages Spoken at Home in ZIP Code 84041 (Layton, UT)](languages-spoken-at-home-84041.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84041>
+- [Languages Spoken at Home in ZIP Code 84057 (Orem, UT)](languages-spoken-at-home-84057.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84057>
+- [Languages Spoken at Home in ZIP Code 84074 (Tooele, UT)](languages-spoken-at-home-84074.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84074>
+- [Languages Spoken at Home in ZIP Code 84092 (Sandy, UT)](languages-spoken-at-home-84092.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84092>
+- [Languages Spoken at Home in ZIP Code 84093 (Sandy, UT)](languages-spoken-at-home-84093.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84093>
+- [Languages Spoken at Home in ZIP Code 84094 (Sandy, UT)](languages-spoken-at-home-84094.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84094>
+- [Languages Spoken at Home in ZIP Code 84096 (Herriman, UT)](languages-spoken-at-home-84096.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84096>
+- [Languages Spoken at Home in ZIP Code 84107 (Salt Lake City, UT)](languages-spoken-at-home-84107.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84107>
+- [Languages Spoken at Home in ZIP Code 84117 (Salt Lake City, UT)](languages-spoken-at-home-84117.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84117>
+- [Languages Spoken at Home in ZIP Code 84124 (Salt Lake City, UT)](languages-spoken-at-home-84124.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84124>
+- [Languages Spoken at Home in ZIP Code 84128 (West Valley City, UT)](languages-spoken-at-home-84128.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84128>
+- [Languages Spoken at Home in ZIP Code 84302 (Brigham City, UT)](languages-spoken-at-home-84302.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84302>
+- [Languages Spoken at Home in ZIP Code 84321 (Logan, UT)](languages-spoken-at-home-84321.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84321>
+- [Languages Spoken at Home in ZIP Code 84403 (Ogden, UT)](languages-spoken-at-home-84403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84403>
+- [Languages Spoken at Home in ZIP Code 84601 (Provo, UT)](languages-spoken-at-home-84601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84601>
+- [Languages Spoken at Home in ZIP Code 84790 (Saint George, UT)](languages-spoken-at-home-84790.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84790>
+- [Languages Spoken at Home in ZIP Code 85008 (Phoenix, AZ)](languages-spoken-at-home-85008.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85008>
+- [Languages Spoken at Home in ZIP Code 85017 (Phoenix, AZ)](languages-spoken-at-home-85017.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85017>
+- [Languages Spoken at Home in ZIP Code 85035 (Phoenix, AZ)](languages-spoken-at-home-85035.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85035>
+- [Languages Spoken at Home in ZIP Code 85138 (Maricopa, AZ)](languages-spoken-at-home-85138.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85138>
+- [Languages Spoken at Home in ZIP Code 85142 (Queen Creek, AZ)](languages-spoken-at-home-85142.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85142>
+- [Languages Spoken at Home in ZIP Code 85202 (Mesa, AZ)](languages-spoken-at-home-85202.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85202>
+- [Languages Spoken at Home in ZIP Code 85204 (Mesa, AZ)](languages-spoken-at-home-85204.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85204>
+- [Languages Spoken at Home in ZIP Code 85234 (Gilbert, AZ)](languages-spoken-at-home-85234.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85234>
+- [Languages Spoken at Home in ZIP Code 85249 (Chandler, AZ)](languages-spoken-at-home-85249.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85249>
+- [Languages Spoken at Home in ZIP Code 85297 (Gilbert, AZ)](languages-spoken-at-home-85297.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85297>
+- [Languages Spoken at Home in ZIP Code 85308 (Glendale, AZ)](languages-spoken-at-home-85308.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85308>
+- [Languages Spoken at Home in ZIP Code 85345 (Peoria, AZ)](languages-spoken-at-home-85345.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85345>
+- [Languages Spoken at Home in ZIP Code 85353 (Tolleson, AZ)](languages-spoken-at-home-85353.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85353>
+- [Languages Spoken at Home in ZIP Code 85365 (Yuma, AZ)](languages-spoken-at-home-85365.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85365>
+- [Languages Spoken at Home in ZIP Code 85382 (Peoria, AZ)](languages-spoken-at-home-85382.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85382>
+- [Languages Spoken at Home in ZIP Code 85383 (Peoria, AZ)](languages-spoken-at-home-85383.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85383>
+- [Languages Spoken at Home in ZIP Code 85710 (Tucson, AZ)](languages-spoken-at-home-85710.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85710>
+- [Languages Spoken at Home in ZIP Code 85730 (Tucson, AZ)](languages-spoken-at-home-85730.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85730>
+- [Languages Spoken at Home in ZIP Code 85756 (Tucson, AZ)](languages-spoken-at-home-85756.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85756>
+- [Languages Spoken at Home in ZIP Code 87004 (Bernalillo, NM)](languages-spoken-at-home-87004.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87004>
+- [Languages Spoken at Home in ZIP Code 87048 (Corrales, NM)](languages-spoken-at-home-87048.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87048>
+- [Languages Spoken at Home in ZIP Code 87059 (Tijeras, NM)](languages-spoken-at-home-87059.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87059>
+- [Languages Spoken at Home in ZIP Code 87068 (Bosque Farms, NM)](languages-spoken-at-home-87068.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87068>
+- [Languages Spoken at Home in ZIP Code 87102 (Albuquerque, NM)](languages-spoken-at-home-87102.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87102>
+- [Languages Spoken at Home in ZIP Code 87107 (Albuquerque, NM)](languages-spoken-at-home-87107.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87107>
+- [Languages Spoken at Home in ZIP Code 87109 (Albuquerque, NM)](languages-spoken-at-home-87109.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87109>
+- [Languages Spoken at Home in ZIP Code 87113 (Albuquerque, NM)](languages-spoken-at-home-87113.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87113>
+- [Languages Spoken at Home in ZIP Code 87114 (Albuquerque, NM)](languages-spoken-at-home-87114.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87114>
+- [Languages Spoken at Home in ZIP Code 87120 (Albuquerque, NM)](languages-spoken-at-home-87120.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87120>
+- [Languages Spoken at Home in ZIP Code 87301 (Gallup, NM)](languages-spoken-at-home-87301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87301>
+- [Languages Spoken at Home in ZIP Code 87327 (Zuni, NM)](languages-spoken-at-home-87327.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87327>
+- [Languages Spoken at Home in ZIP Code 87402 (Farmington, NM)](languages-spoken-at-home-87402.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87402>
+- [Languages Spoken at Home in ZIP Code 87410 (Aztec, NM)](languages-spoken-at-home-87410.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87410>
+- [Languages Spoken at Home in ZIP Code 87413 (Bloomfield, NM)](languages-spoken-at-home-87413.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87413>
+- [Languages Spoken at Home in ZIP Code 87501 (Santa Fe, NM)](languages-spoken-at-home-87501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87501>
+- [Languages Spoken at Home in ZIP Code 87507 (Santa Fe, NM)](languages-spoken-at-home-87507.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87507>
+- [Languages Spoken at Home in ZIP Code 87529 (El Prado, NM)](languages-spoken-at-home-87529.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87529>
+- [Languages Spoken at Home in ZIP Code 87557 (Ranchos De Taos, NM)](languages-spoken-at-home-87557.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87557>
+- [Languages Spoken at Home in ZIP Code 87571 (Taos, NM)](languages-spoken-at-home-87571.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87571>
+- [Languages Spoken at Home in ZIP Code 87701 (Las Vegas, NM)](languages-spoken-at-home-87701.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87701>
+- [Languages Spoken at Home in ZIP Code 87740 (Raton, NM)](languages-spoken-at-home-87740.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87740>
+- [Languages Spoken at Home in ZIP Code 87901 (Truth Or Consequences, NM)](languages-spoken-at-home-87901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87901>
+- [Languages Spoken at Home in ZIP Code 88001 (Las Cruces, NM)](languages-spoken-at-home-88001.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88001>
+- [Languages Spoken at Home in ZIP Code 88007 (Las Cruces, NM)](languages-spoken-at-home-88007.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88007>
+- [Languages Spoken at Home in ZIP Code 88061 (Silver City, NM)](languages-spoken-at-home-88061.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88061>
+- [Languages Spoken at Home in ZIP Code 88063 (Sunland Park, NM)](languages-spoken-at-home-88063.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88063>
+- [Languages Spoken at Home in ZIP Code 88201 (Roswell, NM)](languages-spoken-at-home-88201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88201>
+- [Languages Spoken at Home in ZIP Code 88203 (Roswell, NM)](languages-spoken-at-home-88203.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88203>
+- [Languages Spoken at Home in ZIP Code 88220 (Carlsbad, NM)](languages-spoken-at-home-88220.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88220>
+- [Languages Spoken at Home in ZIP Code 88330 (Holloman Air Force Base, NM)](languages-spoken-at-home-88330.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88330>
+- [Languages Spoken at Home in ZIP Code 88345 (Ruidoso, NM)](languages-spoken-at-home-88345.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88345>
+- [Languages Spoken at Home in ZIP Code 89005 (Boulder City, NV)](languages-spoken-at-home-89005.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89005>
+- [Languages Spoken at Home in ZIP Code 89011 (Henderson, NV)](languages-spoken-at-home-89011.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89011>
+- [Languages Spoken at Home in ZIP Code 89014 (Henderson, NV)](languages-spoken-at-home-89014.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89014>
+- [Languages Spoken at Home in ZIP Code 89027 (Mesquite, NV)](languages-spoken-at-home-89027.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89027>
+- [Languages Spoken at Home in ZIP Code 89044 (Henderson, NV)](languages-spoken-at-home-89044.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89044>
+- [Languages Spoken at Home in ZIP Code 89074 (Henderson, NV)](languages-spoken-at-home-89074.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89074>
+- [Languages Spoken at Home in ZIP Code 89081 (North Las Vegas, NV)](languages-spoken-at-home-89081.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89081>
+- [Languages Spoken at Home in ZIP Code 89102 (Las Vegas, NV)](languages-spoken-at-home-89102.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89102>
+- [Languages Spoken at Home in ZIP Code 89104 (Las Vegas, NV)](languages-spoken-at-home-89104.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89104>
+- [Languages Spoken at Home in ZIP Code 89107 (Las Vegas, NV)](languages-spoken-at-home-89107.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89107>
+- [Languages Spoken at Home in ZIP Code 89113 (Las Vegas, NV)](languages-spoken-at-home-89113.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89113>
+- [Languages Spoken at Home in ZIP Code 89118 (Las Vegas, NV)](languages-spoken-at-home-89118.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89118>
+- [Languages Spoken at Home in ZIP Code 89123 (Las Vegas, NV)](languages-spoken-at-home-89123.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89123>
+- [Languages Spoken at Home in ZIP Code 89130 (Las Vegas, NV)](languages-spoken-at-home-89130.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89130>
+- [Languages Spoken at Home in ZIP Code 89142 (Las Vegas, NV)](languages-spoken-at-home-89142.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89142>
+- [Languages Spoken at Home in ZIP Code 89144 (Las Vegas, NV)](languages-spoken-at-home-89144.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89144>
+- [Languages Spoken at Home in ZIP Code 89146 (Las Vegas, NV)](languages-spoken-at-home-89146.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89146>
+- [Languages Spoken at Home in ZIP Code 89149 (Las Vegas, NV)](languages-spoken-at-home-89149.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89149>
+- [Languages Spoken at Home in ZIP Code 89178 (Las Vegas, NV)](languages-spoken-at-home-89178.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89178>
+- [Languages Spoken at Home in ZIP Code 89434 (Sparks, NV)](languages-spoken-at-home-89434.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89434>
+- [Languages Spoken at Home in ZIP Code 89503 (Reno, NV)](languages-spoken-at-home-89503.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89503>
+- [Languages Spoken at Home in ZIP Code 89506 (Reno, NV)](languages-spoken-at-home-89506.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89506>
+- [Languages Spoken at Home in ZIP Code 89801 (Elko, NV)](languages-spoken-at-home-89801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89801>
+- [Languages Spoken at Home in ZIP Code 90003 (Los Angeles, CA)](languages-spoken-at-home-90003.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/90003>
+- [Languages Spoken at Home in ZIP Code 90044 (Los Angeles, CA)](languages-spoken-at-home-90044.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/90044>
+- [Languages Spoken at Home in ZIP Code 91331 (Pacoima, CA)](languages-spoken-at-home-91331.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/91331>
+- [Languages Spoken at Home in ZIP Code 91335 (Reseda, CA)](languages-spoken-at-home-91335.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/91335>
+- [Languages Spoken at Home in ZIP Code 91710 (Chino, CA)](languages-spoken-at-home-91710.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/91710>
+- [Languages Spoken at Home in ZIP Code 91744 (La Puente, CA)](languages-spoken-at-home-91744.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/91744>
+- [Languages Spoken at Home in ZIP Code 92126 (San Diego, CA)](languages-spoken-at-home-92126.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/92126>
+- [Languages Spoken at Home in ZIP Code 92336 (Fontana, CA)](languages-spoken-at-home-92336.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/92336>
+- [Languages Spoken at Home in ZIP Code 92509 (Riverside, CA)](languages-spoken-at-home-92509.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/92509>
+- [Languages Spoken at Home in ZIP Code 92563 (Murrieta, CA)](languages-spoken-at-home-92563.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/92563>
+- [Languages Spoken at Home in ZIP Code 93065 (Simi Valley, CA)](languages-spoken-at-home-93065.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/93065>
+- [Languages Spoken at Home in ZIP Code 93307 (Bakersfield, CA)](languages-spoken-at-home-93307.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/93307>
+- [Languages Spoken at Home in ZIP Code 93727 (Fresno, CA)](languages-spoken-at-home-93727.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/93727>
+- [Languages Spoken at Home in ZIP Code 94112 (San Francisco, CA)](languages-spoken-at-home-94112.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/94112>
+- [Languages Spoken at Home in ZIP Code 94541 (Hayward, CA)](languages-spoken-at-home-94541.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/94541>
+- [Languages Spoken at Home in ZIP Code 95123 (San Jose, CA)](languages-spoken-at-home-95123.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/95123>
+- [Languages Spoken at Home in ZIP Code 96704 (Captain Cook, HI)](languages-spoken-at-home-96704.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96704>
+- [Languages Spoken at Home in ZIP Code 96706 (Ewa Beach, HI)](languages-spoken-at-home-96706.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96706>
+- [Languages Spoken at Home in ZIP Code 96717 (Hauula, HI)](languages-spoken-at-home-96717.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96717>
+- [Languages Spoken at Home in ZIP Code 96719 (Hawi, HI)](languages-spoken-at-home-96719.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96719>
+- [Languages Spoken at Home in ZIP Code 96734 (Kailua, HI)](languages-spoken-at-home-96734.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96734>
+- [Languages Spoken at Home in ZIP Code 96740 (Kailua Kona, HI)](languages-spoken-at-home-96740.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96740>
+- [Languages Spoken at Home in ZIP Code 96748 (Kaunakakai, HI)](languages-spoken-at-home-96748.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96748>
+- [Languages Spoken at Home in ZIP Code 96749 (Keaau, HI)](languages-spoken-at-home-96749.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96749>
+- [Languages Spoken at Home in ZIP Code 96750 (Kealakekua, HI)](languages-spoken-at-home-96750.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96750>
+- [Languages Spoken at Home in ZIP Code 96757 (Kualapuu, HI)](languages-spoken-at-home-96757.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96757>
+- [Languages Spoken at Home in ZIP Code 96761 (Lahaina, HI)](languages-spoken-at-home-96761.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96761>
+- [Languages Spoken at Home in ZIP Code 96763 (Lanai City, HI)](languages-spoken-at-home-96763.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96763>
+- [Languages Spoken at Home in ZIP Code 96772 (Naalehu, HI)](languages-spoken-at-home-96772.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96772>
+- [Languages Spoken at Home in ZIP Code 96776 (Paauilo, HI)](languages-spoken-at-home-96776.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96776>
+- [Languages Spoken at Home in ZIP Code 96777 (Pahala, HI)](languages-spoken-at-home-96777.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96777>
+- [Languages Spoken at Home in ZIP Code 96782 (Pearl City, HI)](languages-spoken-at-home-96782.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96782>
+- [Languages Spoken at Home in ZIP Code 96789 (Mililani, HI)](languages-spoken-at-home-96789.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96789>
+- [Languages Spoken at Home in ZIP Code 96795 (Waimanalo, HI)](languages-spoken-at-home-96795.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96795>
+- [Languages Spoken at Home in ZIP Code 96813 (Honolulu, HI)](languages-spoken-at-home-96813.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96813>
+- [Languages Spoken at Home in ZIP Code 96816 (Honolulu, HI)](languages-spoken-at-home-96816.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96816>
+- [Languages Spoken at Home in ZIP Code 96848 (Honolulu, HI)](languages-spoken-at-home-96848.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96848>
+- [Languages Spoken at Home in ZIP Code 96857 (Schofield Barracks, HI)](languages-spoken-at-home-96857.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96857>
+- [Languages Spoken at Home in ZIP Code 97005 (Beaverton, OR)](languages-spoken-at-home-97005.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97005>
+- [Languages Spoken at Home in ZIP Code 97006 (Beaverton, OR)](languages-spoken-at-home-97006.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97006>
+- [Languages Spoken at Home in ZIP Code 97007 (Beaverton, OR)](languages-spoken-at-home-97007.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97007>
+- [Languages Spoken at Home in ZIP Code 97008 (Beaverton, OR)](languages-spoken-at-home-97008.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97008>
+- [Languages Spoken at Home in ZIP Code 97070 (Wilsonville, OR)](languages-spoken-at-home-97070.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97070>
+- [Languages Spoken at Home in ZIP Code 97071 (Woodburn, OR)](languages-spoken-at-home-97071.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97071>
+- [Languages Spoken at Home in ZIP Code 97213 (Portland, OR)](languages-spoken-at-home-97213.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97213>
+- [Languages Spoken at Home in ZIP Code 97220 (Portland, OR)](languages-spoken-at-home-97220.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97220>
+- [Languages Spoken at Home in ZIP Code 97223 (Portland, OR)](languages-spoken-at-home-97223.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97223>
+- [Languages Spoken at Home in ZIP Code 97224 (Portland, OR)](languages-spoken-at-home-97224.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97224>
+- [Languages Spoken at Home in ZIP Code 97225 (Portland, OR)](languages-spoken-at-home-97225.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97225>
+- [Languages Spoken at Home in ZIP Code 97229 (Portland, OR)](languages-spoken-at-home-97229.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97229>
+- [Languages Spoken at Home in ZIP Code 97230 (Portland, OR)](languages-spoken-at-home-97230.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97230>
+- [Languages Spoken at Home in ZIP Code 97304 (Salem, OR)](languages-spoken-at-home-97304.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97304>
+- [Languages Spoken at Home in ZIP Code 97305 (Salem, OR)](languages-spoken-at-home-97305.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97305>
+- [Languages Spoken at Home in ZIP Code 97402 (Eugene, OR)](languages-spoken-at-home-97402.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97402>
+- [Languages Spoken at Home in ZIP Code 97504 (Medford, OR)](languages-spoken-at-home-97504.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97504>
+- [Languages Spoken at Home in ZIP Code 97520 (Ashland, OR)](languages-spoken-at-home-97520.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97520>
+- [Languages Spoken at Home in ZIP Code 97527 (Grants Pass, OR)](languages-spoken-at-home-97527.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97527>
+- [Languages Spoken at Home in ZIP Code 98001 (Auburn, WA)](languages-spoken-at-home-98001.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98001>
+- [Languages Spoken at Home in ZIP Code 98003 (Federal Way, WA)](languages-spoken-at-home-98003.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98003>
+- [Languages Spoken at Home in ZIP Code 98026 (Edmonds, WA)](languages-spoken-at-home-98026.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98026>
+- [Languages Spoken at Home in ZIP Code 98031 (Kent, WA)](languages-spoken-at-home-98031.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98031>
+- [Languages Spoken at Home in ZIP Code 98032 (Kent, WA)](languages-spoken-at-home-98032.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98032>
+- [Languages Spoken at Home in ZIP Code 98042 (Kent, WA)](languages-spoken-at-home-98042.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98042>
+- [Languages Spoken at Home in ZIP Code 98056 (Renton, WA)](languages-spoken-at-home-98056.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98056>
+- [Languages Spoken at Home in ZIP Code 98059 (Renton, WA)](languages-spoken-at-home-98059.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98059>
+- [Languages Spoken at Home in ZIP Code 98092 (Auburn, WA)](languages-spoken-at-home-98092.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98092>
+- [Languages Spoken at Home in ZIP Code 98122 (Seattle, WA)](languages-spoken-at-home-98122.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98122>
+- [Languages Spoken at Home in ZIP Code 98133 (Seattle, WA)](languages-spoken-at-home-98133.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98133>
+- [Languages Spoken at Home in ZIP Code 98155 (Seattle, WA)](languages-spoken-at-home-98155.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98155>
+- [Languages Spoken at Home in ZIP Code 98277 (Oak Harbor, WA)](languages-spoken-at-home-98277.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98277>
+- [Languages Spoken at Home in ZIP Code 98312 (Bremerton, WA)](languages-spoken-at-home-98312.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98312>
+- [Languages Spoken at Home in ZIP Code 98374 (Puyallup, WA)](languages-spoken-at-home-98374.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98374>
+- [Languages Spoken at Home in ZIP Code 98404 (Tacoma, WA)](languages-spoken-at-home-98404.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98404>
+- [Languages Spoken at Home in ZIP Code 98445 (Tacoma, WA)](languages-spoken-at-home-98445.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98445>
+- [Languages Spoken at Home in ZIP Code 98501 (Olympia, WA)](languages-spoken-at-home-98501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98501>
+- [Languages Spoken at Home in ZIP Code 98503 (Lacey, WA)](languages-spoken-at-home-98503.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98503>
+- [Languages Spoken at Home in ZIP Code 98584 (Shelton, WA)](languages-spoken-at-home-98584.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98584>
+- [Languages Spoken at Home in ZIP Code 98661 (Vancouver, WA)](languages-spoken-at-home-98661.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98661>
+- [Languages Spoken at Home in ZIP Code 98682 (Vancouver, WA)](languages-spoken-at-home-98682.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98682>
+- [Languages Spoken at Home in ZIP Code 98801 (Wenatchee, WA)](languages-spoken-at-home-98801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98801>
+- [Languages Spoken at Home in ZIP Code 99206 (Spokane, WA)](languages-spoken-at-home-99206.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99206>
+- [Languages Spoken at Home in ZIP Code 99501 (Anchorage, AK)](languages-spoken-at-home-99501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99501>
+- [Languages Spoken at Home in ZIP Code 99504 (Anchorage, AK)](languages-spoken-at-home-99504.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99504>
+- [Languages Spoken at Home in ZIP Code 99507 (Anchorage, AK)](languages-spoken-at-home-99507.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99507>
+- [Languages Spoken at Home in ZIP Code 99515 (Anchorage, AK)](languages-spoken-at-home-99515.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99515>
+- [Languages Spoken at Home in ZIP Code 99517 (Anchorage, AK)](languages-spoken-at-home-99517.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99517>
+- [Languages Spoken at Home in ZIP Code 99519 (Anchorage, AK)](languages-spoken-at-home-99519.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99519>
+- [Languages Spoken at Home in ZIP Code 99556 (Anchor Point, AK)](languages-spoken-at-home-99556.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99556>
+- [Languages Spoken at Home in ZIP Code 99574 (Cordova, AK)](languages-spoken-at-home-99574.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99574>
+- [Languages Spoken at Home in ZIP Code 99577 (Eagle River, AK)](languages-spoken-at-home-99577.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99577>
+- [Languages Spoken at Home in ZIP Code 99620 (Kotlik, AK)](languages-spoken-at-home-99620.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99620>
+- [Languages Spoken at Home in ZIP Code 99623 (Wasilla, AK)](languages-spoken-at-home-99623.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99623>
+- [Languages Spoken at Home in ZIP Code 99645 (Palmer, AK)](languages-spoken-at-home-99645.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99645>
+- [Languages Spoken at Home in ZIP Code 99654 (Wasilla, AK)](languages-spoken-at-home-99654.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99654>
+- [Languages Spoken at Home in ZIP Code 99658 (Saint Marys, AK)](languages-spoken-at-home-99658.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99658>
+- [Languages Spoken at Home in ZIP Code 99672 (Sterling, AK)](languages-spoken-at-home-99672.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99672>
+- [Languages Spoken at Home in ZIP Code 99678 (Togiak, AK)](languages-spoken-at-home-99678.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99678>
+- [Languages Spoken at Home in ZIP Code 99702 (Eielson Afb, AK)](languages-spoken-at-home-99702.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99702>
+- [Languages Spoken at Home in ZIP Code 99723 (Barrow, AK)](languages-spoken-at-home-99723.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99723>
+- [Languages Spoken at Home in ZIP Code 99755 (Denali National Park, AK)](languages-spoken-at-home-99755.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99755>
+- [Languages Spoken at Home in ZIP Code 99760 (Nenana, AK)](languages-spoken-at-home-99760.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99760>
+- [Languages Spoken at Home in ZIP Code 99762 (Nome, AK)](languages-spoken-at-home-99762.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99762>
+- [Languages Spoken at Home in ZIP Code 99901 (Ketchikan, AK)](languages-spoken-at-home-99901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99901>
+- [Languages Spoken at Home in ZIP Code 99925 (Klawock, AK)](languages-spoken-at-home-99925.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99925>
+- [Languages Spoken at Home in Aberdeen, SD: 92.3% Speak Only English](languages-spoken-at-home-aberdeen-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/aberdeen-sd>
+- [Languages Spoken at Home in Abilene, TX: 82.8% Speak Only English](languages-spoken-at-home-abilene-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/abilene-tx>
+- [Languages Spoken at Home in Accomack County, VA: 86.2% Speak Only English](languages-spoken-at-home-accomack-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/accomack-county-va>
+- [Languages Spoken at Home in Adair County, KY: 96.0% Speak Only English](languages-spoken-at-home-adair-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/adair-county-ky>
+- [Languages Spoken at Home in Adair County, MO: 91.8% Speak Only English](languages-spoken-at-home-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/adair-county-mo>
+- [Languages Spoken at Home in Adams County, CO: 70.7% Speak Only English](languages-spoken-at-home-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/adams-county-co>
+- [Languages Spoken at Home in Adams County, IL: 97.6% Speak Only English](languages-spoken-at-home-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/adams-county-il>
+- [Languages Spoken at Home in Adams County, ND: 92.3% Speak Only English](languages-spoken-at-home-adams-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/adams-county-nd>
+- [Languages Spoken at Home in Adams County, OH: 98.8% Speak Only English](languages-spoken-at-home-adams-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/adams-county-oh>
+- [Languages Spoken at Home in Afton, WY: 98.6% Speak Only English](languages-spoken-at-home-afton-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/afton-wy>
+- [Languages Spoken at Home in Aiea, HI: 77.7% Speak Only English](languages-spoken-at-home-aiea-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/aiea-hi>
+- [Languages Spoken at Home in Akron, OH: 91.1% Speak Only English](languages-spoken-at-home-akron-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/akron-oh>
+- [Languages Spoken at Home in Albany, GA: 96.1% Speak Only English](languages-spoken-at-home-albany-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/albany-ga>
+- [Languages Spoken at Home in Albany, NY: 81.5% Speak Only English](languages-spoken-at-home-albany-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/albany-ny>
+- [Languages Spoken at Home in Albany, OR: 87.4% Speak Only English](languages-spoken-at-home-albany-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/albany-or>
+- [Languages Spoken at Home in Albemarle County, VA: 85.6% Speak Only English](languages-spoken-at-home-albemarle-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/albemarle-county-va>
+- [Languages Spoken at Home in Albertville, AL: 72.8% Speak Only English](languages-spoken-at-home-albertville-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/albertville-al>
+- [Languages Spoken at Home in Albuquerque, NM: 74.1% Speak Only English](languages-spoken-at-home-albuquerque-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/albuquerque-nm>
+- [Languages Spoken at Home in Alcoa, TN: 90.3% Speak Only English](languages-spoken-at-home-alcoa-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/alcoa-tn>
+- [Languages Spoken at Home in Aleutians East Borough, AK](languages-spoken-at-home-aleutians-east-borough-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/aleutians-east-borough-ak>
+- [Languages Spoken at Home in Alexandria, KY: 96.6% Speak Only English](languages-spoken-at-home-alexandria-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/alexandria-ky>
+- [Languages Spoken at Home in Alexandria, LA: 94.3% Speak Only English](languages-spoken-at-home-alexandria-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/alexandria-la>
+- [Languages Spoken at Home in Alexandria, VA: 68.9% Speak Only English](languages-spoken-at-home-alexandria-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/alexandria-va>
+- [Languages Spoken at Home in Allegany County, NY: 95.0% Speak Only English](languages-spoken-at-home-allegany-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/allegany-county-ny>
+- [Languages Spoken at Home in Alleghany County, VA: 98.5% Speak Only English](languages-spoken-at-home-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/alleghany-county-va>
+- [Languages Spoken at Home in Allen County, IN: 87.6% Speak Only English](languages-spoken-at-home-allen-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/allen-county-in>
+- [Languages Spoken at Home in Allendale County, SC: 96.3% Speak Only English](languages-spoken-at-home-allendale-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/allendale-county-sc>
+- [Languages Spoken at Home in Allendale, MI: 96.4% Speak Only English](languages-spoken-at-home-allendale-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/allendale-mi>
+- [Languages Spoken at Home in Alliance, NE: 95.5% Speak Only English](languages-spoken-at-home-alliance-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/alliance-ne>
+- [Languages Spoken at Home in Allison Park, PA: 93.6% Speak Only English](languages-spoken-at-home-allison-park-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/allison-park-pa>
+- [Languages Spoken at Home in Altamont, OR: 89.3% Speak Only English](languages-spoken-at-home-altamont-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/altamont-or>
+- [Languages Spoken at Home in Amelia County, VA: 97.0% Speak Only English](languages-spoken-at-home-amelia-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/amelia-county-va>
+- [Languages Spoken at Home in American Falls, ID: 56.8% Speak Only English](languages-spoken-at-home-american-falls-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/american-falls-id>
+- [Languages Spoken at Home in American Fork, UT: 89.6% Speak Only English](languages-spoken-at-home-american-fork-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/american-fork-ut>
+- [Languages Spoken at Home in Amherst Town, MA: 76.7% Speak Only English](languages-spoken-at-home-amherst-town-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/amherst-town-ma>
+- [Languages Spoken at Home in Ammon, ID: 92.3% Speak Only English](languages-spoken-at-home-ammon-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ammon-id>
+- [Languages Spoken at Home in Anaconda-Deer Lodge County, MT](languages-spoken-at-home-anaconda-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/anaconda-deer-lodge-county-mt>
+- [Languages Spoken at Home in Anderson, IN: 92.8% Speak Only English](languages-spoken-at-home-anderson-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/anderson-in>
+- [Languages Spoken at Home in Andover, KS: 90.4% Speak Only English](languages-spoken-at-home-andover-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/andover-ks>
+- [Languages Spoken at Home in Andrew County, MO: 97.3% Speak Only English](languages-spoken-at-home-andrew-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/andrew-county-mo>
+- [Languages Spoken at Home in Ankeny, IA: 92.0% Speak Only English](languages-spoken-at-home-ankeny-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ankeny-ia>
+- [Languages Spoken at Home in Annapolis, MD: 83.2% Speak Only English](languages-spoken-at-home-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/annapolis-md>
+- [Languages Spoken at Home in Ansonia, CT: 69.6% Speak Only English](languages-spoken-at-home-ansonia-ct.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ansonia-ct>
+- [Languages Spoken at Home in Anthony, NM: 11.0% Speak Only English](languages-spoken-at-home-anthony-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/anthony-nm>
+- [Languages Spoken at Home in Apache County, AZ: 49.0% Speak Only English](languages-spoken-at-home-apache-county-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/apache-county-az>
+- [Languages Spoken at Home in Appomattox County, VA: 99.0% Speak Only English](languages-spoken-at-home-appomattox-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/appomattox-county-va>
+- [Languages Spoken at Home in Ardmore, PA: 87.9% Speak Only English](languages-spoken-at-home-ardmore-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ardmore-pa>
+- [Languages Spoken at Home in Arkansas City, KS: 89.0% Speak Only English](languages-spoken-at-home-arkansas-city-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/arkansas-city-ks>
+- [Languages Spoken at Home in Arlington Heights, IL: 71.2% Speak Only English](languages-spoken-at-home-arlington-heights-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/arlington-heights-il>
+- [Languages Spoken at Home in Arlington, MA: 78.0% Speak Only English](languages-spoken-at-home-arlington-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/arlington-ma>
+- [Languages Spoken at Home in Arlington, TN: 94.8% Speak Only English](languages-spoken-at-home-arlington-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/arlington-tn>
+- [Languages Spoken at Home in Arlington, VT: 96.9% Speak Only English](languages-spoken-at-home-arlington-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/arlington-vt>
+- [Languages Spoken at Home in Arnold, MO: 92.2% Speak Only English](languages-spoken-at-home-arnold-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/arnold-mo>
+- [Languages Spoken at Home in Aroostook County, ME: 86.0% Speak Only English](languages-spoken-at-home-aroostook-county-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/aroostook-county-me>
+- [Languages Spoken at Home in Ashland, NE: 95.1% Speak Only English](languages-spoken-at-home-ashland-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ashland-ne>
+- [Languages Spoken at Home in Ashland, NH: 96.1% Speak Only English](languages-spoken-at-home-ashland-nh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ashland-nh>
+- [Languages Spoken at Home in Asotin County, WA: 96.4% Speak Only English](languages-spoken-at-home-asotin-county-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/asotin-county-wa>
+- [Languages Spoken at Home in Assumption Parish, LA: 90.6% Speak Only English](languages-spoken-at-home-assumption-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/assumption-parish-la>
+- [Languages Spoken at Home in Atascocita, TX: 73.9% Speak Only English](languages-spoken-at-home-atascocita-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/atascocita-tx>
+- [Languages Spoken at Home in Atchison County, MO: 97.5% Speak Only English](languages-spoken-at-home-atchison-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/atchison-county-mo>
+- [Languages Spoken at Home in Atchison, KS: 95.3% Speak Only English](languages-spoken-at-home-atchison-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/atchison-ks>
+- [Languages Spoken at Home in Athens, TN: 93.1% Speak Only English](languages-spoken-at-home-athens-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/athens-tn>
+- [Languages Spoken at Home in Atkinson County, GA: 74.3% Speak Only English](languages-spoken-at-home-atkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/atkinson-county-ga>
+- [Languages Spoken at Home in Atoka County, OK: 96.2% Speak Only English](languages-spoken-at-home-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/atoka-county-ok>
+- [Languages Spoken at Home in Auburn, ME: 90.7% Speak Only English](languages-spoken-at-home-auburn-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/auburn-me>
+- [Languages Spoken at Home in Auburn, NY: 95.7% Speak Only English](languages-spoken-at-home-auburn-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/auburn-ny>
+- [Languages Spoken at Home in Auburn, WA: 64.5% Speak Only English](languages-spoken-at-home-auburn-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/auburn-wa>
+- [Languages Spoken at Home in Audrain County, MO: 95.1% Speak Only English](languages-spoken-at-home-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/audrain-county-mo>
+- [Languages Spoken at Home in Augusta-Richmond County, GA](languages-spoken-at-home-augusta-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/augusta-richmond-county-ga>
+- [Languages Spoken at Home in Aurora, NE: 98.1% Speak Only English](languages-spoken-at-home-aurora-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/aurora-ne>
+- [Languages Spoken at Home in Avon, IN: 87.4% Speak Only English](languages-spoken-at-home-avon-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/avon-in>
+- [Languages Spoken at Home in Avoyelles Parish, LA: 91.3% Speak Only English](languages-spoken-at-home-avoyelles-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/avoyelles-parish-la>
+- [Languages Spoken at Home in Bainbridge Island, WA: 93.6% Speak Only English](languages-spoken-at-home-bainbridge-island-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bainbridge-island-wa>
+- [Languages Spoken at Home in Baker County, FL: 96.8% Speak Only English](languages-spoken-at-home-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baker-county-fl>
+- [Languages Spoken at Home in Baker, LA: 99.6% Speak Only English](languages-spoken-at-home-baker-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baker-la>
+- [Languages Spoken at Home in Baldwin County, AL: 94.1% Speak Only English](languages-spoken-at-home-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baldwin-county-al>
+- [Languages Spoken at Home in Baldwin, NY: 68.7% Speak Only English](languages-spoken-at-home-baldwin-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baldwin-ny>
+- [Languages Spoken at Home in Baltimore city, MD: 88.0% Speak Only English](languages-spoken-at-home-baltimore-city-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baltimore-city-md>
+- [Languages Spoken at Home in Bandera County, TX: 85.8% Speak Only English](languages-spoken-at-home-bandera-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bandera-county-tx>
+- [Languages Spoken at Home in Barbour County, AL: 92.7% Speak Only English](languages-spoken-at-home-barbour-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/barbour-county-al>
+- [Languages Spoken at Home in Barron County, WI: 96.0% Speak Only English](languages-spoken-at-home-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/barron-county-wi>
+- [Languages Spoken at Home in Bartlett, TN: 91.6% Speak Only English](languages-spoken-at-home-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bartlett-tn>
+- [Languages Spoken at Home in Bastrop County, TX: 66.7% Speak Only English](languages-spoken-at-home-bastrop-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bastrop-county-tx>
+- [Languages Spoken at Home in Bates County, MO: 97.1% Speak Only English](languages-spoken-at-home-bates-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bates-county-mo>
+- [Languages Spoken at Home in Bath County, VA: 95.8% Speak Only English](languages-spoken-at-home-bath-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bath-county-va>
+- [Languages Spoken at Home in Baton Rouge, LA: 90.2% Speak Only English](languages-spoken-at-home-baton-rouge-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baton-rouge-la>
+- [Languages Spoken at Home in Battle Creek, MI: 88.9% Speak Only English](languages-spoken-at-home-battle-creek-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/battle-creek-mi>
+- [Languages Spoken at Home in Battle Mountain, NV: 95.5% Speak Only English](languages-spoken-at-home-battle-mountain-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/battle-mountain-nv>
+- [Languages Spoken at Home in Baxter County, AR: 97.0% Speak Only English](languages-spoken-at-home-baxter-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baxter-county-ar>
+- [Languages Spoken at Home in Bay County, FL: 89.1% Speak Only English](languages-spoken-at-home-bay-county-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bay-county-fl>
+- [Languages Spoken at Home in Bay St. Louis, MS: 94.5% Speak Only English](languages-spoken-at-home-bay-st-louis-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bay-st-louis-ms>
+- [Languages Spoken at Home in Bayfield County, WI: 96.9% Speak Only English](languages-spoken-at-home-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bayfield-county-wi>
+- [Languages Spoken at Home in Baylor County, TX: 91.5% Speak Only English](languages-spoken-at-home-baylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baylor-county-tx>
+- [Languages Spoken at Home in Beaufort County, NC: 93.8% Speak Only English](languages-spoken-at-home-beaufort-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/beaufort-county-nc>
+- [Languages Spoken at Home in Beaver County, PA: 96.7% Speak Only English](languages-spoken-at-home-beaver-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/beaver-county-pa>
+- [Languages Spoken at Home in Beaverhead County, MT: 96.0% Speak Only English](languages-spoken-at-home-beaverhead-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/beaverhead-county-mt>
+- [Languages Spoken at Home in Becker County, MN: 97.0% Speak Only English](languages-spoken-at-home-becker-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/becker-county-mn>
+- [Languages Spoken at Home in Beckham County, OK: 92.2% Speak Only English](languages-spoken-at-home-beckham-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/beckham-county-ok>
+- [Languages Spoken at Home in Bedford County, PA: 97.0% Speak Only English](languages-spoken-at-home-bedford-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bedford-county-pa>
+- [Languages Spoken at Home in Bedford County, TN: 85.9% Speak Only English](languages-spoken-at-home-bedford-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bedford-county-tn>
+- [Languages Spoken at Home in Beebe, AR: 97.4% Speak Only English](languages-spoken-at-home-beebe-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/beebe-ar>
+- [Languages Spoken at Home in Bella Vista, AR: 97.4% Speak Only English](languages-spoken-at-home-bella-vista-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bella-vista-ar>
+- [Languages Spoken at Home in Belle Chasse, LA: 92.0% Speak Only English](languages-spoken-at-home-belle-chasse-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/belle-chasse-la>
+- [Languages Spoken at Home in Belle Fourche, SD: 95.3% Speak Only English](languages-spoken-at-home-belle-fourche-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/belle-fourche-sd>
+- [Languages Spoken at Home in Bellevue, WA: 51.2% Speak Only English](languages-spoken-at-home-bellevue-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bellevue-wa>
+- [Languages Spoken at Home in Belmont County, OH: 98.4% Speak Only English](languages-spoken-at-home-belmont-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/belmont-county-oh>
+- [Languages Spoken at Home in Belton, MO: 96.5% Speak Only English](languages-spoken-at-home-belton-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/belton-mo>
+- [Languages Spoken at Home in Ben Hill County, GA: 92.9% Speak Only English](languages-spoken-at-home-ben-hill-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ben-hill-county-ga>
+- [Languages Spoken at Home in Benton County, MN: 94.5% Speak Only English](languages-spoken-at-home-benton-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/benton-county-mn>
+- [Languages Spoken at Home in Bentonville, AR: 82.4% Speak Only English](languages-spoken-at-home-bentonville-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bentonville-ar>
+- [Languages Spoken at Home in Berkeley County, SC: 90.0% Speak Only English](languages-spoken-at-home-berkeley-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/berkeley-county-sc>
+- [Languages Spoken at Home in Berkshire County, MA: 91.9% Speak Only English](languages-spoken-at-home-berkshire-county-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/berkshire-county-ma>
+- [Languages Spoken at Home in Berthoud, CO: 93.0% Speak Only English](languages-spoken-at-home-berthoud-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/berthoud-co>
+- [Languages Spoken at Home in Bertie County, NC: 96.1% Speak Only English](languages-spoken-at-home-bertie-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bertie-county-nc>
+- [Languages Spoken at Home in Bessemer, AL: 90.1% Speak Only English](languages-spoken-at-home-bessemer-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bessemer-al>
+- [Languages Spoken at Home in Bethany, OK: 76.9% Speak Only English](languages-spoken-at-home-bethany-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bethany-ok>
+- [Languages Spoken at Home in Bethel Census Area, AK: 41.8% Speak Only English](languages-spoken-at-home-bethel-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bethel-census-area-ak>
+- [Languages Spoken at Home in Bethesda, MD: 69.7% Speak Only English](languages-spoken-at-home-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bethesda-md>
+- [Languages Spoken at Home in Beverly, MA: 88.8% Speak Only English](languages-spoken-at-home-beverly-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/beverly-ma>
+- [Languages Spoken at Home in Big Horn County, WY: 93.5% Speak Only English](languages-spoken-at-home-big-horn-county-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/big-horn-county-wy>
+- [Languages Spoken at Home in Big Sky, MT: 93.3% Speak Only English](languages-spoken-at-home-big-sky-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/big-sky-mt>
+- [Languages Spoken at Home in Bigfork, MT: 96.3% Speak Only English](languages-spoken-at-home-bigfork-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bigfork-mt>
+- [Languages Spoken at Home in Biloxi, MS: 88.9% Speak Only English](languages-spoken-at-home-biloxi-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/biloxi-ms>
+- [Languages Spoken at Home in Birmingham, MI: 89.2% Speak Only English](languages-spoken-at-home-birmingham-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/birmingham-mi>
+- [Languages Spoken at Home in Bixby, OK: 91.6% Speak Only English](languages-spoken-at-home-bixby-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bixby-ok>
+- [Languages Spoken at Home in Blackfoot, ID: 88.2% Speak Only English](languages-spoken-at-home-blackfoot-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/blackfoot-id>
+- [Languages Spoken at Home in Blaine County, ID: 76.3% Speak Only English](languages-spoken-at-home-blaine-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/blaine-county-id>
+- [Languages Spoken at Home in Bloomington, IN: 83.3% Speak Only English](languages-spoken-at-home-bloomington-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bloomington-in>
+- [Languages Spoken at Home in Blount County, TN: 96.3% Speak Only English](languages-spoken-at-home-blount-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/blount-county-tn>
+- [Languages Spoken at Home in Blue Earth County, MN: 92.3% Speak Only English](languages-spoken-at-home-blue-earth-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/blue-earth-county-mn>
+- [Languages Spoken at Home in Bluffdale, UT: 90.3% Speak Only English](languages-spoken-at-home-bluffdale-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bluffdale-ut>
+- [Languages Spoken at Home in Bluffton, SC: 89.8% Speak Only English](languages-spoken-at-home-bluffton-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bluffton-sc>
+- [Languages Spoken at Home in Boiling Springs, SC: 81.2% Speak Only English](languages-spoken-at-home-boiling-springs-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boiling-springs-sc>
+- [Languages Spoken at Home in Boise City, ID: 88.9% Speak Only English](languages-spoken-at-home-boise-city-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boise-city-id>
+- [Languages Spoken at Home in Bon Homme County, SD: 93.3% Speak Only English](languages-spoken-at-home-bon-homme-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bon-homme-county-sd>
+- [Languages Spoken at Home in Bonner Springs, KS: 85.4% Speak Only English](languages-spoken-at-home-bonner-springs-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bonner-springs-ks>
+- [Languages Spoken at Home in Bonners Ferry, ID: 92.8% Speak Only English](languages-spoken-at-home-bonners-ferry-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bonners-ferry-id>
+- [Languages Spoken at Home in Bonneville County, ID: 90.3% Speak Only English](languages-spoken-at-home-bonneville-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bonneville-county-id>
+- [Languages Spoken at Home in Boone County, IN: 92.8% Speak Only English](languages-spoken-at-home-boone-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boone-county-in>
+- [Languages Spoken at Home in Boone County, WV: 99.0% Speak Only English](languages-spoken-at-home-boone-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boone-county-wv>
+- [Languages Spoken at Home in Boone, IA: 98.1% Speak Only English](languages-spoken-at-home-boone-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boone-ia>
+- [Languages Spoken at Home in Borden County, TX: 95.3% Speak Only English](languages-spoken-at-home-borden-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/borden-county-tx>
+- [Languages Spoken at Home in Bossier City, LA: 87.8% Speak Only English](languages-spoken-at-home-bossier-city-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bossier-city-la>
+- [Languages Spoken at Home in Boulder County, CO: 84.9% Speak Only English](languages-spoken-at-home-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boulder-county-co>
+- [Languages Spoken at Home in Bourbon County, KY: 93.7% Speak Only English](languages-spoken-at-home-bourbon-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bourbon-county-ky>
+- [Languages Spoken at Home in Bowman County, ND: 97.1% Speak Only English](languages-spoken-at-home-bowman-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bowman-county-nd>
+- [Languages Spoken at Home in Box Butte County, NE: 94.1% Speak Only English](languages-spoken-at-home-box-butte-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/box-butte-county-ne>
+- [Languages Spoken at Home in Box Elder County, UT: 92.3% Speak Only English](languages-spoken-at-home-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/box-elder-county-ut>
+- [Languages Spoken at Home in Box Elder, SD: 95.8% Speak Only English](languages-spoken-at-home-box-elder-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/box-elder-sd>
+- [Languages Spoken at Home in Boynton Beach, FL: 62.0% Speak Only English](languages-spoken-at-home-boynton-beach-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boynton-beach-fl>
+- [Languages Spoken at Home in Bradley County, AR: 86.1% Speak Only English](languages-spoken-at-home-bradley-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bradley-county-ar>
+- [Languages Spoken at Home in Branch County, MI: 88.3% Speak Only English](languages-spoken-at-home-branch-county-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/branch-county-mi>
+- [Languages Spoken at Home in Brandon, SD: 95.9% Speak Only English](languages-spoken-at-home-brandon-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brandon-sd>
+- [Languages Spoken at Home in Brattleboro, VT: 95.2% Speak Only English](languages-spoken-at-home-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brattleboro-vt>
+- [Languages Spoken at Home in Braxton County, WV: 99.7% Speak Only English](languages-spoken-at-home-braxton-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/braxton-county-wv>
+- [Languages Spoken at Home in Brazoria County, TX: 72.2% Speak Only English](languages-spoken-at-home-brazoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brazoria-county-tx>
+- [Languages Spoken at Home in Brazos County, TX: 76.2% Speak Only English](languages-spoken-at-home-brazos-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brazos-county-tx>
+- [Languages Spoken at Home in Brewer, ME: 98.1% Speak Only English](languages-spoken-at-home-brewer-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brewer-me>
+- [Languages Spoken at Home in Bridgewater Town, MA: 87.7% Speak Only English](languages-spoken-at-home-bridgewater-town-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bridgewater-town-ma>
+- [Languages Spoken at Home in Brigham City, UT: 91.6% Speak Only English](languages-spoken-at-home-brigham-city-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brigham-city-ut>
+- [Languages Spoken at Home in Bristol County, MA: 78.3% Speak Only English](languages-spoken-at-home-bristol-county-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bristol-county-ma>
+- [Languages Spoken at Home in Bristol, CT: 77.5% Speak Only English](languages-spoken-at-home-bristol-ct.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bristol-ct>
+- [Languages Spoken at Home in Broadwater County, MT: 97.9% Speak Only English](languages-spoken-at-home-broadwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/broadwater-county-mt>
+- [Languages Spoken at Home in Broken Bow, NE: 96.6% Speak Only English](languages-spoken-at-home-broken-bow-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/broken-bow-ne>
+- [Languages Spoken at Home in Brookings County, SD: 90.3% Speak Only English](languages-spoken-at-home-brookings-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brookings-county-sd>
+- [Languages Spoken at Home in Brookings, SD: 88.6% Speak Only English](languages-spoken-at-home-brookings-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brookings-sd>
+- [Languages Spoken at Home in Brooks County, GA: 93.9% Speak Only English](languages-spoken-at-home-brooks-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brooks-county-ga>
+- [Languages Spoken at Home in Brooks County, TX: 41.2% Speak Only English](languages-spoken-at-home-brooks-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brooks-county-tx>
+- [Languages Spoken at Home in Broomfield County, CO: 85.9% Speak Only English](languages-spoken-at-home-broomfield-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/broomfield-county-co>
+- [Languages Spoken at Home in Brown County, NE: 95.0% Speak Only English](languages-spoken-at-home-brown-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brown-county-ne>
+- [Languages Spoken at Home in Brown County, SD: 93.4% Speak Only English](languages-spoken-at-home-brown-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brown-county-sd>
+- [Languages Spoken at Home in Brownsburg, IN: 89.5% Speak Only English](languages-spoken-at-home-brownsburg-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brownsburg-in>
+- [Languages Spoken at Home in Brule County, SD: 94.4% Speak Only English](languages-spoken-at-home-brule-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brule-county-sd>
+- [Languages Spoken at Home in Brunswick County, NC: 95.0% Speak Only English](languages-spoken-at-home-brunswick-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brunswick-county-nc>
+- [Languages Spoken at Home in Brunswick County, VA: 95.8% Speak Only English](languages-spoken-at-home-brunswick-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brunswick-county-va>
+- [Languages Spoken at Home in Bryan County, GA: 89.4% Speak Only English](languages-spoken-at-home-bryan-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bryan-county-ga>
+- [Languages Spoken at Home in Bryan County, OK: 94.6% Speak Only English](languages-spoken-at-home-bryan-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bryan-county-ok>
+- [Languages Spoken at Home in Buchanan County, MO: 93.8% Speak Only English](languages-spoken-at-home-buchanan-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/buchanan-county-mo>
+- [Languages Spoken at Home in Buchanan County, VA: 97.1% Speak Only English](languages-spoken-at-home-buchanan-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/buchanan-county-va>
+- [Languages Spoken at Home in Buckhall, VA: 73.5% Speak Only English](languages-spoken-at-home-buckhall-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/buckhall-va>
+- [Languages Spoken at Home in Buckhannon, WV: 97.3% Speak Only English](languages-spoken-at-home-buckhannon-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/buckhannon-wv>
+- [Languages Spoken at Home in Bucksport, ME: 99.1% Speak Only English](languages-spoken-at-home-bucksport-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bucksport-me>
+- [Languages Spoken at Home in Buffalo County, NE: 91.2% Speak Only English](languages-spoken-at-home-buffalo-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/buffalo-county-ne>
+- [Languages Spoken at Home in Buffalo, NY: 80.8% Speak Only English](languages-spoken-at-home-buffalo-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/buffalo-ny>
+- [Languages Spoken at Home in Bullitt County, KY: 96.9% Speak Only English](languages-spoken-at-home-bullitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bullitt-county-ky>
+- [Languages Spoken at Home in Bulloch County, GA: 93.4% Speak Only English](languages-spoken-at-home-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bulloch-county-ga>
+- [Languages Spoken at Home in Burke County, GA: 96.9% Speak Only English](languages-spoken-at-home-burke-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/burke-county-ga>
+- [Languages Spoken at Home in Burke County, NC: 90.7% Speak Only English](languages-spoken-at-home-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/burke-county-nc>
+- [Languages Spoken at Home in Burleigh County, ND: 95.4% Speak Only English](languages-spoken-at-home-burleigh-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/burleigh-county-nd>
+- [Languages Spoken at Home in Burlington County, NJ: 85.5% Speak Only English](languages-spoken-at-home-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/burlington-county-nj>
+- [Languages Spoken at Home in Burnsville, MN: 78.5% Speak Only English](languages-spoken-at-home-burnsville-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/burnsville-mn>
+- [Languages Spoken at Home in Burt County, NE: 97.1% Speak Only English](languages-spoken-at-home-burt-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/burt-county-ne>
+- [Languages Spoken at Home in Butler County, KS: 95.3% Speak Only English](languages-spoken-at-home-butler-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/butler-county-ks>
+- [Languages Spoken at Home in Butler County, KY: 90.1% Speak Only English](languages-spoken-at-home-butler-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/butler-county-ky>
+- [Languages Spoken at Home in Butler County, MO: 98.2% Speak Only English](languages-spoken-at-home-butler-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/butler-county-mo>
+- [Languages Spoken at Home in Butts County, GA: 96.1% Speak Only English](languages-spoken-at-home-butts-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/butts-county-ga>
+- [Languages Spoken at Home in Cabot, AR: 96.4% Speak Only English](languages-spoken-at-home-cabot-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cabot-ar>
+- [Languages Spoken at Home in Caddo County, OK: 90.6% Speak Only English](languages-spoken-at-home-caddo-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/caddo-county-ok>
+- [Languages Spoken at Home in Calcasieu Parish, LA: 93.5% Speak Only English](languages-spoken-at-home-calcasieu-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/calcasieu-parish-la>
+- [Languages Spoken at Home in Calhoun County, AR: 96.4% Speak Only English](languages-spoken-at-home-calhoun-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/calhoun-county-ar>
+- [Languages Spoken at Home in Calhoun County, SC: 96.3% Speak Only English](languages-spoken-at-home-calhoun-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/calhoun-county-sc>
+- [Languages Spoken at Home in Calhoun County, TX: 72.6% Speak Only English](languages-spoken-at-home-calhoun-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/calhoun-county-tx>
+- [Languages Spoken at Home in Calhoun County, WV: 99.5% Speak Only English](languages-spoken-at-home-calhoun-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/calhoun-county-wv>
+- [Languages Spoken at Home in Callahan County, TX: 92.5% Speak Only English](languages-spoken-at-home-callahan-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/callahan-county-tx>
+- [Languages Spoken at Home in Calumet City, IL: 82.2% Speak Only English](languages-spoken-at-home-calumet-city-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/calumet-city-il>
+- [Languages Spoken at Home in Camas County, ID: 92.3% Speak Only English](languages-spoken-at-home-camas-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/camas-county-id>
+- [Languages Spoken at Home in Camas, WA: 84.8% Speak Only English](languages-spoken-at-home-camas-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/camas-wa>
+- [Languages Spoken at Home in Camden County, GA: 94.0% Speak Only English](languages-spoken-at-home-camden-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/camden-county-ga>
+- [Languages Spoken at Home in Camden County, MO: 96.1% Speak Only English](languages-spoken-at-home-camden-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/camden-county-mo>
+- [Languages Spoken at Home in Camden County, NJ: 78.2% Speak Only English](languages-spoken-at-home-camden-county-nj.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/camden-county-nj>
+- [Languages Spoken at Home in Canyon County, ID: 80.8% Speak Only English](languages-spoken-at-home-canyon-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/canyon-county-id>
+- [Languages Spoken at Home in Cape Girardeau, MO: 94.3% Speak Only English](languages-spoken-at-home-cape-girardeau-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cape-girardeau-mo>
+- [Languages Spoken at Home in Carbon County, WY: 89.7% Speak Only English](languages-spoken-at-home-carbon-county-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carbon-county-wy>
+- [Languages Spoken at Home in Carlin, NV: 89.9% Speak Only English](languages-spoken-at-home-carlin-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carlin-nv>
+- [Languages Spoken at Home in Carlisle County, KY: 98.0% Speak Only English](languages-spoken-at-home-carlisle-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carlisle-county-ky>
+- [Languages Spoken at Home in Carlisle, PA: 88.9% Speak Only English](languages-spoken-at-home-carlisle-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carlisle-pa>
+- [Languages Spoken at Home in Carlsbad, CA: 82.3% Speak Only English](languages-spoken-at-home-carlsbad-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carlsbad-ca>
+- [Languages Spoken at Home in Carlton County, MN: 96.4% Speak Only English](languages-spoken-at-home-carlton-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carlton-county-mn>
+- [Languages Spoken at Home in Carmel, IN: 83.4% Speak Only English](languages-spoken-at-home-carmel-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carmel-in>
+- [Languages Spoken at Home in Carnot-Moon, PA: 90.4% Speak Only English](languages-spoken-at-home-carnot-moon-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carnot-moon-pa>
+- [Languages Spoken at Home in Carolina, RI: 100.0% Speak Only English](languages-spoken-at-home-carolina-ri.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carolina-ri>
+- [Languages Spoken at Home in Carroll County, AR: 86.8% Speak Only English](languages-spoken-at-home-carroll-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carroll-county-ar>
+- [Languages Spoken at Home in Carroll County, GA: 92.0% Speak Only English](languages-spoken-at-home-carroll-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carroll-county-ga>
+- [Languages Spoken at Home in Carroll County, IN: 96.5% Speak Only English](languages-spoken-at-home-carroll-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carroll-county-in>
+- [Languages Spoken at Home in Carroll County, KY: 93.3% Speak Only English](languages-spoken-at-home-carroll-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carroll-county-ky>
+- [Languages Spoken at Home in Carroll County, OH: 94.6% Speak Only English](languages-spoken-at-home-carroll-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carroll-county-oh>
+- [Languages Spoken at Home in Carrollton, TX: 59.3% Speak Only English](languages-spoken-at-home-carrollton-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carrollton-tx>
+- [Languages Spoken at Home in Carter County, MO: 96.4% Speak Only English](languages-spoken-at-home-carter-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carter-county-mo>
+- [Languages Spoken at Home in Carter County, MT: 99.7% Speak Only English](languages-spoken-at-home-carter-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carter-county-mt>
+- [Languages Spoken at Home in Carteret County, NC: 94.6% Speak Only English](languages-spoken-at-home-carteret-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carteret-county-nc>
+- [Languages Spoken at Home in Casas Adobes, AZ: 85.1% Speak Only English](languages-spoken-at-home-casas-adobes-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/casas-adobes-az>
+- [Languages Spoken at Home in Cascade County, MT: 95.9% Speak Only English](languages-spoken-at-home-cascade-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cascade-county-mt>
+- [Languages Spoken at Home in Casey County, KY: 93.7% Speak Only English](languages-spoken-at-home-casey-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/casey-county-ky>
+- [Languages Spoken at Home in Cass County, IN: 85.2% Speak Only English](languages-spoken-at-home-cass-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cass-county-in>
+- [Languages Spoken at Home in Cass County, NE: 96.4% Speak Only English](languages-spoken-at-home-cass-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cass-county-ne>
+- [Languages Spoken at Home in Casselton, ND: 97.9% Speak Only English](languages-spoken-at-home-casselton-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/casselton-nd>
+- [Languages Spoken at Home in Castleton, VT: 91.6% Speak Only English](languages-spoken-at-home-castleton-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/castleton-vt>
+- [Languages Spoken at Home in Caswell County, NC: 93.6% Speak Only English](languages-spoken-at-home-caswell-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/caswell-county-nc>
+- [Languages Spoken at Home in Catahoula Parish, LA: 98.3% Speak Only English](languages-spoken-at-home-catahoula-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/catahoula-parish-la>
+- [Languages Spoken at Home in Cattaraugus County, NY: 94.0% Speak Only English](languages-spoken-at-home-cattaraugus-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cattaraugus-county-ny>
+- [Languages Spoken at Home in Cave Spring, VA: 85.6% Speak Only English](languages-spoken-at-home-cave-spring-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cave-spring-va>
+- [Languages Spoken at Home in Cecil County, MD: 93.1% Speak Only English](languages-spoken-at-home-cecil-county-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cecil-county-md>
+- [Languages Spoken at Home in Cedar County, IA: 98.3% Speak Only English](languages-spoken-at-home-cedar-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cedar-county-ia>
+- [Languages Spoken at Home in Cedar County, MO: 97.3% Speak Only English](languages-spoken-at-home-cedar-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cedar-county-mo>
+- [Languages Spoken at Home in Cedar County, NE: 97.6% Speak Only English](languages-spoken-at-home-cedar-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cedar-county-ne>
+- [Languages Spoken at Home in Cedar Mill, OR: 73.7% Speak Only English](languages-spoken-at-home-cedar-mill-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cedar-mill-or>
+- [Languages Spoken at Home in Cedar Park, TX: 73.5% Speak Only English](languages-spoken-at-home-cedar-park-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cedar-park-tx>
+- [Languages Spoken at Home in Center Point, AL: 93.3% Speak Only English](languages-spoken-at-home-center-point-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/center-point-al>
+- [Languages Spoken at Home in Centereach, NY: 79.7% Speak Only English](languages-spoken-at-home-centereach-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/centereach-ny>
+- [Languages Spoken at Home in Centerton, AR: 88.0% Speak Only English](languages-spoken-at-home-centerton-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/centerton-ar>
+- [Languages Spoken at Home in Central City, NE: 98.1% Speak Only English](languages-spoken-at-home-central-city-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/central-city-ne>
+- [Languages Spoken at Home in Central Point, OR: 87.5% Speak Only English](languages-spoken-at-home-central-point-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/central-point-or>
+- [Languages Spoken at Home in Chaffee County, CO: 94.8% Speak Only English](languages-spoken-at-home-chaffee-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chaffee-county-co>
+- [Languages Spoken at Home in Champaign, IL: 76.2% Speak Only English](languages-spoken-at-home-champaign-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/champaign-il>
+- [Languages Spoken at Home in Champlin, MN: 87.3% Speak Only English](languages-spoken-at-home-champlin-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/champlin-mn>
+- [Languages Spoken at Home in Chanhassen, MN: 89.3% Speak Only English](languages-spoken-at-home-chanhassen-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chanhassen-mn>
+- [Languages Spoken at Home in Chaparral, NM: 27.1% Speak Only English](languages-spoken-at-home-chaparral-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chaparral-nm>
+- [Languages Spoken at Home in Charles County, MD: 89.8% Speak Only English](languages-spoken-at-home-charles-county-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/charles-county-md>
+- [Languages Spoken at Home in Charles Mix County, SD: 93.2% Speak Only English](languages-spoken-at-home-charles-mix-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/charles-mix-county-sd>
+- [Languages Spoken at Home in Charles Town, WV: 88.4% Speak Only English](languages-spoken-at-home-charles-town-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/charles-town-wv>
+- [Languages Spoken at Home in Charleston County, SC: 91.0% Speak Only English](languages-spoken-at-home-charleston-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/charleston-county-sc>
+- [Languages Spoken at Home in Chase County, NE: 88.4% Speak Only English](languages-spoken-at-home-chase-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chase-county-ne>
+- [Languages Spoken at Home in Chatham County, NC: 84.9% Speak Only English](languages-spoken-at-home-chatham-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chatham-county-nc>
+- [Languages Spoken at Home in Chattanooga, TN: 88.0% Speak Only English](languages-spoken-at-home-chattanooga-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chattanooga-tn>
+- [Languages Spoken at Home in Chautauqua County, NY: 90.8% Speak Only English](languages-spoken-at-home-chautauqua-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chautauqua-county-ny>
+- [Languages Spoken at Home in Chelsea, AL: 92.1% Speak Only English](languages-spoken-at-home-chelsea-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chelsea-al>
+- [Languages Spoken at Home in Chelsea, MA: 29.4% Speak Only English](languages-spoken-at-home-chelsea-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chelsea-ma>
+- [Languages Spoken at Home in Chena Ridge, AK: 94.7% Speak Only English](languages-spoken-at-home-chena-ridge-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chena-ridge-ak>
+- [Languages Spoken at Home in Cherokee County, GA: 86.7% Speak Only English](languages-spoken-at-home-cherokee-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cherokee-county-ga>
+- [Languages Spoken at Home in Cherokee County, IA: 93.9% Speak Only English](languages-spoken-at-home-cherokee-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cherokee-county-ia>
+- [Languages Spoken at Home in Cherry County, NE: 94.4% Speak Only English](languages-spoken-at-home-cherry-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cherry-county-ne>
+- [Languages Spoken at Home in Chesterfield County, VA: 86.0% Speak Only English](languages-spoken-at-home-chesterfield-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chesterfield-county-va>
+- [Languages Spoken at Home in Cheyenne County, CO: 94.0% Speak Only English](languages-spoken-at-home-cheyenne-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cheyenne-county-co>
+- [Languages Spoken at Home in Cheyenne County, KS: 93.8% Speak Only English](languages-spoken-at-home-cheyenne-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cheyenne-county-ks>
+- [Languages Spoken at Home in Chickasha, OK: 96.5% Speak Only English](languages-spoken-at-home-chickasha-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chickasha-ok>
+- [Languages Spoken at Home in Childress County, TX: 82.7% Speak Only English](languages-spoken-at-home-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/childress-county-tx>
+- [Languages Spoken at Home in Chillum, MD: 34.6% Speak Only English](languages-spoken-at-home-chillum-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chillum-md>
+- [Languages Spoken at Home in Chippewa County, MN: 89.9% Speak Only English](languages-spoken-at-home-chippewa-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chippewa-county-mn>
+- [Languages Spoken at Home in Choctaw County, AL: 98.0% Speak Only English](languages-spoken-at-home-choctaw-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/choctaw-county-al>
+- [Languages Spoken at Home in Choctaw County, OK: 95.5% Speak Only English](languages-spoken-at-home-choctaw-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/choctaw-county-ok>
+- [Languages Spoken at Home in Christian County, MO: 95.8% Speak Only English](languages-spoken-at-home-christian-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/christian-county-mo>
+- [Languages Spoken at Home in Christiansburg, VA: 92.6% Speak Only English](languages-spoken-at-home-christiansburg-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/christiansburg-va>
+- [Languages Spoken at Home in Chugach Census Area, AK: 86.4% Speak Only English](languages-spoken-at-home-chugach-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chugach-census-area-ak>
+- [Languages Spoken at Home in Cicero, IL: 20.2% Speak Only English](languages-spoken-at-home-cicero-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cicero-il>
+- [Languages Spoken at Home in Cimarron Hills, CO: 85.8% Speak Only English](languages-spoken-at-home-cimarron-hills-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cimarron-hills-co>
+- [Languages Spoken at Home in Claiborne, LA: 94.9% Speak Only English](languages-spoken-at-home-claiborne-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/claiborne-la>
+- [Languages Spoken at Home in Clarendon County, SC: 96.7% Speak Only English](languages-spoken-at-home-clarendon-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clarendon-county-sc>
+- [Languages Spoken at Home in Clarion County, PA: 96.7% Speak Only English](languages-spoken-at-home-clarion-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clarion-county-pa>
+- [Languages Spoken at Home in Clark County, IL: 97.8% Speak Only English](languages-spoken-at-home-clark-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clark-county-il>
+- [Languages Spoken at Home in Clark County, WI: 81.7% Speak Only English](languages-spoken-at-home-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clark-county-wi>
+- [Languages Spoken at Home in Clark, SD: 93.7% Speak Only English](languages-spoken-at-home-clark-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clark-sd>
+- [Languages Spoken at Home in Clarksville, IN: 87.1% Speak Only English](languages-spoken-at-home-clarksville-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clarksville-in>
+- [Languages Spoken at Home in Clay County, FL: 89.2% Speak Only English](languages-spoken-at-home-clay-county-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clay-county-fl>
+- [Languages Spoken at Home in Clay County, GA: 98.3% Speak Only English](languages-spoken-at-home-clay-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clay-county-ga>
+- [Languages Spoken at Home in Clay County, IL: 98.8% Speak Only English](languages-spoken-at-home-clay-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clay-county-il>
+- [Languages Spoken at Home in Clay County, MN: 93.1% Speak Only English](languages-spoken-at-home-clay-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clay-county-mn>
+- [Languages Spoken at Home in Clay County, MO: 92.1% Speak Only English](languages-spoken-at-home-clay-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clay-county-mo>
+- [Languages Spoken at Home in Clay County, NC: 97.6% Speak Only English](languages-spoken-at-home-clay-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clay-county-nc>
+- [Languages Spoken at Home in Claymont, DE: 80.8% Speak Only English](languages-spoken-at-home-claymont-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/claymont-de>
+- [Languages Spoken at Home in Clayton, MO: 84.7% Speak Only English](languages-spoken-at-home-clayton-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clayton-mo>
+- [Languages Spoken at Home in Clearfield County, PA: 95.7% Speak Only English](languages-spoken-at-home-clearfield-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clearfield-county-pa>
+- [Languages Spoken at Home in Clearwater County, ID: 97.4% Speak Only English](languages-spoken-at-home-clearwater-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clearwater-county-id>
+- [Languages Spoken at Home in Cleveland County, AR: 99.0% Speak Only English](languages-spoken-at-home-cleveland-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cleveland-county-ar>
+- [Languages Spoken at Home in Clinton County, IN: 87.7% Speak Only English](languages-spoken-at-home-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clinton-county-in>
+- [Languages Spoken at Home in Clinton County, MI: 95.5% Speak Only English](languages-spoken-at-home-clinton-county-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clinton-county-mi>
+- [Languages Spoken at Home in Clinton County, MO: 97.6% Speak Only English](languages-spoken-at-home-clinton-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clinton-county-mo>
+- [Languages Spoken at Home in Clinton, IA: 96.4% Speak Only English](languages-spoken-at-home-clinton-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clinton-ia>
+- [Languages Spoken at Home in Clinton, MS: 91.9% Speak Only English](languages-spoken-at-home-clinton-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clinton-ms>
+- [Languages Spoken at Home in Clinton, OK: 74.1% Speak Only English](languages-spoken-at-home-clinton-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clinton-ok>
+- [Languages Spoken at Home in Clovis, CA: 76.0% Speak Only English](languages-spoken-at-home-clovis-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clovis-ca>
+- [Languages Spoken at Home in Coconino County, AZ: 77.9% Speak Only English](languages-spoken-at-home-coconino-county-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coconino-county-az>
+- [Languages Spoken at Home in Coeur d'Alene, ID: 96.5% Speak Only English](languages-spoken-at-home-coeur-dalene-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coeur-dalene-id>
+- [Languages Spoken at Home in Coffey County, KS: 94.8% Speak Only English](languages-spoken-at-home-coffey-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coffey-county-ks>
+- [Languages Spoken at Home in Coffeyville, KS: 88.2% Speak Only English](languages-spoken-at-home-coffeyville-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coffeyville-ks>
+- [Languages Spoken at Home in Cohoe, AK: 93.6% Speak Only English](languages-spoken-at-home-cohoe-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cohoe-ak>
+- [Languages Spoken at Home in Coke County, TX: 91.5% Speak Only English](languages-spoken-at-home-coke-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coke-county-tx>
+- [Languages Spoken at Home in Colbert County, AL: 97.6% Speak Only English](languages-spoken-at-home-colbert-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/colbert-county-al>
+- [Languages Spoken at Home in Cold Springs, NV: 92.5% Speak Only English](languages-spoken-at-home-cold-springs-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cold-springs-nv>
+- [Languages Spoken at Home in Colfax County, NM: 81.0% Speak Only English](languages-spoken-at-home-colfax-county-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/colfax-county-nm>
+- [Languages Spoken at Home in College Park, MD: 69.9% Speak Only English](languages-spoken-at-home-college-park-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/college-park-md>
+- [Languages Spoken at Home in College Station, TX: 78.5% Speak Only English](languages-spoken-at-home-college-station-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/college-station-tx>
+- [Languages Spoken at Home in Colleton County, SC: 94.8% Speak Only English](languages-spoken-at-home-colleton-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/colleton-county-sc>
+- [Languages Spoken at Home in Colonial Park, PA: 78.7% Speak Only English](languages-spoken-at-home-colonial-park-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/colonial-park-pa>
+- [Languages Spoken at Home in Colonial Pine Hills, SD: 99.6% Speak Only English](languages-spoken-at-home-colonial-pine-hills-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/colonial-pine-hills-sd>
+- [Languages Spoken at Home in Colorado County, TX: 81.7% Speak Only English](languages-spoken-at-home-colorado-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/colorado-county-tx>
+- [Languages Spoken at Home in Columbia County, AR: 96.6% Speak Only English](languages-spoken-at-home-columbia-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbia-county-ar>
+- [Languages Spoken at Home in Columbia County, NY: 90.8% Speak Only English](languages-spoken-at-home-columbia-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbia-county-ny>
+- [Languages Spoken at Home in Columbia County, PA: 96.9% Speak Only English](languages-spoken-at-home-columbia-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbia-county-pa>
+- [Languages Spoken at Home in Columbia Heights, MN: 68.9% Speak Only English](languages-spoken-at-home-columbia-heights-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbia-heights-mn>
+- [Languages Spoken at Home in Columbia, MD: 74.3% Speak Only English](languages-spoken-at-home-columbia-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbia-md>
+- [Languages Spoken at Home in Columbia, SC: 91.3% Speak Only English](languages-spoken-at-home-columbia-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbia-sc>
+- [Languages Spoken at Home in Columbus, MT: 98.5% Speak Only English](languages-spoken-at-home-columbus-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbus-mt>
+- [Languages Spoken at Home in Columbus, NE: 76.5% Speak Only English](languages-spoken-at-home-columbus-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbus-ne>
+- [Languages Spoken at Home in Columbus, OH: 80.9% Speak Only English](languages-spoken-at-home-columbus-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/columbus-oh>
+- [Languages Spoken at Home in Comanche County, OK: 88.6% Speak Only English](languages-spoken-at-home-comanche-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/comanche-county-ok>
+- [Languages Spoken at Home in Concord, NC: 79.9% Speak Only English](languages-spoken-at-home-concord-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/concord-nc>
+- [Languages Spoken at Home in Conejos County, CO: 72.7% Speak Only English](languages-spoken-at-home-conejos-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/conejos-county-co>
+- [Languages Spoken at Home in Conning Towers-Nautilus Park, CT](languages-spoken-at-home-conning-towers-nautilus-park-ct.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/conning-towers-nautilus-park-ct>
+- [Languages Spoken at Home in Conroe, TX: 71.7% Speak Only English](languages-spoken-at-home-conroe-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/conroe-tx>
+- [Languages Spoken at Home in Conway, AR: 92.5% Speak Only English](languages-spoken-at-home-conway-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/conway-ar>
+- [Languages Spoken at Home in Cook County, GA: 94.1% Speak Only English](languages-spoken-at-home-cook-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cook-county-ga>
+- [Languages Spoken at Home in Coolidge, AZ: 72.6% Speak Only English](languages-spoken-at-home-coolidge-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coolidge-az>
+- [Languages Spoken at Home in Coos County, OR: 94.8% Speak Only English](languages-spoken-at-home-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coos-county-or>
+- [Languages Spoken at Home in Coralville, IA: 80.8% Speak Only English](languages-spoken-at-home-coralville-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coralville-ia>
+- [Languages Spoken at Home in Cornelius, NC: 91.0% Speak Only English](languages-spoken-at-home-cornelius-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cornelius-nc>
+- [Languages Spoken at Home in Corson County, SD: 86.3% Speak Only English](languages-spoken-at-home-corson-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/corson-county-sd>
+- [Languages Spoken at Home in Cortland County, NY: 94.4% Speak Only English](languages-spoken-at-home-cortland-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cortland-county-ny>
+- [Languages Spoken at Home in Coryell County, TX: 84.3% Speak Only English](languages-spoken-at-home-coryell-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/coryell-county-tx>
+- [Languages Spoken at Home in Cotton County, OK: 96.2% Speak Only English](languages-spoken-at-home-cotton-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cotton-county-ok>
+- [Languages Spoken at Home in Council Bluffs, IA: 91.4% Speak Only English](languages-spoken-at-home-council-bluffs-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/council-bluffs-ia>
+- [Languages Spoken at Home in Covington city, VA: 93.8% Speak Only English](languages-spoken-at-home-covington-city-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/covington-city-va>
+- [Languages Spoken at Home in Covington County, MS: 97.5% Speak Only English](languages-spoken-at-home-covington-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/covington-county-ms>
+- [Languages Spoken at Home in Cowlitz County, WA: 92.1% Speak Only English](languages-spoken-at-home-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cowlitz-county-wa>
+- [Languages Spoken at Home in Crane County, TX: 38.7% Speak Only English](languages-spoken-at-home-crane-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crane-county-tx>
+- [Languages Spoken at Home in Cranston, RI: 74.7% Speak Only English](languages-spoken-at-home-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cranston-ri>
+- [Languages Spoken at Home in Craven County, NC: 92.0% Speak Only English](languages-spoken-at-home-craven-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/craven-county-nc>
+- [Languages Spoken at Home in Crawford County, AR: 92.7% Speak Only English](languages-spoken-at-home-crawford-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crawford-county-ar>
+- [Languages Spoken at Home in Crawford County, GA: 96.9% Speak Only English](languages-spoken-at-home-crawford-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crawford-county-ga>
+- [Languages Spoken at Home in Crawford County, WI: 96.2% Speak Only English](languages-spoken-at-home-crawford-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crawford-county-wi>
+- [Languages Spoken at Home in Creston, IA: 96.9% Speak Only English](languages-spoken-at-home-creston-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/creston-ia>
+- [Languages Spoken at Home in Creve Coeur, MO: 83.3% Speak Only English](languages-spoken-at-home-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/creve-coeur-mo>
+- [Languages Spoken at Home in Crisp County, GA: 96.5% Speak Only English](languages-spoken-at-home-crisp-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crisp-county-ga>
+- [Languages Spoken at Home in Cross Lanes, WV: 96.7% Speak Only English](languages-spoken-at-home-cross-lanes-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cross-lanes-wv>
+- [Languages Spoken at Home in Crow Wing County, MN: 98.0% Speak Only English](languages-spoken-at-home-crow-wing-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crow-wing-county-mn>
+- [Languages Spoken at Home in Crown Point, IN: 89.0% Speak Only English](languages-spoken-at-home-crown-point-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crown-point-in>
+- [Languages Spoken at Home in Cumberland County, KY: 94.8% Speak Only English](languages-spoken-at-home-cumberland-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cumberland-county-ky>
+- [Languages Spoken at Home in Cumberland County, ME: 92.4% Speak Only English](languages-spoken-at-home-cumberland-county-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cumberland-county-me>
+- [Languages Spoken at Home in Cumberland County, PA: 89.6% Speak Only English](languages-spoken-at-home-cumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cumberland-county-pa>
+- [Languages Spoken at Home in Cumberland County, TN: 96.6% Speak Only English](languages-spoken-at-home-cumberland-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cumberland-county-tn>
+- [Languages Spoken at Home in Cuming County, NE: 89.3% Speak Only English](languages-spoken-at-home-cuming-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cuming-county-ne>
+- [Languages Spoken at Home in Curry County, NM: 72.5% Speak Only English](languages-spoken-at-home-curry-county-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/curry-county-nm>
+- [Languages Spoken at Home in Cushing, OK: 94.9% Speak Only English](languages-spoken-at-home-cushing-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cushing-ok>
+- [Languages Spoken at Home in Custer County, MT: 97.2% Speak Only English](languages-spoken-at-home-custer-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/custer-county-mt>
+- [Languages Spoken at Home in Daggett County, UT: 97.8% Speak Only English](languages-spoken-at-home-daggett-county-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/daggett-county-ut>
+- [Languages Spoken at Home in Dagsboro, DE: 91.7% Speak Only English](languages-spoken-at-home-dagsboro-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dagsboro-de>
+- [Languages Spoken at Home in Dakota County, MN: 85.9% Speak Only English](languages-spoken-at-home-dakota-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dakota-county-mn>
+- [Languages Spoken at Home in Dakota Dunes, SD: 98.3% Speak Only English](languages-spoken-at-home-dakota-dunes-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dakota-dunes-sd>
+- [Languages Spoken at Home in Dakota Ridge, CO: 91.0% Speak Only English](languages-spoken-at-home-dakota-ridge-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dakota-ridge-co>
+- [Languages Spoken at Home in Dallam County, TX: 59.9% Speak Only English](languages-spoken-at-home-dallam-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dallam-county-tx>
+- [Languages Spoken at Home in Dallas, OR: 94.2% Speak Only English](languages-spoken-at-home-dallas-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dallas-or>
+- [Languages Spoken at Home in Danville, VA: 95.1% Speak Only English](languages-spoken-at-home-danville-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/danville-va>
+- [Languages Spoken at Home in Darlington County, SC: 96.7% Speak Only English](languages-spoken-at-home-darlington-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/darlington-county-sc>
+- [Languages Spoken at Home in Davenport, IA: 92.8% Speak Only English](languages-spoken-at-home-davenport-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/davenport-ia>
+- [Languages Spoken at Home in Davidson County, TN: 80.8% Speak Only English](languages-spoken-at-home-davidson-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/davidson-county-tn>
+- [Languages Spoken at Home in Davie County, NC: 91.8% Speak Only English](languages-spoken-at-home-davie-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/davie-county-nc>
+- [Languages Spoken at Home in Daviess County, IN: 80.6% Speak Only English](languages-spoken-at-home-daviess-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/daviess-county-in>
+- [Languages Spoken at Home in Daviess County, MO: 91.9% Speak Only English](languages-spoken-at-home-daviess-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/daviess-county-mo>
+- [Languages Spoken at Home in Davis County, UT: 89.2% Speak Only English](languages-spoken-at-home-davis-county-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/davis-county-ut>
+- [Languages Spoken at Home in Day County, SD: 96.1% Speak Only English](languages-spoken-at-home-day-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/day-county-sd>
+- [Languages Spoken at Home in Dayton, OH: 92.0% Speak Only English](languages-spoken-at-home-dayton-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dayton-oh>
+- [Languages Spoken at Home in Daytona Beach, FL: 87.6% Speak Only English](languages-spoken-at-home-daytona-beach-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/daytona-beach-fl>
+- [Languages Spoken at Home in De Pere, WI: 95.5% Speak Only English](languages-spoken-at-home-de-pere-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/de-pere-wi>
+- [Languages Spoken at Home in De Queen, AR: 42.2% Speak Only English](languages-spoken-at-home-de-queen-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/de-queen-ar>
+- [Languages Spoken at Home in De Soto, KS: 92.2% Speak Only English](languages-spoken-at-home-de-soto-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/de-soto-ks>
+- [Languages Spoken at Home in De Soto Parish, LA: 98.0% Speak Only English](languages-spoken-at-home-de-soto-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/de-soto-parish-la>
+- [Languages Spoken at Home in Deaf Smith County, TX: 45.1% Speak Only English](languages-spoken-at-home-deaf-smith-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/deaf-smith-county-tx>
+- [Languages Spoken at Home in Dearborn County, IN: 98.4% Speak Only English](languages-spoken-at-home-dearborn-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dearborn-county-in>
+- [Languages Spoken at Home in Decatur County, TN: 96.5% Speak Only English](languages-spoken-at-home-decatur-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/decatur-county-tn>
+- [Languages Spoken at Home in Decorah, IA: 92.8% Speak Only English](languages-spoken-at-home-decorah-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/decorah-ia>
+- [Languages Spoken at Home in Deer Park, NY: 71.9% Speak Only English](languages-spoken-at-home-deer-park-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/deer-park-ny>
+- [Languages Spoken at Home in Defiance County, OH: 94.8% Speak Only English](languages-spoken-at-home-defiance-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/defiance-county-oh>
+- [Languages Spoken at Home in DeKalb County, IN: 97.5% Speak Only English](languages-spoken-at-home-dekalb-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dekalb-county-in>
+- [Languages Spoken at Home in DeKalb County, MO: 98.1% Speak Only English](languages-spoken-at-home-dekalb-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dekalb-county-mo>
+- [Languages Spoken at Home in Del City, OK: 91.1% Speak Only English](languages-spoken-at-home-del-city-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/del-city-ok>
+- [Languages Spoken at Home in Del Norte County, CA: 87.3% Speak Only English](languages-spoken-at-home-del-norte-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/del-norte-county-ca>
+- [Languages Spoken at Home in Delaware City, DE: 97.7% Speak Only English](languages-spoken-at-home-delaware-city-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/delaware-city-de>
+- [Languages Spoken at Home in Delaware County, IA: 97.6% Speak Only English](languages-spoken-at-home-delaware-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/delaware-county-ia>
+- [Languages Spoken at Home in Delaware County, NY: 93.4% Speak Only English](languages-spoken-at-home-delaware-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/delaware-county-ny>
+- [Languages Spoken at Home in Delaware County, PA: 86.5% Speak Only English](languages-spoken-at-home-delaware-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/delaware-county-pa>
+- [Languages Spoken at Home in Delaware, OH: 91.6% Speak Only English](languages-spoken-at-home-delaware-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/delaware-oh>
+- [Languages Spoken at Home in Dell Rapids, SD: 97.1% Speak Only English](languages-spoken-at-home-dell-rapids-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dell-rapids-sd>
+- [Languages Spoken at Home in Delmar, DE: 90.4% Speak Only English](languages-spoken-at-home-delmar-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/delmar-de>
+- [Languages Spoken at Home in Delta County, MI: 98.5% Speak Only English](languages-spoken-at-home-delta-county-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/delta-county-mi>
+- [Languages Spoken at Home in Deltana, AK: 80.0% Speak Only English](languages-spoken-at-home-deltana-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/deltana-ak>
+- [Languages Spoken at Home in Derby, KS: 94.8% Speak Only English](languages-spoken-at-home-derby-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/derby-ks>
+- [Languages Spoken at Home in Derry, NH: 91.8% Speak Only English](languages-spoken-at-home-derry-nh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/derry-nh>
+- [Languages Spoken at Home in Desha County, AR: 93.3% Speak Only English](languages-spoken-at-home-desha-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/desha-county-ar>
+- [Languages Spoken at Home in Detroit, MI: 88.0% Speak Only English](languages-spoken-at-home-detroit-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/detroit-mi>
+- [Languages Spoken at Home in Deuel County, NE: 94.6% Speak Only English](languages-spoken-at-home-deuel-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/deuel-county-ne>
+- [Languages Spoken at Home in Dewey County, SD: 93.9% Speak Only English](languages-spoken-at-home-dewey-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dewey-county-sd>
+- [Languages Spoken at Home in Dickson, TN: 92.6% Speak Only English](languages-spoken-at-home-dickson-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dickson-tn>
+- [Languages Spoken at Home in Dillon, MT: 95.6% Speak Only English](languages-spoken-at-home-dillon-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dillon-mt>
+- [Languages Spoken at Home in Divide County, ND: 99.0% Speak Only English](languages-spoken-at-home-divide-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/divide-county-nd>
+- [Languages Spoken at Home in Dixie County, FL: 97.4% Speak Only English](languages-spoken-at-home-dixie-county-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dixie-county-fl>
+- [Languages Spoken at Home in Doddridge County, WV: 97.9% Speak Only English](languages-spoken-at-home-doddridge-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/doddridge-county-wv>
+- [Languages Spoken at Home in Dodge County, GA: 97.6% Speak Only English](languages-spoken-at-home-dodge-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dodge-county-ga>
+- [Languages Spoken at Home in Dodge County, WI: 94.6% Speak Only English](languages-spoken-at-home-dodge-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dodge-county-wi>
+- [Languages Spoken at Home in Dolores County, CO: 91.8% Speak Only English](languages-spoken-at-home-dolores-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dolores-county-co>
+- [Languages Spoken at Home in Dooly County, GA: 88.3% Speak Only English](languages-spoken-at-home-dooly-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dooly-county-ga>
+- [Languages Spoken at Home in Dorchester County, MD: 93.9% Speak Only English](languages-spoken-at-home-dorchester-county-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dorchester-county-md>
+- [Languages Spoken at Home in Dothan, AL: 94.7% Speak Only English](languages-spoken-at-home-dothan-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dothan-al>
+- [Languages Spoken at Home in Douglas County, KS: 91.2% Speak Only English](languages-spoken-at-home-douglas-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/douglas-county-ks>
+- [Languages Spoken at Home in Douglas County, NE: 83.5% Speak Only English](languages-spoken-at-home-douglas-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/douglas-county-ne>
+- [Languages Spoken at Home in Douglas, WY: 98.8% Speak Only English](languages-spoken-at-home-douglas-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/douglas-wy>
+- [Languages Spoken at Home in Dover Base Housing, DE: 91.5% Speak Only English](languages-spoken-at-home-dover-base-housing-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dover-base-housing-de>
+- [Languages Spoken at Home in Dover-Foxcroft, ME: 97.5% Speak Only English](languages-spoken-at-home-dover-foxcroft-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dover-foxcroft-me>
+- [Languages Spoken at Home in Downey, CA: 34.9% Speak Only English](languages-spoken-at-home-downey-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/downey-ca>
+- [Languages Spoken at Home in Draper, UT: 85.3% Speak Only English](languages-spoken-at-home-draper-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/draper-ut>
+- [Languages Spoken at Home in Drexel Heights, AZ: 50.4% Speak Only English](languages-spoken-at-home-drexel-heights-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/drexel-heights-az>
+- [Languages Spoken at Home in Dublin, OH: 76.5% Speak Only English](languages-spoken-at-home-dublin-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dublin-oh>
+- [Languages Spoken at Home in Dubuque, IA: 94.7% Speak Only English](languages-spoken-at-home-dubuque-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dubuque-ia>
+- [Languages Spoken at Home in Dundy County, NE: 95.7% Speak Only English](languages-spoken-at-home-dundy-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dundy-county-ne>
+- [Languages Spoken at Home in Dunn County, ND: 90.3% Speak Only English](languages-spoken-at-home-dunn-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dunn-county-nd>
+- [Languages Spoken at Home in Dunstan, ME: 92.6% Speak Only English](languages-spoken-at-home-dunstan-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dunstan-me>
+- [Languages Spoken at Home in Dunwoody, GA: 70.7% Speak Only English](languages-spoken-at-home-dunwoody-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dunwoody-ga>
+- [Languages Spoken at Home in Durango, CO: 93.3% Speak Only English](languages-spoken-at-home-durango-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/durango-co>
+- [Languages Spoken at Home in Dutchess County, NY: 83.8% Speak Only English](languages-spoken-at-home-dutchess-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dutchess-county-ny>
+- [Languages Spoken at Home in Eagle Butte, SD: 91.2% Speak Only English](languages-spoken-at-home-eagle-butte-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eagle-butte-sd>
+- [Languages Spoken at Home in East Baton Rouge Parish, LA](languages-spoken-at-home-east-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/east-baton-rouge-parish-la>
+- [Languages Spoken at Home in East Chicago, IN: 58.9% Speak Only English](languages-spoken-at-home-east-chicago-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/east-chicago-in>
+- [Languages Spoken at Home in East Point, GA: 87.0% Speak Only English](languages-spoken-at-home-east-point-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/east-point-ga>
+- [Languages Spoken at Home in East Providence, RI: 77.9% Speak Only English](languages-spoken-at-home-east-providence-ri.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/east-providence-ri>
+- [Languages Spoken at Home in Easton, PA: 77.5% Speak Only English](languages-spoken-at-home-easton-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/easton-pa>
+- [Languages Spoken at Home in Eaton County, MI: 93.5% Speak Only English](languages-spoken-at-home-eaton-county-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eaton-county-mi>
+- [Languages Spoken at Home in Eau Claire County, WI: 93.3% Speak Only English](languages-spoken-at-home-eau-claire-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eau-claire-county-wi>
+- [Languages Spoken at Home in Ector County, TX: 52.9% Speak Only English](languages-spoken-at-home-ector-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ector-county-tx>
+- [Languages Spoken at Home in Eddy County, NM: 71.7% Speak Only English](languages-spoken-at-home-eddy-county-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eddy-county-nm>
+- [Languages Spoken at Home in Edgewood, KY: 97.3% Speak Only English](languages-spoken-at-home-edgewood-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/edgewood-ky>
+- [Languages Spoken at Home in Edgewood, NM: 93.3% Speak Only English](languages-spoken-at-home-edgewood-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/edgewood-nm>
+- [Languages Spoken at Home in Edina, MN: 88.4% Speak Only English](languages-spoken-at-home-edina-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/edina-mn>
+- [Languages Spoken at Home in Edinburg, TX: 28.1% Speak Only English](languages-spoken-at-home-edinburg-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/edinburg-tx>
+- [Languages Spoken at Home in Effingham County, IL: 96.8% Speak Only English](languages-spoken-at-home-effingham-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/effingham-county-il>
+- [Languages Spoken at Home in El Dorado, AR: 94.0% Speak Only English](languages-spoken-at-home-el-dorado-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/el-dorado-ar>
+- [Languages Spoken at Home in Elbert County, CO: 94.7% Speak Only English](languages-spoken-at-home-elbert-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elbert-county-co>
+- [Languages Spoken at Home in Elbert County, GA: 94.0% Speak Only English](languages-spoken-at-home-elbert-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elbert-county-ga>
+- [Languages Spoken at Home in Eldridge, IA: 98.1% Speak Only English](languages-spoken-at-home-eldridge-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eldridge-ia>
+- [Languages Spoken at Home in Elizabeth City, NC: 93.9% Speak Only English](languages-spoken-at-home-elizabeth-city-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elizabeth-city-nc>
+- [Languages Spoken at Home in Elizabethton, TN: 97.4% Speak Only English](languages-spoken-at-home-elizabethton-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elizabethton-tn>
+- [Languages Spoken at Home in Elizabethtown, KY: 92.3% Speak Only English](languages-spoken-at-home-elizabethtown-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elizabethtown-ky>
+- [Languages Spoken at Home in Elk County, PA: 98.4% Speak Only English](languages-spoken-at-home-elk-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elk-county-pa>
+- [Languages Spoken at Home in Elk Grove Village, IL: 66.3% Speak Only English](languages-spoken-at-home-elk-grove-village-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elk-grove-village-il>
+- [Languages Spoken at Home in Elk River, MN: 93.7% Speak Only English](languages-spoken-at-home-elk-river-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elk-river-mn>
+- [Languages Spoken at Home in Elkhart County, IN: 77.0% Speak Only English](languages-spoken-at-home-elkhart-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elkhart-county-in>
+- [Languages Spoken at Home in Elkhart, IN: 77.2% Speak Only English](languages-spoken-at-home-elkhart-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elkhart-in>
+- [Languages Spoken at Home in Elliott County, KY: 99.3% Speak Only English](languages-spoken-at-home-elliott-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elliott-county-ky>
+- [Languages Spoken at Home in Ellis County, OK: 94.6% Speak Only English](languages-spoken-at-home-ellis-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ellis-county-ok>
+- [Languages Spoken at Home in Ellsworth County, KS: 97.4% Speak Only English](languages-spoken-at-home-ellsworth-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ellsworth-county-ks>
+- [Languages Spoken at Home in Elmhurst, IL: 82.8% Speak Only English](languages-spoken-at-home-elmhurst-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elmhurst-il>
+- [Languages Spoken at Home in Elmore County, ID: 85.8% Speak Only English](languages-spoken-at-home-elmore-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elmore-county-id>
+- [Languages Spoken at Home in Eloy, AZ: 65.4% Speak Only English](languages-spoken-at-home-eloy-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eloy-az>
+- [Languages Spoken at Home in Elsmere, DE: 77.3% Speak Only English](languages-spoken-at-home-elsmere-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elsmere-de>
+- [Languages Spoken at Home in Ely, NV: 95.2% Speak Only English](languages-spoken-at-home-ely-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ely-nv>
+- [Languages Spoken at Home in Elyria, OH: 94.0% Speak Only English](languages-spoken-at-home-elyria-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/elyria-oh>
+- [Languages Spoken at Home in Englewood, CO: 87.0% Speak Only English](languages-spoken-at-home-englewood-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/englewood-co>
+- [Languages Spoken at Home in Epping, NH: 91.9% Speak Only English](languages-spoken-at-home-epping-nh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/epping-nh>
+- [Languages Spoken at Home in Erlanger, KY: 94.6% Speak Only English](languages-spoken-at-home-erlanger-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/erlanger-ky>
+- [Languages Spoken at Home in Escambia County, AL: 98.0% Speak Only English](languages-spoken-at-home-escambia-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/escambia-county-al>
+- [Languages Spoken at Home in Escondido, CA: 54.7% Speak Only English](languages-spoken-at-home-escondido-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/escondido-ca>
+- [Languages Spoken at Home in Esmeralda County, NV: 74.7% Speak Only English](languages-spoken-at-home-esmeralda-county-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/esmeralda-county-nv>
+- [Languages Spoken at Home in Essex Junction, VT: 84.2% Speak Only English](languages-spoken-at-home-essex-junction-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/essex-junction-vt>
+- [Languages Spoken at Home in Estelle, LA: 80.2% Speak Only English](languages-spoken-at-home-estelle-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/estelle-la>
+- [Languages Spoken at Home in Estill County, KY: 98.0% Speak Only English](languages-spoken-at-home-estill-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/estill-county-ky>
+- [Languages Spoken at Home in Etowah County, AL: 95.7% Speak Only English](languages-spoken-at-home-etowah-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/etowah-county-al>
+- [Languages Spoken at Home in Eugene, OR: 88.7% Speak Only English](languages-spoken-at-home-eugene-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eugene-or>
+- [Languages Spoken at Home in Evansville, IN: 94.9% Speak Only English](languages-spoken-at-home-evansville-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/evansville-in>
+- [Languages Spoken at Home in Everett, WA: 69.6% Speak Only English](languages-spoken-at-home-everett-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/everett-wa>
+- [Languages Spoken at Home in Ewa Villages, HI: 68.4% Speak Only English](languages-spoken-at-home-ewa-villages-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ewa-villages-hi>
+- [Languages Spoken at Home in Fairfax, VA: 61.6% Speak Only English](languages-spoken-at-home-fairfax-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fairfax-va>
+- [Languages Spoken at Home in Fairfield, IA: 77.6% Speak Only English](languages-spoken-at-home-fairfield-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fairfield-ia>
+- [Languages Spoken at Home in Fairhope, AL: 96.0% Speak Only English](languages-spoken-at-home-fairhope-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fairhope-al>
+- [Languages Spoken at Home in Fairland, MD: 55.5% Speak Only English](languages-spoken-at-home-fairland-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fairland-md>
+- [Languages Spoken at Home in Fallon, NV: 90.9% Speak Only English](languages-spoken-at-home-fallon-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fallon-nv>
+- [Languages Spoken at Home in Falls County, TX: 84.1% Speak Only English](languages-spoken-at-home-falls-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/falls-county-tx>
+- [Languages Spoken at Home in Fannin County, GA: 96.6% Speak Only English](languages-spoken-at-home-fannin-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fannin-county-ga>
+- [Languages Spoken at Home in Fannin County, TX: 88.8% Speak Only English](languages-spoken-at-home-fannin-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fannin-county-tx>
+- [Languages Spoken at Home in Fargo, ND: 89.3% Speak Only English](languages-spoken-at-home-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fargo-nd>
+- [Languages Spoken at Home in Farmington, AR: 93.2% Speak Only English](languages-spoken-at-home-farmington-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/farmington-ar>
+- [Languages Spoken at Home in Farmington, UT: 92.0% Speak Only English](languages-spoken-at-home-farmington-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/farmington-ut>
+- [Languages Spoken at Home in Faulk County, SD: 93.8% Speak Only English](languages-spoken-at-home-faulk-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/faulk-county-sd>
+- [Languages Spoken at Home in Fauquier County, VA: 87.9% Speak Only English](languages-spoken-at-home-fauquier-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fauquier-county-va>
+- [Languages Spoken at Home in Fayette County, GA: 86.4% Speak Only English](languages-spoken-at-home-fayette-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fayette-county-ga>
+- [Languages Spoken at Home in Fayette County, IN: 98.0% Speak Only English](languages-spoken-at-home-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fayette-county-in>
+- [Languages Spoken at Home in Fayette County, TN: 95.7% Speak Only English](languages-spoken-at-home-fayette-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fayette-county-tn>
+- [Languages Spoken at Home in Fayette County, WV: 99.6% Speak Only English](languages-spoken-at-home-fayette-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fayette-county-wv>
+- [Languages Spoken at Home in Federal Heights, CO: 46.7% Speak Only English](languages-spoken-at-home-federal-heights-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/federal-heights-co>
+- [Languages Spoken at Home in Fergus County, MT: 95.5% Speak Only English](languages-spoken-at-home-fergus-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fergus-county-mt>
+- [Languages Spoken at Home in Filer, ID: 91.4% Speak Only English](languages-spoken-at-home-filer-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/filer-id>
+- [Languages Spoken at Home in Fisher County, TX: 86.2% Speak Only English](languages-spoken-at-home-fisher-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fisher-county-tx>
+- [Languages Spoken at Home in Flagstaff, AZ: 83.5% Speak Only English](languages-spoken-at-home-flagstaff-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/flagstaff-az>
+- [Languages Spoken at Home in Fleming County, KY: 96.3% Speak Only English](languages-spoken-at-home-fleming-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fleming-county-ky>
+- [Languages Spoken at Home in Florence, AL: 92.8% Speak Only English](languages-spoken-at-home-florence-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/florence-al>
+- [Languages Spoken at Home in Floyd County, GA: 88.6% Speak Only English](languages-spoken-at-home-floyd-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/floyd-county-ga>
+- [Languages Spoken at Home in Floyd County, KY: 98.4% Speak Only English](languages-spoken-at-home-floyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/floyd-county-ky>
+- [Languages Spoken at Home in Foley, AL: 88.3% Speak Only English](languages-spoken-at-home-foley-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/foley-al>
+- [Languages Spoken at Home in Fond du Lac, WI: 91.4% Speak Only English](languages-spoken-at-home-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fond-du-lac-wi>
+- [Languages Spoken at Home in Ford County, IL: 95.8% Speak Only English](languages-spoken-at-home-ford-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ford-county-il>
+- [Languages Spoken at Home in Forest Lake, MN: 93.3% Speak Only English](languages-spoken-at-home-forest-lake-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/forest-lake-mn>
+- [Languages Spoken at Home in Forsyth County, GA: 72.3% Speak Only English](languages-spoken-at-home-forsyth-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/forsyth-county-ga>
+- [Languages Spoken at Home in Fort Bend County, TX: 58.7% Speak Only English](languages-spoken-at-home-fort-bend-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-bend-county-tx>
+- [Languages Spoken at Home in Fort Campbell North, KY: 81.6% Speak Only English](languages-spoken-at-home-fort-campbell-north-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-campbell-north-ky>
+- [Languages Spoken at Home in Fort Collins, CO: 90.0% Speak Only English](languages-spoken-at-home-fort-collins-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-collins-co>
+- [Languages Spoken at Home in Fort Kent, ME: 64.2% Speak Only English](languages-spoken-at-home-fort-kent-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-kent-me>
+- [Languages Spoken at Home in Fort Madison, IA: 97.3% Speak Only English](languages-spoken-at-home-fort-madison-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-madison-ia>
+- [Languages Spoken at Home in Fort Mohave, AZ: 90.2% Speak Only English](languages-spoken-at-home-fort-mohave-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-mohave-az>
+- [Languages Spoken at Home in Fort Myers, FL: 70.5% Speak Only English](languages-spoken-at-home-fort-myers-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-myers-fl>
+- [Languages Spoken at Home in Fort Riley, KS: 89.0% Speak Only English](languages-spoken-at-home-fort-riley-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-riley-ks>
+- [Languages Spoken at Home in Fort Smith, AR: 79.1% Speak Only English](languages-spoken-at-home-fort-smith-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-smith-ar>
+- [Languages Spoken at Home in Fort Thomas, KY: 95.0% Speak Only English](languages-spoken-at-home-fort-thomas-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-thomas-ky>
+- [Languages Spoken at Home in Foster County, ND: 97.0% Speak Only English](languages-spoken-at-home-foster-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/foster-county-nd>
+- [Languages Spoken at Home in Four Corners, MT: 93.5% Speak Only English](languages-spoken-at-home-four-corners-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/four-corners-mt>
+- [Languages Spoken at Home in Four Corners, OR: 65.5% Speak Only English](languages-spoken-at-home-four-corners-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/four-corners-or>
+- [Languages Spoken at Home in Four Square Mile, CO: 67.6% Speak Only English](languages-spoken-at-home-four-square-mile-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/four-square-mile-co>
+- [Languages Spoken at Home in Fox Farm-College, WY: 93.3% Speak Only English](languages-spoken-at-home-fox-farm-college-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fox-farm-college-wy>
+- [Languages Spoken at Home in Framingham, MA: 55.0% Speak Only English](languages-spoken-at-home-framingham-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/framingham-ma>
+- [Languages Spoken at Home in Francisville, KY: 94.2% Speak Only English](languages-spoken-at-home-francisville-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/francisville-ky>
+- [Languages Spoken at Home in Franklin County, AL: 82.1% Speak Only English](languages-spoken-at-home-franklin-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-al>
+- [Languages Spoken at Home in Franklin County, GA: 93.7% Speak Only English](languages-spoken-at-home-franklin-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-ga>
+- [Languages Spoken at Home in Franklin County, ID: 92.9% Speak Only English](languages-spoken-at-home-franklin-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-id>
+- [Languages Spoken at Home in Franklin County, IL: 97.3% Speak Only English](languages-spoken-at-home-franklin-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-il>
+- [Languages Spoken at Home in Franklin County, IN: 97.2% Speak Only English](languages-spoken-at-home-franklin-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-in>
+- [Languages Spoken at Home in Franklin County, KY: 93.8% Speak Only English](languages-spoken-at-home-franklin-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-ky>
+- [Languages Spoken at Home in Franklin County, MO: 98.1% Speak Only English](languages-spoken-at-home-franklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-mo>
+- [Languages Spoken at Home in Franklin County, NC: 90.5% Speak Only English](languages-spoken-at-home-franklin-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-nc>
+- [Languages Spoken at Home in Franklin, IN: 96.3% Speak Only English](languages-spoken-at-home-franklin-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-in>
+- [Languages Spoken at Home in Franklin, KY: 97.3% Speak Only English](languages-spoken-at-home-franklin-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-ky>
+- [Languages Spoken at Home in Franklin, TN: 85.9% Speak Only English](languages-spoken-at-home-franklin-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-tn>
+- [Languages Spoken at Home in Franklin, WI: 86.5% Speak Only English](languages-spoken-at-home-franklin-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-wi>
+- [Languages Spoken at Home in Frederica, DE: 95.8% Speak Only English](languages-spoken-at-home-frederica-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/frederica-de>
+- [Languages Spoken at Home in Frederick County, MD: 82.3% Speak Only English](languages-spoken-at-home-frederick-county-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/frederick-county-md>
+- [Languages Spoken at Home in Fremont, CA: 35.8% Speak Only English](languages-spoken-at-home-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fremont-ca>
+- [Languages Spoken at Home in Fremont County, CO: 94.9% Speak Only English](languages-spoken-at-home-fremont-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fremont-county-co>
+- [Languages Spoken at Home in Fremont County, IA: 97.7% Speak Only English](languages-spoken-at-home-fremont-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fremont-county-ia>
+- [Languages Spoken at Home in Fresno County, CA: 56.3% Speak Only English](languages-spoken-at-home-fresno-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fresno-county-ca>
+- [Languages Spoken at Home in Fruitland, ID: 81.1% Speak Only English](languages-spoken-at-home-fruitland-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fruitland-id>
+- [Languages Spoken at Home in Fullerton, CA: 52.9% Speak Only English](languages-spoken-at-home-fullerton-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fullerton-ca>
+- [Languages Spoken at Home in Fulton County, AR: 98.7% Speak Only English](languages-spoken-at-home-fulton-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fulton-county-ar>
+- [Languages Spoken at Home in Fulton County, PA: 99.1% Speak Only English](languages-spoken-at-home-fulton-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fulton-county-pa>
+- [Languages Spoken at Home in Gallatin County, KY: 95.5% Speak Only English](languages-spoken-at-home-gallatin-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/gallatin-county-ky>
+- [Languages Spoken at Home in Gallia County, OH: 97.1% Speak Only English](languages-spoken-at-home-gallia-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/gallia-county-oh>
+- [Languages Spoken at Home in Garden Grove, CA: 31.7% Speak Only English](languages-spoken-at-home-garden-grove-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/garden-grove-ca>

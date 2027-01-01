@@ -1,0 +1,100 @@
+---
+title: "Internet Access at Home in Benton County, MS: 25.0% Have No Internet"
+description: "In Benton County, MS, 25.0% of households have no internet access. That is 3.8 times the U.S. share (6.5%). Benton County has the 7th highest share of"
+---
+
+# Internet Access at Home in Benton County, MS: 25.0% Have No Internet
+
+In Benton County, MS, 25.0% of households have no internet access. That is 3.8 times the U.S. share (6.5%). Benton County has the 7th highest share of 81…
+
+## Internet Access at Home in Benton County, MS
+
+In Benton County, MS, 25.0% of households have no internet access. That is 3.8 times the U.S. share (6.5%).
+
+Benton County has the 7th highest share of 81 Mississippi counties.
+
+It is higher than in about 98% of U.S. counties.
+
+It also stands out on “Cable, fiber or DSL”: 39.5%, against 75.6% nationwide.
+
+## How it compares
+
+Benton County 25.0% Mississippi 12.3% United States 6.5%
+
+## The full picture in Benton County
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Cable, fiber or DSL 39.5% Cellular data plan 63.7% Cellular plan only 19.0% Satellite 14.1% Access without paying 5.6% No internet access 25.0% Group Households Share Mississippi U.S.
+
+Cable, fiber or DSL 1,213 39.5% 61.6% 75.6%
+
+Cellular data plan 1,958 63.7% 78.1% 85.2%
+
+Cellular plan only 584 19.0% 16.5% 11.5%
+
+Satellite 433 14.1% 10.0% 6.6%
+
+Access without paying 172 5.6% 3.5% 2.4%
+
+No internet access 767 25.0% 12.3% 6.5%
+
+## Where Benton County falls among Mississippi counties
+
+Each bar counts Mississippi counties. The purple bar is where Benton County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 81 Mississippi counties with 1,000 or more residents, those with a higher median home value tend to have a lower share of households without internet (correlation -0.69). Benton County's median home value is $105,100. Going by that alone, you would expect its share of households without internet to be about 18.9%. It is 25.0%.
+
+↑ Share of households without internet (4.3% to 32.8%) Median home value ($69,600 to $315,400) → Each dot is one of the Mississippi counties. The purple dot is Benton County. Two things moving together does not mean one causes the other.
+
+## Benton County's statistical twins
+
+We compared Benton County with 80 other Mississippi counties across up to 35 measures of housing, income, work and daily life. The closest match is Calhoun County.
+
+County Residents Share of households without internet
+
+Benton County 7,589 25.0%
+
+Calhoun County 12,922 17.6%
+
+Montgomery County 9,602 22.1%
+
+Walthall County 13,839 17.6%
+
+Pike County 39,602 17.5%
+
+Simpson County 25,691 16.9%
+
+## What else is unusual about Benton County
+
+Measure Benton County Against U.S. counties
+
+Share of workers who work from home 1.9% lower than about 99%
+
+Share of workers in management, science and arts 23.7% lower than about 98%
+
+Share of households that rent 14.0% lower than about 98%
+
+Share of adults with a bachelor's degree 12.8% lower than about 95%
+
+Share of households earning $200,000 or more 2.0% lower than about 94%
+
+Income gap between owners and renters 1.41 times lower than about 94%
+
+## Cities and towns in Benton County
+
+City or town Residents Share of households without internet
+
+Ashland 657 15.2%
+
+Hickory Flat 544 20.0%
+
+Snow Lake Shores 384 13.4%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/internet-access/benton-county-ms](https://www.aptologia.com/us/studies/internet-access/benton-county-ms)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
